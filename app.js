@@ -1,8 +1,7 @@
 const state = {
   library: 'ALL', // 'ALL' | 'material' | 'ngo'
   query: '',
-  status: 'ALL',
-  prefaceOpen: true
+  status: 'ALL'
 };
 
 function escapeHtml(str) {
@@ -284,8 +283,8 @@ function renderContent(filtered) {
     if (state.library === 'ALL' && sec.library !== lastLib) {
       lastLib = sec.library;
       const bannerTitle = sec.library === 'material'
-        ? '📚 一、教育素材与课程库（来自《一起来添加教育素材》）'
-        : '🏛️ 二、教育 NGO 与公益项目目录（源自《Education NGOs - 新阅读实验室》）';
+        ? '📚 一、教育素材与课程'
+        : '🏛️ 二、教育 NGO 与公益项目目录';
       html += `
         <div class="px-3.5 py-2 rounded bg-[#49a5de]/10 border border-[#49a5de]/30 text-xs font-bold text-[#1d6fa5]">
           ${bannerTitle}
@@ -326,14 +325,6 @@ function renderContent(filtered) {
   });
 
   container.innerHTML = html;
-}
-
-function renderPreface() {
-  if (typeof RESOURCE_META === 'undefined') return;
-  const lines = RESOURCE_META.prefaceByLib[state.library] || RESOURCE_META.prefaceByLib.ALL;
-  document.getElementById('prefaceLines').innerHTML = lines
-    .map(line => `<p>${escapeHtml(line)}</p>`)
-    .join('');
 }
 
 function renderAll() {
@@ -379,7 +370,6 @@ function renderAll() {
       ? `当前筛选匹配 ${matchedCount} 条`
       : `显示全部 ${rawStats.total} 条`;
 
-  renderPreface();
   renderToc(activeFiltered);
   renderContent(activeFiltered);
 }
@@ -436,12 +426,6 @@ function resetFilters() {
     b.classList.toggle('chip-active', b.dataset.status === 'ALL');
   });
   clearSearch();
-}
-
-function togglePreface() {
-  state.prefaceOpen = !state.prefaceOpen;
-  document.getElementById('prefaceBody').classList.toggle('hidden', !state.prefaceOpen);
-  document.getElementById('prefaceToggleBtn').textContent = state.prefaceOpen ? '收起' : '展开';
 }
 
 function toggleMobileToc() {

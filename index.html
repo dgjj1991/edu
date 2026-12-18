@@ -96,25 +96,18 @@
   <!-- 主体容器 -->
   <div class="max-w-7xl mx-auto px-4 py-5">
 
-    <!-- 顶部收录提示与统计栏 -->
-    <section class="panel mb-5">
-      <div class="panel-heading">
-        <div class="flex items-center gap-2 flex-wrap">
-          <span>📚 收录说明与查阅提示</span>
-          <span id="totalStatsBadge" class="text-xs font-normal text-[#49a5de] bg-[#49a5de]/10 px-2 py-0.5 rounded"></span>
+    <!-- 顶部筛选与统计栏 -->
+    <section class="panel mb-4">
+      <div class="panel-body flex flex-wrap items-center justify-between gap-2 text-xs">
+        <div class="flex flex-wrap items-center gap-1.5" id="statusFilterBar">
+          <button onclick="setStatusFilter('ALL')" data-status="ALL" class="status-btn chip-active px-2.5 py-1 rounded border border-[var(--border)]">全部条目</button>
+          <button onclick="setStatusFilter('listed')" data-status="listed" class="status-btn px-2.5 py-1 rounded border border-[var(--border)]">正常收录</button>
+          <button onclick="setStatusFilter('active')" data-status="active" class="status-btn hidden px-2.5 py-1 rounded border border-[var(--border)]">已核实活跃</button>
+          <button onclick="setStatusFilter('archived')" data-status="archived" class="status-btn px-2.5 py-1 rounded border border-[var(--border)]">原标注已停办 / 失效</button>
         </div>
-        <button onclick="togglePreface()" id="prefaceToggleBtn" class="text-xs font-normal text-[var(--muted-foreground)] hover:text-[#49a5de]">收起</button>
-      </div>
-      <div id="prefaceBody" class="panel-body space-y-2 text-xs leading-relaxed text-[var(--foreground)]">
-        <div id="prefaceLines" class="space-y-1.5"></div>
-        <div id="statusBarWrapper" class="pt-2.5 mt-2.5 border-t border-dashed border-[var(--border)] flex flex-wrap items-center justify-between gap-2">
-          <div class="flex flex-wrap items-center gap-1.5" id="statusFilterBar">
-            <button onclick="setStatusFilter('ALL')" data-status="ALL" class="status-btn chip-active px-2.5 py-1 rounded border border-[var(--border)]">全部条目</button>
-            <button onclick="setStatusFilter('listed')" data-status="listed" class="status-btn px-2.5 py-1 rounded border border-[var(--border)]">正常收录</button>
-            <button onclick="setStatusFilter('active')" data-status="active" class="status-btn hidden px-2.5 py-1 rounded border border-[var(--border)]">已核实活跃</button>
-            <button onclick="setStatusFilter('archived')" data-status="archived" class="status-btn px-2.5 py-1 rounded border border-[var(--border)]">原标注已停办 / 失效</button>
-          </div>
-          <span id="filterSummary" class="text-[11px] text-[var(--muted-foreground)]"></span>
+        <div class="flex items-center gap-2.5 text-[11px] text-[var(--muted-foreground)]">
+          <span id="totalStatsBadge" class="text-[#49a5de] bg-[#49a5de]/10 px-2 py-0.5 rounded"></span>
+          <span id="filterSummary"></span>
         </div>
       </div>
     </section>
@@ -143,7 +136,7 @@
       <div class="panel-body flex flex-wrap items-center justify-between gap-3 text-xs text-[var(--muted-foreground)]">
         <div class="flex flex-wrap items-center gap-4">
           <a href="https://yihuoren.junjie.live" class="text-[#49a5de] hover:underline font-medium">← 回到一伙人社区</a>
-          <span>底稿整合：《一起来添加教育素材》 · 新阅读实验室《Education NGOs》</span>
+          <span>灵感和部分数据来源｜未来教育家工作坊</span>
         </div>
         <button onclick="window.scrollTo({top:0,behavior:'smooth'})" class="text-[#49a5de] hover:underline">↑ 回到顶部</button>
       </div>
