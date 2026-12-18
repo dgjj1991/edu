@@ -1,180 +1,132 @@
 /**
- * 一伙人教育资源库 · 双库整合结构化数据
+ * 一伙人教育资源库 · 结构化目录数据（v2.0）
  * ------------------------------------------------------------
- * 1. MATERIAL_SECTIONS：教育素材与课程库（视野/课程/培训/视频/创意/绘本/工具）
- * 2. NGO_SECTIONS：教育 NGO 与公益项目目录（源自《Education NGOs - 新阅读实验室》）
- * 维护方式：直接在对应板块的 items 数组中添加或修改条目，目录树与搜索会自动同步。
+ * 1. INTRO_DATA：引言（00-引言.md）
+ * 2. MATERIAL_SECTIONS：教育素材与课程库（01-教育素材与课程库-v2.0.md：儿童 14 项议题 + 教师成长与教育视野）
+ * 3. NGO_SECTIONS & NGO_INDEX：教育 NGO 15 类图谱 + 附录（02-教育NGO机构目录-v2.0.md）
+ * 4. YOUTH_SECTIONS：青年发展与学生组织目录（03-青年发展与学生组织目录.md）
  */
 
 const RESOURCE_META = {
   "siteName": "一伙人教育资源库",
-  "subtitle": "教育素材与课程 · 教育 NGO 与公益项目收集目录",
+  "subtitle": "儿童 14 项教育需求 · 教师成长与视野 · 教育 NGO（15 类图谱）与青年发展目录",
   "homeUrl": "https://yihuoren.junjie.live",
   "homeLabel": "返回一伙人社区"
+};
+
+const INTRO_DATA = {
+  "title": "引言",
+  "paragraphs": [
+    "我是教育 NGO 的受益者。后来，我开始慢慢了解教育改革，关注教育里正在发生的事情。",
+    "早年我关注过一个 wiki 网站——小石搭建的「第三教育工作室」（http://simple-education.org/）。我在那个网站上打开了很多视野。后来它停止更新，也下线了。我颇感遗憾。",
+    "后来我才知道，第三教育工作室的内容，是照着「教育 NGO 在线」（http://edungo.org/ngo）的分类整理的。那个网站按工作领域，把教育 NGO 大致分成七类："
+  ],
+  "sevenCategories": [
+    "公众倡导和政策影响",
+    "多元教育资源开发和提供",
+    "教育专业发展与技术支持",
+    "志愿者组织",
+    "公益学校",
+    "特殊教育",
+    "社会化学习组织"
+  ],
+  "afterParagraphs": [
+    "这套分类，是 2009 年 11 月 27–28 日“应对变化：教育 NGO 的行动与思考”研讨会上，梁晓燕老师首次提出的。也是在那次会上，“社会化学习”随着教育大发现社区在中小学信息技术教育方面的探索被介绍，第一次被教育 NGO 领域认知。",
+    "网站后来停止更新。2013 年和 2017 年的教育公益组织双年会，又对分类做了补充。所以现在，机构目录我是按 2017 年补充后的分类来整理的。",
+    "另一条线：ABC 美好社会咨询社在《2022 中国教育公益议题扫描报告》里，按“儿童需求”列出了 14 个关键教育需求议题。我搜集到的那些好的课程资源，就按这套议题整理。"
+  ]
 };
 
 const MATERIAL_SECTIONS = [
   {
     "id": "mat-1",
     "library": "material",
-    "title": "视野",
+    "title": "早期大脑与感知觉发育",
+    "isStar": false,
+    "partGroup": "第一组：生理健康发展基础（1–4）",
     "intro": [
       {
-        "text": "教学观察、教育观点、儿童发展与家长沟通视角",
+        "text": "感觉统合、大脑发育（针对 0–3 岁视听觉、语言能力、精细动作与学习能力启蒙）。",
         "segments": [
           {
             "type": "text",
-            "text": "教学观察、教育观点、儿童发展与家长沟通视角"
+            "text": "感觉统合、大脑发育（针对 0–3 岁视听觉、语言能力、精细动作与学习能力启蒙）。"
           }
         ]
       }
     ],
     "items": [
       {
-        "name": "我在大陆上课很紧张，因为这里见不得冷场|独家",
-        "url": "http://mp.weixin.qq.com/s/vkNuv0a4nd5U6p4FFT6LXg",
+        "name": "低幼0-3岁",
+        "url": "http://mp.weixin.qq.com/s/cZvQPB6UOhX0werHszHPew",
         "archiveUrl": null,
         "status": "listed",
+        "mediaType": "绘本",
         "platform": "公众号",
-        "rawText": "李玉贵：我在大陆上课很紧张，因为这里见不得冷场|独家",
+        "secondaryTags": [
+          "兼:语言能力"
+        ],
+        "rawText": "低幼0-3岁",
+        "segments": [
+          {
+            "type": "link",
+            "text": "低幼0-3岁",
+            "url": "http://mp.weixin.qq.com/s/cZvQPB6UOhX0werHszHPew",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      }
+    ],
+    "subsections": []
+  },
+  {
+    "id": "mat-2",
+    "library": "material",
+    "title": "营养与体格发展",
+    "isStar": false,
+    "partGroup": "第一组：生理健康发展基础（1–4）",
+    "intro": [
+      {
+        "text": "营养状况、体格发展、参与体育运动的方法与习惯。",
         "segments": [
           {
             "type": "text",
-            "text": "李玉贵："
-          },
-          {
-            "type": "link",
-            "text": "我在大陆上课很紧张，因为这里见不得冷场|独家",
-            "url": "http://mp.weixin.qq.com/s/vkNuv0a4nd5U6p4FFT6LXg",
-            "archiveUrl": null
+            "text": "营养状况、体格发展、参与体育运动的方法与习惯。"
           }
-        ],
-        "children": []
-      },
+        ]
+      }
+    ],
+    "items": [],
+    "subsections": [],
+    "emptyNote": "暂无收录，待补充"
+  },
+  {
+    "id": "mat-3",
+    "library": "material",
+    "title": "生命教育",
+    "isStar": false,
+    "partGroup": "第一组：生理健康发展基础（1–4）",
+    "intro": [
       {
-        "name": "面对新教育，家长该如何选择",
-        "url": "http://mp.weixin.qq.com/s/oVG1ncdd_sj7fr509iwXzg",
-        "archiveUrl": null,
-        "status": "listed",
-        "platform": "公众号",
-        "rawText": "王晓峰：面对新教育，家长该如何选择",
+        "text": "卫生与健康意识、安全意识、性别意识、性知识教育及生死观启蒙。",
         "segments": [
           {
             "type": "text",
-            "text": "王晓峰："
-          },
-          {
-            "type": "link",
-            "text": "面对新教育，家长该如何选择",
-            "url": "http://mp.weixin.qq.com/s/oVG1ncdd_sj7fr509iwXzg",
-            "archiveUrl": null
+            "text": "卫生与健康意识、安全意识、性别意识、性知识教育及生死观启蒙。"
           }
-        ],
-        "children": []
-      },
-      {
-        "name": "美国小学老师的一天是怎么过的",
-        "url": "http://mp.weixin.qq.com/s/m0WF7Se4Yze2i8McB7ERPA",
-        "archiveUrl": null,
-        "status": "listed",
-        "platform": "公众号",
-        "rawText": "美国小学老师的一天是怎么过的",
-        "segments": [
-          {
-            "type": "link",
-            "text": "美国小学老师的一天是怎么过的",
-            "url": "http://mp.weixin.qq.com/s/m0WF7Se4Yze2i8McB7ERPA",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "我们在什么样的教育局势下再谈支教",
-        "url": "http://mp.weixin.qq.com/s/0SVvs8sztD2F48O-Het2LQ",
-        "archiveUrl": null,
-        "status": "listed",
-        "platform": "公众号",
-        "rawText": "梁晓燕：我们在什么样的教育局势下再谈支教",
-        "segments": [
-          {
-            "type": "text",
-            "text": "梁晓燕："
-          },
-          {
-            "type": "link",
-            "text": "我们在什么样的教育局势下再谈支教",
-            "url": "http://mp.weixin.qq.com/s/0SVvs8sztD2F48O-Het2LQ",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "乡村夏令营干货汇总",
-        "url": "http://mp.weixin.qq.com/s/kjQB8zbHH8OEqgIkRBAjlA",
-        "archiveUrl": null,
-        "status": "listed",
-        "platform": "公众号",
-        "rawText": "ev论坛：乡村夏令营干货汇总",
-        "segments": [
-          {
-            "type": "text",
-            "text": "ev论坛："
-          },
-          {
-            "type": "link",
-            "text": "乡村夏令营干货汇总",
-            "url": "http://mp.weixin.qq.com/s/kjQB8zbHH8OEqgIkRBAjlA",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "陈慕天：改造课本",
-        "url": "http://mp.weixin.qq.com/s/JiOzsreONc82nPYYQMUxFg",
-        "archiveUrl": null,
-        "status": "listed",
-        "platform": "公众号",
-        "rawText": "陈慕天：改造课本",
-        "segments": [
-          {
-            "type": "link",
-            "text": "陈慕天：改造课本",
-            "url": "http://mp.weixin.qq.com/s/JiOzsreONc82nPYYQMUxFg",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "你的N岁孩子",
-        "url": "http://9181.367edu.com/?a=wap.article&uid=9181&id=106555&share_wxid=&share_openid=",
-        "archiveUrl": null,
-        "status": "listed",
-        "platform": null,
-        "rawText": "7-12岁儿童心理发展：你的N岁孩子",
-        "segments": [
-          {
-            "type": "text",
-            "text": "7-12岁儿童心理发展："
-          },
-          {
-            "type": "link",
-            "text": "你的N岁孩子",
-            "url": "http://9181.367edu.com/?a=wap.article&uid=9181&id=106555&share_wxid=&share_openid=",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
+        ]
+      }
+    ],
+    "items": [
       {
         "name": "日本性教育",
         "url": "http://mp.weixin.qq.com/s/imu7MNkl0IQO2d0ESzaZnw",
         "archiveUrl": null,
         "status": "listed",
+        "mediaType": "文章",
         "platform": "公众号",
+        "secondaryTags": [],
         "rawText": "日本性教育",
         "segments": [
           {
@@ -187,184 +139,13 @@ const MATERIAL_SECTIONS = [
         "children": []
       },
       {
-        "name": "《石头汤》的2周上法",
-        "url": "http://mp.weixin.qq.com/s/kSMA6TYRbP9LCmfGTstJIw",
-        "archiveUrl": null,
-        "status": "listed",
-        "platform": "公众号",
-        "rawText": "美国老师讲绘本：《石头汤》的2周上法",
-        "segments": [
-          {
-            "type": "text",
-            "text": "美国老师讲绘本："
-          },
-          {
-            "type": "link",
-            "text": "《石头汤》的2周上法",
-            "url": "http://mp.weixin.qq.com/s/kSMA6TYRbP9LCmfGTstJIw",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "外国人、聋人、以及多元视角的普世性",
-        "url": "http://mp.weixin.qq.com/s/Yx_5XVyNTRdc6wr4fFHDnw",
-        "archiveUrl": null,
-        "status": "listed",
-        "platform": "公众号",
-        "rawText": "外国人、聋人、以及多元视角的普世性",
-        "segments": [
-          {
-            "type": "link",
-            "text": "外国人、聋人、以及多元视角的普世性",
-            "url": "http://mp.weixin.qq.com/s/Yx_5XVyNTRdc6wr4fFHDnw",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "家长-孩子关系模式",
-        "url": "http://mp.weixin.qq.com/s/mI7XWQNEzwMOFoH7kCfFDA",
-        "archiveUrl": null,
-        "status": "listed",
-        "platform": "公众号",
-        "rawText": "家长-孩子关系模式",
-        "segments": [
-          {
-            "type": "link",
-            "text": "家长-孩子关系模式",
-            "url": "http://mp.weixin.qq.com/s/mI7XWQNEzwMOFoH7kCfFDA",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "如何进行儿童观察",
-        "url": "http://mp.weixin.qq.com/s/MAAbwn0fhHDlHH7XTGv-Mg",
-        "archiveUrl": null,
-        "status": "listed",
-        "platform": "公众号",
-        "rawText": "华德福：如何进行儿童观察",
-        "segments": [
-          {
-            "type": "text",
-            "text": "华德福："
-          },
-          {
-            "type": "link",
-            "text": "如何进行儿童观察",
-            "url": "http://mp.weixin.qq.com/s/MAAbwn0fhHDlHH7XTGv-Mg",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "0-18岁阅读发展路径",
-        "url": "http://mp.weixin.qq.com/s/M8xl68Bq82xw5wFp7wkoGA",
-        "archiveUrl": null,
-        "status": "listed",
-        "platform": "公众号",
-        "rawText": "张守礼：0-18岁阅读发展路径",
-        "segments": [
-          {
-            "type": "text",
-            "text": "张守礼："
-          },
-          {
-            "type": "link",
-            "text": "0-18岁阅读发展路径",
-            "url": "http://mp.weixin.qq.com/s/M8xl68Bq82xw5wFp7wkoGA",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "滋养童年工作坊",
-        "url": "http://mp.weixin.qq.com/s/p6s8EWAdseC1Rn_9Ak2M8Q",
-        "archiveUrl": null,
-        "status": "listed",
-        "platform": "公众号",
-        "rawText": "希子：滋养童年工作坊",
-        "segments": [
-          {
-            "type": "text",
-            "text": "希子："
-          },
-          {
-            "type": "link",
-            "text": "滋养童年工作坊",
-            "url": "http://mp.weixin.qq.com/s/p6s8EWAdseC1Rn_9Ak2M8Q",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "Sally谈治疗艺术",
-        "url": "http://mp.weixin.qq.com/mp/appmsg/show?__biz=MjM5NTgxMjE4MQ%3D%3D&appmsgid=10000317&itemidx=1&sign=6cfcfd6ff01d24d651e00099790acf98&scene=2#wechat_redirect",
-        "archiveUrl": null,
-        "status": "listed",
-        "platform": "公众号",
-        "rawText": "华德福：Sally谈治疗艺术",
-        "segments": [
-          {
-            "type": "text",
-            "text": "华德福："
-          },
-          {
-            "type": "link",
-            "text": "Sally谈治疗艺术",
-            "url": "http://mp.weixin.qq.com/mp/appmsg/show?__biz=MjM5NTgxMjE4MQ%3D%3D&appmsgid=10000317&itemidx=1&sign=6cfcfd6ff01d24d651e00099790acf98&scene=2#wechat_redirect",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "华德福：课堂管理观察笔记",
-        "url": "http://mp.weixin.qq.com/mp/appmsg/show?__biz=MjM5NTgxMjE4MQ%3D%3D&appmsgid=10000321&itemidx=1&sign=4703feed1dde7470109ef4644e972b30&scene=2#wechat_redirect",
-        "archiveUrl": null,
-        "status": "listed",
-        "platform": "公众号",
-        "rawText": "华德福：课堂管理观察笔记",
-        "segments": [
-          {
-            "type": "link",
-            "text": "华德福：课堂管理观察笔记",
-            "url": "http://mp.weixin.qq.com/mp/appmsg/show?__biz=MjM5NTgxMjE4MQ%3D%3D&appmsgid=10000321&itemidx=1&sign=4703feed1dde7470109ef4644e972b30&scene=2#wechat_redirect",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "校园暴力",
-        "url": "http://mp.weixin.qq.com/s/Z8VbEVxQmC6mMWOzPmEdrQ",
-        "archiveUrl": null,
-        "status": "listed",
-        "platform": "公众号",
-        "rawText": "校园暴力",
-        "segments": [
-          {
-            "type": "link",
-            "text": "校园暴力",
-            "url": "http://mp.weixin.qq.com/s/Z8VbEVxQmC6mMWOzPmEdrQ",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
         "name": "关爱农村留守女孩 别忽略“难以启齿”生理困惑",
         "url": "http://mp.weixin.qq.com/s/WnQx5rddbRhrPSOtbiWrPA",
         "archiveUrl": null,
         "status": "listed",
+        "mediaType": "文章",
         "platform": "公众号",
+        "secondaryTags": [],
         "rawText": "关爱农村留守女孩 别忽略“难以启齿”生理困惑",
         "segments": [
           {
@@ -377,148 +158,13 @@ const MATERIAL_SECTIONS = [
         "children": []
       },
       {
-        "name": "华德福：给不同气质类型的孩子讲故事",
-        "url": "http://mp.weixin.qq.com/s/UgCyCW4PTvbbp5gnAgZi5A",
-        "archiveUrl": null,
-        "status": "listed",
-        "platform": "公众号",
-        "rawText": "华德福：给不同气质类型的孩子讲故事",
-        "segments": [
-          {
-            "type": "link",
-            "text": "华德福：给不同气质类型的孩子讲故事",
-            "url": "http://mp.weixin.qq.com/s/UgCyCW4PTvbbp5gnAgZi5A",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      }
-    ],
-    "subsections": []
-  },
-  {
-    "id": "mat-2",
-    "library": "material",
-    "title": "课程",
-    "intro": [
-      {
-        "text": "可直接参考的开源课程、绘本课、主题营会与青春期课程",
-        "segments": [
-          {
-            "type": "text",
-            "text": "可直接参考的开源课程、绘本课、主题营会与青春期课程"
-          }
-        ]
-      }
-    ],
-    "items": [
-      {
-        "name": "http://fengwo.org.cn/",
-        "url": "http://fengwo.org.cn/",
-        "archiveUrl": null,
-        "status": "listed",
-        "platform": "蜂窝",
-        "rawText": "蜂窝开源课程合集：http://fengwo.org.cn/",
-        "segments": [
-          {
-            "type": "text",
-            "text": "蜂窝开源课程合集："
-          },
-          {
-            "type": "link",
-            "text": "http://fengwo.org.cn/",
-            "url": "http://fengwo.org.cn/",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "红绿灯",
-        "url": "https://shimo.im/doc/uE3F9NpH9GcecYC2",
-        "archiveUrl": null,
-        "status": "listed",
-        "platform": "石墨文档",
-        "rawText": "董祈奇：红绿灯",
-        "segments": [
-          {
-            "type": "text",
-            "text": "董祈奇："
-          },
-          {
-            "type": "link",
-            "text": "红绿灯",
-            "url": "https://shimo.im/doc/uE3F9NpH9GcecYC2",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "为什么有歧视",
-        "url": "https://shimo.im/doc/ta09zCRtGagG1pMz",
-        "archiveUrl": null,
-        "status": "listed",
-        "platform": "石墨文档",
-        "rawText": "章鱼哥：为什么有歧视",
-        "segments": [
-          {
-            "type": "text",
-            "text": "章鱼哥："
-          },
-          {
-            "type": "link",
-            "text": "为什么有歧视",
-            "url": "https://shimo.im/doc/ta09zCRtGagG1pMz",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "通过互联网一起探讨“友情”，TA们知道了如何与现实中的朋友相处",
-        "url": "http://mp.weixin.qq.com/s/0BcDgfekk570dWZaC10Oeg",
-        "archiveUrl": null,
-        "status": "listed",
-        "platform": "公众号",
-        "rawText": "蜂窝：通过互联网一起探讨“友情”，TA们知道了如何与现实中的朋友相处",
-        "segments": [
-          {
-            "type": "text",
-            "text": "蜂窝："
-          },
-          {
-            "type": "link",
-            "text": "通过互联网一起探讨“友情”，TA们知道了如何与现实中的朋友相处",
-            "url": "http://mp.weixin.qq.com/s/0BcDgfekk570dWZaC10Oeg",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "蜂窝：音乐主题课",
-        "url": "http://fengwo.org.cn/2016/06/01/music/",
-        "archiveUrl": null,
-        "status": "listed",
-        "platform": "蜂窝",
-        "rawText": "蜂窝：音乐主题课",
-        "segments": [
-          {
-            "type": "link",
-            "text": "蜂窝：音乐主题课",
-            "url": "http://fengwo.org.cn/2016/06/01/music/",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
         "name": "http://fengwo.org.cn/2015/11/07/girlsboys/",
         "url": "http://fengwo.org.cn/2015/11/07/girlsboys/",
         "archiveUrl": null,
         "status": "listed",
+        "mediaType": "课程",
         "platform": "蜂窝",
+        "secondaryTags": [],
         "rawText": "蜂窝：男生女生有什么不同http://fengwo.org.cn/2015/11/07/girlsboys/",
         "segments": [
           {
@@ -535,11 +181,319 @@ const MATERIAL_SECTIONS = [
         "children": []
       },
       {
+        "name": "性骚扰实验",
+        "url": "http://mp.weixin.qq.com/s/7XDL5huF5Zqenp70GbrY5A",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "视频",
+        "platform": "公众号",
+        "secondaryTags": [
+          "兼:社会情感"
+        ],
+        "rawText": "性骚扰实验",
+        "segments": [
+          {
+            "type": "link",
+            "text": "性骚扰实验",
+            "url": "http://mp.weixin.qq.com/s/7XDL5huF5Zqenp70GbrY5A",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "like a girl",
+        "url": "http://mp.weixin.qq.com/s/ep69NCRGcaWAtK6zikOgEQ",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "视频",
+        "platform": "公众号",
+        "secondaryTags": [],
+        "rawText": "性别差异真的存在吗：like a girl",
+        "segments": [
+          {
+            "type": "text",
+            "text": "性别差异真的存在吗："
+          },
+          {
+            "type": "link",
+            "text": "like a girl",
+            "url": "http://mp.weixin.qq.com/s/ep69NCRGcaWAtK6zikOgEQ",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "男女脑结构差异",
+        "url": "http://mp.weixin.qq.com/s/NudUfslZJk_s41tCAMQNgg",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "视频",
+        "platform": "公众号",
+        "secondaryTags": [],
+        "rawText": "洪兰：男女脑结构差异",
+        "segments": [
+          {
+            "type": "text",
+            "text": "洪兰："
+          },
+          {
+            "type": "link",
+            "text": "男女脑结构差异",
+            "url": "http://mp.weixin.qq.com/s/NudUfslZJk_s41tCAMQNgg",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "生命是一条马拉松？",
+        "url": "http://mp.weixin.qq.com/s/aLdbukQNIWEK6Y2wBKvLOA",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "视频",
+        "platform": "公众号",
+        "secondaryTags": [
+          "兼:自我认知"
+        ],
+        "rawText": "生命是一条马拉松？",
+        "segments": [
+          {
+            "type": "link",
+            "text": "生命是一条马拉松？",
+            "url": "http://mp.weixin.qq.com/s/aLdbukQNIWEK6Y2wBKvLOA",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "卫生巾·绘画",
+        "url": "http://mp.weixin.qq.com/s/iVZ5k6ajrPzm2n3SwwgSjQ",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "游戏",
+        "platform": "公众号",
+        "secondaryTags": [
+          "兼:人文素养"
+        ],
+        "rawText": "卫生巾·绘画",
+        "segments": [
+          {
+            "type": "link",
+            "text": "卫生巾·绘画",
+            "url": "http://mp.weixin.qq.com/s/iVZ5k6ajrPzm2n3SwwgSjQ",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "《好好哭泣》",
+        "url": "http://mp.weixin.qq.com/s/0_6UI5nkOaRqevNCJWn7uw",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "绘本",
+        "platform": "公众号",
+        "secondaryTags": [
+          "兼:语言能力"
+        ],
+        "rawText": "死亡：《好好哭泣》",
+        "segments": [
+          {
+            "type": "text",
+            "text": "死亡："
+          },
+          {
+            "type": "link",
+            "text": "《好好哭泣》",
+            "url": "http://mp.weixin.qq.com/s/0_6UI5nkOaRqevNCJWn7uw",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "《当鸭子遇上死神》",
+        "url": "http://mp.weixin.qq.com/mp/appmsg/show?__biz=MzA4MzMzMDcyOQ==&appmsgid=200083453&itemidx=2&sign=3ebe57003609a9d24a7c583da485394f&scene=2#wechat_redirect",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "绘本",
+        "platform": "公众号",
+        "secondaryTags": [
+          "兼:语言能力"
+        ],
+        "rawText": "《当鸭子遇上死神》",
+        "segments": [
+          {
+            "type": "link",
+            "text": "《当鸭子遇上死神》",
+            "url": "http://mp.weixin.qq.com/mp/appmsg/show?__biz=MzA4MzMzMDcyOQ==&appmsgid=200083453&itemidx=2&sign=3ebe57003609a9d24a7c583da485394f&scene=2#wechat_redirect",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "性别差异真的存在吗？",
+        "url": "http://mp.weixin.qq.com/s/ep69NCRGcaWAtK6zikOgEQ",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "课程",
+        "platform": "公众号",
+        "secondaryTags": [],
+        "rawText": "性别差异真的存在吗？",
+        "segments": [
+          {
+            "type": "link",
+            "text": "性别差异真的存在吗？",
+            "url": "http://mp.weixin.qq.com/s/ep69NCRGcaWAtK6zikOgEQ",
+            "archiveUrl": null
+          }
+        ],
+        "children": [],
+        "groupTag": "青春期男生女生课程专题"
+      },
+      {
+        "name": "男生女生有什么不同【一堂课】",
+        "url": "http://fengwo.org.cn/2015/11/07/girlsboys/",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "课程",
+        "platform": "蜂窝",
+        "secondaryTags": [],
+        "rawText": "男生女生有什么不同【一堂课】",
+        "segments": [
+          {
+            "type": "link",
+            "text": "男生女生有什么不同【一堂课】",
+            "url": "http://fengwo.org.cn/2015/11/07/girlsboys/",
+            "archiveUrl": null
+          }
+        ],
+        "children": [],
+        "groupTag": "青春期男生女生课程专题"
+      },
+      {
+        "name": "一分钟性教育视频",
+        "url": "http://www.360kan.com/ct/OUPrbcWlMo7yDz.html",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "视频",
+        "platform": null,
+        "secondaryTags": [],
+        "rawText": "一分钟性教育视频",
+        "segments": [
+          {
+            "type": "link",
+            "text": "一分钟性教育视频",
+            "url": "http://www.360kan.com/ct/OUPrbcWlMo7yDz.html",
+            "archiveUrl": null
+          }
+        ],
+        "children": [],
+        "groupTag": "青春期男生女生课程专题"
+      },
+      {
+        "name": "如何给孩子进行性教育（分年龄、简单可操作）",
+        "url": "https://zhuanlan.zhihu.com/p/20193583?refer=sexuality",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "文章",
+        "platform": "知乎",
+        "secondaryTags": [],
+        "rawText": "如何给孩子进行性教育（分年龄、简单可操作）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "如何给孩子进行性教育（分年龄、简单可操作）",
+            "url": "https://zhuanlan.zhihu.com/p/20193583?refer=sexuality",
+            "archiveUrl": null
+          }
+        ],
+        "children": [],
+        "groupTag": "青春期男生女生课程专题"
+      },
+      {
+        "name": "如何回答孩子“我从哪里来”",
+        "url": "http://t.im/149ib",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "文章",
+        "platform": null,
+        "secondaryTags": [],
+        "rawText": "如何回答孩子“我从哪里来”（点击会出现原网址链接，再点“继续浏览”即可）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "如何回答孩子“我从哪里来”",
+            "url": "http://t.im/149ib",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（点击会出现原网址链接，再点“继续浏览”即可）"
+          }
+        ],
+        "children": [],
+        "groupTag": "青春期男生女生课程专题"
+      },
+      {
+        "name": "我的青春期",
+        "url": "http://v.qq.com/boke/page/t/0/d/t0163bfxd4d.html",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "视频",
+        "platform": "腾讯视频",
+        "secondaryTags": [],
+        "rawText": "我的青春期（2min 动画片）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "我的青春期",
+            "url": "http://v.qq.com/boke/page/t/0/d/t0163bfxd4d.html",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（2min 动画片）"
+          }
+        ],
+        "children": [],
+        "groupTag": "青春期男生女生课程专题"
+      }
+    ],
+    "subsections": []
+  },
+  {
+    "id": "mat-4",
+    "library": "material",
+    "title": "动手与劳动",
+    "isStar": false,
+    "partGroup": "第一组：生理健康发展基础（1–4）",
+    "intro": [
+      {
+        "text": "劳动技能（生活化、实验操作、艺术技能）与动手把创意转化为有形物品的能力。",
+        "segments": [
+          {
+            "type": "text",
+            "text": "劳动技能（生活化、实验操作、艺术技能）与动手把创意转化为有形物品的能力。"
+          }
+        ]
+      }
+    ],
+    "items": [
+      {
         "name": "蜂窝：学生制作自己村子的旅行指南",
         "url": "http://mp.weixin.qq.com/s/7ErBQYCAYw4O-0zR3HIqZw",
         "archiveUrl": null,
         "status": "listed",
+        "mediaType": "课程",
         "platform": "公众号",
+        "secondaryTags": [
+          "兼:解决问题能力"
+        ],
         "rawText": "蜂窝：学生制作自己村子的旅行指南 课程设计",
         "segments": [
           {
@@ -562,11 +516,407 @@ const MATERIAL_SECTIONS = [
         "children": []
       },
       {
+        "name": "这个准备了6年的节目让孩子觉得设计很好玩",
+        "url": "http://mp.weixin.qq.com/s/hSBuAdNSYhia5AkqpM810g",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "视频",
+        "platform": "公众号",
+        "secondaryTags": [
+          "兼:解决问题能力"
+        ],
+        "rawText": "啊！设计：这个准备了6年的节目让孩子觉得设计很好玩",
+        "segments": [
+          {
+            "type": "text",
+            "text": "啊！设计："
+          },
+          {
+            "type": "link",
+            "text": "这个准备了6年的节目让孩子觉得设计很好玩",
+            "url": "http://mp.weixin.qq.com/s/hSBuAdNSYhia5AkqpM810g",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "自然游戏",
+        "url": "http://mp.weixin.qq.com/s/6zPqyd_AG6Ne-fkeltIw3w",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "游戏",
+        "platform": "公众号",
+        "secondaryTags": [
+          "兼:乐学善学"
+        ],
+        "rawText": "自然游戏",
+        "segments": [
+          {
+            "type": "link",
+            "text": "自然游戏",
+            "url": "http://mp.weixin.qq.com/s/6zPqyd_AG6Ne-fkeltIw3w",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "玩·画",
+        "url": "http://mp.weixin.qq.com/s/e7OxbC98FoHhtexXtKuaEA",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "游戏",
+        "platform": "公众号",
+        "secondaryTags": [
+          "兼:人文素养"
+        ],
+        "rawText": "玩·画",
+        "segments": [
+          {
+            "type": "link",
+            "text": "玩·画",
+            "url": "http://mp.weixin.qq.com/s/e7OxbC98FoHhtexXtKuaEA",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      }
+    ],
+    "subsections": []
+  },
+  {
+    "id": "mat-5",
+    "library": "material",
+    "title": "乐学善学",
+    "isStar": false,
+    "partGroup": "第二组：教育过程的能力塑形（5–8）",
+    "intro": [
+      {
+        "text": "学习兴趣、好奇心、探索精神、学习习惯、自主学习与终身学习意识。",
+        "segments": [
+          {
+            "type": "text",
+            "text": "学习兴趣、好奇心、探索精神、学习习惯、自主学习与终身学习意识。"
+          }
+        ]
+      }
+    ],
+    "items": [
+      {
+        "name": "TED丨作业答案网上一秒就找到了，孩子为啥还要去上学？",
+        "url": "http://mp.weixin.qq.com/s/TbwGdXoWba3gCt6KNY4DRA",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "视频",
+        "platform": "公众号",
+        "secondaryTags": [
+          "兼:解决问题能力"
+        ],
+        "rawText": "TED丨作业答案网上一秒就找到了，孩子为啥还要去上学？",
+        "segments": [
+          {
+            "type": "link",
+            "text": "TED丨作业答案网上一秒就找到了，孩子为啥还要去上学？",
+            "url": "http://mp.weixin.qq.com/s/TbwGdXoWba3gCt6KNY4DRA",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "墙中洞",
+        "url": "http://mp.weixin.qq.com/s/BwMp9auZUsEWBdWWY97zpA",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "视频",
+        "platform": "公众号",
+        "secondaryTags": [
+          "兼:解决问题能力"
+        ],
+        "rawText": "孩子们可以自己教会自己知识吗：墙中洞",
+        "segments": [
+          {
+            "type": "text",
+            "text": "孩子们可以自己教会自己知识吗："
+          },
+          {
+            "type": "link",
+            "text": "墙中洞",
+            "url": "http://mp.weixin.qq.com/s/BwMp9auZUsEWBdWWY97zpA",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "超能力卡大合集",
+        "url": "https://shimo.im/doc/CaM71NAjWJQjb9VH",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "工具",
+        "platform": "石墨文档",
+        "secondaryTags": [
+          "兼:自我认知"
+        ],
+        "rawText": "超能力卡大合集",
+        "segments": [
+          {
+            "type": "link",
+            "text": "超能力卡大合集",
+            "url": "https://shimo.im/doc/CaM71NAjWJQjb9VH",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      }
+    ],
+    "subsections": []
+  },
+  {
+    "id": "mat-6",
+    "library": "material",
+    "title": "基础课程",
+    "isStar": false,
+    "partGroup": "第二组：教育过程的能力塑形（5–8）",
+    "intro": [
+      {
+        "text": "在校期间基础文化知识课程及综合开源课包。",
+        "segments": [
+          {
+            "type": "text",
+            "text": "在校期间基础文化知识课程及综合开源课包。"
+          }
+        ]
+      }
+    ],
+    "items": [
+      {
+        "name": "http://fengwo.org.cn/",
+        "url": "http://fengwo.org.cn/",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "课程",
+        "platform": "蜂窝",
+        "secondaryTags": [
+          "兼:乐学善学"
+        ],
+        "rawText": "蜂窝开源课程合集：http://fengwo.org.cn/",
+        "segments": [
+          {
+            "type": "text",
+            "text": "蜂窝开源课程合集："
+          },
+          {
+            "type": "link",
+            "text": "http://fengwo.org.cn/",
+            "url": "http://fengwo.org.cn/",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "一年级一学期数学",
+        "url": "http://mp.weixin.qq.com/s/6_eWEJIJ-KSB4oAah9rQ1w",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "课程",
+        "platform": "公众号",
+        "secondaryTags": [],
+        "rawText": "一年级一学期数学",
+        "segments": [
+          {
+            "type": "link",
+            "text": "一年级一学期数学",
+            "url": "http://mp.weixin.qq.com/s/6_eWEJIJ-KSB4oAah9rQ1w",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      }
+    ],
+    "subsections": []
+  },
+  {
+    "id": "mat-7",
+    "library": "material",
+    "title": "人文素养",
+    "isStar": false,
+    "partGroup": "第二组：教育过程的能力塑形（5–8）",
+    "intro": [
+      {
+        "text": "人文领域积累、艺术知识技能、审美感知欣赏与艺术创意表达。",
+        "segments": [
+          {
+            "type": "text",
+            "text": "人文领域积累、艺术知识技能、审美感知欣赏与艺术创意表达。"
+          }
+        ]
+      }
+    ],
+    "items": [
+      {
+        "name": "蜂窝：音乐主题课",
+        "url": "http://fengwo.org.cn/2016/06/01/music/",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "课程",
+        "platform": "蜂窝",
+        "secondaryTags": [],
+        "rawText": "蜂窝：音乐主题课",
+        "segments": [
+          {
+            "type": "link",
+            "text": "蜂窝：音乐主题课",
+            "url": "http://fengwo.org.cn/2016/06/01/music/",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "家庭音乐会",
+        "url": "http://mp.weixin.qq.com/s/bUgQFfhCyMBfT29wUAxDwA",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "课程",
+        "platform": "公众号",
+        "secondaryTags": [],
+        "rawText": "家庭音乐会",
+        "segments": [
+          {
+            "type": "link",
+            "text": "家庭音乐会",
+            "url": "http://mp.weixin.qq.com/s/bUgQFfhCyMBfT29wUAxDwA",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "自然美与感恩",
+        "url": "https://www.bilibili.com/video/av21988347?from=search&seid=8477999353826840604",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "视频",
+        "platform": "B站",
+        "secondaryTags": [],
+        "rawText": "TED演讲：自然美与感恩",
+        "segments": [
+          {
+            "type": "text",
+            "text": "TED演讲："
+          },
+          {
+            "type": "link",
+            "text": "自然美与感恩",
+            "url": "https://www.bilibili.com/video/av21988347?from=search&seid=8477999353826840604",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "秋天",
+        "url": "http://mp.weixin.qq.com/s/g8_5RhgP2DrFo5MmXByW2Q",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "绘本",
+        "platform": "公众号",
+        "secondaryTags": [
+          "兼:语言能力"
+        ],
+        "rawText": "秋天",
+        "segments": [
+          {
+            "type": "link",
+            "text": "秋天",
+            "url": "http://mp.weixin.qq.com/s/g8_5RhgP2DrFo5MmXByW2Q",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      }
+    ],
+    "subsections": []
+  },
+  {
+    "id": "mat-8",
+    "library": "material",
+    "title": "语言能力",
+    "isStar": true,
+    "partGroup": "第二组：教育过程的能力塑形（5–8）",
+    "intro": [
+      {
+        "text": "阅读能力、写作能力与沟通表达能力（ABC 报告重点筛选议题之一）。",
+        "segments": [
+          {
+            "type": "text",
+            "text": "阅读能力、写作能力与沟通表达能力（ABC 报告重点筛选议题之一）。"
+          }
+        ]
+      }
+    ],
+    "items": [
+      {
+        "name": "0-18岁阅读发展路径",
+        "url": "http://mp.weixin.qq.com/s/M8xl68Bq82xw5wFp7wkoGA",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "文章",
+        "platform": "公众号",
+        "secondaryTags": [],
+        "rawText": "张守礼：0-18岁阅读发展路径",
+        "segments": [
+          {
+            "type": "text",
+            "text": "张守礼："
+          },
+          {
+            "type": "link",
+            "text": "0-18岁阅读发展路径",
+            "url": "http://mp.weixin.qq.com/s/M8xl68Bq82xw5wFp7wkoGA",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "《石头汤》的2周上法",
+        "url": "http://mp.weixin.qq.com/s/kSMA6TYRbP9LCmfGTstJIw",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "课程",
+        "platform": "公众号",
+        "secondaryTags": [
+          "兼:社会情感"
+        ],
+        "rawText": "美国老师讲绘本：《石头汤》的2周上法",
+        "segments": [
+          {
+            "type": "text",
+            "text": "美国老师讲绘本："
+          },
+          {
+            "type": "link",
+            "text": "《石头汤》的2周上法",
+            "url": "http://mp.weixin.qq.com/s/kSMA6TYRbP9LCmfGTstJIw",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
         "name": "《我的地图书》",
         "url": "http://mp.weixin.qq.com/s/xlsHFYm40edAont0KoaKhw",
         "archiveUrl": null,
         "status": "listed",
+        "mediaType": "课程",
         "platform": "公众号",
+        "secondaryTags": [
+          "兼:人文素养"
+        ],
         "rawText": "开学第一课：《我的地图书》",
         "segments": [
           {
@@ -587,7 +937,11 @@ const MATERIAL_SECTIONS = [
         "url": "http://mp.weixin.qq.com/s/GXFtHBug7TThnMViNxNIHg",
         "archiveUrl": null,
         "status": "listed",
+        "mediaType": "课程",
         "platform": "公众号",
+        "secondaryTags": [
+          "兼:社会情感"
+        ],
         "rawText": "如何与四十个孩子一起读绘本：《城里最漂亮的巨人》",
         "segments": [
           {
@@ -604,7 +958,9 @@ const MATERIAL_SECTIONS = [
         "url": "http://mp.weixin.qq.com/s/bBapG3brI-KLs7oWKDmFoQ",
         "archiveUrl": null,
         "status": "listed",
+        "mediaType": "课程",
         "platform": "公众号",
+        "secondaryTags": [],
         "rawText": "如何给孩子上一堂绘本阅读课：《家》",
         "segments": [
           {
@@ -617,66 +973,13 @@ const MATERIAL_SECTIONS = [
         "children": []
       },
       {
-        "name": "夏令营一日课程",
-        "url": "http://mp.weixin.qq.com/s/gcBVVZeJV93FJJR_dx7Hgw",
-        "archiveUrl": null,
-        "status": "listed",
-        "platform": "公众号",
-        "rawText": "EV：夏令营一日课程",
-        "segments": [
-          {
-            "type": "text",
-            "text": "EV："
-          },
-          {
-            "type": "link",
-            "text": "夏令营一日课程",
-            "url": "http://mp.weixin.qq.com/s/gcBVVZeJV93FJJR_dx7Hgw",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "一年级一学期数学",
-        "url": "http://mp.weixin.qq.com/s/6_eWEJIJ-KSB4oAah9rQ1w",
-        "archiveUrl": null,
-        "status": "listed",
-        "platform": "公众号",
-        "rawText": "一年级一学期数学",
-        "segments": [
-          {
-            "type": "link",
-            "text": "一年级一学期数学",
-            "url": "http://mp.weixin.qq.com/s/6_eWEJIJ-KSB4oAah9rQ1w",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "家庭音乐会",
-        "url": "http://mp.weixin.qq.com/s/bUgQFfhCyMBfT29wUAxDwA",
-        "archiveUrl": null,
-        "status": "listed",
-        "platform": "公众号",
-        "rawText": "家庭音乐会",
-        "segments": [
-          {
-            "type": "link",
-            "text": "家庭音乐会",
-            "url": "http://mp.weixin.qq.com/s/bUgQFfhCyMBfT29wUAxDwA",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
         "name": "绘本课",
         "url": "http://mp.weixin.qq.com/s?__biz=MjM5MzU3OTY4OQ==&mid=2654174609&idx=1&sn=bbce46949a64cba5898dcb10cfa4775b&mpshare=1&scene=1&srcid=1212tWywhdr5VAfyff2mz58M#rd",
         "archiveUrl": null,
         "status": "listed",
+        "mediaType": "课程",
         "platform": "公众号",
+        "secondaryTags": [],
         "rawText": "石头汤：绘本课",
         "segments": [
           {
@@ -693,307 +996,57 @@ const MATERIAL_SECTIONS = [
         "children": []
       },
       {
-        "name": "性别差异真的存在吗？",
-        "url": "http://mp.weixin.qq.com/s/ep69NCRGcaWAtK6zikOgEQ",
+        "name": "男孩的宇宙",
+        "url": "http://mp.weixin.qq.com/s/07yBs21menuV7pQVsPuyUA",
         "archiveUrl": null,
         "status": "listed",
+        "mediaType": "绘本",
         "platform": "公众号",
-        "rawText": "性别差异真的存在吗？",
+        "secondaryTags": [
+          "兼:人文素养"
+        ],
+        "rawText": "男孩的宇宙",
         "segments": [
           {
             "type": "link",
-            "text": "性别差异真的存在吗？",
-            "url": "http://mp.weixin.qq.com/s/ep69NCRGcaWAtK6zikOgEQ",
+            "text": "男孩的宇宙",
+            "url": "http://mp.weixin.qq.com/s/07yBs21menuV7pQVsPuyUA",
             "archiveUrl": null
           }
         ],
-        "children": [],
-        "groupTag": "青春期男生女生课程"
-      },
-      {
-        "name": "男生女生有什么不同【一堂课】",
-        "url": "http://fengwo.org.cn/2015/11/07/girlsboys/",
-        "archiveUrl": null,
-        "status": "listed",
-        "platform": "蜂窝",
-        "rawText": "男生女生有什么不同【一堂课】",
-        "segments": [
-          {
-            "type": "link",
-            "text": "男生女生有什么不同【一堂课】",
-            "url": "http://fengwo.org.cn/2015/11/07/girlsboys/",
-            "archiveUrl": null
-          }
-        ],
-        "children": [],
-        "groupTag": "青春期男生女生课程"
-      },
-      {
-        "name": "一分钟性教育视频",
-        "url": "http://www.360kan.com/ct/OUPrbcWlMo7yDz.html",
-        "archiveUrl": null,
-        "status": "listed",
-        "platform": null,
-        "rawText": "一分钟性教育视频",
-        "segments": [
-          {
-            "type": "link",
-            "text": "一分钟性教育视频",
-            "url": "http://www.360kan.com/ct/OUPrbcWlMo7yDz.html",
-            "archiveUrl": null
-          }
-        ],
-        "children": [],
-        "groupTag": "青春期男生女生课程"
-      },
-      {
-        "name": "如何给孩子进行性教育（分年龄、简单可操作）",
-        "url": "https://zhuanlan.zhihu.com/p/20193583?refer=sexuality",
-        "archiveUrl": null,
-        "status": "listed",
-        "platform": "知乎",
-        "rawText": "如何给孩子进行性教育（分年龄、简单可操作）",
-        "segments": [
-          {
-            "type": "link",
-            "text": "如何给孩子进行性教育（分年龄、简单可操作）",
-            "url": "https://zhuanlan.zhihu.com/p/20193583?refer=sexuality",
-            "archiveUrl": null
-          }
-        ],
-        "children": [],
-        "groupTag": "青春期男生女生课程"
-      },
-      {
-        "name": "如何回答孩子“我从哪里来”",
-        "url": "http://t.im/149ib",
-        "archiveUrl": null,
-        "status": "listed",
-        "platform": null,
-        "rawText": "如何回答孩子“我从哪里来”（点击会出现原网址链接，再点“继续浏览”即可）",
-        "segments": [
-          {
-            "type": "link",
-            "text": "如何回答孩子“我从哪里来”",
-            "url": "http://t.im/149ib",
-            "archiveUrl": null
-          },
-          {
-            "type": "text",
-            "text": "（点击会出现原网址链接，再点“继续浏览”即可）"
-          }
-        ],
-        "children": [],
-        "groupTag": "青春期男生女生课程"
-      },
-      {
-        "name": "我的青春期",
-        "url": "http://v.qq.com/boke/page/t/0/d/t0163bfxd4d.html",
-        "archiveUrl": null,
-        "status": "listed",
-        "platform": "腾讯视频",
-        "rawText": "我的青春期（2min 动画片）",
-        "segments": [
-          {
-            "type": "link",
-            "text": "我的青春期",
-            "url": "http://v.qq.com/boke/page/t/0/d/t0163bfxd4d.html",
-            "archiveUrl": null
-          },
-          {
-            "type": "text",
-            "text": "（2min 动画片）"
-          }
-        ],
-        "children": [],
-        "groupTag": "青春期男生女生课程"
+        "children": []
       }
     ],
     "subsections": []
   },
   {
-    "id": "mat-3",
+    "id": "mat-9",
     "library": "material",
-    "title": "培训",
+    "title": "自我认知",
+    "isStar": false,
+    "partGroup": "第三组：面向未来的教育（9–14）",
     "intro": [
       {
-        "text": "教师/志愿者赋能工作坊、戏剧与美感体验营",
+        "text": "了解自己、自我管理、明确个人发展方向与心理健康。",
         "segments": [
           {
             "type": "text",
-            "text": "教师/志愿者赋能工作坊、戏剧与美感体验营"
+            "text": "了解自己、自我管理、明确个人发展方向与心理健康。"
           }
         ]
       }
     ],
     "items": [
       {
-        "name": "Jessica讲故事工作坊",
-        "url": "http://mp.weixin.qq.com/s/_Dree2msMNn6rIIcGhc5ow",
-        "archiveUrl": null,
-        "status": "listed",
-        "platform": "公众号",
-        "rawText": "Jessica讲故事工作坊",
-        "segments": [
-          {
-            "type": "link",
-            "text": "Jessica讲故事工作坊",
-            "url": "http://mp.weixin.qq.com/s/_Dree2msMNn6rIIcGhc5ow",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "夏令营一日体验",
-        "url": "http://mp.weixin.qq.com/s/iFH7CLTvuy5OAxt52pgEVQ",
-        "archiveUrl": null,
-        "status": "listed",
-        "platform": "公众号",
-        "rawText": "夏令营一日体验",
-        "segments": [
-          {
-            "type": "link",
-            "text": "夏令营一日体验",
-            "url": "http://mp.weixin.qq.com/s/iFH7CLTvuy5OAxt52pgEVQ",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "Vbus：应用戏剧新公益体验式工作坊",
-        "url": "http://mp.weixin.qq.com/s/vONc5ALv_PeGSFUy5JpR_w",
-        "archiveUrl": null,
-        "status": "listed",
-        "platform": "公众号",
-        "rawText": "Vbus：应用戏剧新公益体验式工作坊",
-        "segments": [
-          {
-            "type": "link",
-            "text": "Vbus：应用戏剧新公益体验式工作坊",
-            "url": "http://mp.weixin.qq.com/s/vONc5ALv_PeGSFUy5JpR_w",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "恭明：共生舞",
-        "url": "http://mp.weixin.qq.com/s/Sgrydao-GrZqjOS0d4OQGA",
-        "archiveUrl": null,
-        "status": "listed",
-        "platform": "公众号",
-        "rawText": "恭明：共生舞",
-        "segments": [
-          {
-            "type": "link",
-            "text": "恭明：共生舞",
-            "url": "http://mp.weixin.qq.com/s/Sgrydao-GrZqjOS0d4OQGA",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "协作与教学工作坊",
-        "url": "http://mp.weixin.qq.com/s/gG9scd55VWaNaOX581XaGw",
-        "archiveUrl": null,
-        "status": "listed",
-        "platform": "公众号",
-        "rawText": "恭明：协作与教学工作坊",
-        "segments": [
-          {
-            "type": "text",
-            "text": "恭明："
-          },
-          {
-            "type": "link",
-            "text": "协作与教学工作坊",
-            "url": "http://mp.weixin.qq.com/s/gG9scd55VWaNaOX581XaGw",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "恭明：协作与教学工作坊vol2-2角色扮演",
-        "url": "http://mp.weixin.qq.com/s/TbzoTINBMJBwC74Rr88_TA",
-        "archiveUrl": null,
-        "status": "listed",
-        "platform": "公众号",
-        "rawText": "恭明：协作与教学工作坊vol2-2角色扮演",
-        "segments": [
-          {
-            "type": "link",
-            "text": "恭明：协作与教学工作坊vol2-2角色扮演",
-            "url": "http://mp.weixin.qq.com/s/TbzoTINBMJBwC74Rr88_TA",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "协作与教学工作坊vol2-1激活课堂",
-        "url": "http://mp.weixin.qq.com/s/avWjGLf4n8bxF6yNMdZ-_A",
-        "archiveUrl": null,
-        "status": "listed",
-        "platform": "公众号",
-        "rawText": "恭明：协作与教学工作坊vol2-1激活课堂",
-        "segments": [
-          {
-            "type": "text",
-            "text": "恭明："
-          },
-          {
-            "type": "link",
-            "text": "协作与教学工作坊vol2-1激活课堂",
-            "url": "http://mp.weixin.qq.com/s/avWjGLf4n8bxF6yNMdZ-_A",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "恭明：合木第二期",
-        "url": "http://mp.weixin.qq.com/s/u_PRjzYkjyhyjEtFZcgdNQ",
-        "archiveUrl": null,
-        "status": "listed",
-        "platform": "公众号",
-        "rawText": "恭明：合木第二期",
-        "segments": [
-          {
-            "type": "link",
-            "text": "恭明：合木第二期",
-            "url": "http://mp.weixin.qq.com/s/u_PRjzYkjyhyjEtFZcgdNQ",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "协作与教学工作坊",
-        "url": "http://mp.weixin.qq.com/s/bwVnXVEZjcXpvjSLw3TgZg",
-        "archiveUrl": null,
-        "status": "listed",
-        "platform": "公众号",
-        "rawText": "协作与教学工作坊",
-        "segments": [
-          {
-            "type": "link",
-            "text": "协作与教学工作坊",
-            "url": "http://mp.weixin.qq.com/s/bwVnXVEZjcXpvjSLw3TgZg",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
         "name": "1",
         "url": "http://mp.weixin.qq.com/s/RXW3LhIbnD72AHWBdG1-hQ",
         "archiveUrl": null,
         "status": "listed",
+        "mediaType": "工作坊",
         "platform": "公众号",
+        "secondaryTags": [
+          "兼:社会情感"
+        ],
         "rawText": "青年水卫士自我觉察：1 2 3 4",
         "segments": [
           {
@@ -1040,11 +1093,693 @@ const MATERIAL_SECTIONS = [
         "children": []
       },
       {
+        "name": "职业",
+        "url": "http://mp.weixin.qq.com/s/LKGdjPTLqSREUaYKgzaOAg",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "绘本",
+        "platform": "公众号",
+        "secondaryTags": [
+          "兼:语言能力"
+        ],
+        "rawText": "职业",
+        "segments": [
+          {
+            "type": "link",
+            "text": "职业",
+            "url": "http://mp.weixin.qq.com/s/LKGdjPTLqSREUaYKgzaOAg",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      }
+    ],
+    "subsections": []
+  },
+  {
+    "id": "mat-10",
+    "library": "material",
+    "title": "社会情感",
+    "isStar": true,
+    "partGroup": "第三组：面向未来的教育（9–14）",
+    "intro": [
+      {
+        "text": "共情能力、同伴关系、团队合作、道德观念与文明行为（ABC 报告重点筛选议题之一）。",
+        "segments": [
+          {
+            "type": "text",
+            "text": "共情能力、同伴关系、团队合作、道德观念与文明行为（ABC 报告重点筛选议题之一）。"
+          }
+        ]
+      }
+    ],
+    "items": [
+      {
+        "name": "校园暴力",
+        "url": "http://mp.weixin.qq.com/s/Z8VbEVxQmC6mMWOzPmEdrQ",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "文章",
+        "platform": "公众号",
+        "secondaryTags": [
+          "兼:生命教育"
+        ],
+        "rawText": "校园暴力",
+        "segments": [
+          {
+            "type": "link",
+            "text": "校园暴力",
+            "url": "http://mp.weixin.qq.com/s/Z8VbEVxQmC6mMWOzPmEdrQ",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "外国人、聋人、以及多元视角的普世性",
+        "url": "http://mp.weixin.qq.com/s/Yx_5XVyNTRdc6wr4fFHDnw",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "文章",
+        "platform": "公众号",
+        "secondaryTags": [
+          "兼:国际理解"
+        ],
+        "rawText": "外国人、聋人、以及多元视角的普世性",
+        "segments": [
+          {
+            "type": "link",
+            "text": "外国人、聋人、以及多元视角的普世性",
+            "url": "http://mp.weixin.qq.com/s/Yx_5XVyNTRdc6wr4fFHDnw",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "红绿灯",
+        "url": "https://shimo.im/doc/uE3F9NpH9GcecYC2",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "课程",
+        "platform": "石墨文档",
+        "secondaryTags": [],
+        "rawText": "董祈奇：红绿灯",
+        "segments": [
+          {
+            "type": "text",
+            "text": "董祈奇："
+          },
+          {
+            "type": "link",
+            "text": "红绿灯",
+            "url": "https://shimo.im/doc/uE3F9NpH9GcecYC2",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "为什么有歧视",
+        "url": "https://shimo.im/doc/ta09zCRtGagG1pMz",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "课程",
+        "platform": "石墨文档",
+        "secondaryTags": [
+          "兼:解决问题能力"
+        ],
+        "rawText": "章鱼哥：为什么有歧视",
+        "segments": [
+          {
+            "type": "text",
+            "text": "章鱼哥："
+          },
+          {
+            "type": "link",
+            "text": "为什么有歧视",
+            "url": "https://shimo.im/doc/ta09zCRtGagG1pMz",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "通过互联网一起探讨“友情”，TA们知道了如何与现实中的朋友相处",
+        "url": "http://mp.weixin.qq.com/s/0BcDgfekk570dWZaC10Oeg",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "课程",
+        "platform": "公众号",
+        "secondaryTags": [],
+        "rawText": "蜂窝：通过互联网一起探讨“友情”，TA们知道了如何与现实中的朋友相处",
+        "segments": [
+          {
+            "type": "text",
+            "text": "蜂窝："
+          },
+          {
+            "type": "link",
+            "text": "通过互联网一起探讨“友情”，TA们知道了如何与现实中的朋友相处",
+            "url": "http://mp.weixin.qq.com/s/0BcDgfekk570dWZaC10Oeg",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "泰国公益广告：弄脏衣服的孩子",
+        "url": "http://m.weibo.cn/status/4033855574608932?wm=3333_2001&from=1069193010&sourcetype=weixin",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "视频",
+        "platform": "微博",
+        "secondaryTags": [],
+        "rawText": "泰国公益广告：弄脏衣服的孩子",
+        "segments": [
+          {
+            "type": "link",
+            "text": "泰国公益广告：弄脏衣服的孩子",
+            "url": "http://m.weibo.cn/status/4033855574608932?wm=3333_2001&from=1069193010&sourcetype=weixin",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "head over heel头朝下的生活",
+        "url": "https://www.bilibili.com/video/av2567846?from=search&seid=8752990624070062557",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "视频",
+        "platform": "B站",
+        "secondaryTags": [],
+        "rawText": "你的世界我不懂，但我知道我爱你：head over heel头朝下的生活",
+        "segments": [
+          {
+            "type": "text",
+            "text": "你的世界我不懂，但我知道我爱你："
+          },
+          {
+            "type": "link",
+            "text": "head over heel头朝下的生活",
+            "url": "https://www.bilibili.com/video/av2567846?from=search&seid=8752990624070062557",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "？闭嘴，听别人说",
+        "url": "http://v.youku.com/v_show/id_XODAzMzA5NTcy.html",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "视频",
+        "platform": "优酷",
+        "secondaryTags": [
+          "兼:解决问题能力"
+        ],
+        "rawText": "想要帮助别人？闭嘴，听别人说",
+        "segments": [
+          {
+            "type": "text",
+            "text": "想要帮助别人"
+          },
+          {
+            "type": "link",
+            "text": "？闭嘴，听别人说",
+            "url": "http://v.youku.com/v_show/id_XODAzMzA5NTcy.html",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "几个游戏",
+        "url": "http://mp.weixin.qq.com/s/DswPxUidSmgdUz3ZCnLc-A",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "游戏",
+        "platform": "公众号",
+        "secondaryTags": [],
+        "rawText": "几个游戏",
+        "segments": [
+          {
+            "type": "link",
+            "text": "几个游戏",
+            "url": "http://mp.weixin.qq.com/s/DswPxUidSmgdUz3ZCnLc-A",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      }
+    ],
+    "subsections": []
+  },
+  {
+    "id": "mat-11",
+    "library": "material",
+    "title": "信息获取与认知",
+    "isStar": false,
+    "partGroup": "第三组：面向未来的教育（9–14）",
+    "intro": [
+      {
+        "text": "信息收集与鉴别能力、信息利用能力与理性思维。",
+        "segments": [
+          {
+            "type": "text",
+            "text": "信息收集与鉴别能力、信息利用能力与理性思维。"
+          }
+        ]
+      }
+    ],
+    "items": [
+      {
+        "name": "“百度一下”就会搜索信息了？孩子需要知道更多搜索策略丨网络素养锦囊",
+        "url": "http://mp.weixin.qq.com/s/neY9gQvQPut2YYdBOgx75g",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "工具",
+        "platform": "公众号",
+        "secondaryTags": [],
+        "rawText": "“百度一下”就会搜索信息了？孩子需要知道更多搜索策略丨网络素养锦囊",
+        "segments": [
+          {
+            "type": "link",
+            "text": "“百度一下”就会搜索信息了？孩子需要知道更多搜索策略丨网络素养锦囊",
+            "url": "http://mp.weixin.qq.com/s/neY9gQvQPut2YYdBOgx75g",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      }
+    ],
+    "subsections": []
+  },
+  {
+    "id": "mat-12",
+    "library": "material",
+    "title": "解决问题能力",
+    "isStar": true,
+    "partGroup": "第三组：面向未来的教育（9–14）",
+    "intro": [
+      {
+        "text": "问题意识与行动力、想象创新与批判性思维（ABC 报告重点筛选议题之一）。",
+        "segments": [
+          {
+            "type": "text",
+            "text": "问题意识与行动力、想象创新与批判性思维（ABC 报告重点筛选议题之一）。"
+          }
+        ]
+      }
+    ],
+    "items": [],
+    "subsections": [],
+    "emptyNote": "本议题暂无独立专属条，可优先参考以上标有 `兼:解决问题能力` 的条目：`学生制作自己村子的旅行指南`、`为什么有歧视`、`啊！设计`、`墙中洞`、`闭嘴，听别人说`、`作业答案网上一秒就找到了`"
+  },
+  {
+    "id": "mat-13",
+    "library": "material",
+    "title": "爱国意识",
+    "isStar": false,
+    "partGroup": "第三组：面向未来的教育（9–14）",
+    "intro": [
+      {
+        "text": "国家认同与社会责任。",
+        "segments": [
+          {
+            "type": "text",
+            "text": "国家认同与社会责任。"
+          }
+        ]
+      }
+    ],
+    "items": [],
+    "subsections": [],
+    "emptyNote": "暂无收录，待补充"
+  },
+  {
+    "id": "mat-14",
+    "library": "material",
+    "title": "国际理解",
+    "isStar": false,
+    "partGroup": "第三组：面向未来的教育（9–14）",
+    "intro": [
+      {
+        "text": "开放心态与国际理解视野。",
+        "segments": [
+          {
+            "type": "text",
+            "text": "开放心态与国际理解视野。"
+          }
+        ]
+      }
+    ],
+    "items": [],
+    "subsections": [],
+    "emptyNote": "暂无独立条目，可参考 `10. 社会情感` 中的《外国人、聋人、以及多元视角的普世性》"
+  },
+  {
+    "id": "mat-15",
+    "library": "material",
+    "title": "教师成长与课堂实践",
+    "isStar": false,
+    "partGroup": "第二部分：教师成长与教育视野（面向教师 · 家长 · 教育改革者）",
+    "intro": [
+      {
+        "text": "课堂观察、教学方法、班级管理、教师工作坊与故事/戏剧/美感赋能。",
+        "segments": [
+          {
+            "type": "text",
+            "text": "课堂观察、教学方法、班级管理、教师工作坊与故事/戏剧/美感赋能。"
+          }
+        ]
+      }
+    ],
+    "items": [
+      {
+        "name": "我在大陆上课很紧张，因为这里见不得冷场|独家",
+        "url": "http://mp.weixin.qq.com/s/vkNuv0a4nd5U6p4FFT6LXg",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "文章",
+        "platform": "公众号",
+        "secondaryTags": [],
+        "rawText": "李玉贵：我在大陆上课很紧张，因为这里见不得冷场|独家",
+        "segments": [
+          {
+            "type": "text",
+            "text": "李玉贵："
+          },
+          {
+            "type": "link",
+            "text": "我在大陆上课很紧张，因为这里见不得冷场|独家",
+            "url": "http://mp.weixin.qq.com/s/vkNuv0a4nd5U6p4FFT6LXg",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "美国小学老师的一天是怎么过的",
+        "url": "http://mp.weixin.qq.com/s/m0WF7Se4Yze2i8McB7ERPA",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "文章",
+        "platform": "公众号",
+        "secondaryTags": [],
+        "rawText": "美国小学老师的一天是怎么过的",
+        "segments": [
+          {
+            "type": "link",
+            "text": "美国小学老师的一天是怎么过的",
+            "url": "http://mp.weixin.qq.com/s/m0WF7Se4Yze2i8McB7ERPA",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "如何进行儿童观察",
+        "url": "http://mp.weixin.qq.com/s/MAAbwn0fhHDlHH7XTGv-Mg",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "文章",
+        "platform": "公众号",
+        "secondaryTags": [],
+        "rawText": "华德福：如何进行儿童观察",
+        "segments": [
+          {
+            "type": "text",
+            "text": "华德福："
+          },
+          {
+            "type": "link",
+            "text": "如何进行儿童观察",
+            "url": "http://mp.weixin.qq.com/s/MAAbwn0fhHDlHH7XTGv-Mg",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "Sally谈治疗艺术",
+        "url": "http://mp.weixin.qq.com/mp/appmsg/show?__biz=MjM5NTgxMjE4MQ%3D%3D&appmsgid=10000317&itemidx=1&sign=6cfcfd6ff01d24d24e972b30&scene=2#wechat_redirect",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "文章",
+        "platform": "公众号",
+        "secondaryTags": [],
+        "rawText": "华德福：Sally谈治疗艺术",
+        "segments": [
+          {
+            "type": "text",
+            "text": "华德福："
+          },
+          {
+            "type": "link",
+            "text": "Sally谈治疗艺术",
+            "url": "http://mp.weixin.qq.com/mp/appmsg/show?__biz=MjM5NTgxMjE4MQ%3D%3D&appmsgid=10000317&itemidx=1&sign=6cfcfd6ff01d24d24e972b30&scene=2#wechat_redirect",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "华德福：课堂管理观察笔记",
+        "url": "http://mp.weixin.qq.com/mp/appmsg/show?__biz=MjM5NTgxMjE4MQ%3D%3D&appmsgid=10000321&itemidx=1&sign=4703feed1dde7470109ef4644e972b30&scene=2#wechat_redirect",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "文章",
+        "platform": "公众号",
+        "secondaryTags": [],
+        "rawText": "华德福：课堂管理观察笔记",
+        "segments": [
+          {
+            "type": "link",
+            "text": "华德福：课堂管理观察笔记",
+            "url": "http://mp.weixin.qq.com/mp/appmsg/show?__biz=MjM5NTgxMjE4MQ%3D%3D&appmsgid=10000321&itemidx=1&sign=4703feed1dde7470109ef4644e972b30&scene=2#wechat_redirect",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "华德福：给不同气质类型的孩子讲故事",
+        "url": "http://mp.weixin.qq.com/s/UgCyCW4PTvbbp5gnAgZi5A",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "文章",
+        "platform": "公众号",
+        "secondaryTags": [
+          "兼:语言能力"
+        ],
+        "rawText": "华德福：给不同气质类型的孩子讲故事",
+        "segments": [
+          {
+            "type": "link",
+            "text": "华德福：给不同气质类型的孩子讲故事",
+            "url": "http://mp.weixin.qq.com/s/UgCyCW4PTvbbp5gnAgZi5A",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "滋养童年工作坊",
+        "url": "http://mp.weixin.qq.com/s/p6s8EWAdseC1Rn_9Ak2M8Q",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "工作坊",
+        "platform": "公众号",
+        "secondaryTags": [],
+        "rawText": "希子：滋养童年工作坊",
+        "segments": [
+          {
+            "type": "text",
+            "text": "希子："
+          },
+          {
+            "type": "link",
+            "text": "滋养童年工作坊",
+            "url": "http://mp.weixin.qq.com/s/p6s8EWAdseC1Rn_9Ak2M8Q",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "Jessica讲故事工作坊",
+        "url": "http://mp.weixin.qq.com/s/_Dree2msMNn6rIIcGhc5ow",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "工作坊",
+        "platform": "公众号",
+        "secondaryTags": [
+          "兼:语言能力"
+        ],
+        "rawText": "Jessica讲故事工作坊",
+        "segments": [
+          {
+            "type": "link",
+            "text": "Jessica讲故事工作坊",
+            "url": "http://mp.weixin.qq.com/s/_Dree2msMNn6rIIcGhc5ow",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "Vbus：应用戏剧新公益体验式工作坊",
+        "url": "http://mp.weixin.qq.com/s/vONc5ALv_PeGSFUy5JpR_w",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "工作坊",
+        "platform": "公众号",
+        "secondaryTags": [],
+        "rawText": "Vbus：应用戏剧新公益体验式工作坊",
+        "segments": [
+          {
+            "type": "link",
+            "text": "Vbus：应用戏剧新公益体验式工作坊",
+            "url": "http://mp.weixin.qq.com/s/vONc5ALv_PeGSFUy5JpR_w",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "恭明：共生舞",
+        "url": "http://mp.weixin.qq.com/s/Sgrydao-GrZqjOS0d4OQGA",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "工作坊",
+        "platform": "公众号",
+        "secondaryTags": [],
+        "rawText": "恭明：共生舞",
+        "segments": [
+          {
+            "type": "link",
+            "text": "恭明：共生舞",
+            "url": "http://mp.weixin.qq.com/s/Sgrydao-GrZqjOS0d4OQGA",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "协作与教学工作坊",
+        "url": "http://mp.weixin.qq.com/s/gG9scd55VWaNaOX581XaGw",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "工作坊",
+        "platform": "公众号",
+        "secondaryTags": [],
+        "rawText": "恭明：协作与教学工作坊",
+        "segments": [
+          {
+            "type": "text",
+            "text": "恭明："
+          },
+          {
+            "type": "link",
+            "text": "协作与教学工作坊",
+            "url": "http://mp.weixin.qq.com/s/gG9scd55VWaNaOX581XaGw",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "恭明：协作与教学工作坊vol2-2角色扮演",
+        "url": "http://mp.weixin.qq.com/s/TbzoTINBMJBwC74Rr88_TA",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "工作坊",
+        "platform": "公众号",
+        "secondaryTags": [],
+        "rawText": "恭明：协作与教学工作坊vol2-2角色扮演",
+        "segments": [
+          {
+            "type": "link",
+            "text": "恭明：协作与教学工作坊vol2-2角色扮演",
+            "url": "http://mp.weixin.qq.com/s/TbzoTINBMJBwC74Rr88_TA",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "协作与教学工作坊vol2-1激活课堂",
+        "url": "http://mp.weixin.qq.com/s/avWjGLf4n8bxF6yNMdZ-_A",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "工作坊",
+        "platform": "公众号",
+        "secondaryTags": [],
+        "rawText": "恭明：协作与教学工作坊vol2-1激活课堂",
+        "segments": [
+          {
+            "type": "text",
+            "text": "恭明："
+          },
+          {
+            "type": "link",
+            "text": "协作与教学工作坊vol2-1激活课堂",
+            "url": "http://mp.weixin.qq.com/s/avWjGLf4n8bxF6yNMdZ-_A",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "恭明：合木第二期",
+        "url": "http://mp.weixin.qq.com/s/u_PRjzYkjyhyjEtFZcgdNQ",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "工作坊",
+        "platform": "公众号",
+        "secondaryTags": [],
+        "rawText": "恭明：合木第二期",
+        "segments": [
+          {
+            "type": "link",
+            "text": "恭明：合木第二期",
+            "url": "http://mp.weixin.qq.com/s/u_PRjzYkjyhyjEtFZcgdNQ",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "协作与教学工作坊",
+        "url": "http://mp.weixin.qq.com/s/bwVnXVEZjcXpvjSLw3TgZg",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "工作坊",
+        "platform": "公众号",
+        "secondaryTags": [],
+        "rawText": "协作与教学工作坊",
+        "segments": [
+          {
+            "type": "link",
+            "text": "协作与教学工作坊",
+            "url": "http://mp.weixin.qq.com/s/bwVnXVEZjcXpvjSLw3TgZg",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
         "name": "美感教育工作坊",
         "url": "http://mp.weixin.qq.com/s/P2WrXqG1KklP4jO4T5Lf5w",
         "archiveUrl": null,
         "status": "listed",
+        "mediaType": "工作坊",
         "platform": "公众号",
+        "secondaryTags": [
+          "兼:人文素养"
+        ],
         "rawText": "乐生源：美感教育工作坊",
         "segments": [
           {
@@ -1059,155 +1794,15 @@ const MATERIAL_SECTIONS = [
           }
         ],
         "children": []
-      }
-    ],
-    "subsections": []
-  },
-  {
-    "id": "mat-4",
-    "library": "material",
-    "title": "视频",
-    "intro": [
-      {
-        "text": "TED 演讲、教育纪录片、公益短片与思维科普视频",
-        "segments": [
-          {
-            "type": "text",
-            "text": "TED 演讲、教育纪录片、公益短片与思维科普视频"
-          }
-        ]
-      },
-      {
-        "text": "主要视频搜集渠道：B站、腾讯视频（因为公众号只支持腾讯视频）、YOUTUBE、TED",
-        "segments": [
-          {
-            "type": "text",
-            "text": "主要视频搜集渠道：B站、腾讯视频（因为公众号只支持腾讯视频）、YOUTUBE、TED"
-          }
-        ]
-      }
-    ],
-    "items": [
-      {
-        "name": "性骚扰实验",
-        "url": "http://mp.weixin.qq.com/s/7XDL5huF5Zqenp70GbrY5A",
-        "archiveUrl": null,
-        "status": "listed",
-        "platform": "公众号",
-        "rawText": "性骚扰实验",
-        "segments": [
-          {
-            "type": "link",
-            "text": "性骚扰实验",
-            "url": "http://mp.weixin.qq.com/s/7XDL5huF5Zqenp70GbrY5A",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "TED丨作业答案网上一秒就找到了，孩子为啥还要去上学？",
-        "url": "http://mp.weixin.qq.com/s/TbwGdXoWba3gCt6KNY4DRA",
-        "archiveUrl": null,
-        "status": "listed",
-        "platform": "公众号",
-        "rawText": "TED丨作业答案网上一秒就找到了，孩子为啥还要去上学？",
-        "segments": [
-          {
-            "type": "link",
-            "text": "TED丨作业答案网上一秒就找到了，孩子为啥还要去上学？",
-            "url": "http://mp.weixin.qq.com/s/TbwGdXoWba3gCt6KNY4DRA",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "这个准备了6年的节目让孩子觉得设计很好玩",
-        "url": "http://mp.weixin.qq.com/s/hSBuAdNSYhia5AkqpM810g",
-        "archiveUrl": null,
-        "status": "listed",
-        "platform": "公众号",
-        "rawText": "啊！设计：这个准备了6年的节目让孩子觉得设计很好玩",
-        "segments": [
-          {
-            "type": "text",
-            "text": "啊！设计："
-          },
-          {
-            "type": "link",
-            "text": "这个准备了6年的节目让孩子觉得设计很好玩",
-            "url": "http://mp.weixin.qq.com/s/hSBuAdNSYhia5AkqpM810g",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "泰国公益广告：弄脏衣服的孩子",
-        "url": "http://m.weibo.cn/status/4033855574608932?wm=3333_2001&from=1069193010&sourcetype=weixin",
-        "archiveUrl": null,
-        "status": "listed",
-        "platform": "微博",
-        "rawText": "泰国公益广告：弄脏衣服的孩子",
-        "segments": [
-          {
-            "type": "link",
-            "text": "泰国公益广告：弄脏衣服的孩子",
-            "url": "http://m.weibo.cn/status/4033855574608932?wm=3333_2001&from=1069193010&sourcetype=weixin",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "like a girl",
-        "url": "http://mp.weixin.qq.com/s/ep69NCRGcaWAtK6zikOgEQ",
-        "archiveUrl": null,
-        "status": "listed",
-        "platform": "公众号",
-        "rawText": "性别差异真的存在吗：like a girl",
-        "segments": [
-          {
-            "type": "text",
-            "text": "性别差异真的存在吗："
-          },
-          {
-            "type": "link",
-            "text": "like a girl",
-            "url": "http://mp.weixin.qq.com/s/ep69NCRGcaWAtK6zikOgEQ",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "男女脑结构差异",
-        "url": "http://mp.weixin.qq.com/s/NudUfslZJk_s41tCAMQNgg",
-        "archiveUrl": null,
-        "status": "listed",
-        "platform": "公众号",
-        "rawText": "洪兰：男女脑结构差异",
-        "segments": [
-          {
-            "type": "text",
-            "text": "洪兰："
-          },
-          {
-            "type": "link",
-            "text": "男女脑结构差异",
-            "url": "http://mp.weixin.qq.com/s/NudUfslZJk_s41tCAMQNgg",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
       },
       {
         "name": "师说",
         "url": "http://mp.weixin.qq.com/s/DfU9Aj33eUrZ6-_FXXKwhA",
         "archiveUrl": null,
         "status": "listed",
+        "mediaType": "视频",
         "platform": "公众号",
+        "secondaryTags": [],
         "rawText": "爱思：师说合集",
         "segments": [
           {
@@ -1228,145 +1823,88 @@ const MATERIAL_SECTIONS = [
           }
         ],
         "children": []
-      },
+      }
+    ],
+    "subsections": []
+  },
+  {
+    "id": "mat-16",
+    "library": "material",
+    "title": "教育视野与教改记录",
+    "isStar": false,
+    "partGroup": "第二部分：教师成长与教育视野（面向教师 · 家长 · 教育改革者）",
+    "intro": [
       {
-        "name": "head over heel头朝下的生活",
-        "url": "https://www.bilibili.com/video/av2567846?from=search&seid=8752990624070062557",
-        "archiveUrl": null,
-        "status": "listed",
-        "platform": "B站",
-        "rawText": "你的世界我不懂，但我知道我爱你：head over heel头朝下的生活",
+        "text": "支教反思、新教育选择、课本改造、教育纪录片与影单。",
         "segments": [
           {
             "type": "text",
-            "text": "你的世界我不懂，但我知道我爱你："
-          },
-          {
-            "type": "link",
-            "text": "head over heel头朝下的生活",
-            "url": "https://www.bilibili.com/video/av2567846?from=search&seid=8752990624070062557",
-            "archiveUrl": null
+            "text": "支教反思、新教育选择、课本改造、教育纪录片与影单。"
           }
-        ],
-        "children": []
-      },
+        ]
+      }
+    ],
+    "items": [
       {
-        "name": "生命是一条马拉松？",
-        "url": "http://mp.weixin.qq.com/s/aLdbukQNIWEK6Y2wBKvLOA",
+        "name": "面对新教育，家长该如何选择",
+        "url": "http://mp.weixin.qq.com/s/oVG1ncdd_sj7fr509iwXzg",
         "archiveUrl": null,
         "status": "listed",
+        "mediaType": "文章",
         "platform": "公众号",
-        "rawText": "生命是一条马拉松？",
-        "segments": [
-          {
-            "type": "link",
-            "text": "生命是一条马拉松？",
-            "url": "http://mp.weixin.qq.com/s/aLdbukQNIWEK6Y2wBKvLOA",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "？闭嘴，听别人说",
-        "url": "http://v.youku.com/v_show/id_XODAzMzA5NTcy.html",
-        "archiveUrl": null,
-        "status": "listed",
-        "platform": "优酷",
-        "rawText": "想要帮助别人？闭嘴，听别人说",
+        "secondaryTags": [],
+        "rawText": "王晓峰：面对新教育，家长该如何选择",
         "segments": [
           {
             "type": "text",
-            "text": "想要帮助别人"
+            "text": "王晓峰："
           },
           {
             "type": "link",
-            "text": "？闭嘴，听别人说",
-            "url": "http://v.youku.com/v_show/id_XODAzMzA5NTcy.html",
+            "text": "面对新教育，家长该如何选择",
+            "url": "http://mp.weixin.qq.com/s/oVG1ncdd_sj7fr509iwXzg",
             "archiveUrl": null
           }
         ],
         "children": []
       },
       {
-        "name": "墙中洞",
-        "url": "http://mp.weixin.qq.com/s/BwMp9auZUsEWBdWWY97zpA",
+        "name": "我们在什么样的教育局势下再谈支教",
+        "url": "http://mp.weixin.qq.com/s/0SVvs8sztD2F48O-Het2LQ",
         "archiveUrl": null,
         "status": "listed",
+        "mediaType": "文章",
         "platform": "公众号",
-        "rawText": "孩子们可以自己教会自己知识吗：墙中洞",
+        "secondaryTags": [],
+        "rawText": "梁晓燕：我们在什么样的教育局势下再谈支教",
         "segments": [
           {
             "type": "text",
-            "text": "孩子们可以自己教会自己知识吗："
+            "text": "梁晓燕："
           },
           {
             "type": "link",
-            "text": "墙中洞",
-            "url": "http://mp.weixin.qq.com/s/BwMp9auZUsEWBdWWY97zpA",
+            "text": "我们在什么样的教育局势下再谈支教",
+            "url": "http://mp.weixin.qq.com/s/0SVvs8sztD2F48O-Het2LQ",
             "archiveUrl": null
           }
         ],
         "children": []
       },
       {
-        "name": "自然美与感恩",
-        "url": "https://www.bilibili.com/video/av21988347?from=search&seid=8477999353826840604",
+        "name": "陈慕天：改造课本",
+        "url": "http://mp.weixin.qq.com/s/JiOzsreONc82nPYYQMUxFg",
         "archiveUrl": null,
         "status": "listed",
-        "platform": "B站",
-        "rawText": "TED演讲：自然美与感恩",
+        "mediaType": "文章",
+        "platform": "公众号",
+        "secondaryTags": [],
+        "rawText": "陈慕天：改造课本",
         "segments": [
           {
-            "type": "text",
-            "text": "TED演讲："
-          },
-          {
             "type": "link",
-            "text": "自然美与感恩",
-            "url": "https://www.bilibili.com/video/av21988347?from=search&seid=8477999353826840604",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "泰国出走女孩",
-        "url": "https://www.bilibili.com/video/av10633851/",
-        "archiveUrl": null,
-        "status": "listed",
-        "platform": "B站",
-        "rawText": "理解父母对自己的付出，泰国出走女孩",
-        "segments": [
-          {
-            "type": "text",
-            "text": "理解父母对自己的付出，"
-          },
-          {
-            "type": "link",
-            "text": "泰国出走女孩",
-            "url": "https://www.bilibili.com/video/av10633851/",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "先别着急骂孩子",
-        "url": "https://www.bilibili.com/video/av8844994/",
-        "archiveUrl": null,
-        "status": "listed",
-        "platform": "B站",
-        "rawText": "泰国广告片：先别着急骂孩子",
-        "segments": [
-          {
-            "type": "text",
-            "text": "泰国广告片："
-          },
-          {
-            "type": "link",
-            "text": "先别着急骂孩子",
-            "url": "https://www.bilibili.com/video/av8844994/",
+            "text": "陈慕天：改造课本",
+            "url": "http://mp.weixin.qq.com/s/JiOzsreONc82nPYYQMUxFg",
             "archiveUrl": null
           }
         ],
@@ -1377,7 +1915,9 @@ const MATERIAL_SECTIONS = [
         "url": "https://www.bilibili.com/video/av6009278?from=search&seid=4209498631688759003",
         "archiveUrl": null,
         "status": "listed",
+        "mediaType": "视频",
         "platform": "B站",
+        "secondaryTags": [],
         "rawText": "你所不了解的西方故事第二集教育",
         "segments": [
           {
@@ -1398,7 +1938,9 @@ const MATERIAL_SECTIONS = [
         "url": "https://www.bilibili.com/video/av7149234?from=search&seid=3180975651527305952",
         "archiveUrl": null,
         "status": "listed",
+        "mediaType": "视频",
         "platform": "B站",
+        "secondaryTags": [],
         "rawText": "纪录片：教育能改变吗？",
         "segments": [
           {
@@ -1419,7 +1961,9 @@ const MATERIAL_SECTIONS = [
         "url": "https://www.bilibili.com/video/av2217757?from=search&seid=18038445388680233978",
         "archiveUrl": null,
         "status": "listed",
+        "mediaType": "视频",
         "platform": "B站",
+        "secondaryTags": [],
         "rawText": "盗火者：中国教育改革调查",
         "segments": [
           {
@@ -1440,7 +1984,9 @@ const MATERIAL_SECTIONS = [
         "url": "https://www.douban.com/doulist/49250700/",
         "archiveUrl": null,
         "status": "listed",
+        "mediaType": "视频",
         "platform": "豆瓣",
+        "secondaryTags": [],
         "rawText": "教育电影：豆列",
         "segments": [
           {
@@ -1460,50 +2006,106 @@ const MATERIAL_SECTIONS = [
     "subsections": []
   },
   {
-    "id": "mat-5",
+    "id": "mat-17",
     "library": "material",
-    "title": "创意",
+    "title": "家庭与亲子陪伴",
+    "isStar": false,
+    "partGroup": "第二部分：教师成长与教育视野（面向教师 · 家长 · 教育改革者）",
     "intro": [
       {
-        "text": "自然游戏、亲子游戏与动手绘画创意点子",
+        "text": "亲子关系模式、儿童心理发展参考、家庭沟通与亲子互动游戏。",
         "segments": [
           {
             "type": "text",
-            "text": "自然游戏、亲子游戏与动手绘画创意点子"
+            "text": "亲子关系模式、儿童心理发展参考、家庭沟通与亲子互动游戏。"
           }
         ]
       }
     ],
     "items": [
       {
-        "name": "卫生巾·绘画",
-        "url": "http://mp.weixin.qq.com/s/iVZ5k6ajrPzm2n3SwwgSjQ",
+        "name": "你的N岁孩子",
+        "url": "http://9181.367edu.com/?a=wap.article&uid=9181&id=106555&share_wxid=&share_openid=",
         "archiveUrl": null,
         "status": "listed",
-        "platform": "公众号",
-        "rawText": "卫生巾·绘画",
+        "mediaType": "文章",
+        "platform": null,
+        "secondaryTags": [],
+        "rawText": "7-12岁儿童心理发展：你的N岁孩子",
         "segments": [
           {
+            "type": "text",
+            "text": "7-12岁儿童心理发展："
+          },
+          {
             "type": "link",
-            "text": "卫生巾·绘画",
-            "url": "http://mp.weixin.qq.com/s/iVZ5k6ajrPzm2n3SwwgSjQ",
+            "text": "你的N岁孩子",
+            "url": "http://9181.367edu.com/?a=wap.article&uid=9181&id=106555&share_wxid=&share_openid=",
             "archiveUrl": null
           }
         ],
         "children": []
       },
       {
-        "name": "自然游戏",
-        "url": "http://mp.weixin.qq.com/s/6zPqyd_AG6Ne-fkeltIw3w",
+        "name": "家长-孩子关系模式",
+        "url": "http://mp.weixin.qq.com/s/mI7XWQNEzwMOFoH7kCfFDA",
         "archiveUrl": null,
         "status": "listed",
+        "mediaType": "文章",
         "platform": "公众号",
-        "rawText": "自然游戏",
+        "secondaryTags": [],
+        "rawText": "家长-孩子关系模式",
         "segments": [
           {
             "type": "link",
-            "text": "自然游戏",
-            "url": "http://mp.weixin.qq.com/s/6zPqyd_AG6Ne-fkeltIw3w",
+            "text": "家长-孩子关系模式",
+            "url": "http://mp.weixin.qq.com/s/mI7XWQNEzwMOFoH7kCfFDA",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "泰国出走女孩",
+        "url": "https://www.bilibili.com/video/av10633851/",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "视频",
+        "platform": "B站",
+        "secondaryTags": [],
+        "rawText": "理解父母对自己的付出，泰国出走女孩",
+        "segments": [
+          {
+            "type": "text",
+            "text": "理解父母对自己的付出，"
+          },
+          {
+            "type": "link",
+            "text": "泰国出走女孩",
+            "url": "https://www.bilibili.com/video/av10633851/",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "先别着急骂孩子",
+        "url": "https://www.bilibili.com/video/av8844994/",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "视频",
+        "platform": "B站",
+        "secondaryTags": [],
+        "rawText": "泰国广告片：先别着急骂孩子",
+        "segments": [
+          {
+            "type": "text",
+            "text": "泰国广告片："
+          },
+          {
+            "type": "link",
+            "text": "先别着急骂孩子",
+            "url": "https://www.bilibili.com/video/av8844994/",
             "archiveUrl": null
           }
         ],
@@ -1514,7 +2116,9 @@ const MATERIAL_SECTIONS = [
         "url": "http://mp.weixin.qq.com/s/yTHZwQgXME0Wq7AhZqCXOA",
         "archiveUrl": null,
         "status": "listed",
+        "mediaType": "游戏",
         "platform": "公众号",
+        "secondaryTags": [],
         "rawText": "亲子游戏",
         "segments": [
           {
@@ -1525,214 +2129,88 @@ const MATERIAL_SECTIONS = [
           }
         ],
         "children": []
-      },
-      {
-        "name": "玩·画",
-        "url": "http://mp.weixin.qq.com/s/e7OxbC98FoHhtexXtKuaEA",
-        "archiveUrl": null,
-        "status": "listed",
-        "platform": "公众号",
-        "rawText": "玩·画",
-        "segments": [
-          {
-            "type": "link",
-            "text": "玩·画",
-            "url": "http://mp.weixin.qq.com/s/e7OxbC98FoHhtexXtKuaEA",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "几个游戏",
-        "url": "http://mp.weixin.qq.com/s/DswPxUidSmgdUz3ZCnLc-A",
-        "archiveUrl": null,
-        "status": "listed",
-        "platform": "公众号",
-        "rawText": "几个游戏",
-        "segments": [
-          {
-            "type": "link",
-            "text": "几个游戏",
-            "url": "http://mp.weixin.qq.com/s/DswPxUidSmgdUz3ZCnLc-A",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
       }
     ],
     "subsections": []
   },
   {
-    "id": "mat-6",
+    "id": "mat-18",
     "library": "material",
-    "title": "绘本",
+    "title": "营会组织与通用工具",
+    "isStar": false,
+    "partGroup": "第二部分：教师成长与教育视野（面向教师 · 家长 · 教育改革者）",
     "intro": [
       {
-        "text": "按生命、情绪、职业、低幼等主题整理的绘本推荐",
+        "text": "乡村夏令营筹备、营会体验与团队通用效率工具。",
         "segments": [
           {
             "type": "text",
-            "text": "按生命、情绪、职业、低幼等主题整理的绘本推荐"
+            "text": "乡村夏令营筹备、营会体验与团队通用效率工具。"
           }
         ]
       }
     ],
     "items": [
       {
-        "name": "男孩的宇宙",
-        "url": "http://mp.weixin.qq.com/s/07yBs21menuV7pQVsPuyUA",
+        "name": "乡村夏令营干货汇总",
+        "url": "http://mp.weixin.qq.com/s/kjQB8zbHH8OEqgIkRBAjlA",
         "archiveUrl": null,
         "status": "listed",
+        "mediaType": "文章",
         "platform": "公众号",
-        "rawText": "男孩的宇宙",
-        "segments": [
-          {
-            "type": "link",
-            "text": "男孩的宇宙",
-            "url": "http://mp.weixin.qq.com/s/07yBs21menuV7pQVsPuyUA",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "秋天",
-        "url": "http://mp.weixin.qq.com/s/g8_5RhgP2DrFo5MmXByW2Q",
-        "archiveUrl": null,
-        "status": "listed",
-        "platform": "公众号",
-        "rawText": "秋天",
-        "segments": [
-          {
-            "type": "link",
-            "text": "秋天",
-            "url": "http://mp.weixin.qq.com/s/g8_5RhgP2DrFo5MmXByW2Q",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "《好好哭泣》",
-        "url": "http://mp.weixin.qq.com/s/0_6UI5nkOaRqevNCJWn7uw",
-        "archiveUrl": null,
-        "status": "listed",
-        "platform": "公众号",
-        "rawText": "死亡：《好好哭泣》",
+        "secondaryTags": [],
+        "rawText": "ev论坛：乡村夏令营干货汇总",
         "segments": [
           {
             "type": "text",
-            "text": "死亡："
+            "text": "ev论坛："
           },
           {
             "type": "link",
-            "text": "《好好哭泣》",
-            "url": "http://mp.weixin.qq.com/s/0_6UI5nkOaRqevNCJWn7uw",
+            "text": "乡村夏令营干货汇总",
+            "url": "http://mp.weixin.qq.com/s/kjQB8zbHH8OEqgIkRBAjlA",
             "archiveUrl": null
           }
         ],
         "children": []
       },
       {
-        "name": "低幼0-3岁",
-        "url": "http://mp.weixin.qq.com/s/cZvQPB6UOhX0werHszHPew",
+        "name": "夏令营一日课程",
+        "url": "http://mp.weixin.qq.com/s/gcBVVZeJV93FJJR_dx7Hgw",
         "archiveUrl": null,
         "status": "listed",
+        "mediaType": "课程",
         "platform": "公众号",
-        "rawText": "低幼0-3岁",
-        "segments": [
-          {
-            "type": "link",
-            "text": "低幼0-3岁",
-            "url": "http://mp.weixin.qq.com/s/cZvQPB6UOhX0werHszHPew",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "职业",
-        "url": "http://mp.weixin.qq.com/s/LKGdjPTLqSREUaYKgzaOAg",
-        "archiveUrl": null,
-        "status": "listed",
-        "platform": "公众号",
-        "rawText": "职业",
-        "segments": [
-          {
-            "type": "link",
-            "text": "职业",
-            "url": "http://mp.weixin.qq.com/s/LKGdjPTLqSREUaYKgzaOAg",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "《当鸭子遇上死神》",
-        "url": "http://mp.weixin.qq.com/mp/appmsg/show?__biz=MzA4MzMzMDcyOQ==&appmsgid=200083453&itemidx=2&sign=3ebe57003609a9d24a7c583da485394f&scene=2#wechat_redirect",
-        "archiveUrl": null,
-        "status": "listed",
-        "platform": "公众号",
-        "rawText": "《当鸭子遇上死神》",
-        "segments": [
-          {
-            "type": "link",
-            "text": "《当鸭子遇上死神》",
-            "url": "http://mp.weixin.qq.com/mp/appmsg/show?__biz=MzA4MzMzMDcyOQ==&appmsgid=200083453&itemidx=2&sign=3ebe57003609a9d24a7c583da485394f&scene=2#wechat_redirect",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      }
-    ],
-    "subsections": []
-  },
-  {
-    "id": "mat-7",
-    "library": "material",
-    "title": "工具",
-    "intro": [
-      {
-        "text": "教学卡片、网络素养与效率工具",
+        "secondaryTags": [],
+        "rawText": "EV：夏令营一日课程",
         "segments": [
           {
             "type": "text",
-            "text": "教学卡片、网络素养与效率工具"
-          }
-        ]
-      }
-    ],
-    "items": [
-      {
-        "name": "超能力卡大合集",
-        "url": "https://shimo.im/doc/CaM71NAjWJQjb9VH",
-        "archiveUrl": null,
-        "status": "listed",
-        "platform": "石墨文档",
-        "rawText": "超能力卡大合集",
-        "segments": [
+            "text": "EV："
+          },
           {
             "type": "link",
-            "text": "超能力卡大合集",
-            "url": "https://shimo.im/doc/CaM71NAjWJQjb9VH",
+            "text": "夏令营一日课程",
+            "url": "http://mp.weixin.qq.com/s/gcBVVZeJV93FJJR_dx7Hgw",
             "archiveUrl": null
           }
         ],
         "children": []
       },
       {
-        "name": "“百度一下”就会搜索信息了？孩子需要知道更多搜索策略丨网络素养锦囊",
-        "url": "http://mp.weixin.qq.com/s/neY9gQvQPut2YYdBOgx75g",
+        "name": "夏令营一日体验",
+        "url": "http://mp.weixin.qq.com/s/iFH7CLTvuy5OAxt52pgEVQ",
         "archiveUrl": null,
         "status": "listed",
+        "mediaType": "工作坊",
         "platform": "公众号",
-        "rawText": "“百度一下”就会搜索信息了？孩子需要知道更多搜索策略丨网络素养锦囊",
+        "secondaryTags": [],
+        "rawText": "夏令营一日体验",
         "segments": [
           {
             "type": "link",
-            "text": "“百度一下”就会搜索信息了？孩子需要知道更多搜索策略丨网络素养锦囊",
-            "url": "http://mp.weixin.qq.com/s/neY9gQvQPut2YYdBOgx75g",
+            "text": "夏令营一日体验",
+            "url": "http://mp.weixin.qq.com/s/iFH7CLTvuy5OAxt52pgEVQ",
             "archiveUrl": null
           }
         ],
@@ -1743,7 +2221,9 @@ const MATERIAL_SECTIONS = [
         "url": "http://mp.weixin.qq.com/s/8WTUr0UftFmPMuP_-wyl0g",
         "archiveUrl": null,
         "status": "listed",
+        "mediaType": "工具",
         "platform": "公众号",
+        "secondaryTags": [],
         "rawText": "EXCEL",
         "segments": [
           {
@@ -1764,5294 +2244,2388 @@ const NGO_SECTIONS = [
   {
     "id": "ngo-1",
     "library": "ngo",
-    "title": "国内教育NGOs",
+    "title": "公众倡导和政策影响",
     "intro": [
       {
-        "text": "1）内部链接可参 NGO and Education | AgencyList； 2）外部链接可参考 中国发展简报、搜狐公益频道、心平公益基金会、壹基金、南都公益基金、友成扶贫基金会、NPI公益组织发展中心等",
+        "text": "不直接服务孩子，而是通过研究、政策建言、行业平台、传播倡导影响教育生态。",
         "segments": [
           {
             "type": "text",
-            "text": "1）内部链接可参 "
-          },
-          {
-            "type": "link",
-            "text": "NGO and Education",
-            "url": "http://simple-education.org/w/NGO_and_Education",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://simple-education.org/w/NGO_and_Education"
-          },
-          {
-            "type": "text",
-            "text": " | "
-          },
-          {
-            "type": "link",
-            "text": "AgencyList",
-            "url": "http://simple-education.org/w/AgencyList",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://simple-education.org/w/AgencyList"
-          },
-          {
-            "type": "text",
-            "text": "； 2）外部链接可参考 "
-          },
-          {
-            "type": "link",
-            "text": "中国发展简报",
-            "url": "http://www.chinadevelopmentbrief.org.cn/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.chinadevelopmentbrief.org.cn/"
-          },
-          {
-            "type": "text",
-            "text": "、"
-          },
-          {
-            "type": "link",
-            "text": "搜狐公益频道",
-            "url": "http://gongyi.sohu.com/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://gongyi.sohu.com/"
-          },
-          {
-            "type": "text",
-            "text": "、"
-          },
-          {
-            "type": "link",
-            "text": "心平公益基金会",
-            "url": "http://www.xinping.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.xinping.org/"
-          },
-          {
-            "type": "text",
-            "text": "、"
-          },
-          {
-            "type": "link",
-            "text": "壹基金",
-            "url": "http://www.onefoundation.cn/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.onefoundation.cn/"
-          },
-          {
-            "type": "text",
-            "text": "、"
-          },
-          {
-            "type": "link",
-            "text": "南都公益基金",
-            "url": "http://www.naradafoundation.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.naradafoundation.org/"
-          },
-          {
-            "type": "text",
-            "text": "、"
-          },
-          {
-            "type": "link",
-            "text": "友成扶贫基金会",
-            "url": "http://www.youcheng.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.youcheng.org/"
-          },
-          {
-            "type": "text",
-            "text": "、"
-          },
-          {
-            "type": "link",
-            "text": "NPI公益组织发展中心",
-            "url": "http://www.npi.org.cn/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.npi.org.cn/"
-          },
-          {
-            "type": "text",
-            "text": "等"
+            "text": "不直接服务孩子，而是通过研究、政策建言、行业平台、传播倡导影响教育生态。"
           }
         ]
       }
     ],
-    "items": [],
-    "subsections": [
+    "items": [
       {
-        "id": "ngo-1-1",
-        "title": "图书室项目",
-        "intro": [],
-        "items": [
-          {
-            "name": "中国滋根乡村教育与发展促进会",
-            "url": "http://www.zigen.org.cn/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.zigen.org.cn/",
-            "status": "listed",
-            "rawText": "中国滋根乡村教育与发展促进会 | 滋根基金会（爱的书库，班级阅读）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "中国滋根乡村教育与发展促进会",
-                "url": "http://www.zigen.org.cn/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.zigen.org.cn/"
-              },
-              {
-                "type": "text",
-                "text": " | "
-              },
-              {
-                "type": "link",
-                "text": "滋根基金会",
-                "url": "http://www.zigen.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.zigen.org/"
-              },
-              {
-                "type": "text",
-                "text": "（爱的书库，班级阅读）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "乡村教育促进会（OCEF）",
-            "url": "http://www.ruralchina.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.ruralchina.org/",
-            "status": "listed",
-            "rawText": "乡村教育促进会（OCEF）（图书室和阅读项目，综合实践课，关注课程和教学方法及乡村少儿文化研究）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "乡村教育促进会（OCEF）",
-                "url": "http://www.ruralchina.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.ruralchina.org/"
-              },
-              {
-                "type": "text",
-                "text": "（图书室和阅读项目，综合实践课，关注课程和教学方法及乡村少儿文化研究）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "海外中国教育基金会（RCEF）",
-            "url": "http://www.ocef.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.ocef.org/",
-            "status": "listed",
-            "rawText": "海外中国教育基金会（RCEF）（图书馆，教师项目）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "海外中国教育基金会（RCEF）",
-                "url": "http://www.ocef.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.ocef.org/"
-              },
-              {
-                "type": "text",
-                "text": "（图书馆，教师项目）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "青树教育基金会",
-            "url": "http://www.evergreeneducation.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.evergreeneducation.org/",
-            "status": "listed",
-            "rawText": "青树教育基金会（图书馆）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "青树教育基金会",
-                "url": "http://www.evergreeneducation.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.evergreeneducation.org/"
-              },
-              {
-                "type": "text",
-                "text": "（图书馆）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "微笑图书室",
-            "url": "http://www.smilinglibrary.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.smilinglibrary.org/",
-            "status": "listed",
-            "rawText": "微笑图书室",
-            "segments": [
-              {
-                "type": "link",
-                "text": "微笑图书室",
-                "url": "http://www.smilinglibrary.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.smilinglibrary.org/"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "梦想行动",
-            "url": "http://www.dreamcorps.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.dreamcorps.org/",
-            "status": "listed",
-            "rawText": "梦想行动 （图书室，海外志愿者网络）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "梦想行动",
-                "url": "http://www.dreamcorps.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.dreamcorps.org/"
-              },
-              {
-                "type": "text",
-                "text": " （图书室，海外志愿者网络）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "立人乡村图书馆",
-            "url": "http://www.xctsg.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.xctsg.org/",
-            "status": "archived",
-            "rawText": "立人乡村图书馆 | 李英强的立人教育札记 （已解散，图书室，公民教育）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "立人乡村图书馆",
-                "url": "http://www.xctsg.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.xctsg.org/"
-              },
-              {
-                "type": "text",
-                "text": " | "
-              },
-              {
-                "type": "link",
-                "text": "李英强的立人教育札记",
-                "url": "http://blog.sina.com.cn/lirenjiaoyu",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://blog.sina.com.cn/lirenjiaoyu"
-              },
-              {
-                "type": "text",
-                "text": " （已解散，图书室，公民教育）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "爱心传递慈善基金会（PLP）·蒲公英图书馆",
-            "url": "http://passlove.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://passlove.org/",
-            "status": "listed",
-            "rawText": "爱心传递慈善基金会（PLP）·蒲公英图书馆 （图书馆，儿童绘本，海外志愿者网络）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "爱心传递慈善基金会（PLP）·蒲公英图书馆",
-                "url": "http://passlove.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://passlove.org/"
-              },
-              {
-                "type": "text",
-                "text": " （图书馆，儿童绘本，海外志愿者网络）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "健华图书馆",
-            "url": "http://lib.nit.net.cn/jianhua/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://lib.nit.net.cn/jianhua/",
-            "status": "listed",
-            "rawText": "健华图书馆 （图书馆，海外捐助网络）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "健华图书馆",
-                "url": "http://lib.nit.net.cn/jianhua/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://lib.nit.net.cn/jianhua/"
-              },
-              {
-                "type": "text",
-                "text": " （图书馆，海外捐助网络）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "西雅图明日中华教育基金会",
-            "url": "http://www.chinatomorrow.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.chinatomorrow.org/",
-            "status": "listed",
-            "rawText": "西雅图明日中华教育基金会（乡村图书馆，教师培训，校舍援建）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "西雅图明日中华教育基金会",
-                "url": "http://www.chinatomorrow.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.chinatomorrow.org/"
-              },
-              {
-                "type": "text",
-                "text": "（乡村图书馆，教师培训，校舍援建）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "格桑花西部助学",
-            "url": "http://www.gesanghua.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.gesanghua.org/",
-            "status": "listed",
-            "rawText": "格桑花西部助学 （图书室，一对一资助平台）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "格桑花西部助学",
-                "url": "http://www.gesanghua.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.gesanghua.org/"
-              },
-              {
-                "type": "text",
-                "text": " （图书室，一对一资助平台）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "启明书社",
-            "url": "http://www.sunriselibrary.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.sunriselibrary.org/",
-            "status": "listed",
-            "rawText": "启明书社",
-            "segments": [
-              {
-                "type": "link",
-                "text": "启明书社",
-                "url": "http://www.sunriselibrary.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.sunriselibrary.org/"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "真爱梦想基金会",
-            "url": "http://www.adream.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.adream.org/",
-            "status": "listed",
-            "rawText": "真爱梦想基金会 （图书室，梦想课）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "真爱梦想基金会",
-                "url": "http://www.adream.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.adream.org/"
-              },
-              {
-                "type": "text",
-                "text": " （图书室，梦想课）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "麦田计划",
-            "url": "http://www.mowo.cn/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.mowo.cn/",
-            "status": "listed",
-            "rawText": "麦田计划 （图书馆，庞大的志愿者网络）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "麦田计划",
-                "url": "http://www.mowo.cn/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.mowo.cn/"
-              },
-              {
-                "type": "text",
-                "text": " （图书馆，庞大的志愿者网络）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "乐助会",
-            "url": "http://www.ahelp.cn/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.ahelp.cn/",
-            "status": "listed",
-            "rawText": "乐助会（乐助图书室）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "乐助会",
-                "url": "http://www.ahelp.cn/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.ahelp.cn/"
-              },
-              {
-                "type": "text",
-                "text": "（乐助图书室）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "广州小蜜蜂文化传播中心",
-            "url": "http://www.littlebee.org.cn/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.littlebee.org.cn/",
-            "status": "listed",
-            "rawText": "广州小蜜蜂文化传播中心 | 梁海光及其团队 （小蜜蜂图书馆，爱心中国行计划/支教，青年成长计划）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "广州小蜜蜂文化传播中心",
-                "url": "http://www.littlebee.org.cn/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.littlebee.org.cn/"
-              },
-              {
-                "type": "text",
-                "text": " | "
-              },
-              {
-                "type": "link",
-                "text": "梁海光及其团队",
-                "url": "http://www.littlebee.org.cn/index.php?option=com_content&view=article&id=64&Itemid=59",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.littlebee.org.cn/index.php?option=com_content&view=article&id=64&Itemid=59"
-              },
-              {
-                "type": "text",
-                "text": " （"
-              },
-              {
-                "type": "link",
-                "text": "小蜜蜂图书馆",
-                "url": "http://www.littlebee.org.cn/index.php?option=com_content&view=article&id=61&Itemid=63",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.littlebee.org.cn/index.php?option=com_content&view=article&id=61&Itemid=63"
-              },
-              {
-                "type": "text",
-                "text": "，"
-              },
-              {
-                "type": "link",
-                "text": "爱心中国行计划/支教",
-                "url": "http://www.littlebee.org.cn/index.php?option=com_content&view=article&id=60&Itemid=62",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.littlebee.org.cn/index.php?option=com_content&view=article&id=60&Itemid=62"
-              },
-              {
-                "type": "text",
-                "text": "，"
-              },
-              {
-                "type": "link",
-                "text": "青年成长计划",
-                "url": "http://www.littlebee.org.cn/index.php?option=com_content&view=article&id=65&Itemid=64",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.littlebee.org.cn/index.php?option=com_content&view=article&id=65&Itemid=64"
-              },
-              {
-                "type": "text",
-                "text": "）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "担当者行动",
-            "url": "http://www.dandang.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.dandang.org/",
-            "status": "listed",
-            "rawText": "担当者行动 （班级图书角）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "担当者行动",
-                "url": "http://www.dandang.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.dandang.org/"
-              },
-              {
-                "type": "text",
-                "text": " （班级图书角）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "纯山教育基金会",
-            "url": "http://www.chunshan.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.chunshan.org/",
-            "status": "listed",
-            "rawText": "纯山教育基金会（乡村图书馆，大学生资助）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "纯山教育基金会",
-                "url": "http://www.chunshan.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.chunshan.org/"
-              },
-              {
-                "type": "text",
-                "text": "（乡村图书馆，大学生资助）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "华益助弱服务中心",
-            "url": "http://www.huayicn.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.huayicn.org/",
-            "status": "listed",
-            "rawText": "华益助弱服务中心 （图书室，自主管理）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "华益助弱服务中心",
-                "url": "http://www.huayicn.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.huayicn.org/"
-              },
-              {
-                "type": "text",
-                "text": " （图书室，自主管理）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "农家女文化发展中心",
-            "url": "http://www.nongjianv.org/web/Html/njnshsh/index.html",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.nongjianv.org/web/Html/njnshsh/index.html",
-            "status": "listed",
-            "rawText": "农家女文化发展中心 （农家女书社）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "农家女文化发展中心",
-                "url": "http://www.nongjianv.org/web/Html/njnshsh/index.html",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.nongjianv.org/web/Html/njnshsh/index.html"
-              },
-              {
-                "type": "text",
-                "text": " （农家女书社）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "北京桂馨慈善基金会",
-            "url": "http://www.greenandshine.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.greenandshine.org/",
-            "status": "listed",
-            "rawText": "北京桂馨慈善基金会 （乡村图书室，乡村科学课教师培训，桂馨之桥奖学金）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "北京桂馨慈善基金会",
-                "url": "http://www.greenandshine.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.greenandshine.org/"
-              },
-              {
-                "type": "text",
-                "text": " （乡村图书室，乡村科学课教师培训，桂馨之桥奖学金）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "一书一时代",
-            "url": "http://www.library-project.org/zhongwen/about_us.html",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.library-project.org/zhongwen/about_us.html",
-            "status": "listed",
-            "rawText": "一书一时代（06年汤姆创建，支持中国和越南的图书馆项目）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "一书一时代",
-                "url": "http://www.library-project.org/zhongwen/about_us.html",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.library-project.org/zhongwen/about_us.html"
-              },
-              {
-                "type": "text",
-                "text": "（06年汤姆创建，支持中国和越南的图书馆项目）"
-              }
-            ],
-            "children": []
-          }
-        ],
-        "groups": []
-      },
-      {
-        "id": "ngo-1-2",
-        "title": "图书室支持组织",
-        "intro": [],
-        "items": [
-          {
-            "name": "棒棒糖儿童阅读导航",
-            "url": "http://blog.sina.com.cn/51duorg",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://blog.sina.com.cn/51duorg",
-            "status": "listed",
-            "rawText": "棒棒糖儿童阅读导航",
-            "segments": [
-              {
-                "type": "link",
-                "text": "棒棒糖儿童阅读导航",
-                "url": "http://blog.sina.com.cn/51duorg",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://blog.sina.com.cn/51duorg"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "天下溪教育文化发展中心",
-            "url": "http://www.brooks.ngo.cn/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.brooks.ngo.cn/",
-            "status": "listed",
-            "rawText": "天下溪教育文化发展中心（公益图书采购）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "天下溪教育文化发展中心",
-                "url": "http://www.brooks.ngo.cn/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.brooks.ngo.cn/"
-              },
-              {
-                "type": "text",
-                "text": "（公益图书采购）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "快乐阅读咨询",
-            "url": "http://t.sina.com.cn/kuaileyuedu",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://t.sina.com.cn/kuaileyuedu",
-            "status": "listed",
-            "rawText": "快乐阅读咨询 （建馆咨询，地方助学委员会）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "快乐阅读咨询",
-                "url": "http://t.sina.com.cn/kuaileyuedu",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://t.sina.com.cn/kuaileyuedu"
-              },
-              {
-                "type": "text",
-                "text": " （建馆咨询，地方助学委员会）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "一公斤捐书网",
-            "url": "http://1kgbook.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://1kgbook.org/",
-            "status": "archived",
-            "rawText": "一公斤捐书网 （图书管理软件，已挂起）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "一公斤捐书网",
-                "url": "http://1kgbook.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://1kgbook.org/"
-              },
-              {
-                "type": "text",
-                "text": " （图书管理软件，已挂起）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "多背一公斤",
-            "url": "http://1kg.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://1kg.org/",
-            "status": "listed",
-            "rawText": "多背一公斤 | 爱聚 | 盒子工厂（乡村学校信息，信息平台，一公斤盒子）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "多背一公斤",
-                "url": "http://1kg.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://1kg.org/"
-              },
-              {
-                "type": "text",
-                "text": " | "
-              },
-              {
-                "type": "link",
-                "text": "爱聚",
-                "url": "http://igeey.com/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://igeey.com/"
-              },
-              {
-                "type": "text",
-                "text": " | "
-              },
-              {
-                "type": "link",
-                "text": "盒子工厂",
-                "url": "http://bigboxfactory.com/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://bigboxfactory.com/"
-              },
-              {
-                "type": "text",
-                "text": "（乡村学校信息，信息平台，一公斤盒子）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "数字阅读导航",
-            "url": "http://ereading.bookdao.com/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://ereading.bookdao.com/",
-            "status": "listed",
-            "rawText": "数字阅读导航（via百道网，商业公司）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "数字阅读导航",
-                "url": "http://ereading.bookdao.com/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://ereading.bookdao.com/"
-              },
-              {
-                "type": "text",
-                "text": "（via百道网，商业公司）"
-              }
-            ],
-            "children": [],
-            "groupTag": "附"
-          }
-        ],
-        "groups": []
-      },
-      {
-        "id": "ngo-1-3",
-        "title": "支教组织",
-        "intro": [],
-        "items": [
-          {
-            "name": "北京益微青年公益发展中心",
-            "url": "http://www.yiweiqingnian.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.yiweiqingnian.org/",
-            "status": "listed",
-            "rawText": "北京益微青年公益发展中心（支教组织培训）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "北京益微青年公益发展中心",
-                "url": "http://www.yiweiqingnian.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.yiweiqingnian.org/"
-              },
-              {
-                "type": "text",
-                "text": "（支教组织培训）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "PEER毅恒挚友",
-            "url": "http://www.peerchina.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.peerchina.org/",
-            "status": "listed",
-            "rawText": "PEER毅恒挚友",
-            "segments": [
-              {
-                "type": "link",
-                "text": "PEER毅恒挚友",
-                "url": "http://www.peerchina.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.peerchina.org/"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "我们的自由天空",
-            "url": "http://www.ourfreesky.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.ourfreesky.org/",
-            "status": "listed",
-            "rawText": "我们的自由天空（支教，图书室）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "我们的自由天空",
-                "url": "http://www.ourfreesky.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.ourfreesky.org/"
-              },
-              {
-                "type": "text",
-                "text": "（支教，图书室）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "为中国而教",
-            "url": "http://www.21tfc.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.21tfc.org/",
-            "status": "listed",
-            "rawText": "为中国而教|豆瓣小组（支教，平民教育）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "为中国而教",
-                "url": "http://www.21tfc.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.21tfc.org/"
-              },
-              {
-                "type": "text",
-                "text": "|"
-              },
-              {
-                "type": "link",
-                "text": "豆瓣小组",
-                "url": "https://www.douban.com/group/249043/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/https://www.douban.com/group/249043/"
-              },
-              {
-                "type": "text",
-                "text": "（支教，平民教育）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "美丽中国",
-            "url": "http://www.meilizhongguo.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.meilizhongguo.org/",
-            "status": "listed",
-            "rawText": "美丽中国（支教，精英教育）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "美丽中国",
-                "url": "http://www.meilizhongguo.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.meilizhongguo.org/"
-              },
-              {
-                "type": "text",
-                "text": "（支教，精英教育）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "灯塔计划",
-            "url": "http://www.lighthouse.org.cn/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.lighthouse.org.cn/",
-            "status": "listed",
-            "rawText": "灯塔计划（短期支教，夏令营课程）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "灯塔计划",
-                "url": "http://www.lighthouse.org.cn/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.lighthouse.org.cn/"
-              },
-              {
-                "type": "text",
-                "text": "（短期支教，夏令营课程）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "PEER挚友计划",
-            "url": "http://www.peerchina.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.peerchina.org/",
-            "status": "listed",
-            "rawText": "PEER挚友计划（短期支教）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "PEER挚友计划",
-                "url": "http://www.peerchina.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.peerchina.org/"
-              },
-              {
-                "type": "text",
-                "text": "（短期支教）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "贵州人公益行动网络",
-            "url": "http://www.guizhouren.net/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.guizhouren.net/",
-            "status": "listed",
-            "rawText": "贵州人公益行动网络（支教，图书室，助学）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "贵州人公益行动网络",
-                "url": "http://www.guizhouren.net/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.guizhouren.net/"
-              },
-              {
-                "type": "text",
-                "text": "（支教，图书室，助学）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "另一个美丽的世界",
-            "url": "http://www.abworld.org.cn/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.abworld.org.cn/",
-            "status": "listed",
-            "rawText": "另一个美丽的世界（外教接力课，一对一助学：“看得见的助学”，夏令营）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "另一个美丽的世界",
-                "url": "http://www.abworld.org.cn/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.abworld.org.cn/"
-              },
-              {
-                "type": "text",
-                "text": "（外教接力课，一对一助学：“看得见的助学”，夏令营）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "传递童年教育促进会",
-            "url": "http://www.transmitchildhood.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.transmitchildhood.org/",
-            "status": "listed",
-            "rawText": "传递童年教育促进会（大学生支教，网络教室）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "传递童年教育促进会",
-                "url": "http://www.transmitchildhood.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.transmitchildhood.org/"
-              },
-              {
-                "type": "text",
-                "text": "（大学生支教，网络教室）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "另参大学生支教",
-            "url": "http://simple-education.org/w/Supporting_Education",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://simple-education.org/w/Supporting_Education",
-            "status": "listed",
-            "rawText": "另参大学生支教",
-            "segments": [
-              {
-                "type": "text",
-                "text": "另参"
-              },
-              {
-                "type": "link",
-                "text": "大学生支教",
-                "url": "http://simple-education.org/w/Supporting_Education",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://simple-education.org/w/Supporting_Education"
-              }
-            ],
-            "children": []
-          }
-        ],
-        "groups": []
-      },
-      {
-        "id": "ngo-1-4",
-        "title": "助学金/奖学金项目",
-        "intro": [],
-        "items": [
-          {
-            "name": "希望之光",
-            "url": "http://www.lohcn.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.lohcn.org/",
-            "status": "listed",
-            "rawText": "希望之光",
-            "segments": [
-              {
-                "type": "link",
-                "text": "希望之光",
-                "url": "http://www.lohcn.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.lohcn.org/"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "心守家园",
-            "url": "http://www.you2v.com/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.you2v.com/",
-            "status": "listed",
-            "rawText": "心守家园",
-            "segments": [
-              {
-                "type": "link",
-                "text": "心守家园",
-                "url": "http://www.you2v.com/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.you2v.com/"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "守望志愿团体",
-            "url": "http://www.tohope.net/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.tohope.net/",
-            "status": "listed",
-            "rawText": "守望志愿团体（留英学生发起，ToHope奖学金，一对一资助，课外书计划）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "守望志愿团体",
-                "url": "http://www.tohope.net/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.tohope.net/"
-              },
-              {
-                "type": "text",
-                "text": "（留英学生发起，ToHope奖学金，一对一资助，课外书计划）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "百溪助学网",
-            "url": "http://www.baixi.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.baixi.org/",
-            "status": "listed",
-            "rawText": "百溪助学网（助学金：一对一资助、团体认捐，助教金）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "百溪助学网",
-                "url": "http://www.baixi.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.baixi.org/"
-              },
-              {
-                "type": "text",
-                "text": "（助学金：一对一资助、团体认捐，助教金）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "华中师大·圣兵爱心社",
-            "url": "http://shengbing.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://shengbing.org/",
-            "status": "listed",
-            "rawText": "华中师大·圣兵爱心社（大学生送报、义卖、废品回收和联合资助）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "华中师大·圣兵爱心社",
-                "url": "http://shengbing.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://shengbing.org/"
-              },
-              {
-                "type": "text",
-                "text": "（大学生送报、义卖、废品回收和联合资助）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "壹个村小",
-            "url": "http://www.one-school.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.one-school.org/",
-            "status": "listed",
-            "rawText": "壹个村小 （一对一资助、图书室、支教）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "壹个村小",
-                "url": "http://www.one-school.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.one-school.org/"
-              },
-              {
-                "type": "text",
-                "text": " （一对一资助、图书室、支教）"
-              }
-            ],
-            "children": []
-          }
-        ],
-        "groups": []
-      },
-      {
-        "id": "ngo-1-5",
-        "title": "教师培训",
-        "intro": [],
-        "items": [
-          {
-            "name": "活知识立群社",
-            "url": "http://www.likecom.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.likecom.org/",
-            "status": "listed",
-            "rawText": "活知识立群社（四川灾区教师培训）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "活知识立群社",
-                "url": "http://www.likecom.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.likecom.org/"
-              },
-              {
-                "type": "text",
-                "text": "（四川灾区教师培训）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "北京泓德中育文化发展中心",
-            "url": "http://www.hdzy.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.hdzy.org/",
-            "status": "listed",
-            "rawText": "北京泓德中育文化发展中心（西部少数民族地区教师培训）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "北京泓德中育文化发展中心",
-                "url": "http://www.hdzy.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.hdzy.org/"
-              },
-              {
-                "type": "text",
-                "text": "（西部少数民族地区教师培训）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "崔永元公益基金",
-            "url": "http://www.xiaocui.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.xiaocui.org/",
-            "status": "listed",
-            "rawText": "崔永元公益基金（乡村教师培训）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "崔永元公益基金",
-                "url": "http://www.xiaocui.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.xiaocui.org/"
-              },
-              {
-                "type": "text",
-                "text": "（乡村教师培训）"
-              }
-            ],
-            "children": []
-          }
-        ],
-        "groups": []
-      },
-      {
-        "id": "ngo-1-6",
-        "title": "流动儿童项目",
-        "intro": [],
-        "items": [
-          {
-            "name": "四环游戏小组",
-            "url": "http://blog.sina.com.cn/mysihuan",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://blog.sina.com.cn/mysihuan",
-            "status": "listed",
-            "rawText": "四环游戏小组（妈妈老师，社区托幼）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "四环游戏小组",
-                "url": "http://blog.sina.com.cn/mysihuan",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://blog.sina.com.cn/mysihuan"
-              },
-              {
-                "type": "text",
-                "text": "（妈妈老师，社区托幼）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "北京农民之子文化发展中心",
-            "url": "http://www.bjnmzz.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.bjnmzz.org/",
-            "status": "archived",
-            "rawText": "北京农民之子文化发展中心（网站挂掉了）/培田社工 |（自然教育项目-燕山学堂，流动儿童教育项目-教师之家，社区教育项目-半塔社区学习中心和学习圈文化，生态教育项目-半塔市民园艺学校，青年项目-培田计划）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "北京农民之子文化发展中心",
-                "url": "http://www.bjnmzz.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.bjnmzz.org/"
-              },
-              {
-                "type": "text",
-                "text": "（网站挂掉了）/培田社工 |（自然教育项目-燕山学堂，流动儿童教育项目-教师之家，社区教育项目-半塔社区学习中心和学习圈文化，生态教育项目-半塔市民园艺学校，青年项目-培田计划）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "工友之家",
-            "url": "http://weibo.com/tongxinxuexiao",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://weibo.com/tongxinxuexiao",
-            "status": "listed",
-            "rawText": "工友之家（同心学校，同心童子军）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "工友之家",
-                "url": "http://weibo.com/tongxinxuexiao",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://weibo.com/tongxinxuexiao"
-              },
-              {
-                "type": "text",
-                "text": "（同心学校，同心童子军）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "新公民计划",
-            "url": "http://www.xingongmin.org.cn/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.xingongmin.org.cn/",
-            "status": "archived",
-            "rawText": "新公民计划（园丁奖-已挂，微澜计划）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "新公民计划",
-                "url": "http://www.xingongmin.org.cn/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.xingongmin.org.cn/"
-              },
-              {
-                "type": "text",
-                "text": "（园丁奖-已挂，微澜计划）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "打工之友",
-            "url": "http://www.dgzd.org.cn/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.dgzd.org.cn/",
-            "status": "archived",
-            "rawText": "打工之友 / 打工子弟学校 （民办学校，已挂）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "打工之友",
-                "url": "http://www.dgzd.org.cn/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.dgzd.org.cn/"
-              },
-              {
-                "type": "text",
-                "text": " / 打工子弟学校 （民办学校，已挂）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "活力社区",
-            "url": "http://www.vcommunities.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.vcommunities.org/",
-            "status": "listed",
-            "rawText": "活力社区（活力亲子园，活力学堂）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "活力社区",
-                "url": "http://www.vcommunities.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.vcommunities.org/"
-              },
-              {
-                "type": "text",
-                "text": "（活力亲子园，活力学堂）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "科蚪实务学堂",
-            "url": "",
-            "archiveUrl": null,
-            "status": "listed",
-            "rawText": "科蚪实务学堂（打工子弟职业教育探索项目）（创办人欧阳艳琴等）",
-            "segments": [
-              {
-                "type": "text",
-                "text": "科蚪实务学堂（打工子弟职业教育探索项目）（创办人欧阳艳琴等）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "常青藤社会工作服务中心",
-            "url": "http://www.evergreen.org.cn/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.evergreen.org.cn/",
-            "status": "listed",
-            "rawText": "常青藤社会工作服务中心/常青藤可持续发展研究所（创办人林岳，在城长生活馆、小木屋成长营、校外艺术教育、国际交流平台）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "常青藤社会工作服务中心",
-                "url": "http://www.evergreen.org.cn/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.evergreen.org.cn/"
-              },
-              {
-                "type": "text",
-                "text": "/常青藤可持续发展研究所（创办人林岳，在城长生活馆、小木屋成长营、校外艺术教育、国际交流平台）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "上海久牵志愿者服务社",
-            "url": "http://www.jiuqian.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.jiuqian.org/",
-            "status": "listed",
-            "rawText": "上海久牵志愿者服务社（创办人张轶超，特色课程：音乐艺术、人文阅读，特色活动：家乡拼图、回乡之旅、小小园丁）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "上海久牵志愿者服务社",
-                "url": "http://www.jiuqian.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.jiuqian.org/"
-              },
-              {
-                "type": "text",
-                "text": "（创办人张轶超，特色课程：音乐艺术、人文阅读，特色活动：家乡拼图、回乡之旅、小小园丁）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "广州青草青少年成长服务中心",
-            "url": "",
-            "archiveUrl": null,
-            "status": "listed",
-            "rawText": "广州青草青少年成长服务中心（公众号：青草公益团队）",
-            "segments": [
-              {
-                "type": "text",
-                "text": "广州青草青少年成长服务中心（公众号：青草公益团队）"
-              }
-            ],
-            "children": []
-          }
-        ],
-        "groups": []
-      },
-      {
-        "id": "ngo-1-7",
-        "title": "留守儿童项目",
-        "intro": [],
-        "items": [
-          {
-            "name": "北京歌路营教育咨询中心",
-            "url": "http://www.growinghome.org.cn/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.growinghome.org.cn/",
-            "status": "listed",
-            "rawText": "北京歌路营教育咨询中心 | 新浪博客 （住校生睡前故事项目“一千零一夜”故事）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "北京歌路营教育咨询中心",
-                "url": "http://www.growinghome.org.cn/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.growinghome.org.cn/"
-              },
-              {
-                "type": "text",
-                "text": " | "
-              },
-              {
-                "type": "link",
-                "text": "新浪博客",
-                "url": "http://blog.sina.com.cn/growinghome",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://blog.sina.com.cn/growinghome"
-              },
-              {
-                "type": "text",
-                "text": " （住校生睡前故事项目“一千零一夜”故事）"
-              }
-            ],
-            "children": []
-          }
-        ],
-        "groups": []
-      },
-      {
-        "id": "ngo-1-8",
-        "title": "特殊教育/全纳教育项目",
-        "intro": [],
-        "items": [
-          {
-            "name": "北京乐朗乐读教育培训中心",
-            "url": "http://www.123langlang.com/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.123langlang.com/",
-            "status": "listed",
-            "rawText": "北京乐朗乐读教育培训中心（读写困难）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "北京乐朗乐读教育培训中心",
-                "url": "http://www.123langlang.com/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.123langlang.com/"
-              },
-              {
-                "type": "text",
-                "text": "（读写困难）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "北京星星雨教育研究所",
-            "url": "http://www.guduzh.org.cn/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.guduzh.org.cn/",
-            "status": "listed",
-            "rawText": "北京星星雨教育研究所（孤独症、自闭症，创办于1993年）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "北京星星雨教育研究所",
-                "url": "http://www.guduzh.org.cn/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.guduzh.org.cn/"
-              },
-              {
-                "type": "text",
-                "text": "（孤独症、自闭症，创办于1993年）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "北京市盲人学校",
-            "url": "http://mrxx.bjedu.gov.cn/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://mrxx.bjedu.gov.cn/",
-            "status": "listed",
-            "rawText": "北京市盲人学校（建于1874年，北京市唯一一所盲人学校）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "北京市盲人学校",
-                "url": "http://mrxx.bjedu.gov.cn/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://mrxx.bjedu.gov.cn/"
-              },
-              {
-                "type": "text",
-                "text": "（建于1874年，北京市唯一一所盲人学校）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "西藏盲童学校",
-            "url": "http://blog.sina.com.cn/xizangmangtong",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://blog.sina.com.cn/xizangmangtong",
-            "status": "listed",
-            "rawText": "西藏盲童学校 | 豆瓣小组 | 图片 （德国盲人姑娘萨布瑞亚和丈夫保罗于1999年创办，拉萨唯一一所盲童学校）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "西藏盲童学校",
-                "url": "http://blog.sina.com.cn/xizangmangtong",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://blog.sina.com.cn/xizangmangtong"
-              },
-              {
-                "type": "text",
-                "text": " | "
-              },
-              {
-                "type": "link",
-                "text": "豆瓣小组",
-                "url": "http://www.douban.com/group/Sabriye/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.douban.com/group/Sabriye/"
-              },
-              {
-                "type": "text",
-                "text": " | "
-              },
-              {
-                "type": "link",
-                "text": "图片",
-                "url": "http://blog.sina.com.cn/s/blog_5caed31f0100arou.html",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://blog.sina.com.cn/s/blog_5caed31f0100arou.html"
-              },
-              {
-                "type": "text",
-                "text": " （德国盲人姑娘萨布瑞亚和丈夫保罗于1999年创办，拉萨唯一一所盲童学校）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "中国金钥匙视障教育研究中心",
-            "url": "http://www.goldenkey.org.cn/cn/Intro/knowus_cn.html",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.goldenkey.org.cn/cn/Intro/knowus_cn.html",
-            "status": "listed",
-            "rawText": "中国金钥匙视障教育研究中心（全纳教育） | 金钥匙工程的基本理论和设计思想 | 金钥匙的创办人",
-            "segments": [
-              {
-                "type": "link",
-                "text": "中国金钥匙视障教育研究中心",
-                "url": "http://www.goldenkey.org.cn/cn/Intro/knowus_cn.html",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.goldenkey.org.cn/cn/Intro/knowus_cn.html"
-              },
-              {
-                "type": "text",
-                "text": "（全纳教育） | "
-              },
-              {
-                "type": "link",
-                "text": "金钥匙工程的基本理论和设计思想",
-                "url": "http://www.goldenkey.org.cn/cn/Intro/theory_cn.html",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.goldenkey.org.cn/cn/Intro/theory_cn.html"
-              },
-              {
-                "type": "text",
-                "text": " | "
-              },
-              {
-                "type": "link",
-                "text": "金钥匙的创办人",
-                "url": "http://www.goldenkey.org.cn/cn/Intro/founder_cn.html#3",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.goldenkey.org.cn/cn/Intro/founder_cn.html#3"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "北京培奇全纳教育",
-            "url": "http://blog.sina.com.cn/peiqiquanna",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://blog.sina.com.cn/peiqiquanna",
-            "status": "listed",
-            "rawText": "北京培奇全纳教育 | 培奇幼儿园 | 创办人王书荃_百度百科（早教专家，中央教科所研究员）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "北京培奇全纳教育",
-                "url": "http://blog.sina.com.cn/peiqiquanna",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://blog.sina.com.cn/peiqiquanna"
-              },
-              {
-                "type": "text",
-                "text": " | "
-              },
-              {
-                "type": "link",
-                "text": "培奇幼儿园",
-                "url": "http://blog.sina.com.cn/peiqiyoueryuan",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://blog.sina.com.cn/peiqiyoueryuan"
-              },
-              {
-                "type": "text",
-                "text": " | 创办人"
-              },
-              {
-                "type": "link",
-                "text": "王书荃_百度百科",
-                "url": "http://baike.baidu.com/view/3111782.htm",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://baike.baidu.com/view/3111782.htm"
-              },
-              {
-                "type": "text",
-                "text": "（早教专家，中央教科所研究员）"
-              }
-            ],
-            "children": [
-              {
-                "name": "全纳教育_百度百科",
-                "url": "http://baike.baidu.com/view/1501701.htm",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://baike.baidu.com/view/1501701.htm",
-                "status": "listed",
-                "rawText": "全纳教育_百度百科——简单说，就是主张将各种类型的儿童都纳入普通学校，共同接受普通教育，促进学生参与学习和活动的积极性，减少和避免被排斥的状况",
-                "segments": [
-                  {
-                    "type": "link",
-                    "text": "全纳教育_百度百科",
-                    "url": "http://baike.baidu.com/view/1501701.htm",
-                    "archiveUrl": "https://web.archive.org/web/20240616053520/http://baike.baidu.com/view/1501701.htm"
-                  },
-                  {
-                    "type": "text",
-                    "text": "——简单说，就是主张将各种类型的儿童都纳入普通学校，共同接受普通教育，促进学生参与学习和活动的积极性，减少和避免被排斥的状况"
-                  }
-                ],
-                "children": []
-              },
-              {
-                "name": "全纳教育：打破智障儿教育的围墙",
-                "url": "http://www.people.com.cn/GB/kejiao/230/3688/3706/20010409/436380.html",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.people.com.cn/GB/kejiao/230/3688/3706/20010409/436380.html",
-                "status": "listed",
-                "rawText": "全纳教育：打破智障儿教育的围墙（中青报，2001年）",
-                "segments": [
-                  {
-                    "type": "link",
-                    "text": "全纳教育：打破智障儿教育的围墙",
-                    "url": "http://www.people.com.cn/GB/kejiao/230/3688/3706/20010409/436380.html",
-                    "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.people.com.cn/GB/kejiao/230/3688/3706/20010409/436380.html"
-                  },
-                  {
-                    "type": "text",
-                    "text": "（中青报，2001年）"
-                  }
-                ],
-                "children": []
-              },
-              {
-                "name": "北京儿童差异化教育正式引入昆明",
-                "url": "http://www.chinanews.com/edu/news/2010/05-21/2298202.shtml",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.chinanews.com/edu/news/2010/05-21/2298202.shtml",
-                "status": "listed",
-                "rawText": "北京儿童差异化教育正式引入昆明（中国新闻网，2010年）",
-                "segments": [
-                  {
-                    "type": "link",
-                    "text": "北京儿童差异化教育正式引入昆明",
-                    "url": "http://www.chinanews.com/edu/news/2010/05-21/2298202.shtml",
-                    "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.chinanews.com/edu/news/2010/05-21/2298202.shtml"
-                  },
-                  {
-                    "type": "text",
-                    "text": "（中国新闻网，2010年）"
-                  }
-                ],
-                "children": []
-              }
-            ]
-          }
-        ],
-        "groups": []
-      },
-      {
-        "id": "ngo-1-9",
-        "title": "孤残、流浪、特殊病等儿童教育项目",
-        "intro": [],
-        "items": [
-          {
-            "name": "北京光爱学校",
-            "url": "http://www.bjgaxx.cn/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.bjgaxx.cn/",
-            "status": "listed",
-            "rawText": "北京光爱学校 | 学校简介 | 办学模式 | 志愿者文明公约（流浪孤残贫困失学儿童，免费寄宿制，心理艺术文化素质教育，由paula推荐）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "北京光爱学校",
-                "url": "http://www.bjgaxx.cn/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.bjgaxx.cn/"
-              },
-              {
-                "type": "text",
-                "text": " | "
-              },
-              {
-                "type": "link",
-                "text": "学校简介",
-                "url": "http://www.bjgaxx.cn/news_detail.asp?id=156",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.bjgaxx.cn/news_detail.asp?id=156"
-              },
-              {
-                "type": "text",
-                "text": " | "
-              },
-              {
-                "type": "link",
-                "text": "办学模式",
-                "url": "http://www.bjgaxx.cn/news_detail.asp?id=11",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.bjgaxx.cn/news_detail.asp?id=11"
-              },
-              {
-                "type": "text",
-                "text": " | "
-              },
-              {
-                "type": "link",
-                "text": "志愿者文明公约",
-                "url": "http://www.bjgaxx.cn/news_detail.asp?id=143",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.bjgaxx.cn/news_detail.asp?id=143"
-              },
-              {
-                "type": "text",
-                "text": "（流浪孤残贫困失学儿童，免费寄宿制，心理艺术文化素质教育，由paula推荐）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "丽江人子生活馆",
-            "url": "http://sonofman.blog.sohu.com/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://sonofman.blog.sohu.com/",
-            "status": "listed",
-            "rawText": "丽江人子生活馆（流浪儿童，成人伴读）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "丽江人子生活馆",
-                "url": "http://sonofman.blog.sohu.com/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://sonofman.blog.sohu.com/"
-              },
-              {
-                "type": "text",
-                "text": "（流浪儿童，成人伴读）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "半边天基金会",
-            "url": "http://www.halfthesky.org/sc/index.php",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.halfthesky.org/sc/index.php",
-            "status": "listed",
-            "rawText": "半边天基金会（孤儿院，春晖承办）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "半边天基金会",
-                "url": "http://www.halfthesky.org/sc/index.php",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.halfthesky.org/sc/index.php"
-              },
-              {
-                "type": "text",
-                "text": "（孤儿院，春晖承办）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "太阳村",
-            "url": "http://www.sunvillage.com.cn/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.sunvillage.com.cn/",
-            "status": "listed",
-            "rawText": "太阳村（服刑人员子女教育项目）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "太阳村",
-                "url": "http://www.sunvillage.com.cn/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.sunvillage.com.cn/"
-              },
-              {
-                "type": "text",
-                "text": "（服刑人员子女教育项目）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "瓷娃娃",
-            "url": "http://blog.sina.com.cn/chinadollscn",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://blog.sina.com.cn/chinadollscn",
-            "status": "listed",
-            "rawText": "瓷娃娃（脆骨病人家庭小型互助网络）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "瓷娃娃",
-                "url": "http://blog.sina.com.cn/chinadollscn",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://blog.sina.com.cn/chinadollscn"
-              },
-              {
-                "type": "text",
-                "text": "（脆骨病人家庭小型互助网络）"
-              }
-            ],
-            "children": []
-          }
-        ],
-        "groups": []
-      },
-      {
-        "id": "ngo-1-10",
-        "title": "少数民族教育",
-        "intro": [],
-        "items": [
-          {
-            "name": "青海吉美坚赞福利学校",
-            "url": "http://www.nppcn.com/topic/fulixx/jingcai.html",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.nppcn.com/topic/fulixx/jingcai.html",
-            "status": "listed",
-            "rawText": "青海吉美坚赞福利学校| NPP对该项目的介绍（为牧童和年轻僧人提供特色教育，4年小学+ 2年初中）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "青海吉美坚赞福利学校",
-                "url": "http://www.nppcn.com/topic/fulixx/jingcai.html",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.nppcn.com/topic/fulixx/jingcai.html"
-              },
-              {
-                "type": "text",
-                "text": "| "
-              },
-              {
-                "type": "link",
-                "text": "NPP对该项目的介绍",
-                "url": "http://www.nppfoundation.org/html/item/object02.html",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.nppfoundation.org/html/item/object02.html"
-              },
-              {
-                "type": "text",
-                "text": "（为牧童和年轻僧人提供特色教育，4年小学+ 2年初中）"
-              }
-            ],
-            "children": []
-          }
-        ],
-        "groups": []
-      },
-      {
-        "id": "ngo-1-11",
-        "title": "职业学校",
-        "intro": [],
-        "items": [
-          {
-            "name": "富平学校",
-            "url": "http://www.fdi.ngo.cn/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.fdi.ngo.cn/",
-            "status": "listed",
-            "rawText": "富平学校（家政）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "富平学校",
-                "url": "http://www.fdi.ngo.cn/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.fdi.ngo.cn/"
-              },
-              {
-                "type": "text",
-                "text": "（家政）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "百年职校",
-            "url": "http://www.bnvs.cn/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.bnvs.cn/",
-            "status": "listed",
-            "rawText": "百年职校",
-            "segments": [
-              {
-                "type": "link",
-                "text": "百年职校",
-                "url": "http://www.bnvs.cn/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.bnvs.cn/"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "浙江省义乌工商职业技术学院",
-            "url": "http://www.baidu.com/link?url=inoNGJqjJ4zBBpC8yDF8xDh8vibi4E69SmUBra",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.baidu.com/link?url=inoNGJqjJ4zBBpC8yDF8xDh8vibi4E69SmUBra",
-            "status": "listed",
-            "rawText": "浙江省义乌工商职业技术学院 | 知乎讨论：如何看待浙江义乌工商职业技术学院这样的“淘宝大学”？",
-            "segments": [
-              {
-                "type": "link",
-                "text": "浙江省义乌工商职业技术学院",
-                "url": "http://www.baidu.com/link?url=inoNGJqjJ4zBBpC8yDF8xDh8vibi4E69SmUBra",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.baidu.com/link?url=inoNGJqjJ4zBBpC8yDF8xDh8vibi4E69SmUBra"
-              },
-              {
-                "type": "text",
-                "text": " | 知乎讨论："
-              },
-              {
-                "type": "link",
-                "text": "如何看待浙江义乌工商职业技术学院这样的“淘宝大学”？",
-                "url": "http://www.zhihu.com/question/19893599",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.zhihu.com/question/19893599"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "工人大学",
-            "url": "",
-            "archiveUrl": null,
-            "status": "listed",
-            "rawText": "工人大学",
-            "segments": [
-              {
-                "type": "text",
-                "text": "工人大学"
-              }
-            ],
-            "children": []
-          }
-        ],
-        "groups": []
-      },
-      {
-        "id": "ngo-1-12",
-        "title": "培优项目",
-        "intro": [],
-        "items": [
-          {
-            "name": "国华纪念中学",
-            "url": "http://www.sdgh.net/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.sdgh.net/",
-            "status": "listed",
-            "rawText": "国华纪念中学（via碧桂园）——为了扶助家境贫困、勤奋向上、素质超群的优秀学生，顺德人慷慨解囊，投入巨资创办一所全新的精英学校——顺德市国华纪念中学，面向全国招收品学兼优的贫困学生，免费为他们提供良好的教育，把他们培养成为对人生哲理、社会发展、世界未来有深刻理解的人才精英，成为国家的栋梁",
-            "segments": [
-              {
-                "type": "link",
-                "text": "国华纪念中学",
-                "url": "http://www.sdgh.net/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.sdgh.net/"
-              },
-              {
-                "type": "text",
-                "text": "（via碧桂园）——为了扶助家境贫困、勤奋向上、素质超群的优秀学生，顺德人慷慨解囊，投入巨资创办一所全新的精英学校——顺德市国华纪念中学，面向全国招收品学兼优的贫困学生，免费为他们提供良好的教育，把他们培养成为对人生哲理、社会发展、世界未来有深刻理解的人才精英，成为国家的栋梁"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "南科大",
-            "url": "http://www.sustc.edu.cn/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.sustc.edu.cn/",
-            "status": "listed",
-            "rawText": "南科大 | 凤凰网南科大专题",
-            "segments": [
-              {
-                "type": "link",
-                "text": "南科大",
-                "url": "http://www.sustc.edu.cn/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.sustc.edu.cn/"
-              },
-              {
-                "type": "text",
-                "text": " | "
-              },
-              {
-                "type": "link",
-                "text": "凤凰网南科大专题",
-                "url": "http://edu.ifeng.com/news/special/nanfangkeda/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://edu.ifeng.com/news/special/nanfangkeda/"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "ICE:Inter Cultrual Education",
-            "url": "http://www.icehongkong.com/index.php?option=com_content&view=article&id=72&Itemid=13&lang=zh",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.icehongkong.com/index.php?option=com_content&view=article&id=72&Itemid=13&lang=zh",
-            "status": "listed",
-            "rawText": "ICE:Inter Cultrual Education（跨文化教育工作坊，香港）| 发起人Freddy的Ted演讲",
-            "segments": [
-              {
-                "type": "link",
-                "text": "ICE:Inter Cultrual Education",
-                "url": "http://www.icehongkong.com/index.php?option=com_content&view=article&id=72&Itemid=13&lang=zh",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.icehongkong.com/index.php?option=com_content&view=article&id=72&Itemid=13&lang=zh"
-              },
-              {
-                "type": "text",
-                "text": "（跨文化教育工作坊，香港）| 发起人"
-              },
-              {
-                "type": "link",
-                "text": "Freddy",
-                "url": "http://www.douban.com/note/166840638/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.douban.com/note/166840638/"
-              },
-              {
-                "type": "text",
-                "text": "的Ted演讲"
-              }
-            ],
-            "children": []
-          }
-        ],
-        "groups": []
-      },
-      {
-        "id": "ngo-1-13",
-        "title": "另类教育实验",
-        "intro": [],
-        "items": [
-          {
-            "name": "华德福教育网络",
-            "url": "http://simple-education.org/w/Waldorf_Education",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://simple-education.org/w/Waldorf_Education",
-            "status": "listed",
-            "rawText": "华德福教育网络 | HiWaldorf | 全球华德福教育网上资源列表",
-            "segments": [
-              {
-                "type": "link",
-                "text": "华德福教育网络",
-                "url": "http://simple-education.org/w/Waldorf_Education",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://simple-education.org/w/Waldorf_Education"
-              },
-              {
-                "type": "text",
-                "text": " | "
-              },
-              {
-                "type": "link",
-                "text": "HiWaldorf",
-                "url": "http://hiwaldorf.com/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://hiwaldorf.com/"
-              },
-              {
-                "type": "text",
-                "text": " | "
-              },
-              {
-                "type": "link",
-                "text": "全球华德福教育网上资源列表",
-                "url": "http://blog.sina.com.cn/s/blog_71a2290b0100o3mp.html",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://blog.sina.com.cn/s/blog_71a2290b0100o3mp.html"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "晏阳初平民教育发展中心",
-            "url": "http://www.massedu.cn/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.massedu.cn/",
-            "status": "listed",
-            "rawText": "晏阳初平民教育发展中心 | 爱故乡计划（平民教育与乡村建设）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "晏阳初平民教育发展中心",
-                "url": "http://www.massedu.cn/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.massedu.cn/"
-              },
-              {
-                "type": "text",
-                "text": " | "
-              },
-              {
-                "type": "link",
-                "text": "爱故乡计划",
-                "url": "http://iguxiang.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://iguxiang.org/"
-              },
-              {
-                "type": "text",
-                "text": "（平民教育与乡村建设）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "中国孩子合唱队",
-            "url": "http://blog.sina.com.cn/s/blog_6627f3390100op9n.html",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://blog.sina.com.cn/s/blog_6627f3390100op9n.html",
-            "status": "listed",
-            "rawText": "中国孩子合唱队",
-            "segments": [
-              {
-                "type": "link",
-                "text": "中国孩子合唱队",
-                "url": "http://blog.sina.com.cn/s/blog_6627f3390100op9n.html",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://blog.sina.com.cn/s/blog_6627f3390100op9n.html"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "教育在线论坛",
-            "url": "http://bbs.eduol.cn/bbs_index.html",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://bbs.eduol.cn/bbs_index.html",
-            "status": "listed",
-            "rawText": "教育在线论坛（新教育实验）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "教育在线论坛",
-                "url": "http://bbs.eduol.cn/bbs_index.html",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://bbs.eduol.cn/bbs_index.html"
-              },
-              {
-                "type": "text",
-                "text": "（新教育实验）"
-              }
-            ],
-            "children": []
-          }
-        ],
-        "groups": []
-      },
-      {
-        "id": "ngo-1-14",
-        "title": "思维和艺术教育",
-        "intro": [],
-        "items": [
-          {
-            "name": "DFC中国",
-            "url": "http://www.dfcworld.com/dfc/china/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.dfcworld.com/dfc/china/",
-            "status": "listed",
-            "rawText": "DFC中国（中国孩童创意行动挑战赛，四个步骤：1. 感受：找一个你生活中不喜欢／感到困扰的问题！2. 想像：想出一个有创意的解决方法！3. 实践：找出不多於一星期的时间，实践所选择的点子。4. 分享：可从以下方式选择一种——影片档案: 上载至土豆网（影片介绍你的四个步骤不能多於10分钟），文字档案加上照片，请把影片/文字报告电邮至：designforchangechina@gmail.com，主题请注明“梦想创意行动挑战赛DESIGN FOR CHANGE CHINA”）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "DFC中国",
-                "url": "http://www.dfcworld.com/dfc/china/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.dfcworld.com/dfc/china/"
-              },
-              {
-                "type": "text",
-                "text": "（中国孩童创意行动挑战赛，四个步骤：1. 感受：找一个你生活中不喜欢／感到困扰的问题！2. 想像：想出一个有创意的解决方法！3. 实践：找出不多於一星期的时间，实践所选择的点子。4. 分享：可从以下方式选择一种——影片档案: 上载至土豆网（影片介绍你的四个步骤不能多於10分钟），文字档案加上照片，请把影片/文字报告电邮至：designforchangechina@gmail.com，主题请注明“梦想创意行动挑战赛DESIGN FOR CHANGE CHINA”）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "花旦工作室",
-            "url": "http://weibo.com/n/%E8%8A%B1%E6%97%A6%E5%B7%A5%E4%BD%9C%E5%AE%A4",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://weibo.com/n/%E8%8A%B1%E6%97%A6%E5%B7%A5%E4%BD%9C%E5%AE%A4",
-            "status": "listed",
-            "rawText": "花旦工作室",
-            "segments": [
-              {
-                "type": "link",
-                "text": "花旦工作室",
-                "url": "http://weibo.com/n/%E8%8A%B1%E6%97%A6%E5%B7%A5%E4%BD%9C%E5%AE%A4",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://weibo.com/n/%E8%8A%B1%E6%97%A6%E5%B7%A5%E4%BD%9C%E5%AE%A4"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "木棉剧团",
-            "url": "http://weibo.com/n/%E6%9C%A8%E6%A3%89%E5%89%A7%E5%9B%A2",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://weibo.com/n/%E6%9C%A8%E6%A3%89%E5%89%A7%E5%9B%A2",
-            "status": "listed",
-            "rawText": "木棉剧团",
-            "segments": [
-              {
-                "type": "link",
-                "text": "木棉剧团",
-                "url": "http://weibo.com/n/%E6%9C%A8%E6%A3%89%E5%89%A7%E5%9B%A2",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://weibo.com/n/%E6%9C%A8%E6%A3%89%E5%89%A7%E5%9B%A2"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "北京音画梦想",
-            "url": "http://www.artdreamchina.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.artdreamchina.org/",
-            "status": "listed",
-            "rawText": "北京音画梦想（艺术教育）",
-            "segments": [
-              {
-                "type": "text",
-                "text": "北京"
-              },
-              {
-                "type": "link",
-                "text": "音画梦想",
-                "url": "http://www.artdreamchina.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.artdreamchina.org/"
-              },
-              {
-                "type": "text",
-                "text": "（艺术教育）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "北京荷风艺术基金会",
-            "url": "http://www.hefeng.org.cn/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.hefeng.org.cn/",
-            "status": "listed",
-            "rawText": "北京荷风艺术基金会（李风发起）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "北京荷风艺术基金会",
-                "url": "http://www.hefeng.org.cn/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.hefeng.org.cn/"
-              },
-              {
-                "type": "text",
-                "text": "（李风发起）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "北京阳光未来艺术教育基金会",
-            "url": "http://www.sunfoundation.org.cn/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.sunfoundation.org.cn/",
-            "status": "listed",
-            "rawText": "北京阳光未来艺术教育基金会（杨澜女士发起）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "北京阳光未来艺术教育基金会",
-                "url": "http://www.sunfoundation.org.cn/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.sunfoundation.org.cn/"
-              },
-              {
-                "type": "text",
-                "text": "（杨澜女士发起）"
-              }
-            ],
-            "children": []
-          }
-        ],
-        "groups": []
-      },
-      {
-        "id": "ngo-1-15",
-        "title": "乡土教材和乡土教育",
-        "intro": [],
-        "items": [
-          {
-            "name": "北京天下溪教育咨询中心",
-            "url": "http://www.brooks.ngo.cn/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.brooks.ngo.cn/",
-            "status": "listed",
-            "rawText": "北京天下溪教育咨询中心 | 全国乡土教育联盟（乡土教材开发）",
-            "segments": [
-              {
-                "type": "text",
-                "text": "北京"
-              },
-              {
-                "type": "link",
-                "text": "天下溪教育咨询中心",
-                "url": "http://www.brooks.ngo.cn/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.brooks.ngo.cn/"
-              },
-              {
-                "type": "text",
-                "text": " | 全国乡土教育联盟（乡土教材开发）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "成都和公益",
-            "url": "http://weibo.com/ihegongyi",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://weibo.com/ihegongyi",
-            "status": "listed",
-            "rawText": "成都和公益（爷爷奶奶一堂课）",
-            "segments": [
-              {
-                "type": "text",
-                "text": "成都"
-              },
-              {
-                "type": "link",
-                "text": "和公益",
-                "url": "http://weibo.com/ihegongyi",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://weibo.com/ihegongyi"
-              },
-              {
-                "type": "text",
-                "text": "（爷爷奶奶一堂课）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "成都蝶趣文化中心",
-            "url": "http://caidie.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://caidie.org/",
-            "status": "listed",
-            "rawText": "成都蝶趣文化中心 | 孩子们；（童谣工程，儿童专题翻译）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "成都蝶趣文化中心",
-                "url": "http://caidie.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://caidie.org/"
-              },
-              {
-                "type": "text",
-                "text": " | "
-              },
-              {
-                "type": "link",
-                "text": "孩子们",
-                "url": "http://haizimen.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://haizimen.org/"
-              },
-              {
-                "type": "text",
-                "text": "；（童谣工程，儿童专题翻译）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "上海禾邻社",
-            "url": "https://site.douban.com/helinshe/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/https://site.douban.com/helinshe/",
-            "status": "listed",
-            "rawText": "上海禾邻社（乡土艺术教育课程体系和《全民植物地图》等公共艺术活动）",
-            "segments": [
-              {
-                "type": "text",
-                "text": "上海"
-              },
-              {
-                "type": "link",
-                "text": "禾邻社",
-                "url": "https://site.douban.com/helinshe/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/https://site.douban.com/helinshe/"
-              },
-              {
-                "type": "text",
-                "text": "（乡土艺术教育课程体系和《全民植物地图》等公共艺术活动）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "台湾宜兰乡土教材",
-            "url": "http://media.ilc.edu.tw/6y/h600.htm",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://media.ilc.edu.tw/6y/h600.htm",
-            "status": "listed",
-            "rawText": "附：台湾宜兰乡土教材",
-            "segments": [
-              {
-                "type": "text",
-                "text": "附："
-              },
-              {
-                "type": "link",
-                "text": "台湾宜兰乡土教材",
-                "url": "http://media.ilc.edu.tw/6y/h600.htm",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://media.ilc.edu.tw/6y/h600.htm"
-              }
-            ],
-            "children": []
-          }
-        ],
-        "groups": []
-      },
-      {
-        "id": "ngo-1-16",
-        "title": "科技教育",
-        "intro": [],
-        "items": [],
-        "groups": [
-          {
-            "id": "ngo-1-16-1",
-            "title": "创客空间和STEM教育",
-            "intro": [
-              {
-                "text": "（含创客空间和STEM教育，以及Living labs、AIP应用创新园区等）",
-                "segments": [
-                  {
-                    "type": "text",
-                    "text": "（含"
-                  },
-                  {
-                    "type": "link",
-                    "text": "创客空间",
-                    "url": "http://simple-education.org/w/Fab_Lab",
-                    "archiveUrl": "https://web.archive.org/web/20240616053520/http://simple-education.org/w/Fab_Lab"
-                  },
-                  {
-                    "type": "text",
-                    "text": "和STEM教育，以及Living labs、AIP应用创新园区等）"
-                  }
-                ]
-              }
-            ],
-            "items": [
-              {
-                "name": "上海新单位",
-                "url": "http://xindanwei.com/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://xindanwei.com/",
-                "status": "listed",
-                "rawText": "上海新单位（国内最早的创客空间）",
-                "segments": [
-                  {
-                    "type": "link",
-                    "text": "上海新单位",
-                    "url": "http://xindanwei.com/",
-                    "archiveUrl": "https://web.archive.org/web/20240616053520/http://xindanwei.com/"
-                  },
-                  {
-                    "type": "text",
-                    "text": "（国内最早的创客空间）"
-                  }
-                ],
-                "children": []
-              },
-              {
-                "name": "上海蘑菇云创客空间",
-                "url": "http://www.weibo.com/u/3863476809",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.weibo.com/u/3863476809",
-                "status": "listed",
-                "rawText": "上海蘑菇云创客空间：位于张江软件园内，Q群：304524696，微信公号：mushroomcloudsh",
-                "segments": [
-                  {
-                    "type": "link",
-                    "text": "上海蘑菇云创客空间",
-                    "url": "http://www.weibo.com/u/3863476809",
-                    "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.weibo.com/u/3863476809"
-                  },
-                  {
-                    "type": "text",
-                    "text": "：位于张江软件园内，Q群：304524696，微信公号：mushroomcloudsh"
-                  }
-                ],
-                "children": []
-              },
-              {
-                "name": "杭州创客空间",
-                "url": "http://weibo.com/HZHackerspac",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://weibo.com/HZHackerspac",
-                "status": "listed",
-                "rawText": "杭州创客空间（开源文化）：Q群：147202617",
-                "segments": [
-                  {
-                    "type": "link",
-                    "text": "杭州创客空间",
-                    "url": "http://weibo.com/HZHackerspac",
-                    "archiveUrl": "https://web.archive.org/web/20240616053520/http://weibo.com/HZHackerspac"
-                  },
-                  {
-                    "type": "text",
-                    "text": "（开源文化）：Q群：147202617"
-                  }
-                ],
-                "children": []
-              },
-              {
-                "name": "Make for Kids",
-                "url": "http://makeforkids.com/wp/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://makeforkids.com/wp/",
-                "status": "listed",
-                "rawText": "Make for Kids：Bulid to Learn",
-                "segments": [
-                  {
-                    "type": "link",
-                    "text": "Make for Kids",
-                    "url": "http://makeforkids.com/wp/",
-                    "archiveUrl": "https://web.archive.org/web/20240616053520/http://makeforkids.com/wp/"
-                  },
-                  {
-                    "type": "text",
-                    "text": "：Bulid to Learn"
-                  }
-                ],
-                "children": []
-              },
-              {
-                "name": "北京创客空间",
-                "url": "http://www.bjmakerspace.com/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.bjmakerspace.com/",
-                "status": "listed",
-                "rawText": "北京创客空间",
-                "segments": [
-                  {
-                    "type": "link",
-                    "text": "北京创客空间",
-                    "url": "http://www.bjmakerspace.com/",
-                    "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.bjmakerspace.com/"
-                  }
-                ],
-                "children": []
-              },
-              {
-                "name": "南京创客空间",
-                "url": "http://www.do-idea.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.do-idea.org/",
-                "status": "listed",
-                "rawText": "南京创客空间",
-                "segments": [
-                  {
-                    "type": "link",
-                    "text": "南京创客空间",
-                    "url": "http://www.do-idea.org/",
-                    "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.do-idea.org/"
-                  }
-                ],
-                "children": []
-              },
-              {
-                "name": "西安泥巴创客空间",
-                "url": "http://www.xianmakerspace.com/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.xianmakerspace.com/",
-                "status": "listed",
-                "rawText": "西安泥巴创客空间",
-                "segments": [
-                  {
-                    "type": "link",
-                    "text": "西安泥巴创客空间",
-                    "url": "http://www.xianmakerspace.com/",
-                    "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.xianmakerspace.com/"
-                  }
-                ],
-                "children": []
-              },
-              {
-                "name": "深圳柴火创客空间",
-                "url": "http://www.chaihuo.org/blog/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.chaihuo.org/blog/",
-                "status": "listed",
-                "rawText": "深圳柴火创客空间",
-                "segments": [
-                  {
-                    "type": "link",
-                    "text": "深圳柴火创客空间",
-                    "url": "http://www.chaihuo.org/blog/",
-                    "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.chaihuo.org/blog/"
-                  }
-                ],
-                "children": []
-              },
-              {
-                "name": "上海STEM运中心",
-                "url": "https://www.stemcloud.cn/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/https://www.stemcloud.cn/",
-                "status": "listed",
-                "rawText": "上海STEM运中心",
-                "segments": [
-                  {
-                    "type": "link",
-                    "text": "上海STEM运中心",
-                    "url": "https://www.stemcloud.cn/",
-                    "archiveUrl": "https://web.archive.org/web/20240616053520/https://www.stemcloud.cn/"
-                  }
-                ],
-                "children": []
-              },
-              {
-                "name": "Fab Foundation",
-                "url": "http://www.fabfoundation.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.fabfoundation.org/",
-                "status": "listed",
-                "rawText": "Fab Foundation | Fab Central | Fab lab（wikipedia）",
-                "segments": [
-                  {
-                    "type": "link",
-                    "text": "Fab Foundation",
-                    "url": "http://www.fabfoundation.org/",
-                    "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.fabfoundation.org/"
-                  },
-                  {
-                    "type": "text",
-                    "text": " | "
-                  },
-                  {
-                    "type": "link",
-                    "text": "Fab Central",
-                    "url": "http://fab.cba.mit.edu/",
-                    "archiveUrl": "https://web.archive.org/web/20240616053520/http://fab.cba.mit.edu/"
-                  },
-                  {
-                    "type": "text",
-                    "text": " | "
-                  },
-                  {
-                    "type": "link",
-                    "text": "Fab lab",
-                    "url": "http://en.wikipedia.org/wiki/Fab_lab",
-                    "archiveUrl": "https://web.archive.org/web/20240616053520/http://en.wikipedia.org/wiki/Fab_lab"
-                  },
-                  {
-                    "type": "text",
-                    "text": "（wikipedia）"
-                  }
-                ],
-                "children": [],
-                "groupTag": "附国外相关机构或项目"
-              },
-              {
-                "name": "PBS STEM",
-                "url": "http://www.pbs.org/teachers/stem",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.pbs.org/teachers/stem",
-                "status": "listed",
-                "rawText": "PBS STEM（媒体公司PBS 2001年建的STEM学习网站）",
-                "segments": [
-                  {
-                    "type": "link",
-                    "text": "PBS STEM",
-                    "url": "http://www.pbs.org/teachers/stem",
-                    "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.pbs.org/teachers/stem"
-                  },
-                  {
-                    "type": "text",
-                    "text": "（媒体公司PBS 2001年建的STEM学习网站）"
-                  }
-                ],
-                "children": [],
-                "groupTag": "附国外相关机构或项目"
-              },
-              {
-                "name": "教学工程",
-                "url": "http://www.teachengineering.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.teachengineering.org/",
-                "status": "listed",
-                "rawText": "教学工程（美国某大学2003年建）",
-                "segments": [
-                  {
-                    "type": "link",
-                    "text": "教学工程",
-                    "url": "http://www.teachengineering.org/",
-                    "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.teachengineering.org/"
-                  },
-                  {
-                    "type": "text",
-                    "text": "（美国某大学2003年建）"
-                  }
-                ],
-                "children": [],
-                "groupTag": "附国外相关机构或项目"
-              }
-            ]
-          },
-          {
-            "id": "ngo-1-16-2",
-            "title": "另类科普",
-            "intro": [],
-            "items": [
-              {
-                "name": "科学松鼠会",
-                "url": "http://songshuhui.com/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://songshuhui.com/",
-                "status": "listed",
-                "rawText": "科学松鼠会 | 果壳网",
-                "segments": [
-                  {
-                    "type": "link",
-                    "text": "科学松鼠会",
-                    "url": "http://songshuhui.com/",
-                    "archiveUrl": "https://web.archive.org/web/20240616053520/http://songshuhui.com/"
-                  },
-                  {
-                    "type": "text",
-                    "text": " | "
-                  },
-                  {
-                    "type": "link",
-                    "text": "果壳网",
-                    "url": "http://guokr.com/",
-                    "archiveUrl": "https://web.archive.org/web/20240616053520/http://guokr.com/"
-                  }
-                ],
-                "children": []
-              },
-              {
-                "name": "达尔问自然求知社",
-                "url": "http://www.bjep.org.cn/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.bjep.org.cn/",
-                "status": "archived",
-                "rawText": "达尔问自然求知社（挂）",
-                "segments": [
-                  {
-                    "type": "link",
-                    "text": "达尔问自然求知社",
-                    "url": "http://www.bjep.org.cn/",
-                    "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.bjep.org.cn/"
-                  },
-                  {
-                    "type": "text",
-                    "text": "（挂）"
-                  }
-                ],
-                "children": []
-              },
-              {
-                "name": "印度喀拉拉邦民众科学运动",
-                "url": "http://simple-education.org/w/KSSP",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://simple-education.org/w/KSSP",
-                "status": "listed",
-                "rawText": "印度喀拉拉邦民众科学运动",
-                "segments": [
-                  {
-                    "type": "link",
-                    "text": "印度喀拉拉邦民众科学运动",
-                    "url": "http://simple-education.org/w/KSSP",
-                    "archiveUrl": "https://web.archive.org/web/20240616053520/http://simple-education.org/w/KSSP"
-                  }
-                ],
-                "children": [],
-                "groupTag": "附国外相关机构"
-              },
-              {
-                "name": "HowStuffWorks",
-                "url": "http://www.howstuffworks.com/about-hsw.htm",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.howstuffworks.com/about-hsw.htm",
-                "status": "listed",
-                "rawText": "HowStuffWorks（美国版“十万个为什么”）",
-                "segments": [
-                  {
-                    "type": "link",
-                    "text": "HowStuffWorks",
-                    "url": "http://www.howstuffworks.com/about-hsw.htm",
-                    "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.howstuffworks.com/about-hsw.htm"
-                  },
-                  {
-                    "type": "text",
-                    "text": "（美国版“十万个为什么”）"
-                  }
-                ],
-                "children": [],
-                "groupTag": "附国外相关机构"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "ngo-1-17",
-        "title": "职前教育",
-        "intro": [],
-        "items": [
-          {
-            "name": "视野中国",
-            "url": "http://www.cyeachina.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.cyeachina.org/",
-            "status": "listed",
-            "rawText": "视野中国",
-            "segments": [
-              {
-                "type": "link",
-                "text": "视野中国",
-                "url": "http://www.cyeachina.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.cyeachina.org/"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "科蚪实务学堂",
-            "url": "",
-            "archiveUrl": null,
-            "status": "listed",
-            "rawText": "科蚪实务学堂：[公众号：kidsdoit]",
-            "segments": [
-              {
-                "type": "text",
-                "text": "科蚪实务学堂：[公众号：kidsdoit]"
-              }
-            ],
-            "children": []
-          }
-        ],
-        "groups": []
-      },
-      {
-        "id": "ngo-1-18",
-        "title": "志愿者与伙伴组织",
-        "intro": [],
-        "items": [
-          {
-            "name": "北京美新路公益基金会",
-            "url": "http://www.newpathfound.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.newpathfound.org/",
-            "status": "listed",
-            "rawText": "北京美新路公益基金会（大朋友项目）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "北京美新路公益基金会",
-                "url": "http://www.newpathfound.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.newpathfound.org/"
-              },
-              {
-                "type": "text",
-                "text": "（大朋友项目）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "我学网",
-            "url": "http://5xue.com/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://5xue.com/",
-            "status": "listed",
-            "rawText": "我学网（开复学生网）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "我学网",
-                "url": "http://5xue.com/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://5xue.com/"
-              },
-              {
-                "type": "text",
-                "text": "（开复学生网）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "青年和学生组织",
-            "url": "http://simple-education.org/w/Student_Organization",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://simple-education.org/w/Student_Organization",
-            "status": "listed",
-            "rawText": "其他请参：青年和学生组织",
-            "segments": [
-              {
-                "type": "text",
-                "text": "其他请参："
-              },
-              {
-                "type": "link",
-                "text": "青年和学生组织",
-                "url": "http://simple-education.org/w/Student_Organization",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://simple-education.org/w/Student_Organization"
-              }
-            ],
-            "children": []
-          }
-        ],
-        "groups": []
-      },
-      {
-        "id": "ngo-1-19",
-        "title": "在家上学（homeschooling）",
-        "intro": [],
-        "items": [
-          {
-            "name": "在家上学联盟",
-            "url": "http://www.bsxlm.com/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.bsxlm.com/",
-            "status": "listed",
-            "rawText": "在家上学联盟（维基词条：homeschooling）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "在家上学联盟",
-                "url": "http://www.bsxlm.com/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.bsxlm.com/"
-              },
-              {
-                "type": "text",
-                "text": "（维基词条："
-              },
-              {
-                "type": "link",
-                "text": "homeschooling",
-                "url": "http://en.wikipedia.org/wiki/Homeschooling",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://en.wikipedia.org/wiki/Homeschooling"
-              },
-              {
-                "type": "text",
-                "text": "）"
-              }
-            ],
-            "children": []
-          }
-        ],
-        "groups": []
-      },
-      {
-        "id": "ngo-1-20",
-        "title": "社团发展",
-        "intro": [],
-        "items": [
-          {
-            "name": "北京青少年社团发展促进中心",
-            "url": "",
-            "archiveUrl": null,
-            "status": "listed",
-            "rawText": "北京青少年社团发展促进中心",
-            "segments": [
-              {
-                "type": "text",
-                "text": "北京青少年社团发展促进中心"
-              }
-            ],
-            "children": []
-          }
-        ],
-        "groups": []
-      },
-      {
-        "id": "ngo-1-21",
-        "title": "观点和资讯",
-        "intro": [],
-        "items": [
-          {
-            "name": "《立场-教育对话",
-            "url": "http://www.lichang.org/geqizazhi.html",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.lichang.org/geqizazhi.html",
-            "status": "listed",
-            "rawText": "《立场-教育对话》（电子杂志）",
-            "segments": [
-              {
-                "type": "text",
-                "text": "《"
-              },
-              {
-                "type": "link",
-                "text": "立场-教育对话",
-                "url": "http://www.lichang.org/geqizazhi.html",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.lichang.org/geqizazhi.html"
-              },
-              {
-                "type": "text",
-                "text": "》（电子杂志）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "益学会",
-            "url": "http://fanyi.edu2do.com/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://fanyi.edu2do.com/",
-            "status": "archived",
-            "rawText": "益学会（教育中文翻译，已挂）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "益学会",
-                "url": "http://fanyi.edu2do.com/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://fanyi.edu2do.com/"
-              },
-              {
-                "type": "text",
-                "text": "（教育中文翻译，已挂）"
-              }
-            ],
-            "children": []
-          }
-        ],
-        "groups": []
-      },
-      {
-        "id": "ngo-1-22",
-        "title": "政策研究与倡导",
-        "intro": [],
-        "items": [
-          {
-            "name": "21世纪教育研究院",
+        "name": "21世纪教育研究院",
+        "url": "http://www.eduinnovations.cn/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "21世纪教育研究院（\"教育公平\"倡导，民办教育政策研究与谏言，杨东平创办）⚠️ *据 2026 线索：2025.4 因\"未经登记擅自以民非名义活动\"被北京市民政部门取缔，\"二十一世纪教育研究院\"名义仍以其他形态活动，法律主体待核实 *",
+        "segments": [
+          {
+            "type": "link",
+            "text": "21世纪教育研究院",
             "url": "http://www.eduinnovations.cn/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.eduinnovations.cn/",
-            "status": "listed",
-            "rawText": "21世纪教育研究院（“教育公平”倡导，民办教育等传统教育政策研究与谏言）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "21世纪教育研究院",
-                "url": "http://www.eduinnovations.cn/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.eduinnovations.cn/"
-              },
-              {
-                "type": "text",
-                "text": "（“教育公平”倡导，民办教育等传统教育政策研究与谏言）"
-              }
-            ],
-            "children": []
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（\"教育公平\"倡导，民办教育政策研究与谏言，杨东平创办）⚠️ *据 2026 线索：2025.4 因\"未经登记擅自以民非名义活动\"被北京市民政部门取缔，\"二十一世纪教育研究院\"名义仍以其他形态活动，法律主体待核实 *"
           }
         ],
-        "groups": []
+        "children": []
       },
       {
-        "id": "ngo-1-23",
-        "title": "教育NGO支持",
-        "intro": [],
-        "items": [
+        "name": "立场-教育对话",
+        "url": "http://www.lichang.org/geqizazhi.html",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "《立场-教育对话》（电子杂志，观点与资讯）",
+        "segments": [
           {
-            "name": "西部阳光农村发展基金会",
-            "url": "http://www.westsa.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.westsa.org/",
-            "status": "listed",
-            "rawText": "西部阳光农村发展基金会（教育公益组织支持平台，项目型基金会）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "西部阳光农村发展基金会",
-                "url": "http://www.westsa.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.westsa.org/"
-              },
-              {
-                "type": "text",
-                "text": "（教育公益组织支持平台，项目型基金会）"
-              }
-            ],
-            "children": []
+            "type": "text",
+            "text": "《"
           },
           {
-            "name": "NPP新公益伙伴",
-            "url": "http://www.nppcn.com/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.nppcn.com/",
-            "status": "listed",
-            "rawText": "NPP新公益伙伴 | NPP援助标准",
-            "segments": [
-              {
-                "type": "link",
-                "text": "NPP新公益伙伴",
-                "url": "http://www.nppcn.com/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.nppcn.com/"
-              },
-              {
-                "type": "text",
-                "text": " | "
-              },
-              {
-                "type": "link",
-                "text": "NPP援助标准",
-                "url": "http://www.nppfoundation.org/html/item/default.html",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.nppfoundation.org/html/item/default.html"
-              }
-            ],
-            "children": []
+            "type": "link",
+            "text": "立场-教育对话",
+            "url": "http://www.lichang.org/geqizazhi.html",
+            "archiveUrl": null
           },
           {
-            "name": "ABC美好社会咨询社",
-            "url": "http://www.theabconline.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.theabconline.org/",
-            "status": "listed",
-            "rawText": "ABC美好社会咨询社",
-            "segments": [
-              {
-                "type": "link",
-                "text": "ABC美好社会咨询社",
-                "url": "http://www.theabconline.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.theabconline.org/"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "NPI公益组织发展中心",
-            "url": "http://www.npi.org.cn/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.npi.org.cn/",
-            "status": "listed",
-            "rawText": "NPI公益组织发展中心",
-            "segments": [
-              {
-                "type": "link",
-                "text": "NPI公益组织发展中心",
-                "url": "http://www.npi.org.cn/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.npi.org.cn/"
-              }
-            ],
-            "children": []
+            "type": "text",
+            "text": "》（电子杂志，观点与资讯）"
           }
         ],
-        "groups": []
+        "children": []
       },
       {
-        "id": "ngo-1-24",
-        "title": "议事规则与参与式培训",
-        "intro": [],
-        "items": [
+        "name": "益学会",
+        "url": "http://fanyi.edu2do.com/",
+        "archiveUrl": "https://web.archive.org/web/20240616053520/http://fanyi.edu2do.com/",
+        "status": "archived",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "益学会（教育中文翻译、资讯，已挂）",
+        "segments": [
           {
-            "name": "罗伯特议事规则",
-            "url": "http://hi.baidu.com/rrnr",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://hi.baidu.com/rrnr",
-            "status": "listed",
-            "rawText": "罗伯特议事规则",
-            "segments": [
-              {
-                "type": "link",
-                "text": "罗伯特议事规则",
-                "url": "http://hi.baidu.com/rrnr",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://hi.baidu.com/rrnr"
-              }
-            ],
-            "children": []
+            "type": "link",
+            "text": "益学会",
+            "url": "http://fanyi.edu2do.com/",
+            "archiveUrl": null
           },
           {
-            "name": "社区参与行动服务中心",
-            "url": "http://www.communityaction.org.cn/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.communityaction.org.cn/",
-            "status": "listed",
-            "rawText": "社区参与行动服务中心",
-            "segments": [
-              {
-                "type": "link",
-                "text": "社区参与行动服务中心",
-                "url": "http://www.communityaction.org.cn/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.communityaction.org.cn/"
-              }
-            ],
-            "children": []
+            "type": "text",
+            "text": "（教育中文翻译、资讯，已挂）"
           }
         ],
-        "groups": []
+        "children": []
       },
       {
-        "id": "ngo-1-25",
-        "title": "社区学习中心",
-        "intro": [],
-        "items": [
+        "name": "科学松鼠会",
+        "url": "http://songshuhui.com/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "科学松鼠会 ｜ 果壳网（另类科普、科学传播）",
+        "segments": [
           {
-            "name": "成都武侯区新空间青少年发展中心",
-            "url": "http://www.t-zone21.cn/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.t-zone21.cn/",
-            "status": "listed",
-            "rawText": "成都武侯区新空间青少年发展中心",
-            "segments": [
-              {
-                "type": "link",
-                "text": "成都武侯区新空间青少年发展中心",
-                "url": "http://www.t-zone21.cn/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.t-zone21.cn/"
-              }
-            ],
-            "children": []
+            "type": "link",
+            "text": "科学松鼠会",
+            "url": "http://songshuhui.com/",
+            "archiveUrl": null
           },
           {
-            "name": "晏阳初平民教育发展中心",
-            "url": "",
-            "archiveUrl": null,
-            "status": "listed",
-            "rawText": "晏阳初平民教育发展中心：",
-            "segments": [
-              {
-                "type": "text",
-                "text": "晏阳初平民教育发展中心："
-              }
-            ],
-            "children": []
+            "type": "text",
+            "text": " ｜ "
           },
           {
-            "name": "福前文化中心",
-            "url": "http://fuqian.blog.sohu.com/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://fuqian.blog.sohu.com/",
-            "status": "listed",
-            "rawText": "社区文化中心：福前文化中心",
-            "segments": [
-              {
-                "type": "text",
-                "text": "社区文化中心："
-              },
-              {
-                "type": "link",
-                "text": "福前文化中心",
-                "url": "http://fuqian.blog.sohu.com/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://fuqian.blog.sohu.com/"
-              }
-            ],
-            "children": []
+            "type": "link",
+            "text": "果壳网",
+            "url": "http://guokr.com/",
+            "archiveUrl": null
           },
           {
-            "name": "培田社区大学",
-            "url": "http://peitiandaxue.blog.sohu.com/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://peitiandaxue.blog.sohu.com/",
-            "status": "listed",
-            "rawText": "社区大学：福建连城培田社区大学、福建莆田汀塘社区大学、福建厦门安兜社区大学、福建福州关源里社区大学、江西南昌大湖社区大学等",
-            "segments": [
-              {
-                "type": "text",
-                "text": "社区大学：福建连城"
-              },
-              {
-                "type": "link",
-                "text": "培田社区大学",
-                "url": "http://peitiandaxue.blog.sohu.com/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://peitiandaxue.blog.sohu.com/"
-              },
-              {
-                "type": "text",
-                "text": "、福建莆田"
-              },
-              {
-                "type": "link",
-                "text": "汀塘社区大学",
-                "url": "http://blog.sina.com.cn/tingtangshequdaxue",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://blog.sina.com.cn/tingtangshequdaxue"
-              },
-              {
-                "type": "text",
-                "text": "、福建厦门"
-              },
-              {
-                "type": "link",
-                "text": "安兜社区大学",
-                "url": "http://www.guoren.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.guoren.org/"
-              },
-              {
-                "type": "text",
-                "text": "、福建福州"
-              },
-              {
-                "type": "link",
-                "text": "关源里社区大学",
-                "url": "http://blog.sina.com.cn/u/3210392921",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://blog.sina.com.cn/u/3210392921"
-              },
-              {
-                "type": "text",
-                "text": "、江西南昌"
-              },
-              {
-                "type": "link",
-                "text": "大湖社区大学",
-                "url": "http://blog.sina.com.cn/dahusheda",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://blog.sina.com.cn/dahusheda"
-              },
-              {
-                "type": "text",
-                "text": "等"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "农民之子文化发展中心",
-            "url": "",
-            "archiveUrl": null,
-            "status": "listed",
-            "rawText": "农民之子文化发展中心：",
-            "segments": [
-              {
-                "type": "text",
-                "text": "农民之子文化发展中心："
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "半塔社区学习中心",
-            "url": "",
-            "archiveUrl": null,
-            "status": "listed",
-            "rawText": "半塔社区学习中心",
-            "segments": [
-              {
-                "type": "text",
-                "text": "半塔社区学习中心"
-              }
-            ],
-            "children": []
+            "type": "text",
+            "text": "（另类科普、科学传播）"
           }
         ],
-        "groups": []
+        "children": []
       },
       {
-        "id": "ngo-1-26",
-        "title": "技术文化传播与支持",
-        "intro": [],
-        "items": [
+        "name": "达尔问自然求知社",
+        "url": "http://www.bjep.org.cn/",
+        "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.bjep.org.cn/",
+        "status": "archived",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "达尔问自然求知社（挂）",
+        "segments": [
           {
-            "name": "E惠社",
-            "url": "http://www.ecauses.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.ecauses.org/",
-            "status": "listed",
-            "rawText": "E惠社；（新媒体技术传播）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "E惠社",
-                "url": "http://www.ecauses.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.ecauses.org/"
-              },
-              {
-                "type": "text",
-                "text": "；（新媒体技术传播）"
-              }
-            ],
-            "children": []
+            "type": "link",
+            "text": "达尔问自然求知社",
+            "url": "http://www.bjep.org.cn/",
+            "archiveUrl": null
           },
           {
-            "name": "中国公益2.0",
-            "url": "http://www.ngo20.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.ngo20.org/",
-            "status": "listed",
-            "rawText": "中国公益2.0；（Web2.0技术培训）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "中国公益2.0",
-                "url": "http://www.ngo20.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.ngo20.org/"
-              },
-              {
-                "type": "text",
-                "text": "；（Web2.0技术培训）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "由百度、英特尔、神州数码等联合发起",
-            "url": "http://www.techweb.com.cn/internet/2010-12-22/727668.shtml",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.techweb.com.cn/internet/2010-12-22/727668.shtml",
-            "status": "listed",
-            "rawText": "ICT专业志愿者联盟（由百度、英特尔、神州数码等联合发起）",
-            "segments": [
-              {
-                "type": "text",
-                "text": "ICT专业志愿者联盟（"
-              },
-              {
-                "type": "link",
-                "text": "由百度、英特尔、神州数码等联合发起",
-                "url": "http://www.techweb.com.cn/internet/2010-12-22/727668.shtml",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.techweb.com.cn/internet/2010-12-22/727668.shtml"
-              },
-              {
-                "type": "text",
-                "text": "）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "震旦纪公益数据库技术中心",
-            "url": "http://www.ch-aurora.org/vision1.html",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.ch-aurora.org/vision1.html",
-            "status": "listed",
-            "rawText": "震旦纪公益数据库技术中心（公益组织信息化咨询、系统开发、系统维护等）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "震旦纪公益数据库技术中心",
-                "url": "http://www.ch-aurora.org/vision1.html",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.ch-aurora.org/vision1.html"
-              },
-              {
-                "type": "text",
-                "text": "（公益组织信息化咨询、系统开发、系统维护等）"
-              }
-            ],
-            "children": []
+            "type": "text",
+            "text": "（挂）"
           }
         ],
-        "groups": []
+        "children": []
       },
       {
-        "id": "ngo-1-27",
-        "title": "数字化援助",
-        "intro": [],
-        "items": [
+        "name": "中文网志年会·教育圆桌",
+        "url": "http://cnbloggercon.org/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "中文网志年会·教育圆桌（多元对话平台）",
+        "segments": [
           {
-            "name": "千乡万才工程",
-            "url": "http://www.yellowsheepriver.com/plan/index.php",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.yellowsheepriver.com/plan/index.php",
-            "status": "listed",
-            "rawText": "千乡万才工程；（职业中学，电脑课）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "千乡万才工程",
-                "url": "http://www.yellowsheepriver.com/plan/index.php",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.yellowsheepriver.com/plan/index.php"
-              },
-              {
-                "type": "text",
-                "text": "；（职业中学，电脑课）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "西部故事",
-            "url": "http://www.westchinastory.com/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.westchinastory.com/",
-            "status": "listed",
-            "rawText": "西部故事；（电脑课）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "西部故事",
-                "url": "http://www.westchinastory.com/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.westchinastory.com/"
-              },
-              {
-                "type": "text",
-                "text": "；（电脑课）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "让影像发声",
-            "url": "http://1416.me/category/%E8%A7%86%E8%A7%89%E6%96%87%E5%8C%96/%E8%AE%A9%E5%BD%B1%E5%83%8F%E5%8F%91%E5%A3%B0",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://1416.me/category/%E8%A7%86%E8%A7%89%E6%96%87%E5%8C%96/%E8%AE%A9%E5%BD%B1%E5%83%8F%E5%8F%91%E5%A3%B0",
-            "status": "listed",
-            "rawText": "1416教室：让影像发声",
-            "segments": [
-              {
-                "type": "text",
-                "text": "1416教室："
-              },
-              {
-                "type": "link",
-                "text": "让影像发声",
-                "url": "http://1416.me/category/%E8%A7%86%E8%A7%89%E6%96%87%E5%8C%96/%E8%AE%A9%E5%BD%B1%E5%83%8F%E5%8F%91%E5%A3%B0",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://1416.me/category/%E8%A7%86%E8%A7%89%E6%96%87%E5%8C%96/%E8%AE%A9%E5%BD%B1%E5%83%8F%E5%8F%91%E5%A3%B0"
-              }
-            ],
-            "children": []
-          }
-        ],
-        "groups": []
-      },
-      {
-        "id": "ngo-1-28",
-        "title": "网络教研",
-        "intro": [],
-        "items": [
-          {
-            "name": "教育大发现",
-            "url": "http://sociallearnlab.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://sociallearnlab.org/",
-            "status": "listed",
-            "rawText": "教育大发现",
-            "segments": [
-              {
-                "type": "link",
-                "text": "教育大发现",
-                "url": "http://sociallearnlab.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://sociallearnlab.org/"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "鸢尾花项目",
-            "url": "http://blog.iiris.cn/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://blog.iiris.cn/",
-            "status": "listed",
-            "rawText": "鸢尾花项目",
-            "segments": [
-              {
-                "type": "link",
-                "text": "鸢尾花项目",
-                "url": "http://blog.iiris.cn/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://blog.iiris.cn/"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "惟存教育",
-            "url": "http://beijing.org.cn/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://beijing.org.cn/",
-            "status": "listed",
-            "rawText": "惟存教育",
-            "segments": [
-              {
-                "type": "link",
-                "text": "惟存教育",
-                "url": "http://beijing.org.cn/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://beijing.org.cn/"
-              }
-            ],
-            "children": []
-          }
-        ],
-        "groups": []
-      },
-      {
-        "id": "ngo-1-29",
-        "title": "多元对话平台",
-        "intro": [],
-        "items": [
-          {
-            "name": "中文网志年会·教育圆桌",
+            "type": "link",
+            "text": "中文网志年会·教育圆桌",
             "url": "http://cnbloggercon.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://cnbloggercon.org/",
-            "status": "listed",
-            "rawText": "中文网志年会·教育圆桌",
-            "segments": [
-              {
-                "type": "link",
-                "text": "中文网志年会·教育圆桌",
-                "url": "http://cnbloggercon.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://cnbloggercon.org/"
-              }
-            ],
-            "children": []
-          }
-        ],
-        "groups": []
-      },
-      {
-        "id": "ngo-1-30",
-        "title": "开放教育研究与支持",
-        "intro": [],
-        "items": [
-          {
-            "name": "新阅读实验室",
-            "url": "http://simple-education.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://simple-education.org/",
-            "status": "listed",
-            "rawText": "新阅读实验室（研究和倡导）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "新阅读实验室",
-                "url": "http://simple-education.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://simple-education.org/"
-              },
-              {
-                "type": "text",
-                "text": "（研究和倡导）"
-              }
-            ],
-            "children": []
+            "archiveUrl": null
           },
           {
-            "name": "未来教育家工作坊",
-            "url": "http://simple-education.org/w/%E9%A6%96%E9%A1%B5",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://simple-education.org/w/%E9%A6%96%E9%A1%B5",
-            "status": "listed",
-            "rawText": "未来教育家工作坊",
-            "segments": [
-              {
-                "type": "link",
-                "text": "未来教育家工作坊",
-                "url": "http://simple-education.org/w/%E9%A6%96%E9%A1%B5",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://simple-education.org/w/%E9%A6%96%E9%A1%B5"
-              }
-            ],
-            "children": []
+            "type": "text",
+            "text": "（多元对话平台）"
           }
         ],
-        "groups": []
+        "children": []
+      },
+      {
+        "name": "新阅读实验室",
+        "url": "https://web.archive.org/web/20240616053520/http://simple-education.org/",
+        "archiveUrl": "https://web.archive.org/web/20240616053520/http://simple-education.org/",
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "新阅读实验室（研究和倡导）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "新阅读实验室",
+            "url": "https://web.archive.org/web/20240616053520/http://simple-education.org/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（研究和倡导）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "教育在线论坛",
+        "url": "http://bbs.eduol.cn/bbs_index.html",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "教育在线论坛（新教育实验）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "教育在线论坛",
+            "url": "http://bbs.eduol.cn/bbs_index.html",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（新教育实验）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "中国教育三十人论坛",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "中国教育三十人论坛：2014 成立，跨界教育智库，已办至第十三届（2025 主题\"人工智能与教育变革\"），指导\"炬光\"教育公益奖。",
+        "segments": [
+          {
+            "type": "text",
+            "text": "中国教育三十人论坛：2014 成立，跨界教育智库，已办至第十三届（2025 主题\"人工智能与教育变革\"），指导\"炬光\"教育公益奖。"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "善达网",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "善达网：公益媒体/传播平台，2025 发起\"炬光\"教育公益奖。",
+        "segments": [
+          {
+            "type": "text",
+            "text": "善达网：公益媒体/传播平台，2025 发起\"炬光\"教育公益奖。"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "中国教育公益组织双年会",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "中国教育公益组织双年会：西部阳光 + 21世纪教育研究院发起，每两年一届；第五届 2018 杭州 → 第六届 2020 线上 → 第七届 2023 长沙 → 第八届 2026 郑州。历届议程是挖机构的金矿。",
+        "segments": [
+          {
+            "type": "text",
+            "text": "中国教育公益组织双年会：西部阳光 + 21世纪教育研究院发起，每两年一届；第五届 2018 杭州 → 第六届 2020 线上 → 第七届 2023 长沙 → 第八届 2026 郑州。历届议程是挖机构的金矿。"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "深圳国际公益学院",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "深圳国际公益学院、北师大中国教育创新研究院、东北师大中国农村教育发展研究院、现代教育研究院（储朝晖）",
+        "segments": [
+          {
+            "type": "text",
+            "text": "深圳国际公益学院、北师大中国教育创新研究院、东北师大中国农村教育发展研究院、现代教育研究院（储朝晖）"
+          }
+        ],
+        "children": []
       }
-    ]
+    ],
+    "subsections": []
   },
   {
     "id": "ngo-2",
     "library": "ngo",
-    "title": "国际教育NGOs",
+    "title": "多元教育资源开发和提供",
     "intro": [
       {
-        "text": "有些项目有中文服务，有的是对国际项目的翻译，有的是国际项目的本土化，有的只是国外的教育项目，在这儿只是列出一些经典和新锐项目，仅供参考。",
+        "text": "直接开发图书、课程、教案、绘本、教具等教育资源并推广。",
         "segments": [
           {
             "type": "text",
-            "text": "有些项目有中文服务，有的是对国际项目的翻译，有的是国际项目的本土化，有的只是国外的教育项目，在这儿只是列出一些经典和新锐项目，仅供参考。"
+            "text": "直接开发图书、课程、教案、绘本、教具等教育资源并推广。"
           }
         ]
       }
     ],
-    "items": [],
-    "subsections": [
+    "items": [
       {
-        "id": "ngo-2-1",
-        "title": "经典项目",
-        "intro": [],
-        "items": [
+        "name": "中国滋根乡村教育与发展促进会",
+        "url": "http://www.zigen.org.cn/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "中国滋根乡村教育与发展促进会 ｜ 滋根基金会（爱的书库，班级阅读）",
+        "segments": [
           {
-            "name": "维基百科",
-            "url": "http://wikipedia.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://wikipedia.org/",
-            "status": "listed",
-            "rawText": "维基百科",
-            "segments": [
-              {
-                "type": "link",
-                "text": "维基百科",
-                "url": "http://wikipedia.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://wikipedia.org/"
-              }
-            ],
-            "children": []
+            "type": "link",
+            "text": "中国滋根乡村教育与发展促进会",
+            "url": "http://www.zigen.org.cn/",
+            "archiveUrl": null
           },
           {
-            "name": "四健会（4-H Club）",
-            "url": "http://www.4-h.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.4-h.org/",
-            "status": "listed",
-            "rawText": "四健会（4-H Club）（英文，1902年由美国农业部发起的以会员制为特征的农村青年教育网络）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "四健会（4-H Club）",
-                "url": "http://www.4-h.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.4-h.org/"
-              },
-              {
-                "type": "text",
-                "text": "（英文，1902年由美国农业部发起的以会员制为特征的农村青年教育网络）"
-              }
-            ],
-            "children": []
+            "type": "text",
+            "text": " ｜ "
           },
           {
-            "name": "Big Sister Big Brother",
-            "url": "http://www.bbbs.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.bbbs.org/",
-            "status": "listed",
-            "rawText": "Big Sister Big Brother | 加拿大站（大哥哥大姐姐，大朋友计划）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "Big Sister Big Brother",
-                "url": "http://www.bbbs.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.bbbs.org/"
-              },
-              {
-                "type": "text",
-                "text": " | "
-              },
-              {
-                "type": "link",
-                "text": "加拿大站",
-                "url": "http://www.bbbsy.ca/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.bbbsy.ca/"
-              },
-              {
-                "type": "text",
-                "text": "（大哥哥大姐姐，大朋友计划）"
-              }
-            ],
-            "children": []
+            "type": "link",
+            "text": "滋根基金会",
+            "url": "http://www.zigen.org/",
+            "archiveUrl": null
           },
           {
-            "name": "KaBOOM!",
-            "url": "http://kaboom.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://kaboom.org/",
-            "status": "listed",
-            "rawText": "KaBOOM!（参容懂：儿童游乐场里玩出来的社区建设）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "KaBOOM!",
-                "url": "http://kaboom.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://kaboom.org/"
-              },
-              {
-                "type": "text",
-                "text": "（参容懂："
-              },
-              {
-                "type": "link",
-                "text": "儿童游乐场里玩出来的社区建设",
-                "url": "http://blog.sina.com.cn/s/blog_540d32ad0100uavy.html",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://blog.sina.com.cn/s/blog_540d32ad0100uavy.html"
-              },
-              {
-                "type": "text",
-                "text": "）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "根与芽小组",
-            "url": "http://www.genyuya.org.cn/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.genyuya.org.cn/",
-            "status": "listed",
-            "rawText": "根与芽小组（青少年社区与环境教育）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "根与芽小组",
-                "url": "http://www.genyuya.org.cn/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.genyuya.org.cn/"
-              },
-              {
-                "type": "text",
-                "text": "（青少年社区与环境教育）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "JAChina国际青年成就",
-            "url": "http://jachina.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://jachina.org/",
-            "status": "listed",
-            "rawText": "JAChina国际青年成就（青少年商业与经济教育）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "JAChina国际青年成就",
-                "url": "http://jachina.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://jachina.org/"
-              },
-              {
-                "type": "text",
-                "text": "（青少年商业与经济教育）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "雷励计划",
-            "url": "http://www.raleigh.org.cn/?fpage/c000011",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.raleigh.org.cn/?fpage/c000011",
-            "status": "listed",
-            "rawText": "雷励计划（青少年远征项目）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "雷励计划",
-                "url": "http://www.raleigh.org.cn/?fpage/c000011",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.raleigh.org.cn/?fpage/c000011"
-              },
-              {
-                "type": "text",
-                "text": "（青少年远征项目）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "2061计划",
-            "url": "http://www.project2061.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.project2061.org/",
-            "status": "listed",
-            "rawText": "2061计划（英文）（科学教育）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "2061计划",
-                "url": "http://www.project2061.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.project2061.org/"
-              },
-              {
-                "type": "text",
-                "text": "（英文）（科学教育）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "开放式课程计划",
-            "url": "http://myoops.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://myoops.org/",
-            "status": "listed",
-            "rawText": "开放式课程计划（国外大学公开课翻译计划）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "开放式课程计划",
-                "url": "http://myoops.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://myoops.org/"
-              },
-              {
-                "type": "text",
-                "text": "（国外大学公开课翻译计划）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "学术地球",
-            "url": "http://www.academicearth.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.academicearth.org/",
-            "status": "listed",
-            "rawText": "学术地球",
-            "segments": [
-              {
-                "type": "link",
-                "text": "学术地球",
-                "url": "http://www.academicearth.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.academicearth.org/"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "TEDtoChina",
-            "url": "http://tedtochina.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://tedtochina.org/",
-            "status": "listed",
-            "rawText": "TEDtoChina（TED·世界精英大会中文版）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "TEDtoChina",
-                "url": "http://tedtochina.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://tedtochina.org/"
-              },
-              {
-                "type": "text",
-                "text": "（TED·世界精英大会中文版）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "Teach For America",
-            "url": "http://www.teachforamerica.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.teachforamerica.org/",
-            "status": "listed",
-            "rawText": "Teach For America（在二十多年间，“美国援教”共有过14000多名成员，他们大多和巴斯夫妇一样，毕业自“常春藤”大学，在签订2年的服务合约之后，自愿到教育质量最差、最贫困、社会问题最多的社区任教。）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "Teach For America",
-                "url": "http://www.teachforamerica.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.teachforamerica.org/"
-              },
-              {
-                "type": "text",
-                "text": "（在二十多年间，“美国援教”共有过14000多名成员，他们大多和巴斯夫妇一样，毕业自“常春藤”大学，在签订2年的服务合约之后，自愿到教育质量最差、最贫困、社会问题最多的社区任教。）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "KIPP: Knowledge Is Power Program（知识就是力量项目）",
-            "url": "http://www.kipp.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.kipp.org/",
-            "status": "listed",
-            "rawText": "KIPP: Knowledge Is Power Program（知识就是力量项目）（全美最成功的特许学校体系，目前KIPP在21个州和地区开设了109所分校，受惠的“穷孩子”超过32000个。而从1990年，特许学校在公立学校系统改革受阻的背景下兴起至今，已经有5000所在全美各地展开过尝试。）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "KIPP: Knowledge Is Power Program（知识就是力量项目）",
-                "url": "http://www.kipp.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.kipp.org/"
-              },
-              {
-                "type": "text",
-                "text": "（全美最成功的特许学校体系，目前KIPP在21个州和地区开设了109所分校，受惠的“穷孩子”超过32000个。而从1990年，特许学校在公立学校系统改革受阻的背景下兴起至今，已经有5000所在全美各地展开过尝试。）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "香港乐施会",
-            "url": "http://www.oxfam.org.hk/sc/globalcitizenshipeducation.aspx",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.oxfam.org.hk/sc/globalcitizenshipeducation.aspx",
-            "status": "listed",
-            "rawText": "香港乐施会（世界公民教育，发展教育/贫穷议题的互动，发展教育资源图书馆，无穷校园CyberSchool）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "香港乐施会",
-                "url": "http://www.oxfam.org.hk/sc/globalcitizenshipeducation.aspx",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.oxfam.org.hk/sc/globalcitizenshipeducation.aspx"
-              },
-              {
-                "type": "text",
-                "text": "（世界公民教育，发展教育/贫穷议题的互动，发展教育资源图书馆，无穷校园CyberSchool）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "联合国教科文组织的教育统计",
-            "url": "http://www.uis.unesco.org/Education/Pages/default.aspx",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.uis.unesco.org/Education/Pages/default.aspx",
-            "status": "listed",
-            "rawText": "联合国教科文组织的教育统计",
-            "segments": [
-              {
-                "type": "link",
-                "text": "联合国教科文组织的教育统计",
-                "url": "http://www.uis.unesco.org/Education/Pages/default.aspx",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.uis.unesco.org/Education/Pages/default.aspx"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "eldis的教育主题资源",
-            "url": "http://www.eldis.org/go/topics/resource-guides/education/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.eldis.org/go/topics/resource-guides/education/",
-            "status": "listed",
-            "rawText": "eldis的教育主题资源（Eldis aims to share the best in development, policy, practice and research）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "eldis的教育主题资源",
-                "url": "http://www.eldis.org/go/topics/resource-guides/education/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.eldis.org/go/topics/resource-guides/education/"
-              },
-              {
-                "type": "text",
-                "text": "（Eldis aims to share the best in development, policy, practice and research）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "Right to Education",
-            "url": "http://www.right-to-education.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.right-to-education.org/",
-            "status": "listed",
-            "rawText": "Right to Education（弱势群体或面向处境不利者提供的教育）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "Right to Education",
-                "url": "http://www.right-to-education.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.right-to-education.org/"
-              },
-              {
-                "type": "text",
-                "text": "（弱势群体或面向处境不利者提供的教育）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "解放儿童",
-            "url": "http://freethechildren.com/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://freethechildren.com/",
-            "status": "listed",
-            "rawText": "解放儿童（95年由12个12岁的儿童发起，提出“孩子帮孩子”的口号）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "解放儿童",
-                "url": "http://freethechildren.com/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://freethechildren.com/"
-              },
-              {
-                "type": "text",
-                "text": "（95年由12个12岁的儿童发起，提出“孩子帮孩子”的口号）"
-              }
-            ],
-            "children": []
+            "type": "text",
+            "text": "（爱的书库，班级阅读）"
           }
         ],
-        "groups": []
+        "children": [],
+        "groupTag": "图书室与阅读资源"
       },
       {
-        "id": "ngo-2-2",
-        "title": "新锐项目",
-        "intro": [],
-        "items": [
+        "name": "乡村教育促进会（OCEF）",
+        "url": "http://www.ruralchina.org/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "乡村教育促进会（OCEF）（图书室和阅读项目，综合实践课，乡村少儿文化研究）",
+        "segments": [
           {
-            "name": "WISE Awards",
-            "url": "http://www.wise-qatar.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.wise-qatar.org/",
-            "status": "listed",
-            "rawText": "WISE Awards（世界教育创新峰会：World Innovation Summit for Education，卡塔尔）| 网易公开课_WISE教育创新专区",
-            "segments": [
-              {
-                "type": "link",
-                "text": "WISE Awards",
-                "url": "http://www.wise-qatar.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.wise-qatar.org/"
-              },
-              {
-                "type": "text",
-                "text": "（世界教育创新峰会：World Innovation Summit for Education，卡塔尔）| "
-              },
-              {
-                "type": "link",
-                "text": "网易公开课_WISE教育创新专区",
-                "url": "http://open.163.com/special/openclass/wise.html",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://open.163.com/special/openclass/wise.html"
-              }
-            ],
-            "children": []
+            "type": "link",
+            "text": "乡村教育促进会（OCEF）",
+            "url": "http://www.ruralchina.org/",
+            "archiveUrl": null
           },
           {
-            "name": "Vigyan Ashram（学生之家）",
-            "url": "http://www.vigyanashram.com/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.vigyanashram.com/",
-            "status": "listed",
-            "rawText": "Vigyan Ashram（学生之家）（印度乡村科学教育，Fab Lab）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "Vigyan Ashram（学生之家）",
-                "url": "http://www.vigyanashram.com/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.vigyanashram.com/"
-              },
-              {
-                "type": "text",
-                "text": "（印度乡村科学教育，Fab Lab）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "Agastya",
-            "url": "http://www.agastyal.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.agastyal.org/",
-            "status": "listed",
-            "rawText": "Agastya（印度乡村科学教育）：Sparking Creativity in Rural India!",
-            "segments": [
-              {
-                "type": "link",
-                "text": "Agastya",
-                "url": "http://www.agastyal.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.agastyal.org/"
-              },
-              {
-                "type": "text",
-                "text": "（印度乡村科学教育）：Sparking Creativity in Rural India!"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "等待超人",
-            "url": "http://waitingforsuperman.com/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://waitingforsuperman.com/",
-            "status": "listed",
-            "rawText": "等待超人（Waiting for Superman）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "等待超人",
-                "url": "http://waitingforsuperman.com/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://waitingforsuperman.com/"
-              },
-              {
-                "type": "text",
-                "text": "（Waiting for Superman）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "教育乌托邦",
-            "url": "http://edutopia.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://edutopia.org/",
-            "status": "listed",
-            "rawText": "教育乌托邦（Edutopia）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "教育乌托邦",
-                "url": "http://edutopia.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://edutopia.org/"
-              },
-              {
-                "type": "text",
-                "text": "（Edutopia）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "选择捐赠",
-            "url": "http://www.donorschoose.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.donorschoose.org/",
-            "status": "listed",
-            "rawText": "选择捐赠（Donors Choose）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "选择捐赠",
-                "url": "http://www.donorschoose.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.donorschoose.org/"
-              },
-              {
-                "type": "text",
-                "text": "（Donors Choose）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "Khan Academy",
-            "url": "http://www.khanacademy.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.khanacademy.org/",
-            "status": "listed",
-            "rawText": "Khan Academy（墙外）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "Khan Academy",
-                "url": "http://www.khanacademy.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.khanacademy.org/"
-              },
-              {
-                "type": "text",
-                "text": "（墙外）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "Classroom 2.0",
-            "url": "http://www.classroom20.com/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.classroom20.com/",
-            "status": "listed",
-            "rawText": "Classroom 2.0",
-            "segments": [
-              {
-                "type": "link",
-                "text": "Classroom 2.0",
-                "url": "http://www.classroom20.com/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.classroom20.com/"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "MadeHow",
-            "url": "http://www.madehow.com/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.madehow.com/",
-            "status": "listed",
-            "rawText": "MadeHow（产品是怎么制造出来的）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "MadeHow",
-                "url": "http://www.madehow.com/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.madehow.com/"
-              },
-              {
-                "type": "text",
-                "text": "（产品是怎么制造出来的）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "把相机交给孩子",
-            "url": "http://www.kids-with-cameras.org/home/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.kids-with-cameras.org/home/",
-            "status": "listed",
-            "rawText": "把相机交给孩子",
-            "segments": [
-              {
-                "type": "link",
-                "text": "把相机交给孩子",
-                "url": "http://www.kids-with-cameras.org/home/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.kids-with-cameras.org/home/"
-              }
-            ],
-            "children": []
+            "type": "text",
+            "text": "（图书室和阅读项目，综合实践课，乡村少儿文化研究）"
           }
         ],
-        "groups": []
+        "children": [],
+        "groupTag": "图书室与阅读资源"
       },
       {
-        "id": "ngo-2-3",
-        "title": "其他项目",
-        "intro": [],
-        "items": [
+        "name": "海外中国教育基金会（RCEF）",
+        "url": "http://www.ocef.org/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "海外中国教育基金会（RCEF）（图书馆，教师项目）",
+        "segments": [
           {
-            "name": "另立全球化知识合作社",
-            "url": "http://www.alter-globalization.org.tw/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.alter-globalization.org.tw/",
-            "status": "listed",
-            "rawText": "另立全球化知识合作社",
-            "segments": [
-              {
-                "type": "link",
-                "text": "另立全球化知识合作社",
-                "url": "http://www.alter-globalization.org.tw/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.alter-globalization.org.tw/"
-              }
-            ],
-            "children": []
+            "type": "link",
+            "text": "海外中国教育基金会（RCEF）",
+            "url": "http://www.ocef.org/",
+            "archiveUrl": null
           },
           {
-            "name": "阅读之家（Room to Read）",
-            "url": "http://www.roomtoread.org/Page.aspx?pid=279",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.roomtoread.org/Page.aspx?pid=279",
-            "status": "listed",
-            "rawText": "阅读之家（Room to Read） | 参Our Story | 另参《离开微软，改变世界》（图书室，援建学校）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "阅读之家（Room to Read）",
-                "url": "http://www.roomtoread.org/Page.aspx?pid=279",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.roomtoread.org/Page.aspx?pid=279"
-              },
-              {
-                "type": "text",
-                "text": " | 参"
-              },
-              {
-                "type": "link",
-                "text": "Our Story",
-                "url": "http://www.roomtoread.org/page.aspx?pid=410",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.roomtoread.org/page.aspx?pid=410"
-              },
-              {
-                "type": "text",
-                "text": " | 另参《"
-              },
-              {
-                "type": "link",
-                "text": "离开微软，改变世界",
-                "url": "http://book.douban.com/subject/2159830/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://book.douban.com/subject/2159830/"
-              },
-              {
-                "type": "text",
-                "text": "》（图书室，援建学校）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "BRAC",
-            "url": "http://www.brac.net/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.brac.net/",
-            "status": "listed",
-            "rawText": "BRAC（墙外） （孟加拉、阿富汗和非洲地区）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "BRAC",
-                "url": "http://www.brac.net/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.brac.net/"
-              },
-              {
-                "type": "text",
-                "text": "（墙外） （孟加拉、阿富汗和非洲地区）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "ASHA",
-            "url": "http://www.ashanet.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.ashanet.org/",
-            "status": "listed",
-            "rawText": "ASHA（印度）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "ASHA",
-                "url": "http://www.ashanet.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.ashanet.org/"
-              },
-              {
-                "type": "text",
-                "text": "（印度）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "Agastya International Foundation",
-            "url": "http://agastya.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://agastya.org/",
-            "status": "listed",
-            "rawText": "Agastya International Foundation（印度，科学教育）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "Agastya International Foundation",
-                "url": "http://agastya.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://agastya.org/"
-              },
-              {
-                "type": "text",
-                "text": "（印度，科学教育）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "Aflatoun Child Social & Financial Education",
-            "url": "http://aflatoun.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://aflatoun.org/",
-            "status": "listed",
-            "rawText": "Aflatoun Child Social & Financial Education",
-            "segments": [
-              {
-                "type": "link",
-                "text": "Aflatoun Child Social & Financial Education",
-                "url": "http://aflatoun.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://aflatoun.org/"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "Save the Children",
-            "url": "http://www.savethechildren.org.uk/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.savethechildren.org.uk/",
-            "status": "listed",
-            "rawText": "Save the Children",
-            "segments": [
-              {
-                "type": "link",
-                "text": "Save the Children",
-                "url": "http://www.savethechildren.org.uk/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.savethechildren.org.uk/"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "Global Campaign for Education",
-            "url": "http://www.campaignforeducation.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.campaignforeducation.org/",
-            "status": "listed",
-            "rawText": "Global Campaign for Education",
-            "segments": [
-              {
-                "type": "link",
-                "text": "Global Campaign for Education",
-                "url": "http://www.campaignforeducation.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.campaignforeducation.org/"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "Girls and Women",
-            "url": "http://www.girlsandwomen.com/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.girlsandwomen.com/",
-            "status": "listed",
-            "rawText": "Girls and Women",
-            "segments": [
-              {
-                "type": "link",
-                "text": "Girls and Women",
-                "url": "http://www.girlsandwomen.com/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.girlsandwomen.com/"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "Idasa",
-            "url": "http://www.idasa.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.idasa.org/",
-            "status": "listed",
-            "rawText": "Idasa（待查）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "Idasa",
-                "url": "http://www.idasa.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.idasa.org/"
-              },
-              {
-                "type": "text",
-                "text": "（待查）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "Sudbury Valley School",
-            "url": "http://en.wikipedia.org/wiki/Sudbury_Valley_School",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://en.wikipedia.org/wiki/Sudbury_Valley_School",
-            "status": "listed",
-            "rawText": "Sudbury Valley School（瑟谷学校） | Subury Model（by迷思mythmist推荐）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "Sudbury Valley School",
-                "url": "http://en.wikipedia.org/wiki/Sudbury_Valley_School",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://en.wikipedia.org/wiki/Sudbury_Valley_School"
-              },
-              {
-                "type": "text",
-                "text": "（瑟谷学校） | "
-              },
-              {
-                "type": "link",
-                "text": "Subury Model",
-                "url": "http://en.wikipedia.org/wiki/Sudbury_school",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://en.wikipedia.org/wiki/Sudbury_school"
-              },
-              {
-                "type": "text",
-                "text": "（by"
-              },
-              {
-                "type": "link",
-                "text": "迷思mythmist",
-                "url": "http://weibo.com/1921808045/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://weibo.com/1921808045/"
-              },
-              {
-                "type": "text",
-                "text": "推荐）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "种籽学苑",
-            "url": "http://www.seedling.tw/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.seedling.tw/",
-            "status": "listed",
-            "rawText": "种籽学苑 | 李雅卿_维基百科 | 台北市自主学习试验计划·学生手册 | 自主学习促进会的自学地图 | 台湾另类学校的链接 | 国际民主教育网 | 在家上学_维基百科 | 民主学校_维基百科 | 另类教育_危机百科",
-            "segments": [
-              {
-                "type": "link",
-                "text": "种籽学苑",
-                "url": "http://www.seedling.tw/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.seedling.tw/"
-              },
-              {
-                "type": "text",
-                "text": " | "
-              },
-              {
-                "type": "link",
-                "text": "李雅卿_维基百科",
-                "url": "http://zh.wikipedia.org/wiki/%E6%9D%8E%E9%9B%85%E5%8D%BF",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://zh.wikipedia.org/wiki/%E6%9D%8E%E9%9B%85%E5%8D%BF"
-              },
-              {
-                "type": "text",
-                "text": " | "
-              },
-              {
-                "type": "link",
-                "text": "台北市自主学习试验计划·学生手册",
-                "url": "http://www.alearn.org.tw/alearn_schools/st_handbook/index.html",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.alearn.org.tw/alearn_schools/st_handbook/index.html"
-              },
-              {
-                "type": "text",
-                "text": " | 自主学习促进会的"
-              },
-              {
-                "type": "link",
-                "text": "自学地图",
-                "url": "http://www.alearn.org.tw/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.alearn.org.tw/"
-              },
-              {
-                "type": "text",
-                "text": " | 台湾另类学校的"
-              },
-              {
-                "type": "link",
-                "text": "链接",
-                "url": "http://www.alearn.org.tw/mag/doc/b000201.htm",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.alearn.org.tw/mag/doc/b000201.htm"
-              },
-              {
-                "type": "text",
-                "text": " | "
-              },
-              {
-                "type": "link",
-                "text": "国际民主教育网",
-                "url": "http://www.educationrevolution.org/demschool.html",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.educationrevolution.org/demschool.html"
-              },
-              {
-                "type": "text",
-                "text": " | "
-              },
-              {
-                "type": "link",
-                "text": "在家上学_维基百科",
-                "url": "http://zh.wikipedia.org/wiki/%E5%9C%A8%E5%AE%B6%E8%87%AA%E5%AD%B8",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://zh.wikipedia.org/wiki/%E5%9C%A8%E5%AE%B6%E8%87%AA%E5%AD%B8"
-              },
-              {
-                "type": "text",
-                "text": " | "
-              },
-              {
-                "type": "link",
-                "text": "民主学校_维基百科",
-                "url": "http://zh.wikipedia.org/wiki/%E6%B0%91%E4%B8%BB%E5%AD%B8%E6%A0%A1",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://zh.wikipedia.org/wiki/%E6%B0%91%E4%B8%BB%E5%AD%B8%E6%A0%A1"
-              },
-              {
-                "type": "text",
-                "text": " | "
-              },
-              {
-                "type": "link",
-                "text": "另类教育_危机百科",
-                "url": "http://zh.wikipedia.org/wiki/%E5%8F%A6%E7%B1%BB%E5%AD%A6%E6%A0%A1",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://zh.wikipedia.org/wiki/%E5%8F%A6%E7%B1%BB%E5%AD%A6%E6%A0%A1"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "Bookstart",
-            "url": "http://www.bookstart.org.uk/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.bookstart.org.uk/",
-            "status": "listed",
-            "rawText": "Bookstart：inspiring a love of books in every child（哈哈姐推荐的儿童阅读网站）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "Bookstart",
-                "url": "http://www.bookstart.org.uk/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.bookstart.org.uk/"
-              },
-              {
-                "type": "text",
-                "text": "：inspiring a love of books in every child（哈哈姐推荐的儿童阅读网站）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "BookTime",
-            "url": "http://www.booktime.org.uk/sitemap/#/d/readingjourney/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.booktime.org.uk/sitemap/#/d/readingjourney/",
-            "status": "listed",
-            "rawText": "BookTime（哈哈姐推荐的儿童阅读网站）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "BookTime",
-                "url": "http://www.booktime.org.uk/sitemap/#/d/readingjourney/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.booktime.org.uk/sitemap/#/d/readingjourney/"
-              },
-              {
-                "type": "text",
-                "text": "（哈哈姐推荐的儿童阅读网站）"
-              }
-            ],
-            "children": []
+            "type": "text",
+            "text": "（图书馆，教师项目）"
           }
         ],
-        "groups": []
+        "children": [],
+        "groupTag": "图书室与阅读资源"
+      },
+      {
+        "name": "青树教育基金会",
+        "url": "http://www.evergreeneducation.org/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "青树教育基金会（图书馆）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "青树教育基金会",
+            "url": "http://www.evergreeneducation.org/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（图书馆）"
+          }
+        ],
+        "children": [],
+        "groupTag": "图书室与阅读资源"
+      },
+      {
+        "name": "微笑图书室",
+        "url": "http://www.smilinglibrary.org/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "微笑图书室",
+        "segments": [
+          {
+            "type": "link",
+            "text": "微笑图书室",
+            "url": "http://www.smilinglibrary.org/",
+            "archiveUrl": null
+          }
+        ],
+        "children": [],
+        "groupTag": "图书室与阅读资源"
+      },
+      {
+        "name": "梦想行动",
+        "url": "http://www.dreamcorps.org/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "梦想行动（图书室，海外志愿者网络）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "梦想行动",
+            "url": "http://www.dreamcorps.org/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（图书室，海外志愿者网络）"
+          }
+        ],
+        "children": [],
+        "groupTag": "图书室与阅读资源"
+      },
+      {
+        "name": "立人乡村图书馆",
+        "url": "http://www.xctsg.org/",
+        "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.xctsg.org/",
+        "status": "archived",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "立人乡村图书馆 ｜ 李英强的立人教育札记（图书室，公民教育）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "立人乡村图书馆",
+            "url": "http://www.xctsg.org/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": " ｜ "
+          },
+          {
+            "type": "link",
+            "text": "李英强的立人教育札记",
+            "url": "http://blog.sina.com.cn/lirenjiaoyu",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（图书室，公民教育）"
+          }
+        ],
+        "children": [],
+        "groupTag": "图书室与阅读资源"
+      },
+      {
+        "name": "爱心传递慈善基金会（PLP）·蒲公英图书馆",
+        "url": "http://passlove.org/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "爱心传递慈善基金会（PLP）·蒲公英图书馆（图书馆，儿童绘本，海外志愿者网络）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "爱心传递慈善基金会（PLP）·蒲公英图书馆",
+            "url": "http://passlove.org/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（图书馆，儿童绘本，海外志愿者网络）"
+          }
+        ],
+        "children": [],
+        "groupTag": "图书室与阅读资源"
+      },
+      {
+        "name": "健华图书馆",
+        "url": "http://lib.nit.net.cn/jianhua/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "健华图书馆（图书馆，海外捐助网络）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "健华图书馆",
+            "url": "http://lib.nit.net.cn/jianhua/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（图书馆，海外捐助网络）"
+          }
+        ],
+        "children": [],
+        "groupTag": "图书室与阅读资源"
+      },
+      {
+        "name": "西雅图明日中华教育基金会",
+        "url": "http://www.chinatomorrow.org/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "西雅图明日中华教育基金会（乡村图书馆，教师培训，校舍援建）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "西雅图明日中华教育基金会",
+            "url": "http://www.chinatomorrow.org/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（乡村图书馆，教师培训，校舍援建）"
+          }
+        ],
+        "children": [],
+        "groupTag": "图书室与阅读资源"
+      },
+      {
+        "name": "格桑花西部助学",
+        "url": "http://www.gesanghua.org/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "格桑花西部助学（图书室，一对一资助平台）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "格桑花西部助学",
+            "url": "http://www.gesanghua.org/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（图书室，一对一资助平台）"
+          }
+        ],
+        "children": [],
+        "groupTag": "图书室与阅读资源"
+      },
+      {
+        "name": "启明书社",
+        "url": "http://www.sunriselibrary.org/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "启明书社",
+        "segments": [
+          {
+            "type": "link",
+            "text": "启明书社",
+            "url": "http://www.sunriselibrary.org/",
+            "archiveUrl": null
+          }
+        ],
+        "children": [],
+        "groupTag": "图书室与阅读资源"
+      },
+      {
+        "name": "真爱梦想基金会",
+        "url": "http://www.adream.org/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "真爱梦想基金会（图书室，梦想课）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "真爱梦想基金会",
+            "url": "http://www.adream.org/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（图书室，梦想课）"
+          }
+        ],
+        "children": [],
+        "groupTag": "图书室与阅读资源"
+      },
+      {
+        "name": "麦田计划",
+        "url": "http://www.mowo.cn/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "麦田计划（图书馆，庞大的志愿者网络）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "麦田计划",
+            "url": "http://www.mowo.cn/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（图书馆，庞大的志愿者网络）"
+          }
+        ],
+        "children": [],
+        "groupTag": "图书室与阅读资源"
+      },
+      {
+        "name": "乐助会",
+        "url": "http://www.ahelp.cn/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "乐助会（乐助图书室）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "乐助会",
+            "url": "http://www.ahelp.cn/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（乐助图书室）"
+          }
+        ],
+        "children": [],
+        "groupTag": "图书室与阅读资源"
+      },
+      {
+        "name": "广州小蜜蜂文化传播中心",
+        "url": "http://www.littlebee.org.cn/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "广州小蜜蜂文化传播中心（小蜜蜂图书馆、爱心中国行计划/支教、青年成长计划）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "广州小蜜蜂文化传播中心",
+            "url": "http://www.littlebee.org.cn/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（小蜜蜂图书馆、爱心中国行计划/支教、青年成长计划）"
+          }
+        ],
+        "children": [],
+        "groupTag": "图书室与阅读资源"
+      },
+      {
+        "name": "担当者行动",
+        "url": "http://www.dandang.org/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": true,
+        "rawText": "担当者行动（班级图书角，科学盒子课程，橡果书院）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "担当者行动",
+            "url": "http://www.dandang.org/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（班级图书角，科学盒子课程，橡果书院）"
+          }
+        ],
+        "children": [],
+        "groupTag": "图书室与阅读资源"
+      },
+      {
+        "name": "纯山教育基金会",
+        "url": "http://www.chunshan.org/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "纯山教育基金会（乡村图书馆，大学生资助）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "纯山教育基金会",
+            "url": "http://www.chunshan.org/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（乡村图书馆，大学生资助）"
+          }
+        ],
+        "children": [],
+        "groupTag": "图书室与阅读资源"
+      },
+      {
+        "name": "华益助弱服务中心",
+        "url": "http://www.huayicn.org/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "华益助弱服务中心（图书室，自主管理）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "华益助弱服务中心",
+            "url": "http://www.huayicn.org/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（图书室，自主管理）"
+          }
+        ],
+        "children": [],
+        "groupTag": "图书室与阅读资源"
+      },
+      {
+        "name": "农家女文化发展中心",
+        "url": "http://www.nongjianv.org/web/Html/njnshsh/index.html",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "农家女文化发展中心（农家女书社）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "农家女文化发展中心",
+            "url": "http://www.nongjianv.org/web/Html/njnshsh/index.html",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（农家女书社）"
+          }
+        ],
+        "children": [],
+        "groupTag": "图书室与阅读资源"
+      },
+      {
+        "name": "北京桂馨慈善基金会",
+        "url": "http://www.greenandshine.org/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": true,
+        "rawText": "北京桂馨慈善基金会（乡村图书室，乡村科学课教师培训，桂馨之桥奖学金）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "北京桂馨慈善基金会",
+            "url": "http://www.greenandshine.org/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（乡村图书室，乡村科学课教师培训，桂馨之桥奖学金）"
+          }
+        ],
+        "children": [],
+        "groupTag": "图书室与阅读资源"
+      },
+      {
+        "name": "一书一时代",
+        "url": "http://www.library-project.org/zhongwen/about_us.html",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "一书一时代（支持中国和越南的图书馆项目）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "一书一时代",
+            "url": "http://www.library-project.org/zhongwen/about_us.html",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（支持中国和越南的图书馆项目）"
+          }
+        ],
+        "children": [],
+        "groupTag": "图书室与阅读资源"
+      },
+      {
+        "name": "棒棒糖儿童阅读导航",
+        "url": "http://blog.sina.com.cn/51duorg",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "棒棒糖儿童阅读导航",
+        "segments": [
+          {
+            "type": "link",
+            "text": "棒棒糖儿童阅读导航",
+            "url": "http://blog.sina.com.cn/51duorg",
+            "archiveUrl": null
+          }
+        ],
+        "children": [],
+        "groupTag": "图书室与阅读资源"
+      },
+      {
+        "name": "天下溪教育文化发展中心",
+        "url": "http://www.brooks.ngo.cn/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "天下溪教育文化发展中心（公益图书采购、乡土教材开发）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "天下溪教育文化发展中心",
+            "url": "http://www.brooks.ngo.cn/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（公益图书采购、乡土教材开发）"
+          }
+        ],
+        "children": [],
+        "groupTag": "图书室与阅读资源"
+      },
+      {
+        "name": "快乐阅读咨询",
+        "url": "http://t.sina.com.cn/kuaileyuedu",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "快乐阅读咨询（建馆咨询，地方助学委员会）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "快乐阅读咨询",
+            "url": "http://t.sina.com.cn/kuaileyuedu",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（建馆咨询，地方助学委员会）"
+          }
+        ],
+        "children": [],
+        "groupTag": "图书室与阅读资源"
+      },
+      {
+        "name": "一公斤捐书网",
+        "url": "http://1kgbook.org/",
+        "archiveUrl": "https://web.archive.org/web/20240616053520/http://1kgbook.org/",
+        "status": "archived",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "一公斤捐书网（图书管理软件，已挂起）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "一公斤捐书网",
+            "url": "http://1kgbook.org/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（图书管理软件，已挂起）"
+          }
+        ],
+        "children": [],
+        "groupTag": "图书室与阅读资源"
+      },
+      {
+        "name": "多背一公斤",
+        "url": "http://1kg.org/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": true,
+        "rawText": "多背一公斤 ｜ 爱聚 ｜ 盒子工厂（乡村学校信息平台，一公斤盒子）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "多背一公斤",
+            "url": "http://1kg.org/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": " ｜ "
+          },
+          {
+            "type": "link",
+            "text": "爱聚",
+            "url": "http://igeey.com/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": " ｜ "
+          },
+          {
+            "type": "link",
+            "text": "盒子工厂",
+            "url": "http://bigboxfactory.com/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（乡村学校信息平台，一公斤盒子）"
+          }
+        ],
+        "children": [],
+        "groupTag": "图书室与阅读资源"
+      },
+      {
+        "name": "我们的自由天空",
+        "url": "http://www.ourfreesky.org/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "我们的自由天空（支教，图书室）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "我们的自由天空",
+            "url": "http://www.ourfreesky.org/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（支教，图书室）"
+          }
+        ],
+        "children": [],
+        "groupTag": "图书室与阅读资源"
+      },
+      {
+        "name": "贵州人公益行动网络",
+        "url": "http://www.guizhouren.net/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "贵州人公益行动网络（支教，图书室，助学）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "贵州人公益行动网络",
+            "url": "http://www.guizhouren.net/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（支教，图书室，助学）"
+          }
+        ],
+        "children": [],
+        "groupTag": "图书室与阅读资源"
+      },
+      {
+        "name": "守望志愿团体",
+        "url": "http://www.tohope.net/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "守望志愿团体（ToHope 奖学金，一对一资助，课外书计划）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "守望志愿团体",
+            "url": "http://www.tohope.net/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（ToHope 奖学金，一对一资助，课外书计划）"
+          }
+        ],
+        "children": [],
+        "groupTag": "图书室与阅读资源"
+      },
+      {
+        "name": "壹个村小",
+        "url": "http://www.one-school.org/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "壹个村小（一对一资助、图书室、支教）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "壹个村小",
+            "url": "http://www.one-school.org/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（一对一资助、图书室、支教）"
+          }
+        ],
+        "children": [],
+        "groupTag": "图书室与阅读资源"
+      },
+      {
+        "name": "满天星青少年公益发展中心",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": true,
+        "rawText": "满天星青少年公益发展中心：星囊阅读包、县域儿童阅读推广联盟、分级阅读课程；\"阅同行计划\"发起方；2024 取得公募资质。starscn.org",
+        "segments": [
+          {
+            "type": "text",
+            "text": "满天星青少年公益发展中心：星囊阅读包、县域儿童阅读推广联盟、分级阅读课程；\"阅同行计划\"发起方；2024 取得公募资质。starscn.org"
+          }
+        ],
+        "children": [],
+        "groupTag": "新增资源开发机构"
+      },
+      {
+        "name": "上海多阅公益",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "上海多阅公益（多阅阅读桥）：书香城市、苗苗阅读、远程阅读课；服务云南等地 30 校 4.1 万儿童。",
+        "segments": [
+          {
+            "type": "text",
+            "text": "上海多阅公益（多阅阅读桥）：书香城市、苗苗阅读、远程阅读课；服务云南等地 30 校 4.1 万儿童。"
+          }
+        ],
+        "children": [],
+        "groupTag": "新增资源开发机构"
+      },
+      {
+        "name": "成都书语公益",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "成都书语公益（书语小屋）：社区儿童阅读空间，居民志愿运营，好公益平台。",
+        "segments": [
+          {
+            "type": "text",
+            "text": "成都书语公益（书语小屋）：社区儿童阅读空间，居民志愿运营，好公益平台。"
+          }
+        ],
+        "children": [],
+        "groupTag": "新增资源开发机构"
+      },
+      {
+        "name": "亲近母语公益",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "亲近母语公益（星星点灯书香校园）、远川教育阅读研究院",
+        "segments": [
+          {
+            "type": "text",
+            "text": "亲近母语公益（星星点灯书香校园）、远川教育阅读研究院"
+          }
+        ],
+        "children": [],
+        "groupTag": "新增资源开发机构"
+      },
+      {
+        "name": "浙江三门有为图书馆",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "浙江三门有为图书馆：社区图书馆。",
+        "segments": [
+          {
+            "type": "text",
+            "text": "浙江三门有为图书馆：社区图书馆。"
+          }
+        ],
+        "children": [],
+        "groupTag": "新增资源开发机构"
+      },
+      {
+        "name": "是光四季诗歌",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": true,
+        "rawText": "是光四季诗歌（大山里的小诗人）：以现代诗歌做乡村儿童情感表达；覆盖 30 省、4000+ 教师、22 万+ 学生。",
+        "segments": [
+          {
+            "type": "text",
+            "text": "是光四季诗歌（大山里的小诗人）：以现代诗歌做乡村儿童情感表达；覆盖 30 省、4000+ 教师、22 万+ 学生。"
+          }
+        ],
+        "children": [],
+        "groupTag": "新增资源开发机构"
+      },
+      {
+        "name": "上海晨光公益基金会",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": true,
+        "rawText": "上海晨光公益基金会（美时美课）：标准化视频教案 + 课程包、\"心理+美育\"；覆盖 1076 所乡村小学。",
+        "segments": [
+          {
+            "type": "text",
+            "text": "上海晨光公益基金会（美时美课）：标准化视频教案 + 课程包、\"心理+美育\"；覆盖 1076 所乡村小学。"
+          }
+        ],
+        "children": [],
+        "groupTag": "新增资源开发机构"
+      },
+      {
+        "name": "田字格公益",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": true,
+        "rawText": "田字格公益：肖诗坚创办；乡土人本教育、\"吾乡吾土\"丛书、\"1+5\"课程。",
+        "segments": [
+          {
+            "type": "text",
+            "text": "田字格公益：肖诗坚创办；乡土人本教育、\"吾乡吾土\"丛书、\"1+5\"课程。"
+          }
+        ],
+        "children": [],
+        "groupTag": "新增资源开发机构"
+      },
+      {
+        "name": "向荣公益基金会",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "向荣公益基金会：\"乡土育未来\"、\"云上的诗田\"乡村诗教；2023 十大华夏公益项目。",
+        "segments": [
+          {
+            "type": "text",
+            "text": "向荣公益基金会：\"乡土育未来\"、\"云上的诗田\"乡村诗教；2023 十大华夏公益项目。"
+          }
+        ],
+        "children": [],
+        "groupTag": "新增资源开发机构"
+      },
+      {
+        "name": "简基金",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "简基金（乡村合唱美育）、浙江传爱公益基金会（艺术疗愈）、西安小葵花乡村儿童戏剧公益行",
+        "segments": [
+          {
+            "type": "text",
+            "text": "简基金（乡村合唱美育）、浙江传爱公益基金会（艺术疗愈）、西安小葵花乡村儿童戏剧公益行"
+          }
+        ],
+        "children": [],
+        "groupTag": "新增资源开发机构"
+      },
+      {
+        "name": "善淘 Buy42\"大问题小公民\"",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "善淘 Buy42\"大问题小公民\"：慈善通识教育课程。",
+        "segments": [
+          {
+            "type": "text",
+            "text": "善淘 Buy42\"大问题小公民\"：慈善通识教育课程。"
+          }
+        ],
+        "children": [],
+        "groupTag": "新增资源开发机构"
+      },
+      {
+        "name": "百道网",
+        "url": "http://ereading.bookdao.com/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "附：数字阅读导航（百道网，商业公司）",
+        "segments": [
+          {
+            "type": "text",
+            "text": "附：数字阅读导航（"
+          },
+          {
+            "type": "link",
+            "text": "百道网",
+            "url": "http://ereading.bookdao.com/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "，商业公司）"
+          }
+        ],
+        "children": [],
+        "groupTag": "新增资源开发机构"
       }
-    ]
+    ],
+    "subsections": []
   },
   {
     "id": "ngo-3",
     "library": "ngo",
-    "title": "慈善基金会",
+    "title": "教育专业发展与技术支持",
     "intro": [
       {
-        "text": "由于对慈善基金会的关注还很不够，所以哪些基金会专注于哪一块，尤其是哪些基金会专注于教育项目，还有待挖掘，许多基金会本身似乎也还在寻找自己的方向。（另注：部分“项目型基金会”，如滋根基金会、桂鑫慈善基金会、真爱梦想基金会等，因为部分项目在基金会事务中所占分量比较重，在上面汇总各类公益教育项目时已经纳入列表，这儿没有再添加。）",
+        "text": "不直接面对孩子，而是\"赋能赋能者\"——培训教师、研发教法、搭建教研网络、提供数字化/科学/AI 技术支持。",
         "segments": [
           {
             "type": "text",
-            "text": "由于对慈善基金会的关注还很不够，所以哪些基金会专注于哪一块，尤其是哪些基金会专注于教育项目，还有待挖掘，许多基金会本身似乎也还在寻找自己的方向。（另注：部分“项目型基金会”，如滋根基金会、桂鑫慈善基金会、真爱梦想基金会等，因为部分项目在基金会事务中所占分量比较重，在上面汇总各类公益教育项目时已经纳入列表，这儿没有再添加。）"
+            "text": "不直接面对孩子，而是\"赋能赋能者\"——培训教师、研发教法、搭建教研网络、提供数字化/科学/AI 技术支持。"
           }
         ]
       }
     ],
-    "items": [],
-    "subsections": [
+    "items": [
       {
-        "id": "ngo-3-1",
-        "title": "拟专项",
-        "intro": [],
-        "items": [
+        "name": "乡村教育促进会（OCEF）",
+        "url": "http://www.ruralchina.org/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "乡村教育促进会（OCEF）（关注课程和教学方法及乡村少儿文化研究）",
+        "segments": [
           {
-            "name": "心平公益基金会",
-            "url": "http://www.xinping.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.xinping.org/",
-            "status": "listed",
-            "rawText": "心平公益基金会（专注于图书馆项目）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "心平公益基金会",
-                "url": "http://www.xinping.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.xinping.org/"
-              },
-              {
-                "type": "text",
-                "text": "（专注于图书馆项目）"
-              }
-            ],
-            "children": []
+            "type": "link",
+            "text": "乡村教育促进会（OCEF）",
+            "url": "http://www.ruralchina.org/",
+            "archiveUrl": null
           },
           {
-            "name": "香港陈一心家族基金会",
-            "url": "http://www.chenyetsenfoundation.org/index_sc.html",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.chenyetsenfoundation.org/index_sc.html",
-            "status": "listed",
-            "rawText": "香港陈一心家族基金会（专注于儿童阅读和图书馆建设）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "香港陈一心家族基金会",
-                "url": "http://www.chenyetsenfoundation.org/index_sc.html",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.chenyetsenfoundation.org/index_sc.html"
-              },
-              {
-                "type": "text",
-                "text": "（专注于儿童阅读和图书馆建设）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "康运基金会",
-            "url": "http://blog.sina.com.cn/kangyunfoundation",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://blog.sina.com.cn/kangyunfoundation",
-            "status": "listed",
-            "rawText": "康运基金会",
-            "segments": [
-              {
-                "type": "link",
-                "text": "康运基金会",
-                "url": "http://blog.sina.com.cn/kangyunfoundation",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://blog.sina.com.cn/kangyunfoundation"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "华民慈善基金会",
-            "url": "http://www.chinahuamin.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.chinahuamin.org/",
-            "status": "listed",
-            "rawText": "华民慈善基金会（大学生就业扶助项目）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "华民慈善基金会",
-                "url": "http://www.chinahuamin.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.chinahuamin.org/"
-              },
-              {
-                "type": "text",
-                "text": "（"
-              },
-              {
-                "type": "link",
-                "text": "大学生就业扶助项目",
-                "url": "http://dxsjy.chinahuamin.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://dxsjy.chinahuamin.org/"
-              },
-              {
-                "type": "text",
-                "text": "）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "友成企业家扶贫基金会",
-            "url": "http://www.youcheng.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.youcheng.org/",
-            "status": "listed",
-            "rawText": "友成企业家扶贫基金会（友成大学）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "友成企业家扶贫基金会",
-                "url": "http://www.youcheng.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.youcheng.org/"
-              },
-              {
-                "type": "text",
-                "text": "（友成大学）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "光华基金会",
-            "url": "http://www.ghstf.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.ghstf.org/",
-            "status": "listed",
-            "rawText": "光华基金会（农家书屋，书海工程，新农村建设支持行动，专项基金）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "光华基金会",
-                "url": "http://www.ghstf.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.ghstf.org/"
-              },
-              {
-                "type": "text",
-                "text": "（"
-              },
-              {
-                "type": "link",
-                "text": "农家书屋",
-                "url": "http://www.zgnjsw.gov.cn/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.zgnjsw.gov.cn/"
-              },
-              {
-                "type": "text",
-                "text": "，"
-              },
-              {
-                "type": "link",
-                "text": "书海工程",
-                "url": "http://www.dobooks.net/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.dobooks.net/"
-              },
-              {
-                "type": "text",
-                "text": "，"
-              },
-              {
-                "type": "link",
-                "text": "新农村建设支持行动",
-                "url": "http://www.wzjz.org/newweb/index.asp",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.wzjz.org/newweb/index.asp"
-              },
-              {
-                "type": "text",
-                "text": "，"
-              },
-              {
-                "type": "link",
-                "text": "专项基金",
-                "url": "http://www.ghstf.org/2009-03-30-05-40-52.html",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.ghstf.org/2009-03-30-05-40-52.html"
-              },
-              {
-                "type": "text",
-                "text": "）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "中国青少年发展基金会",
-            "url": "http://www.cydf.org.cn/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.cydf.org.cn/",
-            "status": "listed",
-            "rawText": "中国青少年发展基金会",
-            "segments": [
-              {
-                "type": "link",
-                "text": "中国青少年发展基金会",
-                "url": "http://www.cydf.org.cn/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.cydf.org.cn/"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "中国少年儿童基金会",
-            "url": "http://www.cctf.org.cn/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.cctf.org.cn/",
-            "status": "listed",
-            "rawText": "中国少年儿童基金会 （春蕾计划，安康计划，教育资源援助）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "中国少年儿童基金会",
-                "url": "http://www.cctf.org.cn/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.cctf.org.cn/"
-              },
-              {
-                "type": "text",
-                "text": " （春蕾计划，安康计划，"
-              },
-              {
-                "type": "link",
-                "text": "教育资源援助",
-                "url": "http://cctf-org-cn.host400.cinternet.com.cn/ziyuan/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://cctf-org-cn.host400.cinternet.com.cn/ziyuan/"
-              },
-              {
-                "type": "text",
-                "text": "）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "宋庆龄基金会",
-            "url": "http://www.sclf.org/gysy/gyxmf/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.sclf.org/gysy/gyxmf/",
-            "status": "listed",
-            "rawText": "宋庆龄基金会",
-            "segments": [
-              {
-                "type": "link",
-                "text": "宋庆龄基金会",
-                "url": "http://www.sclf.org/gysy/gyxmf/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.sclf.org/gysy/gyxmf/"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "北京华育助学基金会",
-            "url": "http://www.huayv.org.cn/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.huayv.org.cn/",
-            "status": "listed",
-            "rawText": "北京华育助学基金会",
-            "segments": [
-              {
-                "type": "link",
-                "text": "北京华育助学基金会",
-                "url": "http://www.huayv.org.cn/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.huayv.org.cn/"
-              }
-            ],
-            "children": []
+            "type": "text",
+            "text": "（关注课程和教学方法及乡村少儿文化研究）"
           }
         ],
-        "groups": []
+        "children": [],
+        "groupTag": "教师培训与专业发展"
       },
       {
-        "id": "ngo-3-2",
-        "title": "综合",
-        "intro": [],
-        "items": [
+        "name": "西雅图明日中华教育基金会",
+        "url": "http://www.chinatomorrow.org/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "西雅图明日中华教育基金会（教师培训）",
+        "segments": [
           {
-            "name": "公益360网",
-            "url": "http://www.chinag360.com/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.chinag360.com/",
-            "status": "listed",
-            "rawText": "公益360网",
-            "segments": [
-              {
-                "type": "link",
-                "text": "公益360网",
-                "url": "http://www.chinag360.com/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.chinag360.com/"
-              }
-            ],
-            "children": []
+            "type": "link",
+            "text": "西雅图明日中华教育基金会",
+            "url": "http://www.chinatomorrow.org/",
+            "archiveUrl": null
           },
           {
-            "name": "南都基金会",
-            "url": "http://www.naradafoundation.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.naradafoundation.org/",
-            "status": "listed",
-            "rawText": "南都基金会",
-            "segments": [
-              {
-                "type": "link",
-                "text": "南都基金会",
-                "url": "http://www.naradafoundation.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.naradafoundation.org/"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "壹基金",
-            "url": "http://www.onefoundation.cn/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.onefoundation.cn/",
-            "status": "listed",
-            "rawText": "壹基金",
-            "segments": [
-              {
-                "type": "link",
-                "text": "壹基金",
-                "url": "http://www.onefoundation.cn/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.onefoundation.cn/"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "中国扶贫基金会",
-            "url": "http://www.fupin.org.cn/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.fupin.org.cn/",
-            "status": "listed",
-            "rawText": "中国扶贫基金会",
-            "segments": [
-              {
-                "type": "link",
-                "text": "中国扶贫基金会",
-                "url": "http://www.fupin.org.cn/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.fupin.org.cn/"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "中国妇女发展基金会",
-            "url": "http://www.cwdf.org.cn/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.cwdf.org.cn/",
-            "status": "listed",
-            "rawText": "中国妇女发展基金会",
-            "segments": [
-              {
-                "type": "link",
-                "text": "中国妇女发展基金会",
-                "url": "http://www.cwdf.org.cn/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.cwdf.org.cn/"
-              }
-            ],
-            "children": []
+            "type": "text",
+            "text": "（教师培训）"
           }
         ],
-        "groups": []
+        "children": [],
+        "groupTag": "教师培训与专业发展"
       },
       {
-        "id": "ngo-3-3",
-        "title": "相关论坛",
-        "intro": [],
-        "items": [
+        "name": "担当者行动",
+        "url": "http://www.dandang.org/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "担当者行动（橡果书院——阅读指导师成长平台）",
+        "segments": [
           {
-            "name": "非公募基金发展论坛",
-            "url": "http://www.cpff.org.cn/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.cpff.org.cn/",
-            "status": "listed",
-            "rawText": "非公募基金发展论坛·腾讯公益频道对第二届（2011）论坛的报道",
-            "segments": [
-              {
-                "type": "link",
-                "text": "非公募基金发展论坛",
-                "url": "http://www.cpff.org.cn/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.cpff.org.cn/"
-              },
-              {
-                "type": "text",
-                "text": "·"
-              },
-              {
-                "type": "link",
-                "text": "腾讯公益频道对第二届（2011）论坛的报道",
-                "url": "http://gongyi.qq.com/zt2010/cpff/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://gongyi.qq.com/zt2010/cpff/"
-              }
-            ],
-            "children": []
+            "type": "link",
+            "text": "担当者行动",
+            "url": "http://www.dandang.org/",
+            "archiveUrl": null
           },
           {
-            "name": "基金会中心网",
-            "url": "http://www.foundationcenter.org.cn/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.foundationcenter.org.cn/",
-            "status": "listed",
-            "rawText": "基金会中心网",
-            "segments": [
-              {
-                "type": "link",
-                "text": "基金会中心网",
-                "url": "http://www.foundationcenter.org.cn/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.foundationcenter.org.cn/"
-              }
-            ],
-            "children": []
+            "type": "text",
+            "text": "（橡果书院——阅读指导师成长平台）"
           }
         ],
-        "groups": []
+        "children": [],
+        "groupTag": "教师培训与专业发展"
       },
       {
-        "id": "ngo-3-4",
-        "title": "国际",
-        "intro": [],
-        "items": [
+        "name": "北京桂馨慈善基金会",
+        "url": "http://www.greenandshine.org/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": true,
+        "rawText": "北京桂馨慈善基金会（乡村科学课教师培训）",
+        "segments": [
           {
-            "name": "联合国儿童基金会",
-            "url": "http://www.unicef.org/chinese/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.unicef.org/chinese/",
-            "status": "listed",
-            "rawText": "联合国儿童基金会（UNICEF）| 相关资源：学生和教师 | 青年 | 发展专家",
-            "segments": [
-              {
-                "type": "link",
-                "text": "联合国儿童基金会",
-                "url": "http://www.unicef.org/chinese/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.unicef.org/chinese/"
-              },
-              {
-                "type": "text",
-                "text": "（UNICEF）| 相关资源："
-              },
-              {
-                "type": "link",
-                "text": "学生和教师",
-                "url": "http://www.unicef.org/chinese/siteguide/resources.html",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.unicef.org/chinese/siteguide/resources.html"
-              },
-              {
-                "type": "text",
-                "text": " | "
-              },
-              {
-                "type": "link",
-                "text": "青年",
-                "url": "http://www.unicef.org/chinese/siteguide/resources_20968.html",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.unicef.org/chinese/siteguide/resources_20968.html"
-              },
-              {
-                "type": "text",
-                "text": " | "
-              },
-              {
-                "type": "link",
-                "text": "发展专家",
-                "url": "http://www.unicef.org/chinese/siteguide/resources_development.html",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.unicef.org/chinese/siteguide/resources_development.html"
-              }
-            ],
-            "children": []
+            "type": "link",
+            "text": "北京桂馨慈善基金会",
+            "url": "http://www.greenandshine.org/",
+            "archiveUrl": null
           },
           {
-            "name": "福特基金会",
-            "url": "http://www.fordfoundation.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.fordfoundation.org/",
-            "status": "listed",
-            "rawText": "福特基金会 | 国际奖学金计划 （关注教育改革和文化多样性）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "福特基金会",
-                "url": "http://www.fordfoundation.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.fordfoundation.org/"
-              },
-              {
-                "type": "text",
-                "text": " | "
-              },
-              {
-                "type": "link",
-                "text": "国际奖学金计划",
-                "url": "http://www.china-ifp.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.china-ifp.org/"
-              },
-              {
-                "type": "text",
-                "text": " （关注教育改革和文化多样性）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "比尔和梅琳达·盖茨基金会",
-            "url": "http://www.gatesfoundation.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.gatesfoundation.org/",
-            "status": "listed",
-            "rawText": "比尔和梅琳达·盖茨基金会 | 搜狐专题",
-            "segments": [
-              {
-                "type": "link",
-                "text": "比尔和梅琳达·盖茨基金会",
-                "url": "http://www.gatesfoundation.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.gatesfoundation.org/"
-              },
-              {
-                "type": "text",
-                "text": " | "
-              },
-              {
-                "type": "link",
-                "text": "搜狐专题",
-                "url": "http://gongyi.sohu.com/bmgf/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://gongyi.sohu.com/bmgf/"
-              }
-            ],
-            "children": []
+            "type": "text",
+            "text": "（乡村科学课教师培训）"
           }
         ],
-        "groups": []
+        "children": [],
+        "groupTag": "教师培训与专业发展"
+      },
+      {
+        "name": "活知识立群社",
+        "url": "http://www.likecom.org/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "活知识立群社（四川灾区教师培训）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "活知识立群社",
+            "url": "http://www.likecom.org/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（四川灾区教师培训）"
+          }
+        ],
+        "children": [],
+        "groupTag": "教师培训与专业发展"
+      },
+      {
+        "name": "北京泓德中育文化发展中心",
+        "url": "http://www.hdzy.org/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "北京泓德中育文化发展中心（西部少数民族地区教师培训）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "北京泓德中育文化发展中心",
+            "url": "http://www.hdzy.org/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（西部少数民族地区教师培训）"
+          }
+        ],
+        "children": [],
+        "groupTag": "教师培训与专业发展"
+      },
+      {
+        "name": "崔永元公益基金",
+        "url": "http://www.xiaocui.org/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "崔永元公益基金（乡村教师培训）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "崔永元公益基金",
+            "url": "http://www.xiaocui.org/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（乡村教师培训）"
+          }
+        ],
+        "children": [],
+        "groupTag": "教师培训与专业发展"
+      },
+      {
+        "name": "为中国而教",
+        "url": "http://www.21tfc.org/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "为中国而教（支教，平民教育，教师发展）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "为中国而教",
+            "url": "http://www.21tfc.org/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（支教，平民教育，教师发展）"
+          }
+        ],
+        "children": [],
+        "groupTag": "教师培训与专业发展"
+      },
+      {
+        "name": "社区参与行动服务中心",
+        "url": "http://www.communityaction.org.cn/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "社区参与行动服务中心（议事规则与参与式培训）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "社区参与行动服务中心",
+            "url": "http://www.communityaction.org.cn/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（议事规则与参与式培训）"
+          }
+        ],
+        "children": [],
+        "groupTag": "教师培训与专业发展"
+      },
+      {
+        "name": "罗伯特议事规则",
+        "url": "http://hi.baidu.com/rrnr",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "罗伯特议事规则（参与式培训）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "罗伯特议事规则",
+            "url": "http://hi.baidu.com/rrnr",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（参与式培训）"
+          }
+        ],
+        "children": [],
+        "groupTag": "教师培训与专业发展"
+      },
+      {
+        "name": "未来教育家工作坊",
+        "url": "https://web.archive.org/web/20240616053520/http://simple-education.org/w/%E9%A6%96%E9%A1%B5",
+        "archiveUrl": "https://web.archive.org/web/20240616053520/http://simple-education.org/w/%E9%A6%96%E9%A1%B5",
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "未来教育家工作坊",
+        "segments": [
+          {
+            "type": "link",
+            "text": "未来教育家工作坊",
+            "url": "https://web.archive.org/web/20240616053520/http://simple-education.org/w/%E9%A6%96%E9%A1%B5",
+            "archiveUrl": null
+          }
+        ],
+        "children": [],
+        "groupTag": "教师培训与专业发展"
+      },
+      {
+        "name": "青椒计划",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": true,
+        "rawText": "青椒计划：友成企业家乡村发展基金会 + 北师大 2017 发起，一年制线上陪伴成长，重点特岗教师，已办至第十届。",
+        "segments": [
+          {
+            "type": "text",
+            "text": "青椒计划：友成企业家乡村发展基金会 + 北师大 2017 发起，一年制线上陪伴成长，重点特岗教师，已办至第十届。"
+          }
+        ],
+        "children": [],
+        "groupTag": "教师培训与专业发展"
+      },
+      {
+        "name": "强师在线",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "强师在线（高师基础教育支持乡村振兴平台）：北师大\"强师工程\"线上举措，2022 上线，40 余所高师院校共建。",
+        "segments": [
+          {
+            "type": "text",
+            "text": "强师在线（高师基础教育支持乡村振兴平台）：北师大\"强师工程\"线上举措，2022 上线，40 余所高师院校共建。"
+          }
+        ],
+        "children": [],
+        "groupTag": "教师培训与专业发展"
+      },
+      {
+        "name": "希沃教师数字化能力提升项目",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "希沃教师数字化能力提升项目：教育部教师工作司 + 中国教育发展基金会 + 视源股份；中华慈善奖。",
+        "segments": [
+          {
+            "type": "text",
+            "text": "希沃教师数字化能力提升项目：教育部教师工作司 + 中国教育发展基金会 + 视源股份；中华慈善奖。"
+          }
+        ],
+        "children": [],
+        "groupTag": "教师培训与专业发展"
+      },
+      {
+        "name": "中国教师发展基金会",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "中国教师发展基金会（县中头雁、星星计划、未来教师 AI 素养）",
+        "segments": [
+          {
+            "type": "text",
+            "text": "中国教师发展基金会（县中头雁、星星计划、未来教师 AI 素养）"
+          }
+        ],
+        "children": [],
+        "groupTag": "教师培训与专业发展"
+      },
+      {
+        "name": "流浪教研",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": true,
+        "rawText": "流浪教研（流浪花卷）：社群、非注册机构；发起人蓝晋；\"教研走在真实教学现场\"；产出教育九问、特刊《花卷》、2050 青少年导览计划、教育 AI 黑客松、城市课程地图。",
+        "segments": [
+          {
+            "type": "text",
+            "text": "流浪教研（流浪花卷）：社群、非注册机构；发起人蓝晋；\"教研走在真实教学现场\"；产出教育九问、特刊《花卷》、2050 青少年导览计划、教育 AI 黑客松、城市课程地图。"
+          }
+        ],
+        "children": [],
+        "groupTag": "教师培训与专业发展"
+      },
+      {
+        "name": "九坤科学启航",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": true,
+        "rawText": "九坤科学启航：中国乡村发展基金会 + 九坤公益基金会 2023 发起；科创空间 + 科学课程 + 教师赋能；惠及 9 省 11 县 100 校。",
+        "segments": [
+          {
+            "type": "text",
+            "text": "九坤科学启航：中国乡村发展基金会 + 九坤公益基金会 2023 发起；科创空间 + 科学课程 + 教师赋能；惠及 9 省 11 县 100 校。"
+          }
+        ],
+        "children": [],
+        "groupTag": "科学教育与 STEM"
+      },
+      {
+        "name": "青少年科技素养提升计划",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "青少年科技素养提升计划（下一代教育基金会 × 中国平安）、雪域科教·点亮未来（西藏发展公益基金会）",
+        "segments": [
+          {
+            "type": "text",
+            "text": "青少年科技素养提升计划（下一代教育基金会 × 中国平安）、雪域科教·点亮未来（西藏发展公益基金会）"
+          }
+        ],
+        "children": [],
+        "groupTag": "科学教育与 STEM"
+      },
+      {
+        "name": "启智未来学堂",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "启智未来学堂（北京快手公益基金会 2023）、乡村学堂《AI 第一课》（广发希望慈善基金 × 青基会）、\"梦想未来\"（中国儿童少年基金会 × 联想 2022）、无界方舟（港科大上海中心等）、智能星火（中关村智能科技发展促进会等）",
+        "segments": [
+          {
+            "type": "text",
+            "text": "启智未来学堂（北京快手公益基金会 2023）、乡村学堂《AI 第一课》（广发希望慈善基金 × 青基会）、\"梦想未来\"（中国儿童少年基金会 × 联想 2022）、无界方舟（港科大上海中心等）、智能星火（中关村智能科技发展促进会等）"
+          }
+        ],
+        "children": [],
+        "groupTag": "AI / 数字化教育（2022 后新爆发）"
+      },
+      {
+        "name": "趋势",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "趋势：均为 2022 后新项目，\"从建教室转向育师资\"，多由企业基金会 + 官方基金会主导。",
+        "segments": [
+          {
+            "type": "text",
+            "text": "趋势：均为 2022 后新项目，\"从建教室转向育师资\"，多由企业基金会 + 官方基金会主导。"
+          }
+        ],
+        "children": [],
+        "groupTag": "AI / 数字化教育（2022 后新爆发）"
+      },
+      {
+        "name": "教育大发现",
+        "url": "http://sociallearnlab.org/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "教育大发现 ｜ 鸢尾花项目 ｜ 惟存教育（网络教研老牌）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "教育大发现",
+            "url": "http://sociallearnlab.org/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": " ｜ "
+          },
+          {
+            "type": "link",
+            "text": "鸢尾花项目",
+            "url": "http://blog.iiris.cn/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": " ｜ "
+          },
+          {
+            "type": "link",
+            "text": "惟存教育",
+            "url": "http://beijing.org.cn/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（网络教研老牌）"
+          }
+        ],
+        "children": [],
+        "groupTag": "教研网络与教师共同体"
+      },
+      {
+        "name": "桂馨\"毛毛虫阅读共同体\"",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "桂馨\"毛毛虫阅读共同体\"、担当者\"橡果书院\"、慢学校（安猪/余志海）",
+        "segments": [
+          {
+            "type": "text",
+            "text": "桂馨\"毛毛虫阅读共同体\"、担当者\"橡果书院\"、慢学校（安猪/余志海）"
+          }
+        ],
+        "children": [],
+        "groupTag": "教研网络与教师共同体"
       }
-    ]
+    ],
+    "subsections": []
   },
   {
     "id": "ngo-4",
     "library": "ngo",
-    "title": "NGO研究机构",
-    "intro": [],
+    "title": "志愿者组织（支教、助学）",
+    "intro": [
+      {
+        "text": "从\"派遣型支教\"走向\"线上云支教/陪伴、企业高校组织化、赋能当地教育者\"。",
+        "segments": [
+          {
+            "type": "text",
+            "text": "从\"派遣型支教\"走向\"线上云支教/陪伴、企业高校组织化、赋能当地教育者\"。"
+          }
+        ]
+      }
+    ],
     "items": [
       {
-        "name": "中国人民大学非营利组织研究所",
-        "url": "http://www.nporuc.org/",
-        "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.nporuc.org/",
+        "name": "梦想行动",
+        "url": "http://www.dreamcorps.org/",
+        "archiveUrl": null,
         "status": "listed",
-        "rawText": "中国人民大学非营利组织研究所 | 康晓光（专栏1，专栏2）",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "梦想行动（图书室，海外志愿者网络）",
         "segments": [
           {
             "type": "link",
-            "text": "中国人民大学非营利组织研究所",
-            "url": "http://www.nporuc.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.nporuc.org/"
+            "text": "梦想行动",
+            "url": "http://www.dreamcorps.org/",
+            "archiveUrl": null
           },
           {
             "type": "text",
-            "text": " | 康晓光（"
-          },
-          {
-            "type": "link",
-            "text": "专栏1",
-            "url": "http://www.nporuc.org/html/section/index.html",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.nporuc.org/html/section/index.html"
-          },
-          {
-            "type": "text",
-            "text": "，"
-          },
-          {
-            "type": "link",
-            "text": "专栏2",
-            "url": "http://www.chinadevelopmentbrief.org.cn/columnpeople.php?id=19",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.chinadevelopmentbrief.org.cn/columnpeople.php?id=19"
-          },
-          {
-            "type": "text",
-            "text": "）"
+            "text": "（图书室，海外志愿者网络）"
           }
         ],
-        "children": []
+        "children": [],
+        "groupTag": "支教与陪伴"
       },
       {
-        "name": "北大公民社会研究中心",
-        "url": "http://www.ccsspku.org/",
-        "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.ccsspku.org/",
-        "status": "listed",
-        "rawText": "北大公民社会研究中心 | 研究团队",
-        "segments": [
-          {
-            "type": "link",
-            "text": "北大公民社会研究中心",
-            "url": "http://www.ccsspku.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.ccsspku.org/"
-          },
-          {
-            "type": "text",
-            "text": " | "
-          },
-          {
-            "type": "link",
-            "text": "研究团队",
-            "url": "http://www.ccsspku.org/about/group",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.ccsspku.org/about/group"
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "清华大学NGO研究所",
-        "url": "http://www.ngorc.org.cn/",
-        "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.ngorc.org.cn/",
+        "name": "立人乡村图书馆",
+        "url": "http://www.xctsg.org/",
+        "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.xctsg.org/",
         "status": "archived",
-        "rawText": "清华大学NGO研究所（网址失效） | 贾西津（专栏）",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "立人乡村图书馆",
         "segments": [
           {
             "type": "link",
-            "text": "清华大学NGO研究所",
-            "url": "http://www.ngorc.org.cn/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.ngorc.org.cn/"
-          },
-          {
-            "type": "text",
-            "text": "（网址失效） | 贾西津（"
-          },
-          {
-            "type": "link",
-            "text": "专栏",
-            "url": "http://www.chinadevelopmentbrief.org.cn/columnpeople.php?id=17",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.chinadevelopmentbrief.org.cn/columnpeople.php?id=17"
-          },
-          {
-            "type": "text",
-            "text": "）"
+            "text": "立人乡村图书馆",
+            "url": "http://www.xctsg.org/",
+            "archiveUrl": null
           }
         ],
-        "children": []
+        "children": [],
+        "groupTag": "支教与陪伴"
       },
       {
-        "name": "清华大学创新与社会责任研究中心",
-        "url": "http://www.cisr-tsinghua.com/Index.asp",
-        "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.cisr-tsinghua.com/Index.asp",
+        "name": "蒲公英图书馆",
+        "url": "http://passlove.org/",
+        "archiveUrl": null,
         "status": "listed",
-        "rawText": "清华大学创新与社会责任研究中心 | 邓国胜（专栏）",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "蒲公英图书馆（海外志愿者网络）",
         "segments": [
           {
             "type": "link",
-            "text": "清华大学创新与社会责任研究中心",
-            "url": "http://www.cisr-tsinghua.com/Index.asp",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.cisr-tsinghua.com/Index.asp"
+            "text": "蒲公英图书馆",
+            "url": "http://passlove.org/",
+            "archiveUrl": null
           },
           {
             "type": "text",
-            "text": " | 邓国胜（"
-          },
-          {
-            "type": "link",
-            "text": "专栏",
-            "url": "http://www.chinadevelopmentbrief.org.cn/columnpeople.php?id=11",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.chinadevelopmentbrief.org.cn/columnpeople.php?id=11"
-          },
-          {
-            "type": "text",
-            "text": "）"
+            "text": "（海外志愿者网络）"
           }
         ],
-        "children": []
+        "children": [],
+        "groupTag": "支教与陪伴"
       },
       {
-        "name": "中山大学公民社会中心",
-        "url": "http://ics.sysu.edu.cn/",
-        "archiveUrl": "https://web.archive.org/web/20240616053520/http://ics.sysu.edu.cn/",
+        "name": "健华图书馆",
+        "url": "http://lib.nit.net.cn/jianhua/",
+        "archiveUrl": null,
         "status": "listed",
-        "rawText": "中山大学公民社会中心 | 朱健刚（专栏） | 研究团队",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "健华图书馆（海外捐助网络）",
         "segments": [
           {
             "type": "link",
-            "text": "中山大学公民社会中心",
-            "url": "http://ics.sysu.edu.cn/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://ics.sysu.edu.cn/"
+            "text": "健华图书馆",
+            "url": "http://lib.nit.net.cn/jianhua/",
+            "archiveUrl": null
           },
           {
             "type": "text",
-            "text": " | 朱健刚（"
-          },
-          {
-            "type": "link",
-            "text": "专栏",
-            "url": "http://www.chinadevelopmentbrief.org.cn/columnpeople.php?id=4",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.chinadevelopmentbrief.org.cn/columnpeople.php?id=4"
-          },
-          {
-            "type": "text",
-            "text": "） | "
-          },
-          {
-            "type": "link",
-            "text": "研究团队",
-            "url": "http://ics.sysu.edu.cn/yjpt/yjtd/index.htm",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://ics.sysu.edu.cn/yjpt/yjtd/index.htm"
+            "text": "（海外捐助网络）"
           }
         ],
-        "children": []
+        "children": [],
+        "groupTag": "支教与陪伴"
       },
       {
-        "name": "浙大公民社会研究中心",
-        "url": "http://www.icsd.org.cn/",
-        "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.icsd.org.cn/",
+        "name": "麦田计划",
+        "url": "http://www.mowo.cn/",
+        "archiveUrl": null,
         "status": "listed",
-        "rawText": "浙大公民社会研究中心 | 研究团队",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "麦田计划（庞大的志愿者网络）",
         "segments": [
           {
             "type": "link",
-            "text": "浙大公民社会研究中心",
-            "url": "http://www.icsd.org.cn/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.icsd.org.cn/"
+            "text": "麦田计划",
+            "url": "http://www.mowo.cn/",
+            "archiveUrl": null
           },
           {
             "type": "text",
-            "text": " | "
-          },
-          {
-            "type": "link",
-            "text": "研究团队",
-            "url": "http://www.icsd.org.cn/group.php",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.icsd.org.cn/group.php"
+            "text": "（庞大的志愿者网络）"
           }
         ],
-        "children": []
+        "children": [],
+        "groupTag": "支教与陪伴"
       },
       {
-        "name": "社科院社会政策研究中心",
-        "url": "http://www.chinasocialpolicy.org/",
-        "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.chinasocialpolicy.org/",
+        "name": "广州小蜜蜂文化传播中心",
+        "url": "http://www.littlebee.org.cn/",
+        "archiveUrl": null,
         "status": "listed",
-        "rawText": "社科院社会政策研究中心 | 杨团（简介，专栏）",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "广州小蜜蜂文化传播中心（爱心中国行计划/支教）",
         "segments": [
           {
             "type": "link",
-            "text": "社科院社会政策研究中心",
-            "url": "http://www.chinasocialpolicy.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.chinasocialpolicy.org/"
+            "text": "广州小蜜蜂文化传播中心",
+            "url": "http://www.littlebee.org.cn/",
+            "archiveUrl": null
           },
           {
             "type": "text",
-            "text": " | 杨团（"
-          },
-          {
-            "type": "link",
-            "text": "简介",
-            "url": "http://finance.sina.com.cn/roll/20040429/1036745449.shtml",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://finance.sina.com.cn/roll/20040429/1036745449.shtml"
-          },
-          {
-            "type": "text",
-            "text": "，"
-          },
-          {
-            "type": "link",
-            "text": "专栏",
-            "url": "http://www.chinadevelopmentbrief.org.cn/columnpeople.php?id=2",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.chinadevelopmentbrief.org.cn/columnpeople.php?id=2"
-          },
-          {
-            "type": "text",
-            "text": "）"
+            "text": "（爱心中国行计划/支教）"
           }
         ],
-        "children": []
+        "children": [],
+        "groupTag": "支教与陪伴"
       },
       {
-        "name": "北师大壹基金公益研究院",
-        "url": "http://www.onefoundation.cn/zhuanti/bnu/index.htm",
-        "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.onefoundation.cn/zhuanti/bnu/index.htm",
+        "name": "纯山教育基金会",
+        "url": "http://www.chunshan.org/",
+        "archiveUrl": null,
         "status": "listed",
-        "rawText": "北师大壹基金公益研究院",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "纯山教育基金会（大学生资助）",
         "segments": [
           {
             "type": "link",
-            "text": "北师大壹基金公益研究院",
-            "url": "http://www.onefoundation.cn/zhuanti/bnu/index.htm",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.onefoundation.cn/zhuanti/bnu/index.htm"
+            "text": "纯山教育基金会",
+            "url": "http://www.chunshan.org/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（大学生资助）"
           }
         ],
-        "children": []
+        "children": [],
+        "groupTag": "支教与陪伴"
+      },
+      {
+        "name": "我们的自由天空",
+        "url": "http://www.ourfreesky.org/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "我们的自由天空（支教）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "我们的自由天空",
+            "url": "http://www.ourfreesky.org/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（支教）"
+          }
+        ],
+        "children": [],
+        "groupTag": "支教与陪伴"
+      },
+      {
+        "name": "北京益微青年公益发展中心",
+        "url": "http://www.yiweiqingnian.org/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "北京益微青年公益发展中心（支教组织培训）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "北京益微青年公益发展中心",
+            "url": "http://www.yiweiqingnian.org/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（支教组织培训）"
+          }
+        ],
+        "children": [],
+        "groupTag": "支教与陪伴"
+      },
+      {
+        "name": "PEER 毅恒挚友",
+        "url": "http://www.peerchina.org/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "PEER 毅恒挚友（支教，新型教育）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "PEER 毅恒挚友",
+            "url": "http://www.peerchina.org/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（支教，新型教育）"
+          }
+        ],
+        "children": [],
+        "groupTag": "支教与陪伴"
+      },
+      {
+        "name": "为中国而教",
+        "url": "http://www.21tfc.org/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "为中国而教（支教，平民教育）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "为中国而教",
+            "url": "http://www.21tfc.org/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（支教，平民教育）"
+          }
+        ],
+        "children": [],
+        "groupTag": "支教与陪伴"
+      },
+      {
+        "name": "美丽中国",
+        "url": "http://www.meilizhongguo.org/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "美丽中国（支教，转型教育赋能）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "美丽中国",
+            "url": "http://www.meilizhongguo.org/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（支教，转型教育赋能）"
+          }
+        ],
+        "children": [],
+        "groupTag": "支教与陪伴"
+      },
+      {
+        "name": "灯塔计划",
+        "url": "http://www.lighthouse.org.cn/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "灯塔计划（短期支教，夏令营课程）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "灯塔计划",
+            "url": "http://www.lighthouse.org.cn/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（短期支教，夏令营课程）"
+          }
+        ],
+        "children": [],
+        "groupTag": "支教与陪伴"
+      },
+      {
+        "name": "贵州人公益行动网络",
+        "url": "http://www.guizhouren.net/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "贵州人公益行动网络（支教，助学）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "贵州人公益行动网络",
+            "url": "http://www.guizhouren.net/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（支教，助学）"
+          }
+        ],
+        "children": [],
+        "groupTag": "支教与陪伴"
+      },
+      {
+        "name": "另一个美丽的世界",
+        "url": "http://www.abworld.org.cn/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "另一个美丽的世界（外教接力课，一对一助学，夏令营）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "另一个美丽的世界",
+            "url": "http://www.abworld.org.cn/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（外教接力课，一对一助学，夏令营）"
+          }
+        ],
+        "children": [],
+        "groupTag": "支教与陪伴"
+      },
+      {
+        "name": "传递童年教育促进会",
+        "url": "http://www.transmitchildhood.org/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "传递童年教育促进会（大学生支教，网络教室）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "传递童年教育促进会",
+            "url": "http://www.transmitchildhood.org/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（大学生支教，网络教室）"
+          }
+        ],
+        "children": [],
+        "groupTag": "支教与陪伴"
+      },
+      {
+        "name": "希望之光",
+        "url": "http://www.lohcn.org/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "希望之光",
+        "segments": [
+          {
+            "type": "link",
+            "text": "希望之光",
+            "url": "http://www.lohcn.org/",
+            "archiveUrl": null
+          }
+        ],
+        "children": [],
+        "groupTag": "支教与陪伴"
+      },
+      {
+        "name": "心守家园",
+        "url": "http://www.you2v.com/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "心守家园",
+        "segments": [
+          {
+            "type": "link",
+            "text": "心守家园",
+            "url": "http://www.you2v.com/",
+            "archiveUrl": null
+          }
+        ],
+        "children": [],
+        "groupTag": "支教与陪伴"
+      },
+      {
+        "name": "守望志愿团体",
+        "url": "http://www.tohope.net/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "守望志愿团体（一对一资助）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "守望志愿团体",
+            "url": "http://www.tohope.net/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（一对一资助）"
+          }
+        ],
+        "children": [],
+        "groupTag": "支教与陪伴"
+      },
+      {
+        "name": "百溪助学网",
+        "url": "http://www.baixi.org/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "百溪助学网（一对一资助、团体认捐，助教金）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "百溪助学网",
+            "url": "http://www.baixi.org/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（一对一资助、团体认捐，助教金）"
+          }
+        ],
+        "children": [],
+        "groupTag": "支教与陪伴"
+      },
+      {
+        "name": "华中师大·圣兵爱心社",
+        "url": "http://shengbing.org/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "华中师大·圣兵爱心社（大学生送报、义卖、废品回收和联合资助）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "华中师大·圣兵爱心社",
+            "url": "http://shengbing.org/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（大学生送报、义卖、废品回收和联合资助）"
+          }
+        ],
+        "children": [],
+        "groupTag": "支教与陪伴"
+      },
+      {
+        "name": "壹个村小",
+        "url": "http://www.one-school.org/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "壹个村小（一对一资助，支教）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "壹个村小",
+            "url": "http://www.one-school.org/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（一对一资助，支教）"
+          }
+        ],
+        "children": [],
+        "groupTag": "支教与陪伴"
+      },
+      {
+        "name": "北京美新路公益基金会",
+        "url": "http://www.newpathfound.org/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "北京美新路公益基金会（大朋友项目）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "北京美新路公益基金会",
+            "url": "http://www.newpathfound.org/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（大朋友项目）"
+          }
+        ],
+        "children": [],
+        "groupTag": "支教与陪伴"
+      },
+      {
+        "name": "大学生支教",
+        "url": "https://web.archive.org/web/20240616053520/http://simple-education.org/w/Supporting_Education",
+        "archiveUrl": "https://web.archive.org/web/20240616053520/http://simple-education.org/w/Supporting_Education",
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "另参大学生支教",
+        "segments": [
+          {
+            "type": "text",
+            "text": "另参"
+          },
+          {
+            "type": "link",
+            "text": "大学生支教",
+            "url": "https://web.archive.org/web/20240616053520/http://simple-education.org/w/Supporting_Education",
+            "archiveUrl": null
+          }
+        ],
+        "children": [],
+        "groupTag": "支教与陪伴"
+      },
+      {
+        "name": "中国大学生知行促进计划·云支教",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "中国大学生知行促进计划·云支教：2018 设\"云支教助学计划\"，覆盖 1400+ 高校。",
+        "segments": [
+          {
+            "type": "text",
+            "text": "中国大学生知行促进计划·云支教：2018 设\"云支教助学计划\"，覆盖 1400+ 高校。"
+          }
+        ],
+        "children": [],
+        "groupTag": "新增支教/助学机构"
+      },
+      {
+        "name": "童年一课",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "童年一课（北京童年一课助学发展中心）：2018 注册；双师直播素质课\"云教室\"，服务乡村儿童 10 万+、授课 13.6 万节、志愿者 1.5 万+。",
+        "segments": [
+          {
+            "type": "text",
+            "text": "童年一课（北京童年一课助学发展中心）：2018 注册；双师直播素质课\"云教室\"，服务乡村儿童 10 万+、授课 13.6 万节、志愿者 1.5 万+。"
+          }
+        ],
+        "children": [],
+        "groupTag": "新增支教/助学机构"
+      },
+      {
+        "name": "山育未来",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "山育未来（尚思行发起，云南红河）、吾辈青年计划（云南青年志愿者）",
+        "segments": [
+          {
+            "type": "text",
+            "text": "山育未来（尚思行发起，云南红河）、吾辈青年计划（云南青年志愿者）"
+          }
+        ],
+        "children": [],
+        "groupTag": "新增支教/助学机构"
+      },
+      {
+        "name": "中华支教与助学信息网",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "中华支教与助学信息网（CTA）",
+        "segments": [
+          {
+            "type": "text",
+            "text": "中华支教与助学信息网（CTA）"
+          }
+        ],
+        "children": [],
+        "groupTag": "新增支教/助学机构"
+      },
+      {
+        "name": "由我教育 WoW Education",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "由我教育 WoW Education：服务式学习，2011 起。",
+        "segments": [
+          {
+            "type": "text",
+            "text": "由我教育 WoW Education：服务式学习，2011 起。"
+          }
+        ],
+        "children": [],
+        "groupTag": "新增支教/助学机构"
+      },
+      {
+        "name": "有爱有未来企业志愿行动",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "有爱有未来企业志愿行动、CSR 中国教育联盟",
+        "segments": [
+          {
+            "type": "text",
+            "text": "有爱有未来企业志愿行动、CSR 中国教育联盟"
+          }
+        ],
+        "children": [],
+        "groupTag": "新增支教/助学机构"
       }
     ],
     "subsections": []
@@ -7059,14 +4633,2942 @@ const NGO_SECTIONS = [
   {
     "id": "ngo-5",
     "library": "ngo",
-    "title": "青年创业就业",
-    "intro": [
+    "title": "公益学校",
+    "intro": [],
+    "items": [
       {
-        "text": "作为“教育NGO”的补充，在这儿列出一些未来企业家和青年发展项目，个别项目是由商业组织办的公益类项目。",
+        "name": "北京光爱学校",
+        "url": "http://www.bjgaxx.cn/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "北京光爱学校（流浪孤残贫困失学儿童，免费寄宿制，心理艺术文化素质教育）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "北京光爱学校",
+            "url": "http://www.bjgaxx.cn/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（流浪孤残贫困失学儿童，免费寄宿制，心理艺术文化素质教育）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "青海吉美坚赞福利学校",
+        "url": "http://www.nppcn.com/topic/fulixx/jingcai.html",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "青海吉美坚赞福利学校（为牧童和年轻僧人提供特色教育，4 年小学 + 2 年初中）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "青海吉美坚赞福利学校",
+            "url": "http://www.nppcn.com/topic/fulixx/jingcai.html",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（为牧童和年轻僧人提供特色教育，4 年小学 + 2 年初中）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "富平学校",
+        "url": "http://www.fdi.ngo.cn/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "富平学校（家政）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "富平学校",
+            "url": "http://www.fdi.ngo.cn/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（家政）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "百年职校",
+        "url": "http://www.bnvs.cn/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "百年职校",
+        "segments": [
+          {
+            "type": "link",
+            "text": "百年职校",
+            "url": "http://www.bnvs.cn/",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "浙江省义乌工商职业技术学院",
+        "url": "http://www.baidu.com/link?url=inoNGJqjJ4zBBpC8yDF8xDh8vibi4E69SmUBra",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "浙江省义乌工商职业技术学院（\"淘宝大学\"）| 知乎讨论",
+        "segments": [
+          {
+            "type": "link",
+            "text": "浙江省义乌工商职业技术学院",
+            "url": "http://www.baidu.com/link?url=inoNGJqjJ4zBBpC8yDF8xDh8vibi4E69SmUBra",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（\"淘宝大学\"）| 知乎"
+          },
+          {
+            "type": "link",
+            "text": "讨论",
+            "url": "http://www.zhihu.com/question/19893599",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "工人大学",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "工人大学",
         "segments": [
           {
             "type": "text",
-            "text": "作为“教育NGO”的补充，在这儿列出一些未来企业家和青年发展项目，个别项目是由商业组织办的公益类项目。"
+            "text": "工人大学"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "国华纪念中学",
+        "url": "http://www.sdgh.net/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "国华纪念中学（碧桂园创办，面向全国招收品学兼优的贫困学生，免费）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "国华纪念中学",
+            "url": "http://www.sdgh.net/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（碧桂园创办，面向全国招收品学兼优的贫困学生，免费）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "南科大",
+        "url": "http://www.sustc.edu.cn/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "南科大 ｜ 凤凰网专题",
+        "segments": [
+          {
+            "type": "link",
+            "text": "南科大",
+            "url": "http://www.sustc.edu.cn/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": " ｜ "
+          },
+          {
+            "type": "link",
+            "text": "凤凰网专题",
+            "url": "http://edu.ifeng.com/news/special/nanfangkeda/",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "工友之家",
+        "url": "",
+        "archiveUrl": null,
+        "status": "archived",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "工友之家（同心学校）、打工之友/打工子弟学校 、科蚪实务学堂（打工子弟职业教育探索，欧阳艳琴等）、千乡万才工程（职业中学，电脑课）",
+        "segments": [
+          {
+            "type": "text",
+            "text": "工友之家（同心学校）、打工之友/打工子弟学校 、科蚪实务学堂（打工子弟职业教育探索，欧阳艳琴等）、千乡万才工程（职业中学，电脑课）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "田字格兴隆实验小学",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "田字格兴隆实验小学（贵州正安）：接手公办村小做教改，未来村小/乡土人本。",
+        "segments": [
+          {
+            "type": "text",
+            "text": "田字格兴隆实验小学（贵州正安）：接手公办村小做教改，未来村小/乡土人本。"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "南明教育晨山学校",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "南明教育晨山学校（安徽休宁）",
+        "segments": [
+          {
+            "type": "text",
+            "text": "南明教育晨山学校（安徽休宁）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "金龙鱼烹饪班",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "金龙鱼烹饪班：金龙鱼慈善公益基金会 × 中国烹协，2016 起，职业教育，累计帮扶乡村少年 970 名。",
+        "segments": [
+          {
+            "type": "text",
+            "text": "金龙鱼烹饪班：金龙鱼慈善公益基金会 × 中国烹协，2016 起，职业教育，累计帮扶乡村少年 970 名。"
+          }
+        ],
+        "children": []
+      }
+    ],
+    "subsections": []
+  },
+  {
+    "id": "ngo-6",
+    "library": "ngo",
+    "title": "特殊教育",
+    "intro": [
+      {
+        "text": "公益主体很大一块是\"心智障碍者家长自组织\"——由家长抱团发起，是与其他类别很不同的线索。",
+        "segments": [
+          {
+            "type": "text",
+            "text": "公益主体很大一块是\"心智障碍者家长自组织\"——由家长抱团发起，是与其他类别很不同的线索。"
+          }
+        ]
+      }
+    ],
+    "items": [
+      {
+        "name": "北京乐朗乐读教育培训中心",
+        "url": "http://www.123langlang.com/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "北京乐朗乐读教育培训中心（读写困难）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "北京乐朗乐读教育培训中心",
+            "url": "http://www.123langlang.com/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（读写困难）"
+          }
+        ],
+        "children": [],
+        "groupTag": "行业枢纽与技术支持层"
+      },
+      {
+        "name": "北京星星雨教育研究所",
+        "url": "http://www.guduzh.org.cn/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": true,
+        "rawText": "北京星星雨教育研究所（孤独症、自闭症，创办于 1993 年，田惠萍；国内首家孤独症服务机构；电影《海洋天堂》原型）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "北京星星雨教育研究所",
+            "url": "http://www.guduzh.org.cn/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（孤独症、自闭症，创办于 1993 年，田惠萍；国内首家孤独症服务机构；电影《海洋天堂》原型）"
+          }
+        ],
+        "children": [],
+        "groupTag": "行业枢纽与技术支持层"
+      },
+      {
+        "name": "北京市盲人学校",
+        "url": "http://mrxx.bjedu.gov.cn/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "北京市盲人学校（建于 1874 年，北京市唯一一所盲人学校）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "北京市盲人学校",
+            "url": "http://mrxx.bjedu.gov.cn/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（建于 1874 年，北京市唯一一所盲人学校）"
+          }
+        ],
+        "children": [],
+        "groupTag": "行业枢纽与技术支持层"
+      },
+      {
+        "name": "西藏盲童学校",
+        "url": "http://blog.sina.com.cn/xizangmangtong",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "西藏盲童学校 ｜ 豆瓣小组（萨布瑞亚和保罗 1999 年创办，拉萨唯一一所盲童学校）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "西藏盲童学校",
+            "url": "http://blog.sina.com.cn/xizangmangtong",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": " ｜ "
+          },
+          {
+            "type": "link",
+            "text": "豆瓣小组",
+            "url": "http://www.douban.com/group/Sabriye/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（萨布瑞亚和保罗 1999 年创办，拉萨唯一一所盲童学校）"
+          }
+        ],
+        "children": [],
+        "groupTag": "行业枢纽与技术支持层"
+      },
+      {
+        "name": "中国金钥匙视障教育研究中心",
+        "url": "http://www.goldenkey.org.cn/cn/Intro/knowus_cn.html",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "中国金钥匙视障教育研究中心（全纳教育）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "中国金钥匙视障教育研究中心",
+            "url": "http://www.goldenkey.org.cn/cn/Intro/knowus_cn.html",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（全纳教育）"
+          }
+        ],
+        "children": [],
+        "groupTag": "行业枢纽与技术支持层"
+      },
+      {
+        "name": "北京培奇全纳教育",
+        "url": "http://blog.sina.com.cn/peiqiquanna",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "北京培奇全纳教育（早教专家王书荃）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "北京培奇全纳教育",
+            "url": "http://blog.sina.com.cn/peiqiquanna",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（早教专家王书荃）"
+          }
+        ],
+        "children": [],
+        "groupTag": "行业枢纽与技术支持层"
+      },
+      {
+        "name": "心盟孤独症儿童关爱网络",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "心盟孤独症儿童关爱网络：星星雨 2005 发起，2022 达 313 家机构。",
+        "segments": [
+          {
+            "type": "text",
+            "text": "心盟孤独症儿童关爱网络：星星雨 2005 发起，2022 达 313 家机构。"
+          }
+        ],
+        "children": [],
+        "groupTag": "行业枢纽与技术支持层"
+      },
+      {
+        "name": "融合中国 / 北京市晓更助残基金会",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": true,
+        "rawText": "融合中国 / 北京市晓更助残基金会：家长组织培育计划，支持家长组织近 350 家、政策提案 125 个。",
+        "segments": [
+          {
+            "type": "text",
+            "text": "融合中国 / 北京市晓更助残基金会：家长组织培育计划，支持家长组织近 350 家、政策提案 125 个。"
+          }
+        ],
+        "children": [],
+        "groupTag": "行业枢纽与技术支持层"
+      },
+      {
+        "name": "融爱融乐",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "融爱融乐（海淀区心智障碍者家庭支持中心）：展心计划（16–25 岁心智障碍青年融合就业）。",
+        "segments": [
+          {
+            "type": "text",
+            "text": "融爱融乐（海淀区心智障碍者家庭支持中心）：展心计划（16–25 岁心智障碍青年融合就业）。"
+          }
+        ],
+        "children": [],
+        "groupTag": "行业枢纽与技术支持层"
+      },
+      {
+        "name": "中国残疾人福利基金会",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": true,
+        "rawText": "中国残疾人福利基金会（另见附录 B 基金会）：助学/助听/我送盲童一本书/孤独症社区支持；国家级孤独症儿童（南方）康复基地（海口）。",
+        "segments": [
+          {
+            "type": "text",
+            "text": "中国残疾人福利基金会（另见附录 B 基金会）：助学/助听/我送盲童一本书/孤独症社区支持；国家级孤独症儿童（南方）康复基地（海口）。"
+          }
+        ],
+        "children": [],
+        "groupTag": "行业枢纽与技术支持层"
+      },
+      {
+        "name": "北京光爱学校",
+        "url": "http://www.bjgaxx.cn/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "北京光爱学校（流浪孤残贫困失学儿童）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "北京光爱学校",
+            "url": "http://www.bjgaxx.cn/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（流浪孤残贫困失学儿童）"
+          }
+        ],
+        "children": [],
+        "groupTag": "孤残、流浪、特殊病儿童教育"
+      },
+      {
+        "name": "丽江人子生活馆",
+        "url": "http://sonofman.blog.sohu.com/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "丽江人子生活馆（流浪儿童，成人伴读）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "丽江人子生活馆",
+            "url": "http://sonofman.blog.sohu.com/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（流浪儿童，成人伴读）"
+          }
+        ],
+        "children": [],
+        "groupTag": "孤残、流浪、特殊病儿童教育"
+      },
+      {
+        "name": "半边天基金会",
+        "url": "http://www.halfthesky.org/sc/index.php",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "半边天基金会（孤儿院，春晖承办）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "半边天基金会",
+            "url": "http://www.halfthesky.org/sc/index.php",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（孤儿院，春晖承办）"
+          }
+        ],
+        "children": [],
+        "groupTag": "孤残、流浪、特殊病儿童教育"
+      },
+      {
+        "name": "太阳村",
+        "url": "http://www.sunvillage.com.cn/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "太阳村（服刑人员子女教育项目）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "太阳村",
+            "url": "http://www.sunvillage.com.cn/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（服刑人员子女教育项目）"
+          }
+        ],
+        "children": [],
+        "groupTag": "孤残、流浪、特殊病儿童教育"
+      },
+      {
+        "name": "瓷娃娃",
+        "url": "http://blog.sina.com.cn/chinadollscn",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "瓷娃娃（脆骨病人家庭小型互助网络）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "瓷娃娃",
+            "url": "http://blog.sina.com.cn/chinadollscn",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（脆骨病人家庭小型互助网络）"
+          }
+        ],
+        "children": [],
+        "groupTag": "孤残、流浪、特殊病儿童教育"
+      },
+      {
+        "name": "心智障碍者家庭资源中心网络",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "心智障碍者家庭资源中心网络：重庆汇爱、广州扬爱、都江堰锦康唐氏、宁波星宝、肇庆自闭症互助、厦门小蜗牛、唐山蓝凤凰、温州同星园、合肥春雨、福州心启航、上海星乐家园、大连爱纳、沈阳康纳洲、兰州德爱、长沙唐果之家、融爱融乐、惠州星望、西安满天星、郑州汇爱、杭州星觉醒。（壹基金《心智障碍者家庭支持资源手册》）",
+        "segments": [
+          {
+            "type": "text",
+            "text": "心智障碍者家庭资源中心网络：重庆汇爱、广州扬爱、都江堰锦康唐氏、宁波星宝、肇庆自闭症互助、厦门小蜗牛、唐山蓝凤凰、温州同星园、合肥春雨、福州心启航、上海星乐家园、大连爱纳、沈阳康纳洲、兰州德爱、长沙唐果之家、融爱融乐、惠州星望、西安满天星、郑州汇爱、杭州星觉醒。（壹基金《心智障碍者家庭支持资源手册》）"
+          }
+        ],
+        "children": [],
+        "groupTag": "新增：家长自组织网络与大龄服务"
+      },
+      {
+        "name": "大龄心智障碍者就业/托养",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "大龄心智障碍者就业/托养：济南乐橄儿、银川蜗牛之家、苏州星善聚能、淮安星语全纳、太仓中德融创工场（全员心智障碍就业企业）、星星小镇（金寨，家长自筹建终身托养 + 父母养老社区）。",
+        "segments": [
+          {
+            "type": "text",
+            "text": "大龄心智障碍者就业/托养：济南乐橄儿、银川蜗牛之家、苏州星善聚能、淮安星语全纳、太仓中德融创工场（全员心智障碍就业企业）、星星小镇（金寨，家长自筹建终身托养 + 父母养老社区）。"
+          }
+        ],
+        "children": [],
+        "groupTag": "新增：家长自组织网络与大龄服务"
+      },
+      {
+        "name": "奇色花福利幼儿园",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "奇色花福利幼儿园（郑州）：学前融合教育同行计划，赋能河南 194 所试点园。",
+        "segments": [
+          {
+            "type": "text",
+            "text": "奇色花福利幼儿园（郑州）：学前融合教育同行计划，赋能河南 194 所试点园。"
+          }
+        ],
+        "children": [],
+        "groupTag": "新增：家长自组织网络与大龄服务"
+      },
+      {
+        "name": "金盲杖",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "金盲杖（视障独立出行训练营）、声波残障社会服务中心（北京丰台）、武汉清晨创新社工（社区精康）",
+        "segments": [
+          {
+            "type": "text",
+            "text": "金盲杖（视障独立出行训练营）、声波残障社会服务中心（北京丰台）、武汉清晨创新社工（社区精康）"
+          }
+        ],
+        "children": [],
+        "groupTag": "新增：家长自组织网络与大龄服务"
+      }
+    ],
+    "subsections": []
+  },
+  {
+    "id": "ngo-7",
+    "library": "ngo",
+    "title": "社会化学习组织",
+    "intro": [
+      {
+        "text": "走出校园的、社区/营地/项目式/实践共同体的学习。与 2017 年新增的第 14 类\"县域儿童学习中心\"相邻。",
+        "segments": [
+          {
+            "type": "text",
+            "text": "走出校园的、社区/营地/项目式/实践共同体的学习。与 2017 年新增的第 14 类\"县域儿童学习中心\"相邻。"
+          }
+        ]
+      }
+    ],
+    "items": [
+      {
+        "name": "立人乡村图书馆",
+        "url": "http://www.xctsg.org/",
+        "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.xctsg.org/",
+        "status": "archived",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "立人乡村图书馆（公民教育）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "立人乡村图书馆",
+            "url": "http://www.xctsg.org/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（公民教育）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "四环游戏小组",
+        "url": "http://blog.sina.com.cn/mysihuan",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "四环游戏小组（妈妈老师，社区托幼）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "四环游戏小组",
+            "url": "http://blog.sina.com.cn/mysihuan",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（妈妈老师，社区托幼）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "北京农民之子文化发展中心",
+        "url": "http://www.bjnmzz.org/",
+        "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.bjnmzz.org/",
+        "status": "archived",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "北京农民之子文化发展中心（自然教育-燕山学堂，流动儿童教育，社区教育-半塔社区学习中心）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "北京农民之子文化发展中心",
+            "url": "http://www.bjnmzz.org/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（自然教育-燕山学堂，流动儿童教育，社区教育-半塔社区学习中心）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "活力社区",
+        "url": "http://www.vcommunities.org/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "活力社区（活力亲子园，活力学堂）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "活力社区",
+            "url": "http://www.vcommunities.org/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（活力亲子园，活力学堂）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "常青藤社会工作服务中心",
+        "url": "http://www.evergreen.org.cn/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "常青藤社会工作服务中心 / 常青藤可持续发展研究所（在城长生活馆、小木屋成长营、校外艺术教育）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "常青藤社会工作服务中心",
+            "url": "http://www.evergreen.org.cn/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": " / 常青藤可持续发展研究所（在城长生活馆、小木屋成长营、校外艺术教育）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "上海久牵志愿者服务社",
+        "url": "http://www.jiuqian.org/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "上海久牵志愿者服务社（音乐艺术、人文阅读，家乡拼图、回乡之旅）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "上海久牵志愿者服务社",
+            "url": "http://www.jiuqian.org/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（音乐艺术、人文阅读，家乡拼图、回乡之旅）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "我学网",
+        "url": "http://5xue.com/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "我学网（开复学生网，网络学习社区）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "我学网",
+            "url": "http://5xue.com/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（开复学生网，网络学习社区）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "在家上学联盟",
+        "url": "http://www.bsxlm.com/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "在家上学联盟（homeschooling）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "在家上学联盟",
+            "url": "http://www.bsxlm.com/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（homeschooling）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "华德福教育网络",
+        "url": "https://web.archive.org/web/20240616053520/http://simple-education.org/w/Waldorf_Education",
+        "archiveUrl": "https://web.archive.org/web/20240616053520/http://simple-education.org/w/Waldorf_Education",
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "华德福教育网络 ｜ HiWaldorf",
+        "segments": [
+          {
+            "type": "link",
+            "text": "华德福教育网络",
+            "url": "https://web.archive.org/web/20240616053520/http://simple-education.org/w/Waldorf_Education",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": " ｜ "
+          },
+          {
+            "type": "link",
+            "text": "HiWaldorf",
+            "url": "http://hiwaldorf.com/",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "晏阳初平民教育发展中心",
+        "url": "http://www.massedu.cn/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "晏阳初平民教育发展中心 ｜ 爱故乡计划（平民教育与乡村建设）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "晏阳初平民教育发展中心",
+            "url": "http://www.massedu.cn/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": " ｜ "
+          },
+          {
+            "type": "link",
+            "text": "爱故乡计划",
+            "url": "http://iguxiang.org/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（平民教育与乡村建设）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "教育大发现",
+        "url": "http://sociallearnlab.org/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "教育大发现（网络教研、社会化学习）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "教育大发现",
+            "url": "http://sociallearnlab.org/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（网络教研、社会化学习）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "成都武侯区新空间青少年发展中心",
+        "url": "http://www.t-zone21.cn/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "成都武侯区新空间青少年发展中心",
+        "segments": [
+          {
+            "type": "link",
+            "text": "成都武侯区新空间青少年发展中心",
+            "url": "http://www.t-zone21.cn/",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "培田社区大学",
+        "url": "http://peitiandaxue.blog.sohu.com/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "社区大学群：福建连城培田社区大学、莆田汀塘社区大学、厦门安兜社区大学、福州关源里社区大学、江西南昌大湖社区大学等",
+        "segments": [
+          {
+            "type": "text",
+            "text": "社区大学群：福建连城"
+          },
+          {
+            "type": "link",
+            "text": "培田社区大学",
+            "url": "http://peitiandaxue.blog.sohu.com/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "、莆田"
+          },
+          {
+            "type": "link",
+            "text": "汀塘社区大学",
+            "url": "http://blog.sina.com.cn/tingtangshequdaxue",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "、厦门"
+          },
+          {
+            "type": "link",
+            "text": "安兜社区大学",
+            "url": "http://www.guoren.org/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "、福州"
+          },
+          {
+            "type": "link",
+            "text": "关源里社区大学",
+            "url": "http://blog.sina.com.cn/u/3210392921",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "、江西南昌"
+          },
+          {
+            "type": "link",
+            "text": "大湖社区大学",
+            "url": "http://blog.sina.com.cn/dahusheda",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "等"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "福前文化中心",
+        "url": "http://fuqian.blog.sohu.com/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "福前文化中心（社区文化中心）、半塔社区学习中心",
+        "segments": [
+          {
+            "type": "link",
+            "text": "福前文化中心",
+            "url": "http://fuqian.blog.sohu.com/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（社区文化中心）、半塔社区学习中心"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "新阅读实验室",
+        "url": "https://web.archive.org/web/20240616053520/http://simple-education.org/",
+        "archiveUrl": "https://web.archive.org/web/20240616053520/http://simple-education.org/",
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "新阅读实验室",
+        "segments": [
+          {
+            "type": "link",
+            "text": "新阅读实验室",
+            "url": "https://web.archive.org/web/20240616053520/http://simple-education.org/",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "巴别梦想家实践共同体",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "巴别梦想家实践共同体（广西，2009 支教志愿者创立、2016 注册）：乡村留守儿童社会化学习实践共同体，好公益平台。",
+        "segments": [
+          {
+            "type": "text",
+            "text": "巴别梦想家实践共同体（广西，2009 支教志愿者创立、2016 注册）：乡村留守儿童社会化学习实践共同体，好公益平台。"
+          }
+        ],
+        "children": [],
+        "groupTag": "新增社会化学习机构"
+      },
+      {
+        "name": "种太阳",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "种太阳（种太阳社会发展与创新中心）：2008 李可欣发起，乡村儿童素质教育，PBL + 乡村营地；17 年覆盖 99 城 489 校。",
+        "segments": [
+          {
+            "type": "text",
+            "text": "种太阳（种太阳社会发展与创新中心）：2008 李可欣发起，乡村儿童素质教育，PBL + 乡村营地；17 年覆盖 99 城 489 校。"
+          }
+        ],
+        "children": [],
+        "groupTag": "新增社会化学习机构"
+      },
+      {
+        "name": "大问题小公民",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "大问题小公民（善淘 Buy42 发起，南都支持）：慈善通识教育课程，PBL + 营地课 + 公益桌游。",
+        "segments": [
+          {
+            "type": "text",
+            "text": "大问题小公民（善淘 Buy42 发起，南都支持）：慈善通识教育课程，PBL + 营地课 + 公益桌游。"
+          }
+        ],
+        "children": [],
+        "groupTag": "新增社会化学习机构"
+      },
+      {
+        "name": "在地自然",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "在地自然：本地化生活化自然教育，共同学习陪伴平台。",
+        "segments": [
+          {
+            "type": "text",
+            "text": "在地自然：本地化生活化自然教育，共同学习陪伴平台。"
+          }
+        ],
+        "children": [],
+        "groupTag": "新增社会化学习机构"
+      },
+      {
+        "name": "农村社区学习中心",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "农村社区学习中心（CLC）能力建设：联合国教科文组织 + 中国成人教育协会 + 国家开放大学，第五期 2026–2030。",
+        "segments": [
+          {
+            "type": "text",
+            "text": "农村社区学习中心（CLC）能力建设：联合国教科文组织 + 中国成人教育协会 + 国家开放大学，第五期 2026–2030。"
+          }
+        ],
+        "children": [],
+        "groupTag": "新增社会化学习机构"
+      },
+      {
+        "name": "社区共学养老",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "社区共学养老（杭州范式 2018 起）、成都益邻课堂",
+        "segments": [
+          {
+            "type": "text",
+            "text": "社区共学养老（杭州范式 2018 起）、成都益邻课堂"
+          }
+        ],
+        "children": [],
+        "groupTag": "新增社会化学习机构"
+      },
+      {
+        "name": "广州善导公益发展中心/社工中心",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "广州善导公益发展中心/社工中心（2008，参与式/协作技术，累计 200+ 伙伴、20+ 议题网络）。",
+        "segments": [
+          {
+            "type": "text",
+            "text": "广州善导公益发展中心/社工中心（2008，参与式/协作技术，累计 200+ 伙伴、20+ 议题网络）。"
+          }
+        ],
+        "children": [],
+        "groupTag": "新增社会化学习机构"
+      }
+    ],
+    "subsections": []
+  },
+  {
+    "id": "ngo-8",
+    "library": "ngo",
+    "title": "基于学科或综合素养的课程发展（2013 新增）",
+    "intro": [],
+    "items": [
+      {
+        "name": "真爱梦想基金会",
+        "url": "http://www.adream.org/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "真爱梦想基金会（梦想课）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "真爱梦想基金会",
+            "url": "http://www.adream.org/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（梦想课）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "多背一公斤",
+        "url": "http://1kg.org/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "多背一公斤 ｜ 盒子工厂（一公斤盒子，课程盒子）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "多背一公斤",
+            "url": "http://1kg.org/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": " ｜ "
+          },
+          {
+            "type": "link",
+            "text": "盒子工厂",
+            "url": "http://bigboxfactory.com/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（一公斤盒子，课程盒子）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "中国孩子合唱队",
+        "url": "http://blog.sina.com.cn/s/blog_6627f3390100op9n.html",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "中国孩子合唱队",
+        "segments": [
+          {
+            "type": "link",
+            "text": "中国孩子合唱队",
+            "url": "http://blog.sina.com.cn/s/blog_6627f3390100op9n.html",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "DFC 中国",
+        "url": "http://www.dfcworld.com/dfc/china/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "DFC 中国（中国孩童创意行动挑战赛）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "DFC 中国",
+            "url": "http://www.dfcworld.com/dfc/china/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（中国孩童创意行动挑战赛）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "花旦工作室",
+        "url": "http://weibo.com/n/%E8%8A%B1%E6%97%A6%E5%B7%A5%E4%BD%9C%E5%AE%A4",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "花旦工作室、木棉剧团",
+        "segments": [
+          {
+            "type": "link",
+            "text": "花旦工作室",
+            "url": "http://weibo.com/n/%E8%8A%B1%E6%97%A6%E5%B7%A5%E4%BD%9C%E5%AE%A4",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "、"
+          },
+          {
+            "type": "link",
+            "text": "木棉剧团",
+            "url": "http://weibo.com/n/%E6%9C%A8%E6%A3%89%E5%89%A7%E5%9B%A2",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "音画梦想",
+        "url": "http://www.artdreamchina.org/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "北京音画梦想（艺术教育）",
+        "segments": [
+          {
+            "type": "text",
+            "text": "北京"
+          },
+          {
+            "type": "link",
+            "text": "音画梦想",
+            "url": "http://www.artdreamchina.org/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（艺术教育）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "北京荷风艺术基金会",
+        "url": "http://www.hefeng.org.cn/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "北京荷风艺术基金会（李风发起）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "北京荷风艺术基金会",
+            "url": "http://www.hefeng.org.cn/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（李风发起）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "北京阳光未来艺术教育基金会",
+        "url": "http://www.sunfoundation.org.cn/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "北京阳光未来艺术教育基金会（杨澜发起，\"爱的启蒙\"儿童美育）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "北京阳光未来艺术教育基金会",
+            "url": "http://www.sunfoundation.org.cn/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（杨澜发起，\"爱的启蒙\"儿童美育）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "天下溪教育咨询中心",
+        "url": "http://www.brooks.ngo.cn/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "天下溪教育咨询中心（乡土教材开发）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "天下溪教育咨询中心",
+            "url": "http://www.brooks.ngo.cn/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（乡土教材开发）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "和公益",
+        "url": "http://weibo.com/ihegongyi",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "成都和公益（爷爷奶奶一堂课）",
+        "segments": [
+          {
+            "type": "text",
+            "text": "成都"
+          },
+          {
+            "type": "link",
+            "text": "和公益",
+            "url": "http://weibo.com/ihegongyi",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（爷爷奶奶一堂课）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "成都蝶趣文化中心",
+        "url": "http://caidie.org/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "成都蝶趣文化中心 ｜ 孩子们（童谣工程，儿童专题翻译）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "成都蝶趣文化中心",
+            "url": "http://caidie.org/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": " ｜ "
+          },
+          {
+            "type": "link",
+            "text": "孩子们",
+            "url": "http://haizimen.org/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（童谣工程，儿童专题翻译）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "禾邻社",
+        "url": "https://site.douban.com/helinshe/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "上海禾邻社（乡土艺术教育课程体系、《全民植物地图》）",
+        "segments": [
+          {
+            "type": "text",
+            "text": "上海"
+          },
+          {
+            "type": "link",
+            "text": "禾邻社",
+            "url": "https://site.douban.com/helinshe/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（乡土艺术教育课程体系、《全民植物地图》）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "台湾宜兰乡土教材",
+        "url": "http://media.ilc.edu.tw/6y/h600.htm",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "附：台湾宜兰乡土教材",
+        "segments": [
+          {
+            "type": "text",
+            "text": "附："
+          },
+          {
+            "type": "link",
+            "text": "台湾宜兰乡土教材",
+            "url": "http://media.ilc.edu.tw/6y/h600.htm",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "满天星分级阅读课程",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "满天星分级阅读课程、担当者科学盒子/橡果科学课堂、是光四季诗歌、晨光美时美课、田字格\"1+5\"课程、向荣\"乡土育未来\"",
+        "segments": [
+          {
+            "type": "text",
+            "text": "满天星分级阅读课程、担当者科学盒子/橡果科学课堂、是光四季诗歌、晨光美时美课、田字格\"1+5\"课程、向荣\"乡土育未来\""
+          }
+        ],
+        "children": [],
+        "groupTag": "新增课程"
+      },
+      {
+        "name": "简基金",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "简基金（乡村合唱美育）、浙江传爱公益基金会（艺术疗愈）、西安小葵花乡村儿童戏剧",
+        "segments": [
+          {
+            "type": "text",
+            "text": "简基金（乡村合唱美育）、浙江传爱公益基金会（艺术疗愈）、西安小葵花乡村儿童戏剧"
+          }
+        ],
+        "children": [],
+        "groupTag": "新增课程"
+      },
+      {
+        "name": "善淘 Buy42\"大问题小公民\"",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "善淘 Buy42\"大问题小公民\"（慈善通识课程）、九坤科学启航课程、青少年科技素养提升计划",
+        "segments": [
+          {
+            "type": "text",
+            "text": "善淘 Buy42\"大问题小公民\"（慈善通识课程）、九坤科学启航课程、青少年科技素养提升计划"
+          }
+        ],
+        "children": [],
+        "groupTag": "新增课程"
+      },
+      {
+        "name": "北京歌路营教育咨询中心",
+        "url": "http://www.growinghome.org.cn/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "北京歌路营教育咨询中心（住校生睡前故事项目\"一千零一夜\"）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "北京歌路营教育咨询中心",
+            "url": "http://www.growinghome.org.cn/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（住校生睡前故事项目\"一千零一夜\"）"
+          }
+        ],
+        "children": [],
+        "groupTag": "新增课程"
+      }
+    ],
+    "subsections": []
+  },
+  {
+    "id": "ngo-9",
+    "library": "ngo",
+    "title": "以留守关爱为中心的综合支持（2013 新增）",
+    "intro": [],
+    "items": [
+      {
+        "name": "北京歌路营教育咨询中心",
+        "url": "http://www.growinghome.org.cn/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "北京歌路营教育咨询中心（留守儿童/住校生，\"一千零一夜\"睡前故事）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "北京歌路营教育咨询中心",
+            "url": "http://www.growinghome.org.cn/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（留守儿童/住校生，\"一千零一夜\"睡前故事）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "新公民计划",
+        "url": "http://www.xingongmin.org.cn/",
+        "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.xingongmin.org.cn/",
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "新公民计划（流动儿童综合支持；园丁奖-已挂，微澜计划运行中）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "新公民计划",
+            "url": "http://www.xingongmin.org.cn/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（流动儿童综合支持；园丁奖-已挂，微澜计划运行中）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "活力社区",
+        "url": "http://www.vcommunities.org/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "活力社区（活力亲子园）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "活力社区",
+            "url": "http://www.vcommunities.org/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（活力亲子园）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "广州青草青少年成长服务中心",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "广州青草青少年成长服务中心",
+        "segments": [
+          {
+            "type": "text",
+            "text": "广州青草青少年成长服务中心"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "太阳村",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "太阳村（服刑人员子女）",
+        "segments": [
+          {
+            "type": "text",
+            "text": "太阳村（服刑人员子女）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "巴别梦想家实践共同体",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "巴别梦想家实践共同体（乡村留守儿童社会化学习）",
+        "segments": [
+          {
+            "type": "text",
+            "text": "巴别梦想家实践共同体（乡村留守儿童社会化学习）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "山育未来",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "山育未来（云南红河教育支持）",
+        "segments": [
+          {
+            "type": "text",
+            "text": "山育未来（云南红河教育支持）"
+          }
+        ],
+        "children": []
+      }
+    ],
+    "subsections": []
+  },
+  {
+    "id": "ngo-10",
+    "library": "ngo",
+    "title": "3–6 岁学前教育（2013 新增）",
+    "intro": [
+      {
+        "text": "2009 年前关注学前教育的公益组织几乎没有，到 2013 年已具相当规模。此类机构在目录中偏少，多与特教、社区教育交叉。",
+        "segments": [
+          {
+            "type": "text",
+            "text": "2009 年前关注学前教育的公益组织几乎没有，到 2013 年已具相当规模。此类机构在目录中偏少，多与特教、社区教育交叉。"
+          }
+        ]
+      }
+    ],
+    "items": [
+      {
+        "name": "四环游戏小组",
+        "url": "http://blog.sina.com.cn/mysihuan",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "四环游戏小组（妈妈老师，社区托幼）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "四环游戏小组",
+            "url": "http://blog.sina.com.cn/mysihuan",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（妈妈老师，社区托幼）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "北京培奇全纳教育",
+        "url": "http://blog.sina.com.cn/peiqiquanna",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "北京培奇全纳教育（全纳早教）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "北京培奇全纳教育",
+            "url": "http://blog.sina.com.cn/peiqiquanna",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（全纳早教）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "奇色花福利幼儿园",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "奇色花福利幼儿园（学前融合教育同行计划）",
+        "segments": [
+          {
+            "type": "text",
+            "text": "奇色花福利幼儿园（学前融合教育同行计划）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "活力社区·活力亲子园",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "活力社区·活力亲子园",
+        "segments": [
+          {
+            "type": "text",
+            "text": "活力社区·活力亲子园"
+          }
+        ],
+        "children": []
+      }
+    ],
+    "subsections": []
+  },
+  {
+    "id": "ngo-11",
+    "library": "ngo",
+    "title": "教育信息化手段的技术支持与培训（2013 新增）",
+    "intro": [],
+    "items": [
+      {
+        "name": "E惠社",
+        "url": "http://www.ecauses.org/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "E惠社（新媒体技术传播）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "E惠社",
+            "url": "http://www.ecauses.org/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（新媒体技术传播）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "中国公益 2.0",
+        "url": "http://www.ngo20.org/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "中国公益 2.0（Web2.0 技术培训）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "中国公益 2.0",
+            "url": "http://www.ngo20.org/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（Web2.0 技术培训）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "ICT 专业志愿者联盟",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "ICT 专业志愿者联盟（由百度、英特尔、神州数码等联合发起）",
+        "segments": [
+          {
+            "type": "text",
+            "text": "ICT 专业志愿者联盟（由百度、英特尔、神州数码等联合发起）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "震旦纪公益数据库技术中心",
+        "url": "http://www.ch-aurora.org/vision1.html",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "震旦纪公益数据库技术中心（公益组织信息化咨询、系统开发维护）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "震旦纪公益数据库技术中心",
+            "url": "http://www.ch-aurora.org/vision1.html",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（公益组织信息化咨询、系统开发维护）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "千乡万才工程",
+        "url": "http://www.yellowsheepriver.com/plan/index.php",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "千乡万才工程（电脑课）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "千乡万才工程",
+            "url": "http://www.yellowsheepriver.com/plan/index.php",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（电脑课）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "西部故事",
+        "url": "http://www.westchinastory.com/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "西部故事（电脑课）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "西部故事",
+            "url": "http://www.westchinastory.com/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（电脑课）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "让影像发声",
+        "url": "http://1416.me/category/%E8%A7%86%E8%A7%89%E6%96%87%E5%8C%96/%E8%AE%A9%E5%BD%B1%E5%83%8F%E5%8F%91%E5%A3%B0",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "1416 教室：让影像发声",
+        "segments": [
+          {
+            "type": "text",
+            "text": "1416 教室："
+          },
+          {
+            "type": "link",
+            "text": "让影像发声",
+            "url": "http://1416.me/category/%E8%A7%86%E8%A7%89%E6%96%87%E5%8C%96/%E8%AE%A9%E5%BD%B1%E5%83%8F%E5%8F%91%E5%A3%B0",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "教育大发现",
+        "url": "http://sociallearnlab.org/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "教育大发现 ｜ 鸢尾花项目 ｜ 惟存教育（网络教研）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "教育大发现",
+            "url": "http://sociallearnlab.org/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": " ｜ "
+          },
+          {
+            "type": "link",
+            "text": "鸢尾花项目",
+            "url": "http://blog.iiris.cn/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": " ｜ "
+          },
+          {
+            "type": "link",
+            "text": "惟存教育",
+            "url": "http://beijing.org.cn/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（网络教研）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "传递童年教育促进会",
+        "url": "http://www.transmitchildhood.org/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "传递童年教育促进会（网络教室）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "传递童年教育促进会",
+            "url": "http://www.transmitchildhood.org/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（网络教室）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "强师在线",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "强师在线、希沃教师数字化能力提升项目",
+        "segments": [
+          {
+            "type": "text",
+            "text": "强师在线、希沃教师数字化能力提升项目"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "AI/数字化教育群",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "AI/数字化教育群：启智未来学堂、乡村学堂《AI 第一课》、\"梦想未来\"、无界方舟、智能星火",
+        "segments": [
+          {
+            "type": "text",
+            "text": "AI/数字化教育群：启智未来学堂、乡村学堂《AI 第一课》、\"梦想未来\"、无界方舟、智能星火"
+          }
+        ],
+        "children": []
+      }
+    ],
+    "subsections": []
+  },
+  {
+    "id": "ngo-12",
+    "library": "ngo",
+    "title": "规模化的教育产品研发与推广（2017）",
+    "intro": [
+      {
+        "text": "与第 2、3、8 类重叠，突出的是\"可复制、可推广的产品\"这一运作特征，而非单纯捐资源。",
+        "segments": [
+          {
+            "type": "text",
+            "text": "与第 2、3、8 类重叠，突出的是\"可复制、可推广的产品\"这一运作特征，而非单纯捐资源。"
+          }
+        ]
+      }
+    ],
+    "items": [
+      {
+        "name": "满天星\"县域儿童阅读推广联盟\"",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "满天星\"县域儿童阅读推广联盟\"（星囊阅读包 + 分级课程）",
+        "segments": [
+          {
+            "type": "text",
+            "text": "满天星\"县域儿童阅读推广联盟\"（星囊阅读包 + 分级课程）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "上海晨光公益基金会\"美时美课\"",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "上海晨光公益基金会\"美时美课\"（标准化视频教案 + 课程包，覆盖 1076 校）",
+        "segments": [
+          {
+            "type": "text",
+            "text": "上海晨光公益基金会\"美时美课\"（标准化视频教案 + 课程包，覆盖 1076 校）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "一公斤盒子",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": true,
+        "rawText": "一公斤盒子（课程盒子 + 教师成长赋能 + \"区域创育者共同体\"）",
+        "segments": [
+          {
+            "type": "text",
+            "text": "一公斤盒子（课程盒子 + 教师成长赋能 + \"区域创育者共同体\"）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "青椒计划",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "青椒计划（一年制线上陪伴，已办十届）",
+        "segments": [
+          {
+            "type": "text",
+            "text": "青椒计划（一年制线上陪伴，已办十届）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "桂馨\"县域科学教师培养体系\"",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "桂馨\"县域科学教师培养体系\"（覆盖 50 县域）",
+        "segments": [
+          {
+            "type": "text",
+            "text": "桂馨\"县域科学教师培养体系\"（覆盖 50 县域）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "童年一课\"云教室\"",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "童年一课\"云教室\"（双师直播素质课，规模化授课）",
+        "segments": [
+          {
+            "type": "text",
+            "text": "童年一课\"云教室\"（双师直播素质课，规模化授课）"
+          }
+        ],
+        "children": []
+      }
+    ],
+    "subsections": []
+  },
+  {
+    "id": "ngo-13",
+    "library": "ngo",
+    "title": "基于创新的综合业务（互联网支教、新型学校、多元学习空间）（2017）",
+    "intro": [],
+    "items": [
+      {
+        "name": "PEER 毅恒挚友",
+        "url": "http://www.peerchina.org/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "PEER 毅恒挚友（支教、挚友计划）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "PEER 毅恒挚友",
+            "url": "http://www.peerchina.org/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（支教、挚友计划）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "美丽中国",
+        "url": "http://www.meilizhongguo.org/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "美丽中国（派遣型支教，转型教育赋能）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "美丽中国",
+            "url": "http://www.meilizhongguo.org/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（派遣型支教，转型教育赋能）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "灯塔计划",
+        "url": "http://www.lighthouse.org.cn/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "灯塔计划（短期支教，夏令营课程）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "灯塔计划",
+            "url": "http://www.lighthouse.org.cn/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（短期支教，夏令营课程）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "另一个美丽的世界",
+        "url": "http://www.abworld.org.cn/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "另一个美丽的世界（外教接力、夏令营）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "另一个美丽的世界",
+            "url": "http://www.abworld.org.cn/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（外教接力、夏令营）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "ICE: Inter Cultural Education",
+        "url": "http://www.icehongkong.com/index.php?option=com_content&view=article&id=72&Itemid=13&lang=zh",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "ICE: Inter Cultural Education（跨文化教育工作坊，香港）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "ICE: Inter Cultural Education",
+            "url": "http://www.icehongkong.com/index.php?option=com_content&view=article&id=72&Itemid=13&lang=zh",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（跨文化教育工作坊，香港）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "华德福教育网络",
+        "url": "https://web.archive.org/web/20240616053520/http://simple-education.org/w/Waldorf_Education",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "华德福教育网络（另类教育）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "华德福教育网络",
+            "url": "https://web.archive.org/web/20240616053520/http://simple-education.org/w/Waldorf_Education",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（另类教育）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "晏阳初平民教育发展中心",
+        "url": "http://www.massedu.cn/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "晏阳初平民教育发展中心（平民教育）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "晏阳初平民教育发展中心",
+            "url": "http://www.massedu.cn/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（平民教育）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "DFC 中国",
+        "url": "http://www.dfcworld.com/dfc/china/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "DFC 中国（创意行动）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "DFC 中国",
+            "url": "http://www.dfcworld.com/dfc/china/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（创意行动）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "上海新单位",
+        "url": "http://xindanwei.com/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "创客空间群（多元学习空间）：上海新单位、上海蘑菇云、杭州创客空间、Make for Kids、北京创客空间、南京创客空间、西安泥巴创客空间、深圳柴火创客空间、上海 STEM 运中心",
+        "segments": [
+          {
+            "type": "text",
+            "text": "创客空间群（多元学习空间）："
+          },
+          {
+            "type": "link",
+            "text": "上海新单位",
+            "url": "http://xindanwei.com/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "、"
+          },
+          {
+            "type": "link",
+            "text": "上海蘑菇云",
+            "url": "http://www.weibo.com/u/3863476809",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "、"
+          },
+          {
+            "type": "link",
+            "text": "杭州创客空间",
+            "url": "http://weibo.com/HZHackerspac",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "、"
+          },
+          {
+            "type": "link",
+            "text": "Make for Kids",
+            "url": "http://makeforkids.com/wp/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "、"
+          },
+          {
+            "type": "link",
+            "text": "北京创客空间",
+            "url": "http://www.bjmakerspace.com/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "、"
+          },
+          {
+            "type": "link",
+            "text": "南京创客空间",
+            "url": "http://www.do-idea.org/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "、"
+          },
+          {
+            "type": "link",
+            "text": "西安泥巴创客空间",
+            "url": "http://www.xianmakerspace.com/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "、"
+          },
+          {
+            "type": "link",
+            "text": "深圳柴火创客空间",
+            "url": "http://www.chaihuo.org/blog/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "、"
+          },
+          {
+            "type": "link",
+            "text": "上海 STEM 运中心",
+            "url": "https://www.stemcloud.cn/",
+            "archiveUrl": null
+          }
+        ],
+        "children": [
+          {
+            "name": "Fab Foundation",
+            "url": "http://www.fabfoundation.org/",
+            "archiveUrl": null,
+            "status": "listed",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "附国外：Fab Foundation ｜ Fab Central ｜ PBS STEM ｜ 教学工程",
+            "segments": [
+              {
+                "type": "text",
+                "text": "附国外："
+              },
+              {
+                "type": "link",
+                "text": "Fab Foundation",
+                "url": "http://www.fabfoundation.org/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": " ｜ "
+              },
+              {
+                "type": "link",
+                "text": "Fab Central",
+                "url": "http://fab.cba.mit.edu/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": " ｜ "
+              },
+              {
+                "type": "link",
+                "text": "PBS STEM",
+                "url": "http://www.pbs.org/teachers/stem",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": " ｜ "
+              },
+              {
+                "type": "link",
+                "text": "教学工程",
+                "url": "http://www.teachengineering.org/",
+                "archiveUrl": null
+              }
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "视野中国",
+        "url": "http://www.cyeachina.org/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "视野中国（职前教育）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "视野中国",
+            "url": "http://www.cyeachina.org/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（职前教育）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "知行计划云支教",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "知行计划云支教、童年一课（互联网支教）、南明教育晨山学校（新型学校）、种太阳（PBL + 乡村营地）、中关村互联网教育创新中心",
+        "segments": [
+          {
+            "type": "text",
+            "text": "知行计划云支教、童年一课（互联网支教）、南明教育晨山学校（新型学校）、种太阳（PBL + 乡村营地）、中关村互联网教育创新中心"
+          }
+        ],
+        "children": []
+      }
+    ],
+    "subsections": []
+  },
+  {
+    "id": "ngo-14",
+    "library": "ngo",
+    "title": "县城乡镇社区的儿童学习中心（2017）",
+    "intro": [
+      {
+        "text": "梁晓燕 2017 年称作\"未来教育公益非常大的增长点\"。与第 7 类\"社区学习中心\"名称接近。",
+        "segments": [
+          {
+            "type": "text",
+            "text": "梁晓燕 2017 年称作\"未来教育公益非常大的增长点\"。与第 7 类\"社区学习中心\"名称接近。"
+          }
+        ]
+      }
+    ],
+    "items": [
+      {
+        "name": "成都武侯区新空间青少年发展中心",
+        "url": "http://www.t-zone21.cn/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "成都武侯区新空间青少年发展中心",
+        "segments": [
+          {
+            "type": "link",
+            "text": "成都武侯区新空间青少年发展中心",
+            "url": "http://www.t-zone21.cn/",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "社区大学群",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "社区大学群（培田、汀塘、安兜、关源里、大湖等）",
+        "segments": [
+          {
+            "type": "text",
+            "text": "社区大学群（培田、汀塘、安兜、关源里、大湖等）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "半塔社区学习中心",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "半塔社区学习中心",
+        "segments": [
+          {
+            "type": "text",
+            "text": "半塔社区学习中心"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "常青藤\"在城长生活馆\"",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "常青藤\"在城长生活馆\"（0–12 岁流动儿童社区公益空间）",
+        "segments": [
+          {
+            "type": "text",
+            "text": "常青藤\"在城长生活馆\"（0–12 岁流动儿童社区公益空间）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "浙江三门有为图书馆",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "浙江三门有为图书馆",
+        "segments": [
+          {
+            "type": "text",
+            "text": "浙江三门有为图书馆"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "农村社区学习中心",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "农村社区学习中心（CLC）能力建设、社区共学养老、成都益邻课堂、在地自然",
+        "segments": [
+          {
+            "type": "text",
+            "text": "农村社区学习中心（CLC）能力建设、社区共学养老、成都益邻课堂、在地自然"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "满天星县域儿童阅读推广联盟",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "满天星县域儿童阅读推广联盟",
+        "segments": [
+          {
+            "type": "text",
+            "text": "满天星县域儿童阅读推广联盟"
+          }
+        ],
+        "children": []
+      }
+    ],
+    "subsections": []
+  },
+  {
+    "id": "ngo-15",
+    "library": "ngo",
+    "title": "社会企业和教师自组织（2017）",
+    "intro": [],
+    "items": [
+      {
+        "name": "西部阳光农村发展基金会",
+        "url": "http://www.westsa.org/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": true,
+        "rawText": "西部阳光农村发展基金会（教育公益组织支持平台，项目型基金会）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "西部阳光农村发展基金会",
+            "url": "http://www.westsa.org/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（教育公益组织支持平台，项目型基金会）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "NPP 新公益伙伴",
+        "url": "http://www.nppcn.com/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "NPP 新公益伙伴 ｜ NPP 援助标准",
+        "segments": [
+          {
+            "type": "link",
+            "text": "NPP 新公益伙伴",
+            "url": "http://www.nppcn.com/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": " ｜ "
+          },
+          {
+            "type": "link",
+            "text": "NPP 援助标准",
+            "url": "http://www.nppfoundation.org/html/item/default.html",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "ABC 美好社会咨询社",
+        "url": "http://www.theabconline.org/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "ABC 美好社会咨询社（公益咨询，本报告出品方）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "ABC 美好社会咨询社",
+            "url": "http://www.theabconline.org/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（公益咨询，本报告出品方）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "NPI 公益组织发展中心",
+        "url": "http://www.npi.org.cn/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "NPI 公益组织发展中心",
+        "segments": [
+          {
+            "type": "link",
+            "text": "NPI 公益组织发展中心",
+            "url": "http://www.npi.org.cn/",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "北京益微青年公益发展中心",
+        "url": "http://www.yiweiqingnian.org/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "北京益微青年公益发展中心（支教组织培训）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "北京益微青年公益发展中心",
+            "url": "http://www.yiweiqingnian.org/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（支教组织培训）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "北京青少年社团发展促进中心",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "北京青少年社团发展促进中心",
+        "segments": [
+          {
+            "type": "text",
+            "text": "北京青少年社团发展促进中心"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "社区参与行动服务中心",
+        "url": "http://www.communityaction.org.cn/",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": false,
+        "isStar": false,
+        "rawText": "社区参与行动服务中心（参与式培训）",
+        "segments": [
+          {
+            "type": "link",
+            "text": "社区参与行动服务中心",
+            "url": "http://www.communityaction.org.cn/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（参与式培训）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "流浪教研",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": true,
+        "rawText": "流浪教研（教师自组织）",
+        "segments": [
+          {
+            "type": "text",
+            "text": "流浪教研（教师自组织）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "广州善导公益发展中心",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "广州善导公益发展中心",
+        "segments": [
+          {
+            "type": "text",
+            "text": "广州善导公益发展中心"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "中国教育公益组织双年会",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "中国教育公益组织双年会（行业平台）",
+        "segments": [
+          {
+            "type": "text",
+            "text": "中国教育公益组织双年会（行业平台）"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "心智障碍者家长自组织网络",
+        "url": "",
+        "archiveUrl": null,
+        "status": "listed",
+        "isNew": true,
+        "isStar": false,
+        "rawText": "心智障碍者家长自组织网络",
+        "segments": [
+          {
+            "type": "text",
+            "text": "心智障碍者家长自组织网络"
+          }
+        ],
+        "children": []
+      }
+    ],
+    "subsections": []
+  },
+  {
+    "id": "ngo-16",
+    "library": "ngo",
+    "title": "国际机构、基金会、研究与补充目录（附录 B）",
+    "intro": [
+      {
+        "text": "这些机构不是按\"运作方式\"进入 15 类，而是按性质单独保留，避免归类牵强（例如把盖茨基金会塞进\"公众倡导\"）。",
+        "segments": [
+          {
+            "type": "text",
+            "text": "这些机构不是按\"运作方式\"进入 15 类，而是按性质单独保留，避免归类牵强（例如把盖茨基金会塞进\"公众倡导\"）。"
           }
         ]
       }
@@ -7074,46 +7576,1360 @@ const NGO_SECTIONS = [
     "items": [],
     "subsections": [
       {
-        "id": "ngo-5-1",
-        "title": "未来企业家项目",
-        "intro": [],
+        "id": "ngo-16-1",
+        "title": "B1. 国际教育 NGOs",
+        "intro": [
+          {
+            "text": "有些项目有中文服务，有的是对国际项目的翻译或本土化，有的只是国外的教育项目，列此仅供参考。",
+            "segments": [
+              {
+                "type": "text",
+                "text": "有些项目有中文服务，有的是对国际项目的翻译或本土化，有的只是国外的教育项目，列此仅供参考。"
+              }
+            ]
+          }
+        ],
         "items": [
           {
-            "name": "中国青年创业国际计划",
-            "url": "http://www.ybc.org.cn/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.ybc.org.cn/",
+            "name": "维基百科",
+            "url": "http://wikipedia.org/",
+            "archiveUrl": null,
             "status": "listed",
-            "rawText": "中国青年创业国际计划（YBC）",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "维基百科",
             "segments": [
               {
                 "type": "link",
-                "text": "中国青年创业国际计划",
-                "url": "http://www.ybc.org.cn/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.ybc.org.cn/"
+                "text": "维基百科",
+                "url": "http://wikipedia.org/",
+                "archiveUrl": null
+              }
+            ],
+            "children": [],
+            "groupTag": "经典项目"
+          },
+          {
+            "name": "四健会（4-H Club）",
+            "url": "http://www.4-h.org/",
+            "archiveUrl": null,
+            "status": "listed",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "四健会（4-H Club）（1902 美国农业部发起，农村青年教育网络）",
+            "segments": [
+              {
+                "type": "link",
+                "text": "四健会（4-H Club）",
+                "url": "http://www.4-h.org/",
+                "archiveUrl": null
               },
               {
                 "type": "text",
-                "text": "（YBC）"
+                "text": "（1902 美国农业部发起，农村青年教育网络）"
+              }
+            ],
+            "children": [],
+            "groupTag": "经典项目"
+          },
+          {
+            "name": "Big Sister Big Brother",
+            "url": "http://www.bbbs.org/",
+            "archiveUrl": null,
+            "status": "listed",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "Big Sister Big Brother ｜ 加拿大站（大哥哥大姐姐）",
+            "segments": [
+              {
+                "type": "link",
+                "text": "Big Sister Big Brother",
+                "url": "http://www.bbbs.org/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": " ｜ "
+              },
+              {
+                "type": "link",
+                "text": "加拿大站",
+                "url": "http://www.bbbsy.ca/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "（大哥哥大姐姐）"
+              }
+            ],
+            "children": [],
+            "groupTag": "经典项目"
+          },
+          {
+            "name": "KaBOOM!",
+            "url": "http://kaboom.org/",
+            "archiveUrl": null,
+            "status": "listed",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "KaBOOM!（儿童游乐场与社区建设）",
+            "segments": [
+              {
+                "type": "link",
+                "text": "KaBOOM!",
+                "url": "http://kaboom.org/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "（儿童游乐场与社区建设）"
+              }
+            ],
+            "children": [],
+            "groupTag": "经典项目"
+          },
+          {
+            "name": "根与芽小组",
+            "url": "http://www.genyuya.org.cn/",
+            "archiveUrl": null,
+            "status": "listed",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "根与芽小组（青少年社区与环境教育）",
+            "segments": [
+              {
+                "type": "link",
+                "text": "根与芽小组",
+                "url": "http://www.genyuya.org.cn/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "（青少年社区与环境教育）"
+              }
+            ],
+            "children": [],
+            "groupTag": "经典项目"
+          },
+          {
+            "name": "JAChina 国际青年成就",
+            "url": "http://jachina.org/",
+            "archiveUrl": null,
+            "status": "listed",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "JAChina 国际青年成就（青少年商业与经济教育）",
+            "segments": [
+              {
+                "type": "link",
+                "text": "JAChina 国际青年成就",
+                "url": "http://jachina.org/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "（青少年商业与经济教育）"
+              }
+            ],
+            "children": [],
+            "groupTag": "经典项目"
+          },
+          {
+            "name": "雷励计划",
+            "url": "http://www.raleigh.org.cn/?fpage/c000011",
+            "archiveUrl": null,
+            "status": "listed",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "雷励计划（青少年远征项目）",
+            "segments": [
+              {
+                "type": "link",
+                "text": "雷励计划",
+                "url": "http://www.raleigh.org.cn/?fpage/c000011",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "（青少年远征项目）"
+              }
+            ],
+            "children": [],
+            "groupTag": "经典项目"
+          },
+          {
+            "name": "2061 计划",
+            "url": "http://www.project2061.org/",
+            "archiveUrl": null,
+            "status": "listed",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "2061 计划（科学教育）",
+            "segments": [
+              {
+                "type": "link",
+                "text": "2061 计划",
+                "url": "http://www.project2061.org/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "（科学教育）"
+              }
+            ],
+            "children": [],
+            "groupTag": "经典项目"
+          },
+          {
+            "name": "开放式课程计划",
+            "url": "http://myoops.org/",
+            "archiveUrl": null,
+            "status": "listed",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "开放式课程计划（国外大学公开课翻译）",
+            "segments": [
+              {
+                "type": "link",
+                "text": "开放式课程计划",
+                "url": "http://myoops.org/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "（国外大学公开课翻译）"
+              }
+            ],
+            "children": [],
+            "groupTag": "经典项目"
+          },
+          {
+            "name": "学术地球",
+            "url": "http://www.academicearth.org/",
+            "archiveUrl": null,
+            "status": "listed",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "学术地球",
+            "segments": [
+              {
+                "type": "link",
+                "text": "学术地球",
+                "url": "http://www.academicearth.org/",
+                "archiveUrl": null
+              }
+            ],
+            "children": [],
+            "groupTag": "经典项目"
+          },
+          {
+            "name": "TEDtoChina",
+            "url": "http://tedtochina.org/",
+            "archiveUrl": null,
+            "status": "listed",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "TEDtoChina（TED 中文版）",
+            "segments": [
+              {
+                "type": "link",
+                "text": "TEDtoChina",
+                "url": "http://tedtochina.org/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "（TED 中文版）"
+              }
+            ],
+            "children": [],
+            "groupTag": "经典项目"
+          },
+          {
+            "name": "Teach For America",
+            "url": "http://www.teachforamerica.org/",
+            "archiveUrl": null,
+            "status": "listed",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "Teach For America（美国援教）",
+            "segments": [
+              {
+                "type": "link",
+                "text": "Teach For America",
+                "url": "http://www.teachforamerica.org/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "（美国援教）"
+              }
+            ],
+            "children": [],
+            "groupTag": "经典项目"
+          },
+          {
+            "name": "KIPP",
+            "url": "http://www.kipp.org/",
+            "archiveUrl": null,
+            "status": "listed",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "KIPP（知识就是力量项目，特许学校体系）",
+            "segments": [
+              {
+                "type": "link",
+                "text": "KIPP",
+                "url": "http://www.kipp.org/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "（知识就是力量项目，特许学校体系）"
+              }
+            ],
+            "children": [],
+            "groupTag": "经典项目"
+          },
+          {
+            "name": "香港乐施会",
+            "url": "http://www.oxfam.org.hk/sc/globalcitizenshipeducation.aspx",
+            "archiveUrl": null,
+            "status": "listed",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "香港乐施会（世界公民教育）",
+            "segments": [
+              {
+                "type": "link",
+                "text": "香港乐施会",
+                "url": "http://www.oxfam.org.hk/sc/globalcitizenshipeducation.aspx",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "（世界公民教育）"
+              }
+            ],
+            "children": [],
+            "groupTag": "经典项目"
+          },
+          {
+            "name": "联合国教科文组织的教育统计",
+            "url": "http://www.uis.unesco.org/Education/Pages/default.aspx",
+            "archiveUrl": null,
+            "status": "listed",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "联合国教科文组织的教育统计",
+            "segments": [
+              {
+                "type": "link",
+                "text": "联合国教科文组织的教育统计",
+                "url": "http://www.uis.unesco.org/Education/Pages/default.aspx",
+                "archiveUrl": null
+              }
+            ],
+            "children": [],
+            "groupTag": "经典项目"
+          },
+          {
+            "name": "eldis 的教育主题资源",
+            "url": "http://www.eldis.org/go/topics/resource-guides/education/",
+            "archiveUrl": null,
+            "status": "listed",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "eldis 的教育主题资源",
+            "segments": [
+              {
+                "type": "link",
+                "text": "eldis 的教育主题资源",
+                "url": "http://www.eldis.org/go/topics/resource-guides/education/",
+                "archiveUrl": null
+              }
+            ],
+            "children": [],
+            "groupTag": "经典项目"
+          },
+          {
+            "name": "Right to Education",
+            "url": "http://www.right-to-education.org/",
+            "archiveUrl": null,
+            "status": "listed",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "Right to Education（弱势群体教育）",
+            "segments": [
+              {
+                "type": "link",
+                "text": "Right to Education",
+                "url": "http://www.right-to-education.org/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "（弱势群体教育）"
+              }
+            ],
+            "children": [],
+            "groupTag": "经典项目"
+          },
+          {
+            "name": "解放儿童",
+            "url": "http://freethechildren.com/",
+            "archiveUrl": null,
+            "status": "listed",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "解放儿童（\"孩子帮孩子\"）",
+            "segments": [
+              {
+                "type": "link",
+                "text": "解放儿童",
+                "url": "http://freethechildren.com/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "（\"孩子帮孩子\"）"
+              }
+            ],
+            "children": [],
+            "groupTag": "经典项目"
+          },
+          {
+            "name": "WISE Awards",
+            "url": "http://www.wise-qatar.org/",
+            "archiveUrl": null,
+            "status": "listed",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "WISE Awards（世界教育创新峰会，卡塔尔）｜ 网易公开课专区",
+            "segments": [
+              {
+                "type": "link",
+                "text": "WISE Awards",
+                "url": "http://www.wise-qatar.org/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "（世界教育创新峰会，卡塔尔）｜ "
+              },
+              {
+                "type": "link",
+                "text": "网易公开课专区",
+                "url": "http://open.163.com/special/openclass/wise.html",
+                "archiveUrl": null
+              }
+            ],
+            "children": [],
+            "groupTag": "新锐项目"
+          },
+          {
+            "name": "Vigyan Ashram（学生之家）",
+            "url": "http://www.vigyanashram.com/",
+            "archiveUrl": null,
+            "status": "listed",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "Vigyan Ashram（学生之家）（印度乡村科学教育，Fab Lab）",
+            "segments": [
+              {
+                "type": "link",
+                "text": "Vigyan Ashram（学生之家）",
+                "url": "http://www.vigyanashram.com/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "（印度乡村科学教育，Fab Lab）"
+              }
+            ],
+            "children": [],
+            "groupTag": "新锐项目"
+          },
+          {
+            "name": "Agastya",
+            "url": "http://www.agastyal.org/",
+            "archiveUrl": null,
+            "status": "listed",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "Agastya（印度乡村科学教育）",
+            "segments": [
+              {
+                "type": "link",
+                "text": "Agastya",
+                "url": "http://www.agastyal.org/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "（印度乡村科学教育）"
+              }
+            ],
+            "children": [],
+            "groupTag": "新锐项目"
+          },
+          {
+            "name": "等待超人",
+            "url": "http://waitingforsuperman.com/",
+            "archiveUrl": null,
+            "status": "listed",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "等待超人｜教育乌托邦",
+            "segments": [
+              {
+                "type": "link",
+                "text": "等待超人",
+                "url": "http://waitingforsuperman.com/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "｜"
+              },
+              {
+                "type": "link",
+                "text": "教育乌托邦",
+                "url": "http://edutopia.org/",
+                "archiveUrl": null
+              }
+            ],
+            "children": [],
+            "groupTag": "新锐项目"
+          },
+          {
+            "name": "选择捐赠",
+            "url": "http://www.donorschoose.org/",
+            "archiveUrl": null,
+            "status": "listed",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "选择捐赠｜Khan Academy｜Classroom 2.0｜MadeHow｜把相机交给孩子",
+            "segments": [
+              {
+                "type": "link",
+                "text": "选择捐赠",
+                "url": "http://www.donorschoose.org/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "｜"
+              },
+              {
+                "type": "link",
+                "text": "Khan Academy",
+                "url": "http://www.khanacademy.org/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "｜"
+              },
+              {
+                "type": "link",
+                "text": "Classroom 2.0",
+                "url": "http://www.classroom20.com/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "｜"
+              },
+              {
+                "type": "link",
+                "text": "MadeHow",
+                "url": "http://www.madehow.com/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "｜"
+              },
+              {
+                "type": "link",
+                "text": "把相机交给孩子",
+                "url": "http://www.kids-with-cameras.org/home/",
+                "archiveUrl": null
+              }
+            ],
+            "children": [],
+            "groupTag": "新锐项目"
+          },
+          {
+            "name": "另立全球化知识合作社",
+            "url": "http://www.alter-globalization.org.tw/",
+            "archiveUrl": null,
+            "status": "listed",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "另立全球化知识合作社",
+            "segments": [
+              {
+                "type": "link",
+                "text": "另立全球化知识合作社",
+                "url": "http://www.alter-globalization.org.tw/",
+                "archiveUrl": null
+              }
+            ],
+            "children": [],
+            "groupTag": "其他项目"
+          },
+          {
+            "name": "阅读之家（Room to Read）",
+            "url": "http://www.roomtoread.org/Page.aspx?pid=279",
+            "archiveUrl": null,
+            "status": "listed",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "阅读之家（Room to Read）（图书室，援建学校）",
+            "segments": [
+              {
+                "type": "link",
+                "text": "阅读之家（Room to Read）",
+                "url": "http://www.roomtoread.org/Page.aspx?pid=279",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "（图书室，援建学校）"
+              }
+            ],
+            "children": [],
+            "groupTag": "其他项目"
+          },
+          {
+            "name": "BRAC",
+            "url": "http://www.brac.net/",
+            "archiveUrl": null,
+            "status": "listed",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "BRAC（孟加拉、阿富汗、非洲）｜ASHA（印度）｜Agastya International（印度科学教育）",
+            "segments": [
+              {
+                "type": "link",
+                "text": "BRAC",
+                "url": "http://www.brac.net/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "（孟加拉、阿富汗、非洲）｜"
+              },
+              {
+                "type": "link",
+                "text": "ASHA",
+                "url": "http://www.ashanet.org/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "（印度）｜"
+              },
+              {
+                "type": "link",
+                "text": "Agastya International",
+                "url": "http://agastya.org/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "（印度科学教育）"
+              }
+            ],
+            "children": [],
+            "groupTag": "其他项目"
+          },
+          {
+            "name": "Aflatoun Child Social & Financial Education",
+            "url": "http://aflatoun.org/",
+            "archiveUrl": null,
+            "status": "listed",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "Aflatoun Child Social & Financial Education｜Save the Children｜Global Campaign for Education｜Girls and Women｜Idasa（待查）",
+            "segments": [
+              {
+                "type": "link",
+                "text": "Aflatoun Child Social & Financial Education",
+                "url": "http://aflatoun.org/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "｜"
+              },
+              {
+                "type": "link",
+                "text": "Save the Children",
+                "url": "http://www.savethechildren.org.uk/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "｜"
+              },
+              {
+                "type": "link",
+                "text": "Global Campaign for Education",
+                "url": "http://www.campaignforeducation.org/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "｜"
+              },
+              {
+                "type": "link",
+                "text": "Girls and Women",
+                "url": "http://www.girlsandwomen.com/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "｜"
+              },
+              {
+                "type": "link",
+                "text": "Idasa",
+                "url": "http://www.idasa.org/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "（待查）"
+              }
+            ],
+            "children": [],
+            "groupTag": "其他项目"
+          },
+          {
+            "name": "瑟谷学校（Sudbury Valley School）",
+            "url": "http://en.wikipedia.org/wiki/Sudbury_Valley_School",
+            "archiveUrl": null,
+            "status": "listed",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "瑟谷学校（Sudbury Valley School）｜种籽学苑｜自主学习促进会（台湾另类教育、在家上学；均属中国台湾地区）",
+            "segments": [
+              {
+                "type": "link",
+                "text": "瑟谷学校（Sudbury Valley School）",
+                "url": "http://en.wikipedia.org/wiki/Sudbury_Valley_School",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "｜"
+              },
+              {
+                "type": "link",
+                "text": "种籽学苑",
+                "url": "http://www.seedling.tw/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "｜"
+              },
+              {
+                "type": "link",
+                "text": "自主学习促进会",
+                "url": "http://www.alearn.org.tw/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "（台湾另类教育、在家上学；均属中国台湾地区）"
+              }
+            ],
+            "children": [],
+            "groupTag": "其他项目"
+          },
+          {
+            "name": "Bookstart",
+            "url": "http://www.bookstart.org.uk/",
+            "archiveUrl": null,
+            "status": "listed",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "Bookstart｜BookTime（儿童阅读）",
+            "segments": [
+              {
+                "type": "link",
+                "text": "Bookstart",
+                "url": "http://www.bookstart.org.uk/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "｜"
+              },
+              {
+                "type": "link",
+                "text": "BookTime",
+                "url": "http://www.booktime.org.uk/sitemap/#/d/readingjourney/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "（儿童阅读）"
+              }
+            ],
+            "children": [],
+            "groupTag": "其他项目"
+          }
+        ],
+        "groups": []
+      },
+      {
+        "id": "ngo-16-2",
+        "title": "B2. 慈善基金会",
+        "intro": [
+          {
+            "text": "v1.0 注：部分\"项目型基金会\"（滋根、桂馨、真爱梦想等）因项目占比重，已在 15 类机构中列出，此处不重复。",
+            "segments": [
+              {
+                "type": "text",
+                "text": "v1.0 注：部分\"项目型基金会\"（滋根、桂馨、真爱梦想等）因项目占比重，已在 15 类机构中列出，此处不重复。"
+              }
+            ]
+          }
+        ],
+        "items": [
+          {
+            "name": "心平公益基金会",
+            "url": "http://www.xinping.org/",
+            "archiveUrl": null,
+            "status": "listed",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "心平公益基金会（图书馆项目）",
+            "segments": [
+              {
+                "type": "link",
+                "text": "心平公益基金会",
+                "url": "http://www.xinping.org/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "（图书馆项目）"
+              }
+            ],
+            "children": [],
+            "groupTag": "国内专项"
+          },
+          {
+            "name": "香港陈一心家族基金会",
+            "url": "http://www.chenyetsenfoundation.org/index_sc.html",
+            "archiveUrl": null,
+            "status": "listed",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "香港陈一心家族基金会（儿童阅读和图书馆建设）",
+            "segments": [
+              {
+                "type": "link",
+                "text": "香港陈一心家族基金会",
+                "url": "http://www.chenyetsenfoundation.org/index_sc.html",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "（儿童阅读和图书馆建设）"
+              }
+            ],
+            "children": [],
+            "groupTag": "国内专项"
+          },
+          {
+            "name": "康运基金会",
+            "url": "http://blog.sina.com.cn/kangyunfoundation",
+            "archiveUrl": null,
+            "status": "listed",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "康运基金会",
+            "segments": [
+              {
+                "type": "link",
+                "text": "康运基金会",
+                "url": "http://blog.sina.com.cn/kangyunfoundation",
+                "archiveUrl": null
+              }
+            ],
+            "children": [],
+            "groupTag": "国内专项"
+          },
+          {
+            "name": "华民慈善基金会",
+            "url": "http://www.chinahuamin.org/",
+            "archiveUrl": null,
+            "status": "listed",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "华民慈善基金会（大学生就业扶助项目）",
+            "segments": [
+              {
+                "type": "link",
+                "text": "华民慈善基金会",
+                "url": "http://www.chinahuamin.org/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "（大学生就业扶助项目）"
+              }
+            ],
+            "children": [],
+            "groupTag": "国内专项"
+          },
+          {
+            "name": "友成企业家扶贫基金会",
+            "url": "http://www.youcheng.org/",
+            "archiveUrl": null,
+            "status": "listed",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "友成企业家扶贫基金会（友成大学）",
+            "segments": [
+              {
+                "type": "link",
+                "text": "友成企业家扶贫基金会",
+                "url": "http://www.youcheng.org/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "（友成大学）"
+              }
+            ],
+            "children": [],
+            "groupTag": "国内专项"
+          },
+          {
+            "name": "光华基金会",
+            "url": "http://www.ghstf.org/",
+            "archiveUrl": null,
+            "status": "listed",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "光华基金会（农家书屋、书海工程）",
+            "segments": [
+              {
+                "type": "link",
+                "text": "光华基金会",
+                "url": "http://www.ghstf.org/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "（农家书屋、书海工程）"
+              }
+            ],
+            "children": [],
+            "groupTag": "国内专项"
+          },
+          {
+            "name": "中国青少年发展基金会",
+            "url": "http://www.cydf.org.cn/",
+            "archiveUrl": null,
+            "status": "listed",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "中国青少年发展基金会",
+            "segments": [
+              {
+                "type": "link",
+                "text": "中国青少年发展基金会",
+                "url": "http://www.cydf.org.cn/",
+                "archiveUrl": null
+              }
+            ],
+            "children": [],
+            "groupTag": "国内专项"
+          },
+          {
+            "name": "中国少年儿童基金会",
+            "url": "http://www.cctf.org.cn/",
+            "archiveUrl": null,
+            "status": "listed",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "中国少年儿童基金会（春蕾计划、安康计划）",
+            "segments": [
+              {
+                "type": "link",
+                "text": "中国少年儿童基金会",
+                "url": "http://www.cctf.org.cn/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "（春蕾计划、安康计划）"
+              }
+            ],
+            "children": [],
+            "groupTag": "国内专项"
+          },
+          {
+            "name": "宋庆龄基金会",
+            "url": "http://www.sclf.org/gysy/gyxmf/",
+            "archiveUrl": null,
+            "status": "listed",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "宋庆龄基金会｜北京华育助学基金会",
+            "segments": [
+              {
+                "type": "link",
+                "text": "宋庆龄基金会",
+                "url": "http://www.sclf.org/gysy/gyxmf/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "｜"
+              },
+              {
+                "type": "link",
+                "text": "北京华育助学基金会",
+                "url": "http://www.huayv.org.cn/",
+                "archiveUrl": null
+              }
+            ],
+            "children": [],
+            "groupTag": "国内专项"
+          },
+          {
+            "name": "公益360网",
+            "url": "http://www.chinag360.com/",
+            "archiveUrl": null,
+            "status": "listed",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "公益360网｜南都基金会｜壹基金｜中国扶贫基金会｜中国妇女发展基金会",
+            "segments": [
+              {
+                "type": "link",
+                "text": "公益360网",
+                "url": "http://www.chinag360.com/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "｜"
+              },
+              {
+                "type": "link",
+                "text": "南都基金会",
+                "url": "http://www.naradafoundation.org/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "｜"
+              },
+              {
+                "type": "link",
+                "text": "壹基金",
+                "url": "http://www.onefoundation.cn/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "｜"
+              },
+              {
+                "type": "link",
+                "text": "中国扶贫基金会",
+                "url": "http://www.fupin.org.cn/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "｜"
+              },
+              {
+                "type": "link",
+                "text": "中国妇女发展基金会",
+                "url": "http://www.cwdf.org.cn/",
+                "archiveUrl": null
+              }
+            ],
+            "children": [],
+            "groupTag": "国内综合"
+          },
+          {
+            "name": "非公募基金发展论坛",
+            "url": "http://www.cpff.org.cn/",
+            "archiveUrl": null,
+            "status": "listed",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "非公募基金发展论坛｜基金会中心网",
+            "segments": [
+              {
+                "type": "link",
+                "text": "非公募基金发展论坛",
+                "url": "http://www.cpff.org.cn/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "｜"
+              },
+              {
+                "type": "link",
+                "text": "基金会中心网",
+                "url": "http://www.foundationcenter.org.cn/",
+                "archiveUrl": null
+              }
+            ],
+            "children": [],
+            "groupTag": "相关论坛"
+          },
+          {
+            "name": "联合国儿童基金会（UNICEF）",
+            "url": "http://www.unicef.org/chinese/",
+            "archiveUrl": null,
+            "status": "listed",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "联合国儿童基金会（UNICEF）｜福特基金会｜比尔和梅琳达·盖茨基金会",
+            "segments": [
+              {
+                "type": "link",
+                "text": "联合国儿童基金会（UNICEF）",
+                "url": "http://www.unicef.org/chinese/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "｜"
+              },
+              {
+                "type": "link",
+                "text": "福特基金会",
+                "url": "http://www.fordfoundation.org/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "｜"
+              },
+              {
+                "type": "link",
+                "text": "比尔和梅琳达·盖茨基金会",
+                "url": "http://www.gatesfoundation.org/",
+                "archiveUrl": null
+              }
+            ],
+            "children": [],
+            "groupTag": "国际"
+          },
+          {
+            "name": "中国教育发展基金会",
+            "url": "",
+            "archiveUrl": null,
+            "status": "listed",
+            "isNew": true,
+            "isStar": false,
+            "rawText": "中国教育发展基金会（教育部主管公募，滋蕙计划、走教支持计划、希沃教师数字化项目）、中国下一代教育基金会（2010 成立，关工委发起）、中国残疾人福利基金会、湖南省教育基金会、湖南弘慧教育发展基金会、东润公益基金会、快手公益基金会、金龙鱼慈善公益基金会、九坤公益基金会",
+            "segments": [
+              {
+                "type": "text",
+                "text": "中国教育发展基金会（教育部主管公募，滋蕙计划、走教支持计划、希沃教师数字化项目）、中国下一代教育基金会（2010 成立，关工委发起）、中国残疾人福利基金会、湖南省教育基金会、湖南弘慧教育发展基金会、东润公益基金会、快手公益基金会、金龙鱼慈善公益基金会、九坤公益基金会"
+              }
+            ],
+            "children": [],
+            "groupTag": "新增（教育类基金会）"
+          }
+        ],
+        "groups": []
+      },
+      {
+        "id": "ngo-16-3",
+        "title": "B3. NGO 研究机构",
+        "intro": [],
+        "items": [
+          {
+            "name": "中国人民大学非营利组织研究所",
+            "url": "http://www.nporuc.org/",
+            "archiveUrl": null,
+            "status": "listed",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "中国人民大学非营利组织研究所 ｜ 康晓光",
+            "segments": [
+              {
+                "type": "link",
+                "text": "中国人民大学非营利组织研究所",
+                "url": "http://www.nporuc.org/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": " ｜ 康晓光"
               }
             ],
             "children": []
           },
           {
-            "name": "世界创业实验室",
-            "url": "http://elab.icxo.com/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://elab.icxo.com/",
+            "name": "北大公民社会研究中心",
+            "url": "http://www.ccsspku.org/",
+            "archiveUrl": null,
             "status": "listed",
-            "rawText": "世界创业实验室（via世界经理人）",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "北大公民社会研究中心 ｜ 研究团队",
             "segments": [
               {
                 "type": "link",
-                "text": "世界创业实验室",
-                "url": "http://elab.icxo.com/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://elab.icxo.com/"
+                "text": "北大公民社会研究中心",
+                "url": "http://www.ccsspku.org/",
+                "archiveUrl": null
               },
               {
                 "type": "text",
-                "text": "（via世界经理人）"
+                "text": " ｜ "
+              },
+              {
+                "type": "link",
+                "text": "研究团队",
+                "url": "http://www.ccsspku.org/about/group",
+                "archiveUrl": null
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "清华大学 NGO 研究所",
+            "url": "http://www.ngorc.org.cn/",
+            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.ngorc.org.cn/",
+            "status": "archived",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "清华大学 NGO 研究所（网址失效）｜ 贾西津",
+            "segments": [
+              {
+                "type": "link",
+                "text": "清华大学 NGO 研究所",
+                "url": "http://www.ngorc.org.cn/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "（网址失效）｜ 贾西津"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "清华大学创新与社会责任研究中心",
+            "url": "http://www.cisr-tsinghua.com/Index.asp",
+            "archiveUrl": null,
+            "status": "listed",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "清华大学创新与社会责任研究中心 ｜ 邓国胜",
+            "segments": [
+              {
+                "type": "link",
+                "text": "清华大学创新与社会责任研究中心",
+                "url": "http://www.cisr-tsinghua.com/Index.asp",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": " ｜ 邓国胜"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "中山大学公民社会中心",
+            "url": "http://ics.sysu.edu.cn/",
+            "archiveUrl": null,
+            "status": "listed",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "中山大学公民社会中心 ｜ 朱健刚",
+            "segments": [
+              {
+                "type": "link",
+                "text": "中山大学公民社会中心",
+                "url": "http://ics.sysu.edu.cn/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": " ｜ 朱健刚"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "浙大公民社会研究中心",
+            "url": "http://www.icsd.org.cn/",
+            "archiveUrl": null,
+            "status": "listed",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "浙大公民社会研究中心",
+            "segments": [
+              {
+                "type": "link",
+                "text": "浙大公民社会研究中心",
+                "url": "http://www.icsd.org.cn/",
+                "archiveUrl": null
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "社科院社会政策研究中心",
+            "url": "http://www.chinasocialpolicy.org/",
+            "archiveUrl": null,
+            "status": "listed",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "社科院社会政策研究中心 ｜ 杨团",
+            "segments": [
+              {
+                "type": "link",
+                "text": "社科院社会政策研究中心",
+                "url": "http://www.chinasocialpolicy.org/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": " ｜ 杨团"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "北师大壹基金公益研究院",
+            "url": "http://www.onefoundation.cn/zhuanti/bnu/index.htm",
+            "archiveUrl": null,
+            "status": "listed",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "北师大壹基金公益研究院",
+            "segments": [
+              {
+                "type": "link",
+                "text": "北师大壹基金公益研究院",
+                "url": "http://www.onefoundation.cn/zhuanti/bnu/index.htm",
+                "archiveUrl": null
               }
             ],
             "children": []
@@ -7122,290 +8938,1469 @@ const NGO_SECTIONS = [
         "groups": []
       },
       {
-        "id": "ngo-5-2",
-        "title": "青年发展项目",
-        "intro": [],
+        "id": "ngo-16-4",
+        "title": "B4. 青年发展（另参 03）",
+        "intro": [
+          {
+            "text": "v1.0 注：作为\"教育NGO\"的补充，个别项目由商业组织办的公益类项目。完整青年与学生组织见 [03-青年发展与学生组织目录](./03-青年发展与学生组织目录.md)。",
+            "segments": [
+              {
+                "type": "text",
+                "text": "v1.0 注：作为\"教育NGO\"的补充，个别项目由商业组织办的公益类项目。完整青年与学生组织见 "
+              },
+              {
+                "type": "link",
+                "text": "03-青年发展与学生组织目录",
+                "url": "./03-青年发展与学生组织目录.md",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "。"
+              }
+            ]
+          }
+        ],
         "items": [
           {
-            "name": "单向街沙龙",
-            "url": "http://http://www.mindmeters.com/blogind.asp?id=20",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://http//www.mindmeters.com/blogind.asp?id=20",
+            "name": "中国青年创业国际计划（YBC）",
+            "url": "http://www.ybc.org.cn/",
+            "archiveUrl": null,
             "status": "listed",
-            "rawText": "单向街沙龙",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "中国青年创业国际计划（YBC）｜世界创业实验室",
+            "segments": [
+              {
+                "type": "link",
+                "text": "中国青年创业国际计划（YBC）",
+                "url": "http://www.ybc.org.cn/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "｜"
+              },
+              {
+                "type": "link",
+                "text": "世界创业实验室",
+                "url": "http://elab.icxo.com/",
+                "archiveUrl": null
+              }
+            ],
+            "children": [],
+            "groupTag": "未来企业家项目"
+          },
+          {
+            "name": "单向街沙龙",
+            "url": "http://www.mindmeters.com/blogind.asp?id=20",
+            "archiveUrl": null,
+            "status": "listed",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "单向街沙龙、社会预科、黄油青年论坛、CAPE 全球青年实践网络、AIESEC（海外实习）、CNature（创意环保）、iJoin（公益咨询）、VJoin（公益实践）、TEDtoChina、大未青年（公益社交）、我可比（竞赛资讯）、新四年研究院、易社计划（社会企业家）、追梦网（众包筹款）、青年壮游（创意旅行）",
             "segments": [
               {
                 "type": "link",
                 "text": "单向街沙龙",
-                "url": "http://http://www.mindmeters.com/blogind.asp?id=20",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://http//www.mindmeters.com/blogind.asp?id=20"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "社会预科",
-            "url": "http://www.growup.org.cn/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.growup.org.cn/",
-            "status": "listed",
-            "rawText": "社会预科",
-            "segments": [
+                "url": "http://www.mindmeters.com/blogind.asp?id=20",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "、"
+              },
               {
                 "type": "link",
                 "text": "社会预科",
                 "url": "http://www.growup.org.cn/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.growup.org.cn/"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "黄油青年论坛",
-            "url": "http://site.douban.com/cy023/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://site.douban.com/cy023/",
-            "status": "listed",
-            "rawText": "黄油青年论坛",
-            "segments": [
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "、"
+              },
               {
                 "type": "link",
                 "text": "黄油青年论坛",
                 "url": "http://site.douban.com/cy023/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://site.douban.com/cy023/"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "CAPE全球青年实践网络",
-            "url": "http://hicape.com/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://hicape.com/",
-            "status": "listed",
-            "rawText": "CAPE全球青年实践网络（简CAPE）",
-            "segments": [
-              {
-                "type": "link",
-                "text": "CAPE全球青年实践网络",
-                "url": "http://hicape.com/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://hicape.com/"
+                "archiveUrl": null
               },
               {
                 "type": "text",
-                "text": "（简CAPE）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "AIESEC",
-            "url": "http://aiesec.cn/china",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://aiesec.cn/china",
-            "status": "listed",
-            "rawText": "AIESEC（海外实习）",
-            "segments": [
+                "text": "、"
+              },
+              {
+                "type": "link",
+                "text": "CAPE 全球青年实践网络",
+                "url": "http://hicape.com/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "、"
+              },
               {
                 "type": "link",
                 "text": "AIESEC",
                 "url": "http://aiesec.cn/china",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://aiesec.cn/china"
+                "archiveUrl": null
               },
               {
                 "type": "text",
-                "text": "（海外实习）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "CNature",
-            "url": "http://cnature.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://cnature.org/",
-            "status": "listed",
-            "rawText": "CNature（创意环保）",
-            "segments": [
+                "text": "（海外实习）、"
+              },
               {
                 "type": "link",
                 "text": "CNature",
                 "url": "http://cnature.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://cnature.org/"
+                "archiveUrl": null
               },
               {
                 "type": "text",
-                "text": "（创意环保）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "iJoin",
-            "url": "http://ijoin2012.iperry.cn/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://ijoin2012.iperry.cn/",
-            "status": "listed",
-            "rawText": "iJoin（公益咨询）",
-            "segments": [
+                "text": "（创意环保）、"
+              },
               {
                 "type": "link",
                 "text": "iJoin",
                 "url": "http://ijoin2012.iperry.cn/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://ijoin2012.iperry.cn/"
+                "archiveUrl": null
               },
               {
                 "type": "text",
-                "text": "（公益咨询）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "VJoin",
-            "url": "http://www.vjoinunion.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.vjoinunion.org/",
-            "status": "listed",
-            "rawText": "VJoin（公益实践）",
-            "segments": [
+                "text": "（公益咨询）、"
+              },
               {
                 "type": "link",
                 "text": "VJoin",
                 "url": "http://www.vjoinunion.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.vjoinunion.org/"
+                "archiveUrl": null
               },
               {
                 "type": "text",
-                "text": "（公益实践）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "TEDtoChina",
-            "url": "http://tedtochina.com/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://tedtochina.com/",
-            "status": "listed",
-            "rawText": "TEDtoChina（创想）",
-            "segments": [
+                "text": "（公益实践）、"
+              },
               {
                 "type": "link",
                 "text": "TEDtoChina",
                 "url": "http://tedtochina.com/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://tedtochina.com/"
+                "archiveUrl": null
               },
               {
                 "type": "text",
-                "text": "（创想）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "大未青年",
-            "url": "http://bigappetite.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://bigappetite.org/",
-            "status": "listed",
-            "rawText": "大未青年（公益社交）",
-            "segments": [
+                "text": "、"
+              },
               {
                 "type": "link",
                 "text": "大未青年",
                 "url": "http://bigappetite.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://bigappetite.org/"
+                "archiveUrl": null
               },
               {
                 "type": "text",
-                "text": "（公益社交）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "我可比",
-            "url": "http://www.wecancompete.com/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.wecancompete.com/",
-            "status": "listed",
-            "rawText": "我可比（竞赛资讯）",
-            "segments": [
+                "text": "（公益社交）、"
+              },
               {
                 "type": "link",
                 "text": "我可比",
                 "url": "http://www.wecancompete.com/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.wecancompete.com/"
+                "archiveUrl": null
               },
               {
                 "type": "text",
-                "text": "（竞赛资讯）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "新四年研究院",
-            "url": "http://www.xinsinian.com/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.xinsinian.com/",
-            "status": "listed",
-            "rawText": "新四年研究院",
-            "segments": [
+                "text": "（竞赛资讯）、"
+              },
               {
                 "type": "link",
                 "text": "新四年研究院",
                 "url": "http://www.xinsinian.com/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.xinsinian.com/"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "易社计划",
-            "url": "http://www.ecselfellows.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.ecselfellows.org/",
-            "status": "listed",
-            "rawText": "易社计划（社会企业家）",
-            "segments": [
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "、"
+              },
               {
                 "type": "link",
                 "text": "易社计划",
                 "url": "http://www.ecselfellows.org/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.ecselfellows.org/"
+                "archiveUrl": null
               },
               {
                 "type": "text",
-                "text": "（社会企业家）"
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "追梦网",
-            "url": "http://www.dreamore.cn/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.dreamore.cn/",
-            "status": "listed",
-            "rawText": "追梦网（众包筹款）",
-            "segments": [
+                "text": "（社会企业家）、"
+              },
               {
                 "type": "link",
                 "text": "追梦网",
                 "url": "http://www.dreamore.cn/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.dreamore.cn/"
+                "archiveUrl": null
               },
               {
                 "type": "text",
-                "text": "（众包筹款）"
+                "text": "（众包筹款）、"
+              },
+              {
+                "type": "link",
+                "text": "青年壮游",
+                "url": "http://www.youthgt.com/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "（创意旅行）"
+              }
+            ],
+            "children": [],
+            "groupTag": "青年发展项目"
+          }
+        ],
+        "groups": []
+      },
+      {
+        "id": "ngo-16-5",
+        "title": "B5. 媒体的参与",
+        "intro": [],
+        "items": [
+          {
+            "name": "21世纪报系公益网",
+            "url": "http://www.21gongyi.org/axkt/",
+            "archiveUrl": null,
+            "status": "listed",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "21世纪报系公益网｜红粉笔计划｜小桔灯图书馆｜爱普生·多媒体爱心课堂",
+            "segments": [
+              {
+                "type": "link",
+                "text": "21世纪报系公益网",
+                "url": "http://www.21gongyi.org/axkt/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "｜红粉笔计划｜小桔灯图书馆｜爱普生·多媒体爱心课堂"
               }
             ],
             "children": []
           },
           {
-            "name": "青年壮游",
-            "url": "http://www.youthgt.com/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.youthgt.com/",
+            "name": "腾讯新乡村行动",
+            "url": "http://news.qq.com/zt/2009/xxcyl/",
+            "archiveUrl": null,
             "status": "listed",
-            "rawText": "青年壮游（创意旅行）",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "腾讯新乡村行动｜搜狐公益（含 2009\"应对变化：教育NGO的行动与思考\"专题）｜网易公开课｜新浪公益·扶贫助学｜城市画报·快乐实习生",
             "segments": [
               {
                 "type": "link",
-                "text": "青年壮游",
-                "url": "http://www.youthgt.com/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.youthgt.com/"
+                "text": "腾讯新乡村行动",
+                "url": "http://news.qq.com/zt/2009/xxcyl/",
+                "archiveUrl": null
               },
               {
                 "type": "text",
-                "text": "（创意旅行）"
+                "text": "｜"
+              },
+              {
+                "type": "link",
+                "text": "搜狐公益",
+                "url": "http://gongyi.sohu.com/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "（含 2009\""
+              },
+              {
+                "type": "link",
+                "text": "应对变化：教育NGO的行动与思考",
+                "url": "http://learning.sohu.com/s2009/jyngo/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "\"专题）｜"
+              },
+              {
+                "type": "link",
+                "text": "网易公开课",
+                "url": "http://v.163.com/open",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "｜"
+              },
+              {
+                "type": "link",
+                "text": "新浪公益·扶贫助学",
+                "url": "http://gongyi.sina.com.cn/gyzx/zx.html",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "｜"
+              },
+              {
+                "type": "link",
+                "text": "城市画报·快乐实习生",
+                "url": "http://sxs.imartcc.com/",
+                "archiveUrl": null
+              }
+            ],
+            "children": []
+          }
+        ],
+        "groups": []
+      },
+      {
+        "id": "ngo-16-6",
+        "title": "B6. 聚合目录",
+        "intro": [],
+        "items": [
+          {
+            "name": "NGO 网址列表·教育类",
+            "url": "http://www.chinadevelopmentbrief.org.cn/ngoweblinklist.php?newclass=204000000",
+            "archiveUrl": null,
+            "status": "listed",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "中国发展简报：NGO 网址列表·教育类",
+            "segments": [
+              {
+                "type": "text",
+                "text": "中国发展简报："
+              },
+              {
+                "type": "link",
+                "text": "NGO 网址列表·教育类",
+                "url": "http://www.chinadevelopmentbrief.org.cn/ngoweblinklist.php?newclass=204000000",
+                "archiveUrl": null
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "教育 NGO 在线",
+            "url": "http://www.edungo.org/ngo/",
+            "archiveUrl": null,
+            "status": "listed",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "21世纪教育研究院：教育 NGO 在线（七类分法原始出处）",
+            "segments": [
+              {
+                "type": "text",
+                "text": "21世纪教育研究院："
+              },
+              {
+                "type": "link",
+                "text": "教育 NGO 在线",
+                "url": "http://www.edungo.org/ngo/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "（七类分法原始出处）"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "资源",
+            "url": "http://zh.ruralchina.org/%E8%B5%84%E6%BA%90",
+            "archiveUrl": null,
+            "status": "listed",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "乡村教育促进会：资源",
+            "segments": [
+              {
+                "type": "text",
+                "text": "乡村教育促进会："
+              },
+              {
+                "type": "link",
+                "text": "资源",
+                "url": "http://zh.ruralchina.org/%E8%B5%84%E6%BA%90",
+                "archiveUrl": null
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "教育助学类 NGO",
+            "url": "http://www.hudong.com/categorypage/show/%E6%95%99%E8%82%B2%E5%8A%A9%E5%AD%A6%E7%B1%BBNGO/?prd=fenleishequ_zifenlei#focus",
+            "archiveUrl": null,
+            "status": "listed",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "互动百科：教育助学类 NGO",
+            "segments": [
+              {
+                "type": "text",
+                "text": "互动百科："
+              },
+              {
+                "type": "link",
+                "text": "教育助学类 NGO",
+                "url": "http://www.hudong.com/categorypage/show/%E6%95%99%E8%82%B2%E5%8A%A9%E5%AD%A6%E7%B1%BBNGO/?prd=fenleishequ_zifenlei#focus",
+                "archiveUrl": null
+              }
+            ],
+            "children": []
+          }
+        ],
+        "groups": []
+      },
+      {
+        "id": "ngo-16-7",
+        "title": "B7. 背景资料",
+        "intro": [],
+        "items": [
+          {
+            "name": "京师论坛探索全民公益教育体系",
+            "url": "http://gongyi.sina.com.cn/gyzx/2010-11-08/115421325.html",
+            "archiveUrl": null,
+            "status": "listed",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "京师论坛探索全民公益教育体系（邓国胜论公益教育的四点挑战）",
+            "segments": [
+              {
+                "type": "link",
+                "text": "京师论坛探索全民公益教育体系",
+                "url": "http://gongyi.sina.com.cn/gyzx/2010-11-08/115421325.html",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "（邓国胜论公益教育的四点挑战）"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "教育 NGO 在线",
+            "url": "http://edungo.org/ngo",
+            "archiveUrl": null,
+            "status": "listed",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "教育 NGO 在线 七类分法原始记载（梁晓燕 2009 研讨会提出，\"社会化学习\"随教育大发现社区首次被教育 NGO 领域认知）——完整出处与 15 类演化见分类依据文件",
+            "segments": [
+              {
+                "type": "link",
+                "text": "教育 NGO 在线",
+                "url": "http://edungo.org/ngo",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": " 七类分法原始记载（梁晓燕 2009 研讨会提出，\"社会化学习\"随教育大发现社区首次被教育 NGO 领域认知）——完整出处与 15 类演化见"
+              },
+              {
+                "type": "link",
+                "text": "分类依据文件",
+                "url": "./分类依据-15类机构类型与14项教育议题.md",
+                "archiveUrl": null
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "中国慈善，在等一条鞭子",
+            "url": "http://www.nfcmag.com/articles/3145/",
+            "archiveUrl": null,
+            "status": "listed",
+            "isNew": false,
+            "isStar": false,
+            "rawText": "中国慈善，在等一条鞭子（南风窗，2011.9）｜中国公益慈善网（民政部主办）",
+            "segments": [
+              {
+                "type": "link",
+                "text": "中国慈善，在等一条鞭子",
+                "url": "http://www.nfcmag.com/articles/3145/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "（南风窗，2011.9）｜"
+              },
+              {
+                "type": "link",
+                "text": "中国公益慈善网",
+                "url": "http://www.juanzhu.gov.cn/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "（民政部主办）"
+              }
+            ],
+            "children": []
+          }
+        ],
+        "groups": []
+      }
+    ]
+  }
+];
+
+const NGO_INDEX = [
+  {
+    "name": "21世纪教育研究院",
+    "categories": "1",
+    "source": "旧（2025 状态待核实）"
+  },
+  {
+    "name": "中国教育三十人论坛",
+    "categories": "1",
+    "source": "新"
+  },
+  {
+    "name": "善达网",
+    "categories": "1",
+    "source": "新"
+  },
+  {
+    "name": "中国教育公益组织双年会",
+    "categories": "1、15",
+    "source": "新"
+  },
+  {
+    "name": "立场-教育对话",
+    "categories": "1",
+    "source": "旧"
+  },
+  {
+    "name": "益学会",
+    "categories": "1",
+    "source": "旧（失效）"
+  },
+  {
+    "name": "科学松鼠会 / 果壳",
+    "categories": "1",
+    "source": "旧"
+  },
+  {
+    "name": "达尔问自然求知社",
+    "categories": "1",
+    "source": "旧（失效）"
+  },
+  {
+    "name": "中文网志年会·教育圆桌",
+    "categories": "1",
+    "source": "旧"
+  },
+  {
+    "name": "新阅读实验室",
+    "categories": "1、7",
+    "source": "旧"
+  },
+  {
+    "name": "教育在线论坛（新教育实验）",
+    "categories": "1",
+    "source": "旧"
+  },
+  {
+    "name": "中国滋根 / 滋根基金会",
+    "categories": "2",
+    "source": "旧"
+  },
+  {
+    "name": "乡村教育促进会 OCEF",
+    "categories": "2、3",
+    "source": "旧"
+  },
+  {
+    "name": "海外中国教育基金会 RCEF",
+    "categories": "2",
+    "source": "旧"
+  },
+  {
+    "name": "青树教育基金会",
+    "categories": "2",
+    "source": "旧"
+  },
+  {
+    "name": "微笑图书室",
+    "categories": "2",
+    "source": "旧"
+  },
+  {
+    "name": "梦想行动",
+    "categories": "2、4",
+    "source": "旧"
+  },
+  {
+    "name": "立人乡村图书馆",
+    "categories": "2、4、7",
+    "source": "旧（失效）"
+  },
+  {
+    "name": "蒲公英图书馆 PLP",
+    "categories": "2、4",
+    "source": "旧"
+  },
+  {
+    "name": "健华图书馆",
+    "categories": "2、4",
+    "source": "旧"
+  },
+  {
+    "name": "西雅图明日中华教育基金会",
+    "categories": "2、3",
+    "source": "旧"
+  },
+  {
+    "name": "格桑花西部助学",
+    "categories": "2、4",
+    "source": "旧"
+  },
+  {
+    "name": "启明书社",
+    "categories": "2",
+    "source": "旧"
+  },
+  {
+    "name": "真爱梦想基金会",
+    "categories": "2、8",
+    "source": "旧"
+  },
+  {
+    "name": "麦田计划",
+    "categories": "2、4",
+    "source": "旧"
+  },
+  {
+    "name": "乐助会",
+    "categories": "2",
+    "source": "旧"
+  },
+  {
+    "name": "广州小蜜蜂",
+    "categories": "2、4",
+    "source": "旧"
+  },
+  {
+    "name": "担当者行动",
+    "categories": "2、3、8",
+    "source": "旧"
+  },
+  {
+    "name": "纯山教育基金会",
+    "categories": "2、4",
+    "source": "旧"
+  },
+  {
+    "name": "华益助弱服务中心",
+    "categories": "2",
+    "source": "旧"
+  },
+  {
+    "name": "农家女文化发展中心",
+    "categories": "2",
+    "source": "旧"
+  },
+  {
+    "name": "北京桂馨慈善基金会",
+    "categories": "2、3、8",
+    "source": "旧"
+  },
+  {
+    "name": "一书一时代",
+    "categories": "2",
+    "source": "旧"
+  },
+  {
+    "name": "棒棒糖儿童阅读导航",
+    "categories": "2",
+    "source": "旧"
+  },
+  {
+    "name": "天下溪教育文化发展中心",
+    "categories": "2、8",
+    "source": "旧"
+  },
+  {
+    "name": "快乐阅读咨询",
+    "categories": "2",
+    "source": "旧"
+  },
+  {
+    "name": "一公斤捐书网",
+    "categories": "2",
+    "source": "旧（失效）"
+  },
+  {
+    "name": "多背一公斤 / 爱聚 / 盒子工厂",
+    "categories": "2、8",
+    "source": "旧"
+  },
+  {
+    "name": "我们的自由天空",
+    "categories": "2、4",
+    "source": "旧"
+  },
+  {
+    "name": "贵州人公益行动网络",
+    "categories": "2、4",
+    "source": "旧"
+  },
+  {
+    "name": "守望志愿团体",
+    "categories": "2、4",
+    "source": "旧"
+  },
+  {
+    "name": "壹个村小",
+    "categories": "2、4",
+    "source": "旧"
+  },
+  {
+    "name": "满天星青少年公益发展中心",
+    "categories": "2、8、12、14",
+    "source": "新 ⭐"
+  },
+  {
+    "name": "上海多阅公益",
+    "categories": "2",
+    "source": "新"
+  },
+  {
+    "name": "成都书语公益",
+    "categories": "2、7",
+    "source": "新"
+  },
+  {
+    "name": "亲近母语公益",
+    "categories": "2",
+    "source": "新"
+  },
+  {
+    "name": "远川教育阅读研究院",
+    "categories": "2",
+    "source": "新"
+  },
+  {
+    "name": "浙江三门有为图书馆",
+    "categories": "2、14",
+    "source": "新"
+  },
+  {
+    "name": "是光四季诗歌",
+    "categories": "2、8",
+    "source": "新 ⭐"
+  },
+  {
+    "name": "上海晨光公益基金会（美时美课）",
+    "categories": "2、8、12",
+    "source": "新 ⭐"
+  },
+  {
+    "name": "田字格公益",
+    "categories": "2、5、8",
+    "source": "新 ⭐"
+  },
+  {
+    "name": "向荣公益基金会",
+    "categories": "2、8",
+    "source": "新"
+  },
+  {
+    "name": "简基金",
+    "categories": "2、8",
+    "source": "新"
+  },
+  {
+    "name": "浙江传爱公益基金会",
+    "categories": "2、8",
+    "source": "新"
+  },
+  {
+    "name": "西安小葵花乡村儿童戏剧",
+    "categories": "2、8",
+    "source": "新"
+  },
+  {
+    "name": "善淘 Buy42 大问题小公民",
+    "categories": "2、8、7",
+    "source": "新"
+  },
+  {
+    "name": "活知识立群社",
+    "categories": "3",
+    "source": "旧"
+  },
+  {
+    "name": "北京泓德中育",
+    "categories": "3",
+    "source": "旧"
+  },
+  {
+    "name": "崔永元公益基金",
+    "categories": "3",
+    "source": "旧"
+  },
+  {
+    "name": "社区参与行动服务中心",
+    "categories": "3、15",
+    "source": "旧"
+  },
+  {
+    "name": "罗伯特议事规则",
+    "categories": "3",
+    "source": "旧"
+  },
+  {
+    "name": "未来教育家工作坊",
+    "categories": "3",
+    "source": "旧"
+  },
+  {
+    "name": "青椒计划",
+    "categories": "3、12",
+    "source": "新 ⭐"
+  },
+  {
+    "name": "强师在线",
+    "categories": "3、11",
+    "source": "新"
+  },
+  {
+    "name": "希沃教师数字化能力提升项目",
+    "categories": "3、11",
+    "source": "新"
+  },
+  {
+    "name": "中国教师发展基金会",
+    "categories": "3",
+    "source": "新"
+  },
+  {
+    "name": "九坤科学启航",
+    "categories": "3、8",
+    "source": "新 ⭐"
+  },
+  {
+    "name": "青少年科技素养提升计划",
+    "categories": "3、8",
+    "source": "新"
+  },
+  {
+    "name": "雪域科教·点亮未来",
+    "categories": "3",
+    "source": "新"
+  },
+  {
+    "name": "流浪教研（流浪花卷）",
+    "categories": "3、7、15",
+    "source": "新 ⭐"
+  },
+  {
+    "name": "桂馨毛毛虫阅读共同体",
+    "categories": "3",
+    "source": "新"
+  },
+  {
+    "name": "教育大发现",
+    "categories": "3、7、11",
+    "source": "旧"
+  },
+  {
+    "name": "鸢尾花项目",
+    "categories": "3、11",
+    "source": "旧"
+  },
+  {
+    "name": "惟存教育",
+    "categories": "3、11",
+    "source": "旧"
+  },
+  {
+    "name": "慢学校（安猪）",
+    "categories": "3、7",
+    "source": "新"
+  },
+  {
+    "name": "启智未来学堂（快手公益）",
+    "categories": "3、11",
+    "source": "新"
+  },
+  {
+    "name": "乡村学堂《AI第一课》",
+    "categories": "3、11",
+    "source": "新"
+  },
+  {
+    "name": "梦想未来（儿基会×联想）",
+    "categories": "3、11",
+    "source": "新"
+  },
+  {
+    "name": "无界方舟",
+    "categories": "3、11",
+    "source": "新"
+  },
+  {
+    "name": "智能星火",
+    "categories": "3、11",
+    "source": "新"
+  },
+  {
+    "name": "北京益微青年",
+    "categories": "4、15",
+    "source": "旧"
+  },
+  {
+    "name": "PEER 毅恒挚友",
+    "categories": "4、13",
+    "source": "旧"
+  },
+  {
+    "name": "为中国而教",
+    "categories": "4、3",
+    "source": "旧"
+  },
+  {
+    "name": "美丽中国",
+    "categories": "4、13、3",
+    "source": "旧"
+  },
+  {
+    "name": "灯塔计划",
+    "categories": "4、13",
+    "source": "旧"
+  },
+  {
+    "name": "另一个美丽的世界",
+    "categories": "4、13",
+    "source": "旧"
+  },
+  {
+    "name": "传递童年教育促进会",
+    "categories": "4、11",
+    "source": "旧"
+  },
+  {
+    "name": "希望之光",
+    "categories": "4",
+    "source": "旧"
+  },
+  {
+    "name": "心守家园",
+    "categories": "4",
+    "source": "旧"
+  },
+  {
+    "name": "百溪助学网",
+    "categories": "4",
+    "source": "旧"
+  },
+  {
+    "name": "华中师大·圣兵爱心社",
+    "categories": "4",
+    "source": "旧"
+  },
+  {
+    "name": "北京美新路公益基金会",
+    "categories": "4",
+    "source": "旧"
+  },
+  {
+    "name": "知行促进计划·云支教",
+    "categories": "4、13",
+    "source": "新"
+  },
+  {
+    "name": "童年一课",
+    "categories": "4、12、13",
+    "source": "新"
+  },
+  {
+    "name": "山育未来",
+    "categories": "4、9",
+    "source": "新"
+  },
+  {
+    "name": "吾辈青年计划",
+    "categories": "4",
+    "source": "新"
+  },
+  {
+    "name": "中华支教与助学信息网 CTA",
+    "categories": "4",
+    "source": "新"
+  },
+  {
+    "name": "由我教育 WoW",
+    "categories": "4、7",
+    "source": "新"
+  },
+  {
+    "name": "有爱有未来企业志愿行动",
+    "categories": "4",
+    "source": "新"
+  },
+  {
+    "name": "CSR 中国教育联盟",
+    "categories": "4",
+    "source": "新"
+  },
+  {
+    "name": "北京光爱学校",
+    "categories": "5、6",
+    "source": "旧"
+  },
+  {
+    "name": "青海吉美坚赞福利学校",
+    "categories": "5",
+    "source": "旧"
+  },
+  {
+    "name": "富平学校",
+    "categories": "5",
+    "source": "旧"
+  },
+  {
+    "name": "百年职校",
+    "categories": "5",
+    "source": "旧"
+  },
+  {
+    "name": "义乌工商职业技术学院",
+    "categories": "5",
+    "source": "旧"
+  },
+  {
+    "name": "工人大学",
+    "categories": "5",
+    "source": "旧"
+  },
+  {
+    "name": "国华纪念中学",
+    "categories": "5",
+    "source": "旧"
+  },
+  {
+    "name": "南科大",
+    "categories": "5",
+    "source": "旧"
+  },
+  {
+    "name": "打工之友 / 打工子弟学校",
+    "categories": "5",
+    "source": "旧（失效）"
+  },
+  {
+    "name": "科蚪实务学堂",
+    "categories": "5",
+    "source": "旧"
+  },
+  {
+    "name": "千乡万才工程",
+    "categories": "5、11",
+    "source": "旧"
+  },
+  {
+    "name": "田字格兴隆实验小学",
+    "categories": "5",
+    "source": "新"
+  },
+  {
+    "name": "南明教育晨山学校",
+    "categories": "5、13",
+    "source": "新"
+  },
+  {
+    "name": "金龙鱼烹饪班",
+    "categories": "5",
+    "source": "新"
+  },
+  {
+    "name": "北京乐朗乐读",
+    "categories": "6",
+    "source": "旧"
+  },
+  {
+    "name": "北京星星雨教育研究所",
+    "categories": "6",
+    "source": "旧"
+  },
+  {
+    "name": "北京市盲人学校",
+    "categories": "6",
+    "source": "旧"
+  },
+  {
+    "name": "西藏盲童学校",
+    "categories": "6",
+    "source": "旧"
+  },
+  {
+    "name": "中国金钥匙视障教育研究中心",
+    "categories": "6",
+    "source": "旧"
+  },
+  {
+    "name": "北京培奇全纳教育",
+    "categories": "6、10",
+    "source": "旧"
+  },
+  {
+    "name": "丽江人子生活馆",
+    "categories": "6",
+    "source": "旧"
+  },
+  {
+    "name": "半边天基金会",
+    "categories": "6",
+    "source": "旧"
+  },
+  {
+    "name": "太阳村",
+    "categories": "6、9",
+    "source": "旧"
+  },
+  {
+    "name": "瓷娃娃",
+    "categories": "6",
+    "source": "旧"
+  },
+  {
+    "name": "心盟孤独症网络",
+    "categories": "6",
+    "source": "新"
+  },
+  {
+    "name": "融合中国 / 晓更助残基金会",
+    "categories": "6、15",
+    "source": "新 ⭐"
+  },
+  {
+    "name": "融爱融乐",
+    "categories": "6、15",
+    "source": "新"
+  },
+  {
+    "name": "中国残疾人福利基金会",
+    "categories": "6",
+    "source": "新 ⭐"
+  },
+  {
+    "name": "心智障碍者家长自组织网络",
+    "categories": "6、15",
+    "source": "新"
+  },
+  {
+    "name": "大龄心智障碍者就业/托养机构",
+    "categories": "6",
+    "source": "新"
+  },
+  {
+    "name": "奇色花福利幼儿园",
+    "categories": "6、10",
+    "source": "新"
+  },
+  {
+    "name": "金盲杖",
+    "categories": "6",
+    "source": "新"
+  },
+  {
+    "name": "声波残障社会服务中心",
+    "categories": "6",
+    "source": "新"
+  },
+  {
+    "name": "武汉清晨创新社工",
+    "categories": "6",
+    "source": "新"
+  },
+  {
+    "name": "四环游戏小组",
+    "categories": "7、10",
+    "source": "旧"
+  },
+  {
+    "name": "北京农民之子文化发展中心",
+    "categories": "7",
+    "source": "旧（失效）"
+  },
+  {
+    "name": "活力社区",
+    "categories": "7、9、10",
+    "source": "旧"
+  },
+  {
+    "name": "常青藤 / 在城长生活馆",
+    "categories": "7、14",
+    "source": "旧"
+  },
+  {
+    "name": "上海久牵志愿者服务社",
+    "categories": "7",
+    "source": "旧"
+  },
+  {
+    "name": "我学网",
+    "categories": "7",
+    "source": "旧"
+  },
+  {
+    "name": "在家上学联盟",
+    "categories": "7",
+    "source": "旧"
+  },
+  {
+    "name": "华德福教育网络",
+    "categories": "7、13",
+    "source": "旧"
+  },
+  {
+    "name": "晏阳初平民教育发展中心",
+    "categories": "7、13",
+    "source": "旧"
+  },
+  {
+    "name": "成都武侯新空间青少年发展中心",
+    "categories": "7、14",
+    "source": "旧"
+  },
+  {
+    "name": "社区大学群（培田等）",
+    "categories": "7、14",
+    "source": "旧"
+  },
+  {
+    "name": "福前文化中心",
+    "categories": "7",
+    "source": "旧"
+  },
+  {
+    "name": "半塔社区学习中心",
+    "categories": "7、14",
+    "source": "旧"
+  },
+  {
+    "name": "巴别梦想家实践共同体",
+    "categories": "7、9",
+    "source": "新"
+  },
+  {
+    "name": "种太阳",
+    "categories": "7、13",
+    "source": "新"
+  },
+  {
+    "name": "在地自然",
+    "categories": "7、14",
+    "source": "新"
+  },
+  {
+    "name": "农村社区学习中心 CLC",
+    "categories": "7、14",
+    "source": "新"
+  },
+  {
+    "name": "社区共学养老",
+    "categories": "7、14",
+    "source": "新"
+  },
+  {
+    "name": "成都益邻课堂",
+    "categories": "7、14",
+    "source": "新"
+  },
+  {
+    "name": "广州善导公益发展中心",
+    "categories": "7、15",
+    "source": "新"
+  },
+  {
+    "name": "中国孩子合唱队",
+    "categories": "8",
+    "source": "旧"
+  },
+  {
+    "name": "DFC 中国",
+    "categories": "8、13",
+    "source": "旧"
+  },
+  {
+    "name": "花旦工作室",
+    "categories": "8",
+    "source": "旧"
+  },
+  {
+    "name": "木棉剧团",
+    "categories": "8",
+    "source": "旧"
+  },
+  {
+    "name": "音画梦想",
+    "categories": "8",
+    "source": "旧"
+  },
+  {
+    "name": "北京荷风艺术基金会",
+    "categories": "8",
+    "source": "旧"
+  },
+  {
+    "name": "北京阳光未来艺术教育基金会",
+    "categories": "8",
+    "source": "旧"
+  },
+  {
+    "name": "成都和公益（爷爷奶奶一堂课）",
+    "categories": "8",
+    "source": "旧"
+  },
+  {
+    "name": "成都蝶趣文化中心",
+    "categories": "8",
+    "source": "旧"
+  },
+  {
+    "name": "上海禾邻社",
+    "categories": "8",
+    "source": "旧"
+  },
+  {
+    "name": "北京歌路营教育咨询中心",
+    "categories": "8、9",
+    "source": "旧"
+  },
+  {
+    "name": "新公民计划",
+    "categories": "9",
+    "source": "旧"
+  },
+  {
+    "name": "广州青草青少年成长服务中心",
+    "categories": "9",
+    "source": "旧"
+  },
+  {
+    "name": "E惠社",
+    "categories": "11",
+    "source": "旧"
+  },
+  {
+    "name": "中国公益2.0",
+    "categories": "11",
+    "source": "旧"
+  },
+  {
+    "name": "ICT 专业志愿者联盟",
+    "categories": "11",
+    "source": "旧"
+  },
+  {
+    "name": "震旦纪公益数据库技术中心",
+    "categories": "11",
+    "source": "旧"
+  },
+  {
+    "name": "西部故事",
+    "categories": "11",
+    "source": "旧"
+  },
+  {
+    "name": "1416 教室",
+    "categories": "11",
+    "source": "旧"
+  },
+  {
+    "name": "一公斤盒子",
+    "categories": "8、12",
+    "source": "旧 ⭐"
+  },
+  {
+    "name": "创客空间群（新单位、蘑菇云等）",
+    "categories": "13",
+    "source": "旧"
+  },
+  {
+    "name": "视野中国",
+    "categories": "13",
+    "source": "旧"
+  },
+  {
+    "name": "中关村互联网教育创新中心",
+    "categories": "13",
+    "source": "新"
+  },
+  {
+    "name": "西部阳光农村发展基金会",
+    "categories": "15",
+    "source": "旧 ⭐"
+  },
+  {
+    "name": "NPP 新公益伙伴",
+    "categories": "15",
+    "source": "旧"
+  },
+  {
+    "name": "ABC 美好社会咨询社",
+    "categories": "15",
+    "source": "旧"
+  },
+  {
+    "name": "NPI 公益组织发展中心",
+    "categories": "15",
+    "source": "旧"
+  },
+  {
+    "name": "北京青少年社团发展促进中心",
+    "categories": "15",
+    "source": "旧"
+  }
+];
+
+const YOUTH_SECTIONS = [
+  {
+    "id": "youth-1",
+    "library": "youth",
+    "title": "青年发展概览与议题",
+    "intro": [
+      {
+        "text": "青年发展组织和相关资源：为了让国内青年能够通过各种渠道和机会进行实践，特对国内外提供青年发展的各类机构做一个调研，一方面是汇总各种散落在各处的资源，另外一方面也在搜集资源过程发掘各类机构和项目对于青年发展过程的一些参考和价值。",
+        "segments": [
+          {
+            "type": "text",
+            "text": "青年发展组织和相关资源：为了让国内青年能够通过各种渠道和机会进行实践，特对国内外提供青年发展的各类机构做一个调研，一方面是汇总各种散落在各处的资源，另外一方面也在搜集资源过程发掘各类机构和项目对于青年发展过程的一些参考和价值。"
+          }
+        ]
+      }
+    ],
+    "items": [],
+    "subsections": [
+      {
+        "id": "youth-1-1",
+        "title": "青年议题",
+        "intro": [],
+        "items": [
+          {
+            "name": "第七届教科文组织青年论坛聚焦“青年与变革”",
+            "url": "http://www.unesco.org/new/zh/media-services/single-view/news/how_youth_drive_change_unesco_youth_forum_2011/",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.unesco.org/new/zh/media-services/single-view/news/how_youth_drive_change_unesco_youth_forum_2011/",
+            "status": "listed",
+            "rawText": "第七届教科文组织青年论坛聚焦“青年与变革”（by联合国教科文组织，2011年10月17日至20日，巴黎）",
+            "segments": [
+              {
+                "type": "link",
+                "text": "第七届教科文组织青年论坛聚焦“青年与变革”",
+                "url": "http://www.unesco.org/new/zh/media-services/single-view/news/how_youth_drive_change_unesco_youth_forum_2011/",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.unesco.org/new/zh/media-services/single-view/news/how_youth_drive_change_unesco_youth_forum_2011/"
+              },
+              {
+                "type": "text",
+                "text": "（by联合国教科文组织，2011年10月17日至20日，巴黎）"
               }
             ],
             "children": []
@@ -7416,431 +10411,7361 @@ const NGO_SECTIONS = [
     ]
   },
   {
-    "id": "ngo-6",
-    "library": "ngo",
-    "title": "媒体的参与",
+    "id": "youth-2",
+    "library": "youth",
+    "title": "青年组织",
     "intro": [],
-    "items": [
+    "items": [],
+    "subsections": [
       {
-        "name": "21世纪报系公益网",
-        "url": "http://www.21gongyi.org/axkt/",
-        "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.21gongyi.org/axkt/",
-        "status": "listed",
-        "rawText": "21世纪报系公益网 | 红粉笔计划 | 小桔灯图书馆 | 爱普生·多媒体爱心课堂 | []",
-        "segments": [
+        "id": "youth-2-1",
+        "title": "维基列表",
+        "intro": [],
+        "items": [
           {
-            "type": "link",
-            "text": "21世纪报系公益网",
-            "url": "http://www.21gongyi.org/axkt/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.21gongyi.org/axkt/"
-          },
-          {
-            "type": "text",
-            "text": " | "
-          },
-          {
-            "type": "link",
-            "text": "红粉笔计划",
-            "url": "http://www.21gongyi.org/redchalk_index.php",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.21gongyi.org/redchalk_index.php"
-          },
-          {
-            "type": "text",
-            "text": " | "
-          },
-          {
-            "type": "link",
-            "text": "小桔灯图书馆",
-            "url": "http://www.21gongyi.org/xjd_index.php",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.21gongyi.org/xjd_index.php"
-          },
-          {
-            "type": "text",
-            "text": " | "
-          },
-          {
-            "type": "link",
-            "text": "爱普生·多媒体爱心课堂",
-            "url": "http://www.21gongyi.org/axkt/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.21gongyi.org/axkt/"
-          },
-          {
-            "type": "text",
-            "text": " | []"
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "腾讯新乡村行动",
-        "url": "http://news.qq.com/zt/2009/xxcyl/",
-        "archiveUrl": "https://web.archive.org/web/20240616053520/http://news.qq.com/zt/2009/xxcyl/",
-        "status": "listed",
-        "rawText": "腾讯新乡村行动",
-        "segments": [
-          {
-            "type": "link",
-            "text": "腾讯新乡村行动",
-            "url": "http://news.qq.com/zt/2009/xxcyl/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://news.qq.com/zt/2009/xxcyl/"
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "搜狐公益",
-        "url": "http://gongyi.sohu.com/",
-        "archiveUrl": "https://web.archive.org/web/20240616053520/http://gongyi.sohu.com/",
-        "status": "listed",
-        "rawText": "搜狐公益",
-        "segments": [
-          {
-            "type": "link",
-            "text": "搜狐公益",
-            "url": "http://gongyi.sohu.com/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://gongyi.sohu.com/"
-          }
-        ],
-        "children": [
-          {
-            "name": "应对变化：教育NGO的行动与思考",
-            "url": "http://learning.sohu.com/s2009/jyngo/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://learning.sohu.com/s2009/jyngo/",
+            "name": "List of youth organizations",
+            "url": "http://en.wikipedia.org/wiki/List_of_youth_organizations",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://en.wikipedia.org/wiki/List_of_youth_organizations",
             "status": "listed",
-            "rawText": "应对变化：教育NGO的行动与思考（2009）",
+            "rawText": "List of youth organizations",
             "segments": [
               {
                 "type": "link",
-                "text": "应对变化：教育NGO的行动与思考",
-                "url": "http://learning.sohu.com/s2009/jyngo/",
-                "archiveUrl": "https://web.archive.org/web/20240616053520/http://learning.sohu.com/s2009/jyngo/"
-              },
+                "text": "List of youth organizations",
+                "url": "http://en.wikipedia.org/wiki/List_of_youth_organizations",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://en.wikipedia.org/wiki/List_of_youth_organizations"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "Youth_development",
+            "url": "http://en.wikipedia.org/wiki/Youth_development",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://en.wikipedia.org/wiki/Youth_development",
+            "status": "listed",
+            "rawText": "Youth_development",
+            "segments": [
               {
-                "type": "text",
-                "text": "（2009）"
+                "type": "link",
+                "text": "Youth_development",
+                "url": "http://en.wikipedia.org/wiki/Youth_development",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://en.wikipedia.org/wiki/Youth_development"
               }
             ],
             "children": []
           }
-        ]
+        ],
+        "groups": []
       },
       {
-        "name": "网易公开课",
-        "url": "http://v.163.com/open",
-        "archiveUrl": "https://web.archive.org/web/20240616053520/http://v.163.com/open",
-        "status": "listed",
-        "rawText": "网易公开课",
-        "segments": [
+        "id": "youth-2-2",
+        "title": "AIESEC中国",
+        "intro": [],
+        "items": [
           {
-            "type": "link",
-            "text": "网易公开课",
-            "url": "http://v.163.com/open",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://v.163.com/open"
+            "name": "AIESEC 中国大陆区总会",
+            "url": "http://www.aiesec.cn/",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.aiesec.cn/",
+            "status": "listed",
+            "rawText": "AIESEC 中国大陆区总会： 官网|微博|博客|公共主页|人人主页",
+            "segments": [
+              {
+                "type": "text",
+                "text": "AIESEC 中国大陆区总会： "
+              },
+              {
+                "type": "link",
+                "text": "官网",
+                "url": "http://www.aiesec.cn/",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.aiesec.cn/"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/aiesecmoc",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/aiesecmoc"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "博客",
+                "url": "http://blog.sina.com.cn/aiesecmainlandofchina",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://blog.sina.com.cn/aiesecmainlandofchina"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "公共主页",
+                "url": "http://page.renren.com/601064190?id=601064190",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://page.renren.com/601064190?id=601064190"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "人人主页",
+                "url": "http://www.renren.com/profile.do?id=405221728",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.renren.com/profile.do?id=405221728"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "AIESEC清华大学",
+            "url": "http://weibo.com/aiesecthu",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/aiesecthu",
+            "status": "listed",
+            "rawText": "AIESEC清华大学：微博|人人主页",
+            "segments": [
+              {
+                "type": "text",
+                "text": "AIESEC清华大学："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/aiesecthu",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/aiesecthu"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "人人主页",
+                "url": "http://www.renren.com/353872101",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.renren.com/353872101"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "AIESEC 广东外语外贸大学",
+            "url": "http://weibo.com/aiesecgdufs",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/aiesecgdufs",
+            "status": "listed",
+            "rawText": "AIESEC 广东外语外贸大学：微博|博客|公共主页|人人主页|人人主页",
+            "segments": [
+              {
+                "type": "text",
+                "text": "AIESEC 广东外语外贸大学："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/aiesecgdufs",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/aiesecgdufs"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "博客",
+                "url": "http://aiesecgdufs.blogbus.com/",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://aiesecgdufs.blogbus.com/"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "公共主页",
+                "url": "http://page.renren.com/601064939",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://page.renren.com/601064939"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "人人主页",
+                "url": "http://www.renren.com/aiesec_gdufs",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.renren.com/aiesec_gdufs"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "人人主页",
+                "url": "http://www.renren.com/310468563",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.renren.com/310468563"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "AIESEC北京外 国语大学",
+            "url": "http://www.renren.com/271362471",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.renren.com/271362471",
+            "status": "listed",
+            "rawText": "AIESEC北京外 国语大学：人人主页|微博|博客",
+            "segments": [
+              {
+                "type": "text",
+                "text": "AIESEC北京外 国语大学："
+              },
+              {
+                "type": "link",
+                "text": "人人主页",
+                "url": "http://www.renren.com/271362471",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.renren.com/271362471"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/u/1956457391",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/u/1956457391"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "博客",
+                "url": "http://blog.sina.com.cn/u/1956457391",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://blog.sina.com.cn/u/1956457391"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "AIESEC大 连",
+            "url": "http://weibo.com/aiesecdalian",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/aiesecdalian",
+            "status": "listed",
+            "rawText": "AIESEC大 连:微博|博客|公共主页|人人主页1|人人主页2",
+            "segments": [
+              {
+                "type": "text",
+                "text": "AIESEC大 连:"
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/aiesecdalian",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/aiesecdalian"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "博客",
+                "url": "http://blog.sina.com.cn/u/1955701335",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://blog.sina.com.cn/u/1955701335"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "公共主页",
+                "url": "http://page.renren.com/600838466",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://page.renren.com/600838466"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "人人主页1",
+                "url": "http://www.renren.com/aiesecdalian",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.renren.com/aiesecdalian"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "人人主页2",
+                "url": "http://www.renren.com/aiesecdut",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.renren.com/aiesecdut"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "AIESEC深 圳大学",
+            "url": "http://weibo.com/aiesecszu",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/aiesecszu",
+            "status": "listed",
+            "rawText": "AIESEC深 圳大学:微博|博客|人人主页|出境组主页",
+            "segments": [
+              {
+                "type": "text",
+                "text": "AIESEC深 圳大学:"
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/aiesecszu",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/aiesecszu"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "博客",
+                "url": "http://blog.sina.com.cn/u/1944011940",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://blog.sina.com.cn/u/1944011940"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "人人主页",
+                "url": "http://www.renren.com/aiesecszu",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.renren.com/aiesecszu"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "出境组主页",
+                "url": "http://www.renren.com/394200052",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.renren.com/394200052"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "AIESEC上海外国语大学",
+            "url": "http://weibo.com/aiesecsisu",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/aiesecsisu",
+            "status": "listed",
+            "rawText": "AIESEC上海外国语大学:微博|人人主页|出境组主页",
+            "segments": [
+              {
+                "type": "text",
+                "text": "AIESEC上海外国语大学:"
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/aiesecsisu",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/aiesecsisu"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "人人主页",
+                "url": "http://www.renren.com/244761301",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.renren.com/244761301"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "出境组主页",
+                "url": "http://www.renren.com/310526749",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.renren.com/310526749"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "AIESEC 西南财经大学",
+            "url": "http://weibo.com/u/2591387297",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/u/2591387297",
+            "status": "listed",
+            "rawText": "AIESEC 西南财经大学:微博|博客|人人公共主页|人人主页",
+            "segments": [
+              {
+                "type": "text",
+                "text": "AIESEC 西南财经大学:"
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/u/2591387297",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/u/2591387297"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "博客",
+                "url": "http://blog.sina.com.cn/u/2591387297",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://blog.sina.com.cn/u/2591387297"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "人人公共主页",
+                "url": "http://page.renren.com/601082342",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://page.renren.com/601082342"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "人人主页",
+                "url": "http://www.renren.com/257610787",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.renren.com/257610787"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "AIESEC复旦大学",
+            "url": "http://weibo.com/aiesecfdu",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/aiesecfdu",
+            "status": "listed",
+            "rawText": "AIESEC复旦大学:微博|人人公共主页|人人主页",
+            "segments": [
+              {
+                "type": "text",
+                "text": "AIESEC复旦大学:"
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/aiesecfdu",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/aiesecfdu"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "人人公共主页",
+                "url": "http://www.renren.com/aiesecfdu",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.renren.com/aiesecfdu"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "人人主页",
+                "url": "http://www.renren.com/fduaiesec",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.renren.com/fduaiesec"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "AIESEC 宁波诺丁汉大学",
+            "url": "http://www.aiesecunnc.org/",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.aiesecunnc.org/",
+            "status": "listed",
+            "rawText": "AIESEC 宁波诺丁汉大学:官网|微博|博客|人人主页",
+            "segments": [
+              {
+                "type": "text",
+                "text": "AIESEC 宁波诺丁汉大学:"
+              },
+              {
+                "type": "link",
+                "text": "官网",
+                "url": "http://www.aiesecunnc.org/",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.aiesecunnc.org/"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/aiesecunnc",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/aiesecunnc"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "博客",
+                "url": "http://blog.sina.com.cn/aiesecunnc",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://blog.sina.com.cn/aiesecunnc"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "人人主页",
+                "url": "http://www.renren.com/252566069",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.renren.com/252566069"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "AIESEC南京",
+            "url": "http://weibo.com/aiesecleadthechange",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/aiesecleadthechange",
+            "status": "listed",
+            "rawText": "AIESEC南京: 微博|人人主页|人人主页2/人人招新小站|出境组公益类|出境组公益类|出境组经管技术类",
+            "segments": [
+              {
+                "type": "text",
+                "text": "AIESEC南京: "
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/aiesecleadthechange",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/aiesecleadthechange"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "人人主页",
+                "url": "http://www.renren.com/aiesecnanjing",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.renren.com/aiesecnanjing"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "人人主页2",
+                "url": "http://www.renren.com/351566747",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.renren.com/351566747"
+              },
+              {
+                "type": "text",
+                "text": "/"
+              },
+              {
+                "type": "link",
+                "text": "人人招新小站",
+                "url": "http://zhan.renren.com/aiesecnj",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://zhan.renren.com/aiesecnj"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "出境组公益类",
+                "url": "http://www.renren.com/436932858",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.renren.com/436932858"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "出境组公益类",
+                "url": "http://page.renren.com/601206485",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://page.renren.com/601206485"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "出境组经管技术类",
+                "url": "http://www.renren.com/njumtech",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.renren.com/njumtech"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "AIESEC青岛",
+            "url": "http://weibo.com/aiesecqingdao",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/aiesecqingdao",
+            "status": "listed",
+            "rawText": "AIESEC青岛:微博|博客|人人公共主页",
+            "segments": [
+              {
+                "type": "text",
+                "text": "AIESEC青岛:"
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/aiesecqingdao",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/aiesecqingdao"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "博客",
+                "url": "http://www.aiesecqd.blog.sohu.com/",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.aiesecqd.blog.sohu.com/"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "人人公共主页",
+                "url": "http://page.renren.com/600988534",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://page.renren.com/600988534"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "AIESEC 华中科技大学",
+            "url": "http://www.aiesec.cn/HUST",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.aiesec.cn/HUST",
+            "status": "listed",
+            "rawText": "AIESEC 华中科技大学:官网|微博|人人主页|公共主页",
+            "segments": [
+              {
+                "type": "text",
+                "text": "AIESEC 华中科技大学:"
+              },
+              {
+                "type": "link",
+                "text": "官网",
+                "url": "http://www.aiesec.cn/HUST",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.aiesec.cn/HUST"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/aiesechust",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/aiesechust"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "人人主页",
+                "url": "http://www.renren.com/aiesechust",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.renren.com/aiesechust"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "公共主页",
+                "url": "http://page.renren.com/600988734",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://page.renren.com/600988734"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "AIESEC浙江 大学",
+            "url": "http://weibo.com/aieseczju",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/aieseczju",
+            "status": "listed",
+            "rawText": "AIESEC浙江 大学：微博|公共主页|人人主页|经济管理类实习人人主页",
+            "segments": [
+              {
+                "type": "text",
+                "text": "AIESEC浙江 大学："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/aieseczju",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/aieseczju"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "公共主页",
+                "url": "http://page.renren.com/601004017",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://page.renren.com/601004017"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "人人主页",
+                "url": "http://www.renren.com/259941249",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.renren.com/259941249"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "经济管理类实习人人主页",
+                "url": "http://www.renren.com/356340872",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.renren.com/356340872"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "AIESEC郑州大学",
+            "url": "http://weibo.com/aieseczzu",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/aieseczzu",
+            "status": "listed",
+            "rawText": "AIESEC郑州大学:微博|公共主页|人人主页",
+            "segments": [
+              {
+                "type": "text",
+                "text": "AIESEC郑州大学:"
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/aieseczzu",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/aieseczzu"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "公共主页",
+                "url": "http://page.renren.com/601218724",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://page.renren.com/601218724"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "人人主页",
+                "url": "http://www.renren.com/350751668",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.renren.com/350751668"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "AIESEC吉林大学",
+            "url": "http://weibo.com/aiesecjlu",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/aiesecjlu",
+            "status": "listed",
+            "rawText": "AIESEC吉林大学:微博|人人主页|人人公共主页",
+            "segments": [
+              {
+                "type": "text",
+                "text": "AIESEC吉林大学:"
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/aiesecjlu",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/aiesecjlu"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "人人主页",
+                "url": "http://www.renren.com/333765330",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.renren.com/333765330"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "人人公共主页",
+                "url": "http://page.renren.com/670000132",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://page.renren.com/670000132"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "AIESEC 上海交通大学",
+            "url": "http://weibo.com/aiesecsjtu",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/aiesecsjtu",
+            "status": "listed",
+            "rawText": "AIESEC 上海交通大学：微博|公益类实习微博|经管类实习微博|博客|人人主页|公共主页|经管类实习主页|公益项目部主页",
+            "segments": [
+              {
+                "type": "text",
+                "text": "AIESEC 上海交通大学："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/aiesecsjtu",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/aiesecsjtu"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "公益类实习微博",
+                "url": "http://weibo.com/u/1942704062",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/u/1942704062"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "经管类实习微博",
+                "url": "http://weibo.com/aiesecsjtuco",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/aiesecsjtuco"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "博客",
+                "url": "http://blog.sina.com.cn/u/2094769325",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://blog.sina.com.cn/u/2094769325"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "人人主页",
+                "url": "http://www.renren.com/253190222",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.renren.com/253190222"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "公共主页",
+                "url": "http://page.renren.com/601209224",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://page.renren.com/601209224"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "经管类实习主页",
+                "url": "http://page.renren.com/601219022",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://page.renren.com/601219022"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "公益项目部主页",
+                "url": "http://page.renren.com/601222939",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://page.renren.com/601222939"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "AIESEC 天津大学",
+            "url": "http://weibo.com/u/2296305155",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/u/2296305155",
+            "status": "listed",
+            "rawText": "AIESEC 天津大学:微博|附属分会微博|公共主页|人人主页|人人主页2",
+            "segments": [
+              {
+                "type": "text",
+                "text": "AIESEC 天津大学:"
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/u/2296305155",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/u/2296305155"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "附属分会微博",
+                "url": "http://weibo.com/tjnuaiesec",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tjnuaiesec"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "公共主页",
+                "url": "http://page.renren.com/600912186",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://page.renren.com/600912186"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "人人主页",
+                "url": "http://www.renren.com/240510272",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.renren.com/240510272"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "人人主页2",
+                "url": "http://www.renren.com/321208758",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.renren.com/321208758"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "AIESEC澳门大学",
+            "url": "http://weibo.cn/aiesecum",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.cn/aiesecum",
+            "status": "listed",
+            "rawText": "AIESEC澳门大学： 微博|人人主页|Facebook Page",
+            "segments": [
+              {
+                "type": "text",
+                "text": "AIESEC澳门大学： "
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.cn/aiesecum",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.cn/aiesecum"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "人人主页",
+                "url": "http://www.renren.com/318717647",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.renren.com/318717647"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "Facebook Page",
+                "url": "http://m.facebook.com/aiesecumac?__user=100001816881656",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://m.facebook.com/aiesecumac?__user=100001816881656"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "AIESEC重庆",
+            "url": "http://weibo.com/aieseccqu",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/aieseccqu",
+            "status": "listed",
+            "rawText": "AIESEC重庆:微博|人人主页|公共主页",
+            "segments": [
+              {
+                "type": "text",
+                "text": "AIESEC重庆:"
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/aieseccqu",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/aieseccqu"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "人人主页",
+                "url": "http://www.renren.com/aieseccqu",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.renren.com/aieseccqu"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "公共主页",
+                "url": "http://page.renren.com/601195965",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://page.renren.com/601195965"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "AIESEC 对外经贸大学",
+            "url": "http://www.aiesecuibe.com/",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.aiesecuibe.com/",
+            "status": "listed",
+            "rawText": "AIESEC 对外经贸大学：[1]|微博|人人公共主页|贸大海外实习人人主页",
+            "segments": [
+              {
+                "type": "text",
+                "text": "AIESEC 对外经贸大学："
+              },
+              {
+                "type": "link",
+                "text": "[1]",
+                "url": "http://www.aiesecuibe.com/",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.aiesecuibe.com/"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/aiesecuibe",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/aiesecuibe"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "人人公共主页",
+                "url": "http://www.renren.com/240851688",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.renren.com/240851688"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "贸大海外实习人人主页",
+                "url": "http://www.renren.com/266827676",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.renren.com/266827676"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "AIESEC北京大学",
+            "url": "http://weibo.com/aiesecpku",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/aiesecpku",
+            "status": "listed",
+            "rawText": "AIESEC北京大学:微博|人人公共主页",
+            "segments": [
+              {
+                "type": "text",
+                "text": "AIESEC北京大学:"
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/aiesecpku",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/aiesecpku"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "人人公共主页",
+                "url": "http://page.renren.com/601171504",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://page.renren.com/601171504"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "AIESEC 北京交通大学",
+            "url": "http://weibo.com/u/2701246874",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/u/2701246874",
+            "status": "listed",
+            "rawText": "AIESEC 北京交通大学：微博|人人主页|人人公共主页|人人主页 AU-CFAU|人人主页AU-CUFE(央财)|人人主页AU-CUFE(沙河)",
+            "segments": [
+              {
+                "type": "text",
+                "text": "AIESEC 北京交通大学："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/u/2701246874",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/u/2701246874"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "人人主页",
+                "url": "http://www.renren.com/259296580",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.renren.com/259296580"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "人人公共主页",
+                "url": "http://page.renren.com/601205580",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://page.renren.com/601205580"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "人人主页 AU-CFAU",
+                "url": "http://www.renren.com/321880643",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.renren.com/321880643"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "人人主页AU-CUFE(央财)",
+                "url": "http://www.renren.com/274108578",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.renren.com/274108578"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "人人主页AU-CUFE(沙河)",
+                "url": "http://www.renren.com/365659571",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.renren.com/365659571"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "AIESEC 人民大学",
+            "url": "http://weibo.com/aiesecruc",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/aiesecruc",
+            "status": "listed",
+            "rawText": "AIESEC 人民大学:微博|人人主页|人人公共主页|人人主页（海外实习",
+            "segments": [
+              {
+                "type": "text",
+                "text": "AIESEC 人民大学:"
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/aiesecruc",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/aiesecruc"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "人人主页",
+                "url": "http://www.renren.com/profile.do?id=257595967",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.renren.com/profile.do?id=257595967"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "人人公共主页",
+                "url": "http://page.renren.com/601198519",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://page.renren.com/601198519"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "人人主页（海外实习",
+                "url": "http://www.renren.com/profile.do?id=335589219",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.renren.com/profile.do?id=335589219"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "AIESEC 长沙",
+            "url": "http://www.aiesecchangsha.org/",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.aiesecchangsha.org/",
+            "status": "listed",
+            "rawText": "AIESEC 长沙：官网|微博|人人公共主页|青年商业论坛微博：@咬一口商业",
+            "segments": [
+              {
+                "type": "text",
+                "text": "AIESEC 长沙："
+              },
+              {
+                "type": "link",
+                "text": "官网",
+                "url": "http://www.aiesecchangsha.org/",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.aiesecchangsha.org/"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/aieseccs",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/aieseccs"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "人人公共主页",
+                "url": "http://page.renren.com/601164554",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://page.renren.com/601164554"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "青年商业论坛微博：@咬一口商业",
+                "url": "http://weibo.com/csforum",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/csforum"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "AIESEC厦门大学",
+            "url": "http://weibo.com/aiesecxmu",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/aiesecxmu",
+            "status": "listed",
+            "rawText": "AIESEC厦门大学：微博|人人主页",
+            "segments": [
+              {
+                "type": "text",
+                "text": "AIESEC厦门大学："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/aiesecxmu",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/aiesecxmu"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "人人主页",
+                "url": "http://www.renren.com/247487878",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.renren.com/247487878"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "AIESEC西安交通大学",
+            "url": "http://weibo.com/aiesecxjtu",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/aiesecxjtu",
+            "status": "listed",
+            "rawText": "AIESEC西安交通大学:微博|人人主页|腾讯微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "AIESEC西安交通大学:"
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/aiesecxjtu",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/aiesecxjtu"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "人人主页",
+                "url": "http://renren.com/347269853",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://renren.com/347269853"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "腾讯微博",
+                "url": "http://t.qq.com/AIESECXJTU",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://t.qq.com/AIESECXJTU"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "AIESEC华南理工大学",
+            "url": "http://weibo.com/u/2518568451",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/u/2518568451",
+            "status": "listed",
+            "rawText": "AIESEC华南理工大学：微博|博客",
+            "segments": [
+              {
+                "type": "text",
+                "text": "AIESEC华南理工大学："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/u/2518568451",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/u/2518568451"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "博客",
+                "url": "http://blog.sina.com.cn/s/blog_961e4e0301012bat.html",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://blog.sina.com.cn/s/blog_961e4e0301012bat.html"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "AIESEC中山大学",
+            "url": "http://www.aiesecsysu.org/",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.aiesecsysu.org/",
+            "status": "listed",
+            "rawText": "AIESEC中山大学:官网|微博|人人主页",
+            "segments": [
+              {
+                "type": "text",
+                "text": "AIESEC中山大学:"
+              },
+              {
+                "type": "link",
+                "text": "官网",
+                "url": "http://www.aiesecsysu.org/",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.aiesecsysu.org/"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/asysu",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/asysu"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "人人主页",
+                "url": "http://www.renren.com/aiesecsysu",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.renren.com/aiesecsysu"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "AIESEC 南开大学",
+            "url": "http://t.cn/zO4LmLl",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://t.cn/zO4LmLl",
+            "status": "listed",
+            "rawText": "AIESEC 南开大学：微博|人人主页|出境组公共主页|AIESEC哈尔滨工业大学附属分会微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "AIESEC 南开大学："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://t.cn/zO4LmLl",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://t.cn/zO4LmLl"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "人人主页",
+                "url": "http://t.cn/zO4LmLY",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://t.cn/zO4LmLY"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "出境组公共主页",
+                "url": "http://t.cn/zO4LmLj",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://t.cn/zO4LmLj"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "AIESEC哈尔滨工业大学附属分会微博",
+                "url": "http://t.cn/zO4LmLT",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://t.cn/zO4LmLT"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "另参",
+            "url": "http://simple-education.org/w/AIESEC",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://simple-education.org/w/AIESEC",
+            "status": "listed",
+            "rawText": "另参：新阅读实验室的AIESEC资料页面",
+            "segments": [
+              {
+                "type": "text",
+                "text": "另参："
+              },
+              {
+                "type": "link",
+                "text": "新阅读实验室的AIESEC资料页面",
+                "url": "http://simple-education.org/w/AIESEC",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://simple-education.org/w/AIESEC"
+              }
+            ],
+            "children": []
           }
         ],
-        "children": []
+        "groups": []
       },
       {
-        "name": "新浪公益·扶贫助学",
-        "url": "http://gongyi.sina.com.cn/gyzx/zx.html",
-        "archiveUrl": "https://web.archive.org/web/20240616053520/http://gongyi.sina.com.cn/gyzx/zx.html",
-        "status": "listed",
-        "rawText": "新浪公益·扶贫助学",
-        "segments": [
+        "id": "youth-2-3",
+        "title": "SIFE中国（陆续添加）",
+        "intro": [],
+        "items": [
           {
-            "type": "link",
-            "text": "新浪公益·扶贫助学",
-            "url": "http://gongyi.sina.com.cn/gyzx/zx.html",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://gongyi.sina.com.cn/gyzx/zx.html"
+            "name": "赛扶中国_SIFEChina（上海）",
+            "url": "http://www.weibo.com/sifechina",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/sifechina",
+            "status": "listed",
+            "rawText": "赛扶中国_SIFEChina（上海）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "赛扶中国_SIFEChina（上海）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/sifechina",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/sifechina"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "北大SIFE",
+            "url": "http://weibo.com/sifepku",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/sifepku",
+            "status": "listed",
+            "rawText": "北大SIFE：微博|北大SIFE百工坊",
+            "segments": [
+              {
+                "type": "text",
+                "text": "北大SIFE："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/sifepku",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/sifepku"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "北大SIFE百工坊",
+                "url": "http://weibo.com/u/2483913464",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/u/2483913464"
+              }
+            ],
+            "children": [],
+            "groupTag": "华北地区"
+          },
+          {
+            "name": "人大SIFE",
+            "url": "http://weibo.com/siferuc",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/siferuc",
+            "status": "listed",
+            "rawText": "人大SIFE：微博|SIFE人大_未来企业家项目微博|中国人民大学SIFE艺传|人大SIFE玩偶旅行社",
+            "segments": [
+              {
+                "type": "text",
+                "text": "人大SIFE："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/siferuc",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/siferuc"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "SIFE人大_未来企业家项目微博",
+                "url": "http://www.weibo.com/sife80",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/sife80"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "中国人民大学SIFE艺传",
+                "url": "http://weibo.com/yizhuan",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/yizhuan"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "人大SIFE玩偶旅行社",
+                "url": "http://weibo.com/toytraveling",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/toytraveling"
+              }
+            ],
+            "children": [],
+            "groupTag": "华北地区"
+          },
+          {
+            "name": "中国农业大学SIFE",
+            "url": "http://weibo.com/sifecau",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/sifecau",
+            "status": "listed",
+            "rawText": "中国农业大学SIFE：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "中国农业大学SIFE："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/sifecau",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/sifecau"
+              }
+            ],
+            "children": [],
+            "groupTag": "华北地区"
+          },
+          {
+            "name": "北师SIFE",
+            "url": "http://weibo.com/sifebnu",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/sifebnu",
+            "status": "listed",
+            "rawText": "北师SIFE:微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "北师SIFE:"
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/sifebnu",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/sifebnu"
+              }
+            ],
+            "children": [],
+            "groupTag": "华北地区"
+          },
+          {
+            "name": "首经贸SIFE",
+            "url": "http://weibo.com/cuebsife",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/cuebsife",
+            "status": "listed",
+            "rawText": "首经贸SIFE：微博|首经贸SIFE微金融|贸大SIFE残疾人手工艺品GOH项目",
+            "segments": [
+              {
+                "type": "text",
+                "text": "首经贸SIFE："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/cuebsife",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/cuebsife"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "首经贸SIFE微金融",
+                "url": "http://weibo.com/u/2684207101",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/u/2684207101"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "贸大SIFE残疾人手工艺品GOH项目",
+                "url": "http://weibo.com/u/2628296514",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/u/2628296514"
+              }
+            ],
+            "children": [],
+            "groupTag": "华北地区"
+          },
+          {
+            "name": "北语SIFE",
+            "url": "http://weibo.com/u/2121380067",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/u/2121380067",
+            "status": "listed",
+            "rawText": "北语SIFE：微博|北语SIFE_ENROUTE",
+            "segments": [
+              {
+                "type": "text",
+                "text": "北语SIFE："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/u/2121380067",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/u/2121380067"
+              },
+              {
+                "type": "text",
+                "text": "|"
+              },
+              {
+                "type": "link",
+                "text": "北语SIFE_ENROUTE",
+                "url": "http://weibo.com/u/2463579812",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/u/2463579812"
+              }
+            ],
+            "children": [],
+            "groupTag": "华北地区"
+          },
+          {
+            "name": "外交学院SIFE",
+            "url": "http://weibo.com/u/2104976105",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/u/2104976105",
+            "status": "listed",
+            "rawText": "外交学院SIFE：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "外交学院SIFE："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/u/2104976105",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/u/2104976105"
+              }
+            ],
+            "children": [],
+            "groupTag": "华北地区"
+          },
+          {
+            "name": "北航SIFE",
+            "url": "http://weibo.com/u/2484078203",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/u/2484078203",
+            "status": "listed",
+            "rawText": "北航SIFE：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "北航SIFE："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/u/2484078203",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/u/2484078203"
+              }
+            ],
+            "children": [],
+            "groupTag": "华北地区"
+          },
+          {
+            "name": "中农大_SIFE",
+            "url": "http://weibo.com/u/2273858573",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/u/2273858573",
+            "status": "listed",
+            "rawText": "中农大_SIFE：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "中农大_SIFE："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/u/2273858573",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/u/2273858573"
+              }
+            ],
+            "children": [],
+            "groupTag": "华北地区"
+          },
+          {
+            "name": "赛扶华南农大",
+            "url": "http://www.weibo.com/sifescau",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/sifescau",
+            "status": "listed",
+            "rawText": "赛扶华南农大：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "赛扶华南农大："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/sifescau",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/sifescau"
+              }
+            ],
+            "children": [],
+            "groupTag": "华南地区"
+          },
+          {
+            "name": "中大SIFE",
+            "url": "http://www.weibo.com/sifesysu",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/sifesysu",
+            "status": "listed",
+            "rawText": "中大SIFE：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "中大SIFE："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/sifesysu",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/sifesysu"
+              }
+            ],
+            "children": [],
+            "groupTag": "华南地区"
+          },
+          {
+            "name": "汕大SIFE废瓷重生项目组",
+            "url": "http://www.weibo.com/stutaoci",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/stutaoci",
+            "status": "listed",
+            "rawText": "汕大SIFE废瓷重生项目组：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "汕大SIFE废瓷重生项目组："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/stutaoci",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/stutaoci"
+              }
+            ],
+            "children": [],
+            "groupTag": "华南地区"
+          },
+          {
+            "name": "杭电SIFE",
+            "url": "http://weibo.com/sifehdu",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/sifehdu",
+            "status": "listed",
+            "rawText": "杭电SIFE：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "杭电SIFE："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/sifehdu",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/sifehdu"
+              }
+            ],
+            "children": [],
+            "groupTag": "华东地区"
+          },
+          {
+            "name": "山东财经大学SIFE",
+            "url": "http://weibo.com/scjsife",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/scjsife",
+            "status": "listed",
+            "rawText": "山东财经大学SIFE：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "山东财经大学SIFE："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/scjsife",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/scjsife"
+              }
+            ],
+            "children": [],
+            "groupTag": "华东地区"
+          },
+          {
+            "name": "暨大SIFE",
+            "url": "http://weibo.com/jnusife",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/jnusife",
+            "status": "listed",
+            "rawText": "暨大SIFE：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "暨大SIFE："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/jnusife",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/jnusife"
+              }
+            ],
+            "children": [],
+            "groupTag": "华东地区"
+          },
+          {
+            "name": "SIFE全球官方网站",
+            "url": "http://www.sife.org%EF%BC%88%E8%8B%B1%E6%96%87%EF%BC%89/",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.sife.org%EF%BC%88%E8%8B%B1%E6%96%87%EF%BC%89/",
+            "status": "listed",
+            "rawText": "SIFE全球官方网站：http://www.sife.org（英文）",
+            "segments": [
+              {
+                "type": "text",
+                "text": "SIFE全球官方网站："
+              },
+              {
+                "type": "link",
+                "text": "http://www.sife.org（英文）",
+                "url": "http://www.sife.org%EF%BC%88%E8%8B%B1%E6%96%87%EF%BC%89/",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.sife.org%EF%BC%88%E8%8B%B1%E6%96%87%EF%BC%89/"
+              }
+            ],
+            "children": [],
+            "groupTag": "华东地区"
+          },
+          {
+            "name": "SIFE官方网站网址",
+            "url": "http://www.sifechina.org/%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.sifechina.org/%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89",
+            "status": "listed",
+            "rawText": "SIFE官方网站网址：http://www.sifechina.org/（中文）",
+            "segments": [
+              {
+                "type": "text",
+                "text": "SIFE官方网站网址："
+              },
+              {
+                "type": "link",
+                "text": "http://www.sifechina.org/（中文）",
+                "url": "http://www.sifechina.org/%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.sifechina.org/%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89"
+              }
+            ],
+            "children": [],
+            "groupTag": "华东地区"
+          },
+          {
+            "name": "http://hi.baidu.com/jnusife",
+            "url": "http://hi.baidu.com/jnusife",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://hi.baidu.com/jnusife",
+            "status": "listed",
+            "rawText": "暨南大学SIFE团队http://hi.baidu.com/jnusife",
+            "segments": [
+              {
+                "type": "text",
+                "text": "暨南大学SIFE团队"
+              },
+              {
+                "type": "link",
+                "text": "http://hi.baidu.com/jnusife",
+                "url": "http://hi.baidu.com/jnusife",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://hi.baidu.com/jnusife"
+              }
+            ],
+            "children": [],
+            "groupTag": "华东地区"
+          },
+          {
+            "name": "http://sifezjut.jimdo.com/",
+            "url": "http://sifezjut.jimdo.com/",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://sifezjut.jimdo.com/",
+            "status": "listed",
+            "rawText": "浙江工业大学SIFE团队 http://sifezjut.jimdo.com/",
+            "segments": [
+              {
+                "type": "text",
+                "text": "浙江工业大学SIFE团队 "
+              },
+              {
+                "type": "link",
+                "text": "http://sifezjut.jimdo.com/",
+                "url": "http://sifezjut.jimdo.com/",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://sifezjut.jimdo.com/"
+              }
+            ],
+            "children": [],
+            "groupTag": "华东地区"
+          },
+          {
+            "name": "http://blog.sina.com.cn/gubssife",
+            "url": "http://blog.sina.com.cn/gubssife",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://blog.sina.com.cn/gubssife",
+            "status": "listed",
+            "rawText": "广东商学院SIFE团队 http://blog.sina.com.cn/gubssife",
+            "segments": [
+              {
+                "type": "text",
+                "text": "广东商学院SIFE团队 "
+              },
+              {
+                "type": "link",
+                "text": "http://blog.sina.com.cn/gubssife",
+                "url": "http://blog.sina.com.cn/gubssife",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://blog.sina.com.cn/gubssife"
+              }
+            ],
+            "children": [],
+            "groupTag": "华东地区"
+          },
+          {
+            "name": "http://blog.163.com/sife_gdpu/",
+            "url": "http://blog.163.com/sife_gdpu/",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://blog.163.com/sife_gdpu/",
+            "status": "listed",
+            "rawText": "广东药学院SIFE团队 http://blog.163.com/sife_gdpu/",
+            "segments": [
+              {
+                "type": "text",
+                "text": "广东药学院SIFE团队 "
+              },
+              {
+                "type": "link",
+                "text": "http://blog.163.com/sife_gdpu/",
+                "url": "http://blog.163.com/sife_gdpu/",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://blog.163.com/sife_gdpu/"
+              }
+            ],
+            "children": [],
+            "groupTag": "华东地区"
+          },
+          {
+            "name": "http://hi.baidu.com/%B6%AB%BB%AA%C8%FC%B7%F6",
+            "url": "http://hi.baidu.com/%B6%AB%BB%AA%C8%FC%B7%F6",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://hi.baidu.com/%B6%AB%BB%AA%C8%FC%B7%F6",
+            "status": "listed",
+            "rawText": "东华大学SIFE团队 http://hi.baidu.com/%B6%AB%BB%AA%C8%FC%B7%F6",
+            "segments": [
+              {
+                "type": "text",
+                "text": "东华大学SIFE团队 "
+              },
+              {
+                "type": "link",
+                "text": "http://hi.baidu.com/%B6%AB%BB%AA%C8%FC%B7%F6",
+                "url": "http://hi.baidu.com/%B6%AB%BB%AA%C8%FC%B7%F6",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://hi.baidu.com/%B6%AB%BB%AA%C8%FC%B7%F6"
+              }
+            ],
+            "children": [],
+            "groupTag": "华东地区"
+          },
+          {
+            "name": "中山大学SIFE团队 www.sysu-sife.net/",
+            "url": "",
+            "archiveUrl": null,
+            "status": "listed",
+            "rawText": "中山大学SIFE团队 www.sysu-sife.net/",
+            "segments": [
+              {
+                "type": "text",
+                "text": "中山大学SIFE团队 www.sysu-sife.net/"
+              }
+            ],
+            "children": [],
+            "groupTag": "华东地区"
+          },
+          {
+            "name": "http://hi.baidu.com/sifezzuli",
+            "url": "http://hi.baidu.com/sifezzuli",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://hi.baidu.com/sifezzuli",
+            "status": "listed",
+            "rawText": "郑州轻工业学院SIFE团队 http://hi.baidu.com/sifezzuli",
+            "segments": [
+              {
+                "type": "text",
+                "text": "郑州轻工业学院SIFE团队 "
+              },
+              {
+                "type": "link",
+                "text": "http://hi.baidu.com/sifezzuli",
+                "url": "http://hi.baidu.com/sifezzuli",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://hi.baidu.com/sifezzuli"
+              }
+            ],
+            "children": [],
+            "groupTag": "华东地区"
+          },
+          {
+            "name": "http://www.siferuc.org",
+            "url": "http://www.siferuc.org/",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.siferuc.org/",
+            "status": "listed",
+            "rawText": "中国人民大学SIFE团队 http://www.siferuc.org",
+            "segments": [
+              {
+                "type": "text",
+                "text": "中国人民大学SIFE团队 "
+              },
+              {
+                "type": "link",
+                "text": "http://www.siferuc.org",
+                "url": "http://www.siferuc.org/",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.siferuc.org/"
+              }
+            ],
+            "children": [],
+            "groupTag": "华东地区"
           }
         ],
-        "children": []
+        "groups": []
       },
       {
-        "name": "城市画报·快乐实习生",
-        "url": "http://sxs.imartcc.com/",
-        "archiveUrl": "https://web.archive.org/web/20240616053520/http://sxs.imartcc.com/",
-        "status": "listed",
-        "rawText": "城市画报·快乐实习生",
-        "segments": [
+        "id": "youth-2-4",
+        "title": "TED中国（陆续丰富）",
+        "intro": [
           {
-            "type": "link",
-            "text": "城市画报·快乐实习生",
-            "url": "http://sxs.imartcc.com/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://sxs.imartcc.com/"
+            "text": "若有疏漏，还请大家联系@ActionThinker进行添加。",
+            "segments": [
+              {
+                "type": "text",
+                "text": "若有疏漏，还请大家联系"
+              },
+              {
+                "type": "link",
+                "text": "@ActionThinker",
+                "url": "http://weibo.com/chenluaihr",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/chenluaihr"
+              },
+              {
+                "type": "text",
+                "text": "进行添加。"
+              }
+            ]
           }
         ],
-        "children": []
+        "items": [
+          {
+            "name": "TEDtoChina",
+            "url": "http://www.weibo.com/tedtochina",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/tedtochina",
+            "status": "listed",
+            "rawText": "TEDtoChina： 微博 | 网站 （TED是一个“跨界精英演讲，尖峰创想分享”的国际性盛会。TEDtoChina.Com将不仅带给你TED演讲，开拓跨界视野，更为你提供多元交流的 平台。）",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TEDtoChina： "
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/tedtochina",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/tedtochina"
+              },
+              {
+                "type": "text",
+                "text": " | "
+              },
+              {
+                "type": "link",
+                "text": "网站",
+                "url": "http://tedtochina.com/",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://tedtochina.com/"
+              },
+              {
+                "type": "text",
+                "text": " （TED是一个“跨界精英演讲，尖峰创想分享”的国际性盛会。TEDtoChina.Com将不仅带给你TED演讲，开拓跨界视野，更为你提供多元交流的 平台。）"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "TEDxBeijing（北京）",
+            "url": "http://weibo.com/tedxbeijing",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxbeijing",
+            "status": "listed",
+            "rawText": "TEDxBeijing（北京）：微博（荐）",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TEDxBeijing（北京）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/tedxbeijing",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxbeijing"
+              },
+              {
+                "type": "text",
+                "text": "（荐）"
+              }
+            ],
+            "children": [],
+            "groupTag": "地区汇总"
+          },
+          {
+            "name": "TEDxChengdu(成都）",
+            "url": "http://weibo.com/tedxchengdu",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxchengdu",
+            "status": "listed",
+            "rawText": "TEDxChengdu(成都）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TEDxChengdu(成都）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/tedxchengdu",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxchengdu"
+              }
+            ],
+            "children": [],
+            "groupTag": "地区汇总"
+          },
+          {
+            "name": "TEDxCanton（广州）",
+            "url": "http://weibo.com/tedxsouthchina",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxsouthchina",
+            "status": "listed",
+            "rawText": "TEDxCanton（广州）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TEDxCanton（广州）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/tedxsouthchina",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxsouthchina"
+              }
+            ],
+            "children": [],
+            "groupTag": "地区汇总"
+          },
+          {
+            "name": "TEDxNanjing（南京）",
+            "url": "http://www.weibo.com/tedxnanjing",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/tedxnanjing",
+            "status": "listed",
+            "rawText": "TEDxNanjing（南京）：微博（荐)",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TEDxNanjing（南京）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/tedxnanjing",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/tedxnanjing"
+              },
+              {
+                "type": "text",
+                "text": "（荐)"
+              }
+            ],
+            "children": [],
+            "groupTag": "地区汇总"
+          },
+          {
+            "name": "TED演讲（香港）",
+            "url": "http://weibo.com/tedtalks",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedtalks",
+            "status": "listed",
+            "rawText": "TED演讲（香港）：微博（荐）",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TED演讲（香港）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/tedtalks",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedtalks"
+              },
+              {
+                "type": "text",
+                "text": "（荐）"
+              }
+            ],
+            "children": [],
+            "groupTag": "地区汇总"
+          },
+          {
+            "name": "TEDxYUE（广东）",
+            "url": "http://weibo.com/tedxyue",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxyue",
+            "status": "listed",
+            "rawText": "TEDxYUE（广东）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TEDxYUE（广东）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/tedxyue",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxyue"
+              }
+            ],
+            "children": [],
+            "groupTag": "地区汇总"
+          },
+          {
+            "name": "TEDxWuxi（无锡）",
+            "url": "http://www.weibo.com/tedxwuxi",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/tedxwuxi",
+            "status": "listed",
+            "rawText": "TEDxWuxi（无锡）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TEDxWuxi（无锡）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/tedxwuxi",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/tedxwuxi"
+              }
+            ],
+            "children": [],
+            "groupTag": "地区汇总"
+          },
+          {
+            "name": "TEDxFuzhou（福州）",
+            "url": "http://weibo.com/tedxfuzhou",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxfuzhou",
+            "status": "listed",
+            "rawText": "TEDxFuzhou（福州）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TEDxFuzhou（福州）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/tedxfuzhou",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxfuzhou"
+              }
+            ],
+            "children": [],
+            "groupTag": "地区汇总"
+          },
+          {
+            "name": "TEDxSuzhou（苏州）",
+            "url": "http://weibo.com/tedxsuzhou",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxsuzhou",
+            "status": "listed",
+            "rawText": "TEDxSuzhou（苏州）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TEDxSuzhou（苏州）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/tedxsuzhou",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxsuzhou"
+              }
+            ],
+            "children": [],
+            "groupTag": "地区汇总"
+          },
+          {
+            "name": "TEDxChongqing（重庆）",
+            "url": "http://weibo.com/tedxchongqing",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxchongqing",
+            "status": "listed",
+            "rawText": "TEDxChongqing（重庆）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TEDxChongqing（重庆）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/tedxchongqing",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxchongqing"
+              }
+            ],
+            "children": [],
+            "groupTag": "地区汇总"
+          },
+          {
+            "name": "TEDx上海",
+            "url": "http://weibo.com/tedxshanghai",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxshanghai",
+            "status": "listed",
+            "rawText": "TEDx上海:微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TEDx上海:"
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/tedxshanghai",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxshanghai"
+              }
+            ],
+            "children": [],
+            "groupTag": "地区汇总"
+          },
+          {
+            "name": "TEDxFactory798（北京798艺术区）",
+            "url": "http://weibo.com/tedxfactory798",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxfactory798",
+            "status": "listed",
+            "rawText": "TEDxFactory798（北京798艺术区）：微博（荐）",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TEDxFactory798（北京798艺术区）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/tedxfactory798",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxfactory798"
+              },
+              {
+                "type": "text",
+                "text": "（荐）"
+              }
+            ],
+            "children": [],
+            "groupTag": "城市地标"
+          },
+          {
+            "name": "TEDxFSS（上海创智天地）",
+            "url": "http://weibo.com/tedxfss",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxfss",
+            "status": "listed",
+            "rawText": "TEDxFSS（上海创智天地）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TEDxFSS（上海创智天地）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/tedxfss",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxfss"
+              }
+            ],
+            "children": [],
+            "groupTag": "城市地标"
+          },
+          {
+            "name": "TEDx大学汇（广州）",
+            "url": "http://www.weibo.com/tedxuday",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/tedxuday",
+            "status": "listed",
+            "rawText": "TEDx大学汇（广州）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TEDx大学汇（广州）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/tedxuday",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/tedxuday"
+              }
+            ],
+            "children": [],
+            "groupTag": "大学汇总"
+          },
+          {
+            "name": "TEDxUIC（北师大-香港浸会大学联合国际学院）",
+            "url": "http://weibo.com/tedxuic",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxuic",
+            "status": "listed",
+            "rawText": "TEDxUIC（北师大-香港浸会大学联合国际学院）：微博（荐）",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TEDxUIC（北师大-香港浸会大学联合国际学院）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/tedxuic",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxuic"
+              },
+              {
+                "type": "text",
+                "text": "（荐）"
+              }
+            ],
+            "children": [],
+            "groupTag": "大学汇总"
+          },
+          {
+            "name": "TEDxGZU（贵州大学）",
+            "url": "http://www.weibo.com/tedxgzuniversity",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/tedxgzuniversity",
+            "status": "listed",
+            "rawText": "TEDxGZU（贵州大学）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TEDxGZU（贵州大学）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/tedxgzuniversity",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/tedxgzuniversity"
+              }
+            ],
+            "children": [],
+            "groupTag": "大学汇总"
+          },
+          {
+            "name": "TEDxGDUFS（广外）",
+            "url": "http://www.weibo.com/tedxgdufs",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/tedxgdufs",
+            "status": "listed",
+            "rawText": "TEDxGDUFS（广外）：微博 | 网站（致力打造广外人自己的分享盛会和公益平台，是以“校园NGO”为定位的公益团体）（荐）",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TEDxGDUFS（广外）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/tedxgdufs",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/tedxgdufs"
+              },
+              {
+                "type": "text",
+                "text": " | "
+              },
+              {
+                "type": "link",
+                "text": "网站",
+                "url": "http://tedxgdufs.com/",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://tedxgdufs.com/"
+              },
+              {
+                "type": "text",
+                "text": "（致力打造广外人自己的分享盛会和公益平台，是以“校园NGO”为定位的公益团体）（荐）"
+              }
+            ],
+            "children": [],
+            "groupTag": "大学汇总"
+          },
+          {
+            "name": "微博",
+            "url": "http://www.weibo.com/tedxuic",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/tedxuic",
+            "status": "listed",
+            "rawText": "TEDxUIC（珠海，北师大-港浸大联合国际学院） 微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TEDxUIC（珠海，北师大-港浸大联合国际学院） "
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/tedxuic",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/tedxuic"
+              }
+            ],
+            "children": [],
+            "groupTag": "大学汇总"
+          },
+          {
+            "name": "TEDxSCCC（四川，泸州）",
+            "url": "http://www.weibo.com/tedxsccc",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/tedxsccc",
+            "status": "listed",
+            "rawText": "TEDxSCCC（四川，泸州）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TEDxSCCC（四川，泸州）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/tedxsccc",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/tedxsccc"
+              }
+            ],
+            "children": [],
+            "groupTag": "大学汇总"
+          },
+          {
+            "name": "TEDxBLCU（北语）",
+            "url": "http://weibo.com/tedxblcu",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxblcu",
+            "status": "listed",
+            "rawText": "TEDxBLCU（北语）:微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TEDxBLCU（北语）:"
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/tedxblcu",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxblcu"
+              }
+            ],
+            "children": [],
+            "groupTag": "大学汇总"
+          },
+          {
+            "name": "TEDx山东大学",
+            "url": "http://weibo.com/u/2620286691",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/u/2620286691",
+            "status": "listed",
+            "rawText": "TEDx山东大学：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TEDx山东大学："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/u/2620286691",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/u/2620286691"
+              }
+            ],
+            "children": [],
+            "groupTag": "大学汇总"
+          },
+          {
+            "name": "TEDx黑龙江大学",
+            "url": "http://weibo.com/tedxhlju",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxhlju",
+            "status": "listed",
+            "rawText": "TEDx黑龙江大学：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TEDx黑龙江大学："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/tedxhlju",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxhlju"
+              }
+            ],
+            "children": [],
+            "groupTag": "大学汇总"
+          },
+          {
+            "name": "TEDx_NCIST(华北科技学院）",
+            "url": "http://weibo.com/tedxncist",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxncist",
+            "status": "listed",
+            "rawText": "TEDx_NCIST(华北科技学院）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TEDx_NCIST(华北科技学院）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/tedxncist",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxncist"
+              }
+            ],
+            "children": [],
+            "groupTag": "大学汇总"
+          },
+          {
+            "name": "TEDx湖南大学",
+            "url": "http://weibo.com/tedxhnu",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxhnu",
+            "status": "listed",
+            "rawText": "TEDx湖南大学：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TEDx湖南大学："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/tedxhnu",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxhnu"
+              }
+            ],
+            "children": [],
+            "groupTag": "大学汇总"
+          },
+          {
+            "name": "TEDx青岛（青岛科技大学）",
+            "url": "http://weibo.com/u/2042228150",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/u/2042228150",
+            "status": "listed",
+            "rawText": "TEDx青岛（青岛科技大学）：[2]",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TEDx青岛（青岛科技大学）："
+              },
+              {
+                "type": "link",
+                "text": "[2]",
+                "url": "http://weibo.com/u/2042228150",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/u/2042228150"
+              }
+            ],
+            "children": [],
+            "groupTag": "大学汇总"
+          },
+          {
+            "name": "TEDx_山政_PMA（山东政法学院）",
+            "url": "http://weibo.com/u/2078985245",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/u/2078985245",
+            "status": "listed",
+            "rawText": "TEDx_山政_PMA（山东政法学院）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TEDx_山政_PMA（山东政法学院）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/u/2078985245",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/u/2078985245"
+              }
+            ],
+            "children": [],
+            "groupTag": "大学汇总"
+          },
+          {
+            "name": "TEDxHZ（杭州）",
+            "url": "http://weibo.com/tedxhz",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxhz",
+            "status": "listed",
+            "rawText": "TEDxHZ（杭州）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TEDxHZ（杭州）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/tedxhz",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxhz"
+              }
+            ],
+            "children": [],
+            "groupTag": "大学汇总"
+          },
+          {
+            "name": "TEDxGuangzhou",
+            "url": "http://weibo.com/tedxguangzhou",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxguangzhou",
+            "status": "listed",
+            "rawText": "TEDxGuangzhou：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TEDxGuangzhou："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/tedxguangzhou",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxguangzhou"
+              }
+            ],
+            "children": [],
+            "groupTag": "大学汇总"
+          },
+          {
+            "name": "TEDxRUC（人大）",
+            "url": "http://weibo.com/tedxruc",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxruc",
+            "status": "listed",
+            "rawText": "TEDxRUC（人大）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TEDxRUC（人大）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/tedxruc",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxruc"
+              }
+            ],
+            "children": [],
+            "groupTag": "大学汇总"
+          },
+          {
+            "name": "TEDxFDU（复旦大学）",
+            "url": "http://weibo.com/tedxfdu",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxfdu",
+            "status": "listed",
+            "rawText": "TEDxFDU（复旦大学）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TEDxFDU（复旦大学）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/tedxfdu",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxfdu"
+              }
+            ],
+            "children": [],
+            "groupTag": "大学汇总"
+          },
+          {
+            "name": "TEDxGZAC（华南理工大学广州学院）",
+            "url": "http://weibo.com/u/1795196194",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/u/1795196194",
+            "status": "listed",
+            "rawText": "TEDxGZAC（华南理工大学广州学院）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TEDxGZAC（华南理工大学广州学院）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/u/1795196194",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/u/1795196194"
+              }
+            ],
+            "children": [],
+            "groupTag": "大学汇总"
+          },
+          {
+            "name": "TEDxBNU（北京师范大学）",
+            "url": "http://weibo.com/tedxbnu",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxbnu",
+            "status": "listed",
+            "rawText": "TEDxBNU（北京师范大学）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TEDxBNU（北京师范大学）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/tedxbnu",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxbnu"
+              }
+            ],
+            "children": [],
+            "groupTag": "大学汇总"
+          },
+          {
+            "name": "TEDxNNU（南京师范大学）",
+            "url": "http://weibo.com/tedxnnu",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxnnu",
+            "status": "listed",
+            "rawText": "TEDxNNU（南京师范大学）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TEDxNNU（南京师范大学）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/tedxnnu",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxnnu"
+              }
+            ],
+            "children": [],
+            "groupTag": "大学汇总"
+          },
+          {
+            "name": "TEDxBFU（北京林业大学）",
+            "url": "http://weibo.com/tedxbfu",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxbfu",
+            "status": "listed",
+            "rawText": "TEDxBFU（北京林业大学）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TEDxBFU（北京林业大学）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/tedxbfu",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxbfu"
+              }
+            ],
+            "children": [],
+            "groupTag": "大学汇总"
+          },
+          {
+            "name": "TEDxXMU（厦门大学）",
+            "url": "http://weibo.com/tedxxmu",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxxmu",
+            "status": "listed",
+            "rawText": "TEDxXMU（厦门大学）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TEDxXMU（厦门大学）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/tedxxmu",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxxmu"
+              }
+            ],
+            "children": [],
+            "groupTag": "大学汇总"
+          },
+          {
+            "name": "TEDxTJU（天津大学）",
+            "url": "http://weibo.com/tedxtju",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxtju",
+            "status": "listed",
+            "rawText": "TEDxTJU（天津大学）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TEDxTJU（天津大学）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/tedxtju",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxtju"
+              }
+            ],
+            "children": [],
+            "groupTag": "大学汇总"
+          },
+          {
+            "name": "TEDxYouth_GuangZhou",
+            "url": "http://weibo.com/tedxyouthgz",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxyouthgz",
+            "status": "listed",
+            "rawText": "TEDxYouth_GuangZhou：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TEDxYouth_GuangZhou："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/tedxyouthgz",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxyouthgz"
+              }
+            ],
+            "children": [],
+            "groupTag": "大学汇总"
+          },
+          {
+            "name": "TEDxTangjiabay（珠海）",
+            "url": "http://weibo.com/tedxtangjiabay",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxtangjiabay",
+            "status": "listed",
+            "rawText": "TEDxTangjiabay（珠海）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TEDxTangjiabay（珠海）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/tedxtangjiabay",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxtangjiabay"
+              }
+            ],
+            "children": [],
+            "groupTag": "大学汇总"
+          },
+          {
+            "name": "TEDxSYSU（中山大学）",
+            "url": "http://weibo.com/tedxsysusouth",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxsysusouth",
+            "status": "listed",
+            "rawText": "TEDxSYSU（中山大学）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TEDxSYSU（中山大学）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/tedxsysusouth",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxsysusouth"
+              }
+            ],
+            "children": [],
+            "groupTag": "大学汇总"
+          },
+          {
+            "name": "TEDxGDUT（广东工业大学）",
+            "url": "http://weibo.com/tedxgdut",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxgdut",
+            "status": "listed",
+            "rawText": "TEDxGDUT（广东工业大学）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TEDxGDUT（广东工业大学）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/tedxgdut",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxgdut"
+              }
+            ],
+            "children": [],
+            "groupTag": "大学汇总"
+          },
+          {
+            "name": "TEDxFICZU（郑州大学佛罗里达国际学院）",
+            "url": "http://weibo.com/tedxficzu",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxficzu",
+            "status": "listed",
+            "rawText": "TEDxFICZU（郑州大学佛罗里达国际学院）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TEDxFICZU（郑州大学佛罗里达国际学院）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/tedxficzu",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxficzu"
+              }
+            ],
+            "children": [],
+            "groupTag": "大学汇总"
+          },
+          {
+            "name": "TEDxTUC（天津商业大学）",
+            "url": "http://weibo.com/tedxtuc",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxtuc",
+            "status": "listed",
+            "rawText": "TEDxTUC（天津商业大学）:微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TEDxTUC（天津商业大学）:"
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/tedxtuc",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxtuc"
+              }
+            ],
+            "children": [],
+            "groupTag": "大学汇总"
+          },
+          {
+            "name": "TEDxHUST（华中科技大学）",
+            "url": "http://weibo.com/tedxhust",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxhust",
+            "status": "listed",
+            "rawText": "TEDxHUST（华中科技大学）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TEDxHUST（华中科技大学）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/tedxhust",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxhust"
+              }
+            ],
+            "children": [],
+            "groupTag": "大学汇总"
+          },
+          {
+            "name": "TEDxZUFE（浙财）",
+            "url": "http://weibo.com/tedxzufe",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxzufe",
+            "status": "listed",
+            "rawText": "TEDxZUFE（浙财）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TEDxZUFE（浙财）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/tedxzufe",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxzufe"
+              }
+            ],
+            "children": [],
+            "groupTag": "大学汇总"
+          },
+          {
+            "name": "TEDxSWUST（西南科大）",
+            "url": "http://weibo.com/u/2043912107",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/u/2043912107",
+            "status": "listed",
+            "rawText": "TEDxSWUST（西南科大）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TEDxSWUST（西南科大）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/u/2043912107",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/u/2043912107"
+              }
+            ],
+            "children": [],
+            "groupTag": "大学汇总"
+          },
+          {
+            "name": "TEDxCCNU（华中师范大学）",
+            "url": "http://weibo.com/tedxccnu",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxccnu",
+            "status": "listed",
+            "rawText": "TEDxCCNU（华中师范大学）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TEDxCCNU（华中师范大学）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/tedxccnu",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxccnu"
+              }
+            ],
+            "children": [],
+            "groupTag": "大学汇总"
+          },
+          {
+            "name": "TEDxMUC",
+            "url": "http://weibo.com/u/2671010273",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/u/2671010273",
+            "status": "listed",
+            "rawText": "TEDxMUC：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TEDxMUC："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/u/2671010273",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/u/2671010273"
+              }
+            ],
+            "children": [],
+            "groupTag": "大学汇总"
+          },
+          {
+            "name": "TEDxCUMT（中国矿业大学）",
+            "url": "http://weibo.com/tedxcumt",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxcumt",
+            "status": "listed",
+            "rawText": "TEDxCUMT（中国矿业大学）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TEDxCUMT（中国矿业大学）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/tedxcumt",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxcumt"
+              }
+            ],
+            "children": [],
+            "groupTag": "大学汇总"
+          },
+          {
+            "name": "TEDxECNU（华东师范大学）",
+            "url": "http://weibo.com/tedxecnu",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxecnu",
+            "status": "listed",
+            "rawText": "TEDxECNU（华东师范大学）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TEDxECNU（华东师范大学）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/tedxecnu",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxecnu"
+              }
+            ],
+            "children": [],
+            "groupTag": "大学汇总"
+          },
+          {
+            "name": "TEDxWHU（武汉大学）",
+            "url": "http://weibo.com/tedxwhu",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxwhu",
+            "status": "listed",
+            "rawText": "TEDxWHU（武汉大学）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TEDxWHU（武汉大学）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/tedxwhu",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxwhu"
+              }
+            ],
+            "children": [],
+            "groupTag": "大学汇总"
+          },
+          {
+            "name": "TEDxNJU（南京大学）",
+            "url": "http://weibo.com/tedxnju",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxnju",
+            "status": "listed",
+            "rawText": "TEDxNJU（南京大学）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TEDxNJU（南京大学）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/tedxnju",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxnju"
+              }
+            ],
+            "children": [],
+            "groupTag": "大学汇总"
+          },
+          {
+            "name": "TEDxCCNU（华中师范大学）",
+            "url": "http://weibo.com/tedxccnu",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxccnu",
+            "status": "listed",
+            "rawText": "TEDxCCNU（华中师范大学）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TEDxCCNU（华中师范大学）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/tedxccnu",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxccnu"
+              }
+            ],
+            "children": [],
+            "groupTag": "大学汇总"
+          },
+          {
+            "name": "TedxSHzU（石河子大学）",
+            "url": "http://weibo.com/u/2087660531",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/u/2087660531",
+            "status": "listed",
+            "rawText": "TedxSHzU（石河子大学）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TedxSHzU（石河子大学）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/u/2087660531",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/u/2087660531"
+              }
+            ],
+            "children": [],
+            "groupTag": "大学汇总"
+          },
+          {
+            "name": "TEDxGUBS（广东商学院）",
+            "url": "http://weibo.com/tedxgubs",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxgubs",
+            "status": "listed",
+            "rawText": "TEDxGUBS（广东商学院）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TEDxGUBS（广东商学院）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/tedxgubs",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxgubs"
+              }
+            ],
+            "children": [],
+            "groupTag": "大学汇总"
+          },
+          {
+            "name": "TEDxCSIT（常熟理工学院）",
+            "url": "http://weibo.com/tedxcsit",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxcsit",
+            "status": "listed",
+            "rawText": "TEDxCSIT（常熟理工学院）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TEDxCSIT（常熟理工学院）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/tedxcsit",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxcsit"
+              }
+            ],
+            "children": [],
+            "groupTag": "大学汇总"
+          },
+          {
+            "name": "TEDxJYU（嘉应学院）",
+            "url": "http://weibo.com/tedxjyu",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxjyu",
+            "status": "listed",
+            "rawText": "TEDxJYU（嘉应学院）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TEDxJYU（嘉应学院）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/tedxjyu",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxjyu"
+              }
+            ],
+            "children": [],
+            "groupTag": "大学汇总"
+          },
+          {
+            "name": "TEDxHEU（哈尔滨工程大学）",
+            "url": "http://weibo.com/tedxheu",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxheu",
+            "status": "listed",
+            "rawText": "TEDxHEU（哈尔滨工程大学）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TEDxHEU（哈尔滨工程大学）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/tedxheu",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxheu"
+              }
+            ],
+            "children": [],
+            "groupTag": "大学汇总"
+          }
+        ],
+        "groups": []
+      },
+      {
+        "id": "youth-2-5",
+        "title": "青年成就JAChina",
+        "intro": [
+          {
+            "text": "（既面向大学，也面向中小学）",
+            "segments": [
+              {
+                "type": "text",
+                "text": "（既面向大学，也面向中小学）"
+              }
+            ]
+          }
+        ],
+        "items": [
+          {
+            "name": "JA 中国",
+            "url": "http://www.weibo.com/juniorachievement",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/juniorachievement",
+            "status": "listed",
+            "rawText": "JA 中国：微博 | 博客 | 网站（JA是全球最大的致力于青少年职业、创业和理财教育的非营利教育机构。JA中国与百余所高校合作，培养大学生的品格、创造力和领导力）",
+            "segments": [
+              {
+                "type": "text",
+                "text": "JA 中国："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/juniorachievement",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/juniorachievement"
+              },
+              {
+                "type": "text",
+                "text": " | "
+              },
+              {
+                "type": "link",
+                "text": "博客",
+                "url": "http://blog.sina.com.cn/juniorachievement",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://blog.sina.com.cn/juniorachievement"
+              },
+              {
+                "type": "text",
+                "text": " | "
+              },
+              {
+                "type": "link",
+                "text": "网站",
+                "url": "http://www.jachina.org/",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.jachina.org/"
+              },
+              {
+                "type": "text",
+                "text": "（JA是全球最大的致力于青少年职业、创业和理财教育的非营利教育机构。JA中国与百余所高校合作，培养大学生的品格、创造力和领导力）"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "JABCCC（JA北京高校校园大使委员会）",
+            "url": "http://www.weibo.com/jabccc",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/jabccc",
+            "status": "listed",
+            "rawText": "JABCCC（JA北京高校校园大使委员会）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "JABCCC（JA北京高校校园大使委员会）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/jabccc",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/jabccc"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "JA北京SVC（北京大学生志愿者委员会）",
+            "url": "http://www.weibo.com/jabjsvc",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/jabjsvc",
+            "status": "listed",
+            "rawText": "JA北京SVC（北京大学生志愿者委员会）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "JA北京SVC（北京大学生志愿者委员会）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/jabjsvc",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/jabjsvc"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "我是首师大JA人",
+            "url": "http://www.weibo.com/2092789871",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/2092789871",
+            "status": "listed",
+            "rawText": "我是首师大JA人：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "我是首师大JA人："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/2092789871",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/2092789871"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "JA石化（北京）",
+            "url": "http://www.weibo.com/1757357553",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/1757357553",
+            "status": "listed",
+            "rawText": "JA石化（北京）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "JA石化（北京）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/1757357553",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/1757357553"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "JASCCC（JA中国上海校园大使委员会）",
+            "url": "http://www.weibo.com/jasccc",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/jasccc",
+            "status": "listed",
+            "rawText": "JASCCC（JA中国上海校园大使委员会）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "JASCCC（JA中国上海校园大使委员会）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/jasccc",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/jasccc"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "申城JASVC（JA上海大学生志愿者委员会）",
+            "url": "http://www.weibo.com/jashsvc",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/jashsvc",
+            "status": "listed",
+            "rawText": "申城JASVC（JA上海大学生志愿者委员会）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "申城JASVC（JA上海大学生志愿者委员会）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/jashsvc",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/jashsvc"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "我爱JAFD（复旦大学）",
+            "url": "http://www.weibo.com/jafudan",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/jafudan",
+            "status": "listed",
+            "rawText": "我爱JAFD（复旦大学）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "我爱JAFD（复旦大学）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/jafudan",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/jafudan"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "JASISU（上外，松江区）",
+            "url": "http://www.weibo.com/2136005653",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/2136005653",
+            "status": "listed",
+            "rawText": "JASISU（上外，松江区）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "JASISU（上外，松江区）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/2136005653",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/2136005653"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "JA外贸团队（上海，松江区）",
+            "url": "http://www.weibo.com/jasift",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/jasift",
+            "status": "listed",
+            "rawText": "JA外贸团队（上海，松江区）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "JA外贸团队（上海，松江区）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/jasift",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/jasift"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "东华JA（上海，长宁区）",
+            "url": "http://www.weibo.com/jadhu",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/jadhu",
+            "status": "listed",
+            "rawText": "东华JA（上海，长宁区）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "东华JA（上海，长宁区）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/jadhu",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/jadhu"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "JA中科院长宁（上海，长宁区）",
+            "url": "http://www.weibo.com/2386671011",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/2386671011",
+            "status": "listed",
+            "rawText": "JA中科院长宁（上海，长宁区）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "JA中科院长宁（上海，长宁区）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/2386671011",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/2386671011"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "金汇JAE（上海，闵行区）",
+            "url": "http://www.weibo.com/1960973660",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/1960973660",
+            "status": "listed",
+            "rawText": "金汇JAE（上海，闵行区）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "金汇JAE（上海，闵行区）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/1960973660",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/1960973660"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "上海师范大学JA国际青年成就",
+            "url": "http://www.weibo.com/2426789554",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/2426789554",
+            "status": "listed",
+            "rawText": "上海师范大学JA国际青年成就：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "上海师范大学JA国际青年成就："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/2426789554",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/2426789554"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "同济JA",
+            "url": "http://www.weibo.com/2053593567",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/2053593567",
+            "status": "listed",
+            "rawText": "同济JA：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "同济JA："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/2053593567",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/2053593567"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "同济JA大学生志愿者",
+            "url": "http://www.weibo.com/2060996581",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/2060996581",
+            "status": "listed",
+            "rawText": "同济JA大学生志愿者：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "同济JA大学生志愿者："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/2060996581",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/2060996581"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "上海电力JA",
+            "url": "http://www.weibo.com/jashiep",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/jashiep",
+            "status": "listed",
+            "rawText": "上海电力JA：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "上海电力JA："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/jashiep",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/jashiep"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "二工大JA（浦东新区）",
+            "url": "http://www.weibo.com/sspuja",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/sspuja",
+            "status": "listed",
+            "rawText": "二工大JA（浦东新区）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "二工大JA（浦东新区）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/sspuja",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/sspuja"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "海洋JASHOU",
+            "url": "http://www.weibo.com/jashou",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/jashou",
+            "status": "listed",
+            "rawText": "海洋JASHOU：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "海洋JASHOU："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/jashou",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/jashou"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "上海南汇中学JA社",
+            "url": "http://www.weibo.com/2332751850",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/2332751850",
+            "status": "listed",
+            "rawText": "上海南汇中学JA社：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "上海南汇中学JA社："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/2332751850",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/2332751850"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "JA广外",
+            "url": "http://www.weibo.com/jagdufs",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/jagdufs",
+            "status": "listed",
+            "rawText": "JA广外：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "JA广外："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/jagdufs",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/jagdufs"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "JA华工（广州）",
+            "url": "http://www.weibo.com/2075467071",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/2075467071",
+            "status": "listed",
+            "rawText": "JA华工（广州）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "JA华工（广州）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/2075467071",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/2075467071"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "华农JA校园大使团队（广州）",
+            "url": "http://www.weibo.com/jaccscau",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/jaccscau",
+            "status": "listed",
+            "rawText": "华农JA校园大使团队（广州）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "华农JA校园大使团队（广州）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/jaccscau",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/jaccscau"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "佛山一中JA社",
+            "url": "http://www.weibo.com/foshanja",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/foshanja",
+            "status": "listed",
+            "rawText": "佛山一中JA社：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "佛山一中JA社："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/foshanja",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/foshanja"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "JA成都",
+            "url": "http://www.weibo.com/jachengdu",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/jachengdu",
+            "status": "listed",
+            "rawText": "JA成都：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "JA成都："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/jachengdu",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/jachengdu"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "西南财经大学JA团队",
+            "url": "http://www.weibo.com/2090200945",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/2090200945",
+            "status": "listed",
+            "rawText": "西南财经大学JA团队：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "西南财经大学JA团队："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/2090200945",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/2090200945"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "西华师大JA（四川，南充）",
+            "url": "http://www.weibo.com/2143851051",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/2143851051",
+            "status": "listed",
+            "rawText": "西华师大JA（四川，南充）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "西华师大JA（四川，南充）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/2143851051",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/2143851051"
+              }
+            ],
+            "children": []
+          }
+        ],
+        "groups": []
+      },
+      {
+        "id": "youth-2-6",
+        "title": "创客空间",
+        "intro": [],
+        "items": [
+          {
+            "name": "新车间",
+            "url": "http://www.weibo.com/xinchejian",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/xinchejian",
+            "status": "listed",
+            "rawText": "新车间：微博 | 网站（上海的创客空间Hackerspace - 非盈利：提供让大家实现梦想、寻找快乐和充实自己的交流平台！）",
+            "segments": [
+              {
+                "type": "text",
+                "text": "新车间："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/xinchejian",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/xinchejian"
+              },
+              {
+                "type": "text",
+                "text": " | "
+              },
+              {
+                "type": "link",
+                "text": "网站",
+                "url": "http://xinchejian.com/",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://xinchejian.com/"
+              },
+              {
+                "type": "text",
+                "text": "（上海的创客空间Hackerspace - 非盈利：提供让大家实现梦想、寻找快乐和充实自己的交流平台！）"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "OnionCapsule",
+            "url": "http://www.weibo.com/onioncapsule",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/onioncapsule",
+            "status": "listed",
+            "rawText": "OnionCapsule：微博（hackerspace @ HangZhou／杭州创客空间 从霸占一张桌子开始）",
+            "segments": [
+              {
+                "type": "text",
+                "text": "OnionCapsule："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/onioncapsule",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/onioncapsule"
+              },
+              {
+                "type": "text",
+                "text": "（hackerspace @ HangZhou／杭州创客空间 从霸占一张桌子开始）"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "北京创客空间",
+            "url": "http://www.weibo.com/bjmakerspace",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/bjmakerspace",
+            "status": "listed",
+            "rawText": "北京创客空间：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "北京创客空间："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/bjmakerspace",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/bjmakerspace"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "柴火创客空间（深圳）",
+            "url": "http://www.weibo.com/chaihuomakerspace",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/chaihuomakerspace",
+            "status": "listed",
+            "rawText": "柴火创客空间（深圳）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "柴火创客空间（深圳）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/chaihuomakerspace",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/chaihuomakerspace"
+              }
+            ],
+            "children": []
+          }
+        ],
+        "groups": []
+      },
+      {
+        "id": "youth-2-7",
+        "title": "开源运动",
+        "intro": [],
+        "items": [
+          {
+            "name": "知识共享中国大陆",
+            "url": "http://www.weibo.com/ccchina",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/ccchina",
+            "status": "listed",
+            "rawText": "知识共享中国大陆：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "知识共享中国大陆："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/ccchina",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/ccchina"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "北京Open Party",
+            "url": "http://www.beijing-open-party.org/",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.beijing-open-party.org/",
+            "status": "listed",
+            "rawText": "北京Open Party：网站",
+            "segments": [
+              {
+                "type": "text",
+                "text": "北京Open Party："
+              },
+              {
+                "type": "link",
+                "text": "网站",
+                "url": "http://www.beijing-open-party.org/",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.beijing-open-party.org/"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "北京Linux用户组",
+            "url": "http://www.beijinglug.org/",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.beijinglug.org/",
+            "status": "listed",
+            "rawText": "北京Linux用户组：网站",
+            "segments": [
+              {
+                "type": "text",
+                "text": "北京Linux用户组："
+              },
+              {
+                "type": "link",
+                "text": "网站",
+                "url": "http://www.beijinglug.org/",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.beijinglug.org/"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "上海Linux用户组",
+            "url": "http://www.shlug.org/",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.shlug.org/",
+            "status": "listed",
+            "rawText": "上海Linux用户组：网站",
+            "segments": [
+              {
+                "type": "text",
+                "text": "上海Linux用户组："
+              },
+              {
+                "type": "link",
+                "text": "网站",
+                "url": "http://www.shlug.org/",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.shlug.org/"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "青岛Linux用户组",
+            "url": "http://qingdaolug.org/",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://qingdaolug.org/",
+            "status": "listed",
+            "rawText": "青岛Linux用户组：网站",
+            "segments": [
+              {
+                "type": "text",
+                "text": "青岛Linux用户组："
+              },
+              {
+                "type": "link",
+                "text": "网站",
+                "url": "http://qingdaolug.org/",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://qingdaolug.org/"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "Linux公社",
+            "url": "http://www.linuxidc.com/",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.linuxidc.com/",
+            "status": "listed",
+            "rawText": "Linux公社：网站",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Linux公社："
+              },
+              {
+                "type": "link",
+                "text": "网站",
+                "url": "http://www.linuxidc.com/",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.linuxidc.com/"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "附",
+            "url": "http://wowubuntu.com/community.html",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://wowubuntu.com/community.html",
+            "status": "listed",
+            "rawText": "附：Ubuntu/Linux 中文社区一览表",
+            "segments": [
+              {
+                "type": "text",
+                "text": "附："
+              },
+              {
+                "type": "link",
+                "text": "Ubuntu/Linux 中文社区一览表",
+                "url": "http://wowubuntu.com/community.html",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://wowubuntu.com/community.html"
+              }
+            ],
+            "children": []
+          }
+        ],
+        "groups": []
+      },
+      {
+        "id": "youth-2-8",
+        "title": "北京",
+        "intro": [],
+        "items": [
+          {
+            "name": "多背一公斤（1kg）",
+            "url": "http://weibo.com/1kgorg",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/1kgorg",
+            "status": "listed",
+            "rawText": "多背一公斤（1kg）：微博 | 网站",
+            "segments": [
+              {
+                "type": "text",
+                "text": "多背一公斤（1kg）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/1kgorg",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/1kgorg"
+              },
+              {
+                "type": "text",
+                "text": " | "
+              },
+              {
+                "type": "link",
+                "text": "网站",
+                "url": "http://1kg.org/",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://1kg.org/"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "穷游网",
+            "url": "http://www.weibo.com/go2eu",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/go2eu",
+            "status": "listed",
+            "rawText": "穷游网：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "穷游网："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/go2eu",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/go2eu"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "WildAid（野生救援）",
+            "url": "http://www.weibo.com/1960155261",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/1960155261",
+            "status": "listed",
+            "rawText": "WildAid（野生救援）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "WildAid（野生救援）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/1960155261",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/1960155261"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "讲座控",
+            "url": "http://www.weibo.com/jiangzuokong",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/jiangzuokong",
+            "status": "listed",
+            "rawText": "讲座控：微博 | 网站 | 特色项目： CrazyU控友青年提升计划（北京）",
+            "segments": [
+              {
+                "type": "text",
+                "text": "讲座控："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/jiangzuokong",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/jiangzuokong"
+              },
+              {
+                "type": "text",
+                "text": " | "
+              },
+              {
+                "type": "link",
+                "text": "网站",
+                "url": "http://jiangzuokong.com/",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://jiangzuokong.com/"
+              },
+              {
+                "type": "text",
+                "text": " | 特色项目： "
+              },
+              {
+                "type": "link",
+                "text": "CrazyU控友青年提升计划",
+                "url": "http://crazyu.sinaapp.com/",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://crazyu.sinaapp.com/"
+              },
+              {
+                "type": "text",
+                "text": "（北京）"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "黄油青年会议",
+            "url": "http://www.openyouthology.com/Youth_Conference_In_People.aspx",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.openyouthology.com/Youth_Conference_In_People.aspx",
+            "status": "listed",
+            "rawText": "黄油青年会议：网站",
+            "segments": [
+              {
+                "type": "text",
+                "text": "黄油青年会议："
+              },
+              {
+                "type": "link",
+                "text": "网站",
+                "url": "http://www.openyouthology.com/Youth_Conference_In_People.aspx",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.openyouthology.com/Youth_Conference_In_People.aspx"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "TopU",
+            "url": "http://www.weibo.com/2346631713",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/2346631713",
+            "status": "listed",
+            "rawText": "TopU： TopUCollege学院| TheTAProject | TopU聂爱军——通识教育",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TopU： "
+              },
+              {
+                "type": "link",
+                "text": "TopUCollege学院",
+                "url": "http://www.weibo.com/2346631713",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/2346631713"
+              },
+              {
+                "type": "text",
+                "text": "| "
+              },
+              {
+                "type": "link",
+                "text": "TheTAProject",
+                "url": "http://www.weibo.com/thetaproject",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/thetaproject"
+              },
+              {
+                "type": "text",
+                "text": " | "
+              },
+              {
+                "type": "link",
+                "text": "TopU聂爱军",
+                "url": "http://www.weibo.com/1960478272",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/1960478272"
+              },
+              {
+                "type": "text",
+                "text": "——通识教育"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "千村计划",
+            "url": "http://www.weibo.com/1651908134",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/1651908134",
+            "status": "listed",
+            "rawText": "千村计划：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "千村计划："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/1651908134",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/1651908134"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "CNature",
+            "url": "http://www.weibo.com/cnature",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/cnature",
+            "status": "listed",
+            "rawText": "CNature：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "CNature："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/cnature",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/cnature"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "国际青年绿色公益行动",
+            "url": "http://www.weibo.com/greenpowernow",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/greenpowernow",
+            "status": "listed",
+            "rawText": "国际青年绿色公益行动：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "国际青年绿色公益行动："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/greenpowernow",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/greenpowernow"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "中国青年在南极",
+            "url": "http://antarcticachina.blog.sohu.com/",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://antarcticachina.blog.sohu.com/",
+            "status": "listed",
+            "rawText": "中国青年在南极：博客（疑似一个机构下的几个项目？）",
+            "segments": [
+              {
+                "type": "text",
+                "text": "中国青年在南极："
+              },
+              {
+                "type": "link",
+                "text": "博客",
+                "url": "http://antarcticachina.blog.sohu.com/",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://antarcticachina.blog.sohu.com/"
+              },
+              {
+                "type": "text",
+                "text": "（疑似一个机构下的几个项目？）"
+              }
+            ],
+            "children": [
+              {
+                "name": "等候一张路线图",
+                "url": "http://cop13cngo.blog.sohu.com/",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://cop13cngo.blog.sohu.com/",
+                "status": "listed",
+                "rawText": "等候一张路线图：博客",
+                "segments": [
+                  {
+                    "type": "text",
+                    "text": "等候一张路线图："
+                  },
+                  {
+                    "type": "link",
+                    "text": "博客",
+                    "url": "http://cop13cngo.blog.sohu.com/",
+                    "archiveUrl": "https://web.archive.org/web/20190613153511/http://cop13cngo.blog.sohu.com/"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "通往哥本哈根",
+                "url": "http://roadtokobenhavn.blog.sohu.com/",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://roadtokobenhavn.blog.sohu.com/",
+                "status": "listed",
+                "rawText": "通往哥本哈根：博客",
+                "segments": [
+                  {
+                    "type": "text",
+                    "text": "通往哥本哈根："
+                  },
+                  {
+                    "type": "link",
+                    "text": "博客",
+                    "url": "http://roadtokobenhavn.blog.sohu.com/",
+                    "archiveUrl": "https://web.archive.org/web/20190613153511/http://roadtokobenhavn.blog.sohu.com/"
+                  }
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "小毛驴市民农园",
+            "url": "http://weibo.com/n/%E5%B0%8F%E6%AF%9B%E9%A9%B4%E5%B8%82%E6%B0%91%E5%86%9C%E5%9B%AD",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/n/%E5%B0%8F%E6%AF%9B%E9%A9%B4%E5%B8%82%E6%B0%91%E5%86%9C%E5%9B%AD",
+            "status": "listed",
+            "rawText": "小毛驴市民农园：微博 | 网站",
+            "segments": [
+              {
+                "type": "text",
+                "text": "小毛驴市民农园："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/n/%E5%B0%8F%E6%AF%9B%E9%A9%B4%E5%B8%82%E6%B0%91%E5%86%9C%E5%9B%AD",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/n/%E5%B0%8F%E6%AF%9B%E9%A9%B4%E5%B8%82%E6%B0%91%E5%86%9C%E5%9B%AD"
+              },
+              {
+                "type": "text",
+                "text": " | "
+              },
+              {
+                "type": "link",
+                "text": "网站",
+                "url": "http://www.littledonkeyfarm.com/",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.littledonkeyfarm.com/"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "农民合作组织推广网络",
+            "url": "http://www.weibo.com/hzswangluo",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/hzswangluo",
+            "status": "listed",
+            "rawText": "农民合作组织推广网络：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "农民合作组织推广网络："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/hzswangluo",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/hzswangluo"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "北京有机农夫市集",
+            "url": "http://www.weibo.com/farmersmarketbj",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/farmersmarketbj",
+            "status": "listed",
+            "rawText": "北京有机农夫市集：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "北京有机农夫市集："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/farmersmarketbj",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/farmersmarketbj"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "北京国仁绿色联盟",
+            "url": "http://www.weibo.com/grlslm",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/grlslm",
+            "status": "listed",
+            "rawText": "北京国仁绿色联盟：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "北京国仁绿色联盟："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/grlslm",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/grlslm"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "农家女官方微博",
+            "url": "http://www.weibo.com/nongjianv",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/nongjianv",
+            "status": "listed",
+            "rawText": "农家女官方微博：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "农家女官方微博："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/nongjianv",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/nongjianv"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "创科汇YouthChina",
+            "url": "http://www.youthchina.org/",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.youthchina.org/",
+            "status": "listed",
+            "rawText": "创科汇YouthChina",
+            "segments": [
+              {
+                "type": "link",
+                "text": "创科汇YouthChina",
+                "url": "http://www.youthchina.org/",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.youthchina.org/"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "农民之子文化发展中心",
+            "url": "http://www.weibo.com/1876901775",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/1876901775",
+            "status": "listed",
+            "rawText": "农民之子文化发展中心：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "农民之子文化发展中心："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/1876901775",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/1876901775"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "CMC打工子弟爱心会",
+            "url": "http://www.weibo.com/cmcchina",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/cmcchina",
+            "status": "listed",
+            "rawText": "CMC打工子弟爱心会：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "CMC打工子弟爱心会："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/cmcchina",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/cmcchina"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "LEAD阳光",
+            "url": "http://www.weibo.com/ygclub",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/ygclub",
+            "status": "listed",
+            "rawText": "LEAD阳光：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "LEAD阳光："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/ygclub",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/ygclub"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "大未青年（Big Appetite Network）",
+            "url": "http://www.weibo.com/bigappetite",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/bigappetite",
+            "status": "listed",
+            "rawText": "大未青年（Big Appetite Network）：微博 | 大未青年公益资讯 （解救大龄青年，及公益资讯）",
+            "segments": [
+              {
+                "type": "text",
+                "text": "大未青年（Big Appetite Network）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/bigappetite",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/bigappetite"
+              },
+              {
+                "type": "text",
+                "text": " | "
+              },
+              {
+                "type": "link",
+                "text": "大未青年公益资讯",
+                "url": "http://xiaozu.renren.com/xiaozu/194823/thread/335326867",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://xiaozu.renren.com/xiaozu/194823/thread/335326867"
+              },
+              {
+                "type": "text",
+                "text": " （解救大龄青年，及公益资讯）"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "嘉愿iVolunt",
+            "url": "http://www.weibo.com/jiayuanvoluntas",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/jiayuanvoluntas",
+            "status": "listed",
+            "rawText": "嘉愿iVolunt：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "嘉愿iVolunt："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/jiayuanvoluntas",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/jiayuanvoluntas"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "掌上友成新公益大学",
+            "url": "http://www.weibo.com/ycuonline",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/ycuonline",
+            "status": "listed",
+            "rawText": "掌上友成新公益大学：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "掌上友成新公益大学："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/ycuonline",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/ycuonline"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "大学生黑苹果",
+            "url": "http://www.weibo.com/iamablackapple",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/iamablackapple",
+            "status": "listed",
+            "rawText": "大学生黑苹果：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "大学生黑苹果："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/iamablackapple",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/iamablackapple"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "蒲公英大学生社会实践",
+            "url": "http://www.weibo.com/pugongyingyanne",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/pugongyingyanne",
+            "status": "listed",
+            "rawText": "蒲公英大学生社会实践：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "蒲公英大学生社会实践："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/pugongyingyanne",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/pugongyingyanne"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "IJoin社会创新实践",
+            "url": "http://www.weibo.com/ijoin2011",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/ijoin2011",
+            "status": "listed",
+            "rawText": "IJoin社会创新实践：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "IJoin社会创新实践："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/ijoin2011",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/ijoin2011"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "单向街沙龙",
+            "url": "http://site.douban.com/onewaystreet/room/30669/",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://site.douban.com/onewaystreet/room/30669/",
+            "status": "listed",
+            "rawText": "单向街沙龙：豆瓣小站 | 单向街图书馆（书店）",
+            "segments": [
+              {
+                "type": "text",
+                "text": "单向街沙龙："
+              },
+              {
+                "type": "link",
+                "text": "豆瓣小站",
+                "url": "http://site.douban.com/onewaystreet/room/30669/",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://site.douban.com/onewaystreet/room/30669/"
+              },
+              {
+                "type": "text",
+                "text": " | "
+              },
+              {
+                "type": "link",
+                "text": "单向街图书馆（书店）",
+                "url": "http://www.onewaystreet.cn/",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.onewaystreet.cn/"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "奇遇花园咖啡馆",
+            "url": "http://www.weibo.com/n/%E5%A5%87%E9%81%87%E8%8A%B1%E5%9B%AD",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/n/%E5%A5%87%E9%81%87%E8%8A%B1%E5%9B%AD",
+            "status": "listed",
+            "rawText": "奇遇花园咖啡馆：微博 | 网站（北京公益人经常去的一个咖啡馆）",
+            "segments": [
+              {
+                "type": "text",
+                "text": "奇遇花园咖啡馆："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/n/%E5%A5%87%E9%81%87%E8%8A%B1%E5%9B%AD",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/n/%E5%A5%87%E9%81%87%E8%8A%B1%E5%9B%AD"
+              },
+              {
+                "type": "text",
+                "text": " | "
+              },
+              {
+                "type": "link",
+                "text": "网站",
+                "url": "http://storygarden.me/",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://storygarden.me/"
+              },
+              {
+                "type": "text",
+                "text": "（北京公益人经常去的一个咖啡馆）"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "文治Lab",
+            "url": "http://www.weibo.com/wenzhilab",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/wenzhilab",
+            "status": "listed",
+            "rawText": "文治Lab：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "文治Lab："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/wenzhilab",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/wenzhilab"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "创想计划（Creatorsproject）",
+            "url": "http://www.weibo.com/creatorsproject",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/creatorsproject",
+            "status": "listed",
+            "rawText": "创想计划（Creatorsproject）：微博 | 网站（一个长期持续性的创意项目，旨在支持先锋艺术家，通过科技和互动媒体帮助他们展示其作品和创意灵感。Intel和Vice合作的项目）",
+            "segments": [
+              {
+                "type": "text",
+                "text": "创想计划（Creatorsproject）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/creatorsproject",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/creatorsproject"
+              },
+              {
+                "type": "text",
+                "text": " | "
+              },
+              {
+                "type": "link",
+                "text": "网站",
+                "url": "http://www.creatorsproject.cn/blog",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.creatorsproject.cn/blog"
+              },
+              {
+                "type": "text",
+                "text": "（一个长期持续性的创意项目，旨在支持先锋艺术家，通过科技和互动媒体帮助他们展示其作品和创意灵感。Intel和Vice合作的项目）"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "尤伦斯当代艺术中心",
+            "url": "http://site.douban.com/ucca/",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://site.douban.com/ucca/",
+            "status": "listed",
+            "rawText": "尤伦斯当代艺术中心：豆瓣小站 | 网站（一座非营利的综合艺术中心，由收藏家尤伦斯夫妇出资建造，2007年11月正式开幕。艺术中心推出包括全球知名和年轻艺术家的展览，致力于打造一个通过教育、研究项目分享当代艺术体验的平台。）",
+            "segments": [
+              {
+                "type": "text",
+                "text": "尤伦斯当代艺术中心："
+              },
+              {
+                "type": "link",
+                "text": "豆瓣小站",
+                "url": "http://site.douban.com/ucca/",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://site.douban.com/ucca/"
+              },
+              {
+                "type": "text",
+                "text": " | "
+              },
+              {
+                "type": "link",
+                "text": "网站",
+                "url": "http://www.ucca.org.cn/",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.ucca.org.cn/"
+              },
+              {
+                "type": "text",
+                "text": "（一座非营利的综合艺术中心，由收藏家尤伦斯夫妇出资建造，2007年11月正式开幕。艺术中心推出包括全球知名和年轻艺术家的展览，致力于打造一个通过教育、研究项目分享当代艺术体验的平台。）"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "NOTCH（艺术节）",
+            "url": "http://www.weibo.com/notch",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/notch",
+            "status": "listed",
+            "rawText": "NOTCH（艺术节）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "NOTCH（艺术节）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/notch",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/notch"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "leewiART（艺 术社区）",
+            "url": "http://www.weibo.com/leewiart",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/leewiart",
+            "status": "listed",
+            "rawText": "leewiART（艺 术社区）：微博 | 网站（leewiART 乐艺 数字图形(CG)艺术社区是数字图形艺术家们作品展示、沟通与成长的中文网络平台）",
+            "segments": [
+              {
+                "type": "text",
+                "text": "leewiART（艺 术社区）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/leewiart",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/leewiart"
+              },
+              {
+                "type": "text",
+                "text": " | "
+              },
+              {
+                "type": "link",
+                "text": "网站",
+                "url": "http://www.leewiart.com/",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.leewiart.com/"
+              },
+              {
+                "type": "text",
+                "text": "（leewiART 乐艺 数字图形(CG)艺术社区是数字图形艺术家们作品展示、沟通与成长的中文网络平台）"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "IAC艺术志愿者组织",
+            "url": "http://www.weibo.com/iacvolunteer",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/iacvolunteer",
+            "status": "listed",
+            "rawText": "IAC艺术志愿者组织：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "IAC艺术志愿者组织："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/iacvolunteer",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/iacvolunteer"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "E 惠社",
+            "url": "http://www.weibo.com/ecauses",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/ecauses",
+            "status": "listed",
+            "rawText": "E 惠社：微博 | 网站（专注于非营利领域互联网应用 致力于1、帮助非营利机构提升互联网应用 2、帮助IT人员提供志愿服务 3、关注互联网公司的CSR创新）",
+            "segments": [
+              {
+                "type": "text",
+                "text": "E 惠社："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/ecauses",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/ecauses"
+              },
+              {
+                "type": "text",
+                "text": " | "
+              },
+              {
+                "type": "link",
+                "text": "网站",
+                "url": "http://www.ecauses.org/",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.ecauses.org/"
+              },
+              {
+                "type": "text",
+                "text": "（专注于非营利领域互联网应用 致力于1、帮助非营利机构提升互联网应用 2、帮助IT人员提供志愿服务 3、关注互联网公司的CSR创新）"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "UCDChina",
+            "url": "http://www.weibo.com/ucdchina",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/ucdchina",
+            "status": "listed",
+            "rawText": "UCDChina：微博（知名设计社区网站）",
+            "segments": [
+              {
+                "type": "text",
+                "text": "UCDChina："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/ucdchina",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/ucdchina"
+              },
+              {
+                "type": "text",
+                "text": "（知名设计社区网站）"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "InfoQ",
+            "url": "http://www.weibo.com/infoqchina",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/infoqchina",
+            "status": "listed",
+            "rawText": "InfoQ：微博（时刻关注企业软件开发领域的变化与创新，包括Java、.NET、SOA、敏捷、架构、运维、Ruby等领域）",
+            "segments": [
+              {
+                "type": "text",
+                "text": "InfoQ："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/infoqchina",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/infoqchina"
+              },
+              {
+                "type": "text",
+                "text": "（时刻关注企业软件开发领域的变化与创新，包括Java、.NET、SOA、敏捷、架构、运维、Ruby等领域）"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "HTML5研究小组",
+            "url": "http://www.weibo.com/mhtml5",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/mhtml5",
+            "status": "listed",
+            "rawText": "HTML5研究小组：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "HTML5研究小组："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/mhtml5",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/mhtml5"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "TechWeb",
+            "url": "http://www.weibo.com/techweb",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/techweb",
+            "status": "listed",
+            "rawText": "TechWeb： 微博 | 网站（提供权威最新鲜的IT业界新闻，IT技术，科技专题，业界社区，技术社区，极客社区，游戏社区 ！新媒体、新技术、新商业互动交流平台！）",
+            "segments": [
+              {
+                "type": "text",
+                "text": "TechWeb： "
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/techweb",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/techweb"
+              },
+              {
+                "type": "text",
+                "text": " | "
+              },
+              {
+                "type": "link",
+                "text": "网站",
+                "url": "http://techweb.com.cn/",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://techweb.com.cn/"
+              },
+              {
+                "type": "text",
+                "text": "（提供权威最新鲜的IT业界新闻，IT技术，科技专题，业界社区，技术社区，极客社区，游戏社区 ！新媒体、新技术、新商业互动交流平台！）"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "南都公益基金会",
+            "url": "http://www.weibo.com/naradafoundation",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/naradafoundation",
+            "status": "listed",
+            "rawText": "南都公益基金会：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "南都公益基金会："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/naradafoundation",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/naradafoundation"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "社会企业家",
+            "url": "http://www.weibo.com/sfse",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/sfse",
+            "status": "listed",
+            "rawText": "社会企业家：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "社会企业家："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/sfse",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/sfse"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "INNOGOOD创益家",
+            "url": "http://www.weibo.com/innogood",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/innogood",
+            "status": "listed",
+            "rawText": "INNOGOOD创益家：微博 | 博客（关乎社会企业及社会创新, Innovation for Good ）",
+            "segments": [
+              {
+                "type": "text",
+                "text": "INNOGOOD创益家："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/innogood",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/innogood"
+              },
+              {
+                "type": "text",
+                "text": " | "
+              },
+              {
+                "type": "link",
+                "text": "博客",
+                "url": "http://blog.innogood.com/",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://blog.innogood.com/"
+              },
+              {
+                "type": "text",
+                "text": "（关乎社会企业及社会创新, Innovation for Good ）"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "倍能中心",
+            "url": "http://www.weibo.com/2105388861",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/2105388861",
+            "status": "listed",
+            "rawText": "倍能中心：微博（组织能力建设和组织评估专家）",
+            "segments": [
+              {
+                "type": "text",
+                "text": "倍能中心："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/2105388861",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/2105388861"
+              },
+              {
+                "type": "text",
+                "text": "（组织能力建设和组织评估专家）"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "师大壹基金公益研究院",
+            "url": "http://www.weibo.com/1809288927",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/1809288927",
+            "status": "listed",
+            "rawText": "师大壹基金公益研究院：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "师大壹基金公益研究院："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/1809288927",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/1809288927"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "微软创新杯",
+            "url": "http://www.weibo.com/imaginecup",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/imaginecup",
+            "status": "listed",
+            "rawText": "微软创新杯：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "微软创新杯："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/imaginecup",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/imaginecup"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "北京创业周末",
+            "url": "http://www.weibo.com/startupweekendbj",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/startupweekendbj",
+            "status": "listed",
+            "rawText": "北京创业周末：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "北京创业周末："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/startupweekendbj",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/startupweekendbj"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "车库咖啡",
+            "url": "http://www.weibo.com/chekucafe",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/chekucafe",
+            "status": "listed",
+            "rawText": "车库咖啡：微博（创投俱乐部）",
+            "segments": [
+              {
+                "type": "text",
+                "text": "车库咖啡："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/chekucafe",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/chekucafe"
+              },
+              {
+                "type": "text",
+                "text": "（创投俱乐部）"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "Tech2IPO",
+            "url": "http://www.weibo.com/tech2ipo",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/tech2ipo",
+            "status": "listed",
+            "rawText": "Tech2IPO： 微博（Tech2IPO欢迎广大创业者、投资机构/个人关注和支持。旗下创业项目和投资人对接活动Startup Engine，投融资对接私密社区AngelCrunch.com）",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Tech2IPO： "
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/tech2ipo",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/tech2ipo"
+              },
+              {
+                "type": "text",
+                "text": "（Tech2IPO欢迎广大创业者、投资机构/个人关注和支持。旗下创业项目和投资人对接活动Startup Engine，投融资对接私密社区AngelCrunch.com）"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "17Startup",
+            "url": "http://www.weibo.com/17startup",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/17startup",
+            "status": "listed",
+            "rawText": "17Startup： 微博 | 网站（17Startup是一个高科技领域初创公司数据库及产品点评社区。QQ群：172126491，欢迎大家加入交流互动。）",
+            "segments": [
+              {
+                "type": "text",
+                "text": "17Startup： "
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/17startup",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/17startup"
+              },
+              {
+                "type": "text",
+                "text": " | "
+              },
+              {
+                "type": "link",
+                "text": "网站",
+                "url": "http://17startup.com/",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://17startup.com/"
+              },
+              {
+                "type": "text",
+                "text": "（17Startup是一个高科技领域初创公司数据库及产品点评社区。QQ群：172126491，欢迎大家加入交流互动。）"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "犀牛人青年会",
+            "url": "http://www.weibo.com/rhinoer",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/rhinoer",
+            "status": "listed",
+            "rawText": "犀牛人青年会：微博（？）",
+            "segments": [
+              {
+                "type": "text",
+                "text": "犀牛人青年会："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/rhinoer",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/rhinoer"
+              },
+              {
+                "type": "text",
+                "text": "（？）"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "中外对话",
+            "url": "http://www.weibo.com/chinadialogue",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/chinadialogue",
+            "status": "listed",
+            "rawText": "中外对话：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "中外对话："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/chinadialogue",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/chinadialogue"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "大学生周刊",
+            "url": "http://www.weibo.com/studentweekly",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/studentweekly",
+            "status": "listed",
+            "rawText": "大学生周刊：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "大学生周刊："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/studentweekly",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/studentweekly"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "中国大学生在线",
+            "url": "http://www.weibo.com/univs",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/univs",
+            "status": "listed",
+            "rawText": "中国大学生在线：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "中国大学生在线："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/univs",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/univs"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "大学生励志网",
+            "url": "http://www.weibo.com/ggdxc",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/ggdxc",
+            "status": "listed",
+            "rawText": "大学生励志网：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "大学生励志网："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/ggdxc",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/ggdxc"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "大学生活汇",
+            "url": "http://www.weibo.com/1236366403",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/1236366403",
+            "status": "listed",
+            "rawText": "大学生活汇：微博（大学生活形形色色，既有苦涩，又有甜蜜。但不管怎样，她总是我们一段美好的回忆）",
+            "segments": [
+              {
+                "type": "text",
+                "text": "大学生活汇："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/1236366403",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/1236366403"
+              },
+              {
+                "type": "text",
+                "text": "（大学生活形形色色，既有苦涩，又有甜蜜。但不管怎样，她总是我们一段美好的回忆）"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "围观大学",
+            "url": "http://www.weibo.com/weiguandaxue",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/weiguandaxue",
+            "status": "listed",
+            "rawText": "围观大学：微博（围观改变大学生活！欢迎各种合作，私信联系）",
+            "segments": [
+              {
+                "type": "text",
+                "text": "围观大学："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/weiguandaxue",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/weiguandaxue"
+              },
+              {
+                "type": "text",
+                "text": "（围观改变大学生活！欢迎各种合作，私信联系）"
+              }
+            ],
+            "children": []
+          }
+        ],
+        "groups": []
+      },
+      {
+        "id": "youth-2-9",
+        "title": "上海",
+        "intro": [],
+        "items": [
+          {
+            "name": "雷励中国",
+            "url": "http://www.weibo.com/raleighcn",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/raleighcn",
+            "status": "listed",
+            "rawText": "雷励中国：微博 | 博客 | 雷励青年公益发展中心（青年远征）",
+            "segments": [
+              {
+                "type": "text",
+                "text": "雷励中国："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/raleighcn",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/raleighcn"
+              },
+              {
+                "type": "text",
+                "text": " | "
+              },
+              {
+                "type": "link",
+                "text": "博客",
+                "url": "http://blog.sina.com.cn/raleighchina",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://blog.sina.com.cn/raleighchina"
+              },
+              {
+                "type": "text",
+                "text": " | "
+              },
+              {
+                "type": "link",
+                "text": "雷励青年公益发展中心",
+                "url": "http://www.raleigh.org.cn/",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.raleigh.org.cn/"
+              },
+              {
+                "type": "text",
+                "text": "（青年远征）"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "休学辞职去旅行",
+            "url": "http://www.weibo.com/youth26",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/youth26",
+            "status": "listed",
+            "rawText": "休学辞职去旅行：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "休学辞职去旅行："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/youth26",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/youth26"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "我可比",
+            "url": "http://www.weibo.com/wecancompete",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/wecancompete",
+            "status": "listed",
+            "rawText": "我可比：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "我可比："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/wecancompete",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/wecancompete"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "翼计划",
+            "url": "http://www.weibo.com/ouryijihua",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/ouryijihua",
+            "status": "listed",
+            "rawText": "翼计划：微博——大学生职业发展公益行动",
+            "segments": [
+              {
+                "type": "text",
+                "text": "翼计划："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/ouryijihua",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/ouryijihua"
+              },
+              {
+                "type": "text",
+                "text": "——大学生职业发展公益行动"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "全球创业周中国站",
+            "url": "http://www.weibo.com/eweekchina",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/eweekchina",
+            "status": "listed",
+            "rawText": "全球创业周中国站：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "全球创业周中国站："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/eweekchina",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/eweekchina"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "上海交通大学俱乐部",
+            "url": "http://www.weibo.com/jiaotongdaxueclub",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/jiaotongdaxueclub",
+            "status": "listed",
+            "rawText": "上海交通大学俱乐部：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "上海交通大学俱乐部："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/jiaotongdaxueclub",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/jiaotongdaxueclub"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "上海交通大学BBS",
+            "url": "http://www.weibo.com/sjtubbs",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/sjtubbs",
+            "status": "listed",
+            "rawText": "上海交通大学BBS：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "上海交通大学BBS："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/sjtubbs",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/sjtubbs"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "应届生求职网（上海）",
+            "url": "http://www.weibo.com/yjsqzw",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/yjsqzw",
+            "status": "listed",
+            "rawText": "应届生求职网（上海）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "应届生求职网（上海）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/yjsqzw",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/yjsqzw"
+              }
+            ],
+            "children": []
+          }
+        ],
+        "groups": []
+      },
+      {
+        "id": "youth-2-10",
+        "title": "杭州",
+        "intro": [],
+        "items": [
+          {
+            "name": "杭州亚洲青年电影节",
+            "url": "http://www.weibo.com/haff",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/haff",
+            "status": "listed",
+            "rawText": "杭州亚洲青年电影节：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "杭州亚洲青年电影节："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/haff",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/haff"
+              }
+            ],
+            "children": []
+          }
+        ],
+        "groups": []
+      },
+      {
+        "id": "youth-2-11",
+        "title": "广州/广东",
+        "intro": [],
+        "items": [
+          {
+            "name": "OpenYUE_ 开悦网",
+            "url": "http://www.weibo.com/2239291881",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/2239291881",
+            "status": "listed",
+            "rawText": "OpenYUE_ 开悦网：微博 | 网站（YUE使命：“优质资源，平等机会”，整合资源，广泛传播，以弥补不同大学学生，因资源差异而造成的知识鸿沟和机会鸿沟。）",
+            "segments": [
+              {
+                "type": "text",
+                "text": "OpenYUE_ 开悦网："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/2239291881",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/2239291881"
+              },
+              {
+                "type": "text",
+                "text": " | "
+              },
+              {
+                "type": "link",
+                "text": "网站",
+                "url": "http://blog.sina.com.cn/u/2239291881",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://blog.sina.com.cn/u/2239291881"
+              },
+              {
+                "type": "text",
+                "text": "（YUE使命：“优质资源，平等机会”，整合资源，广泛传播，以弥补不同大学学生，因资源差异而造成的知识鸿沟和机会鸿沟。）"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "BottleDream",
+            "url": "http://www.weibo.com/bottledreamcom",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/bottledreamcom",
+            "status": "listed",
+            "rawText": "BottleDream： 微博 | [ttp://www.bottledream.com 网站]（BottleDream是一个关注梦想者、社会创新、公益创新、社会化设计的网站。我们乐于传播正面能量，与大家一起勇敢地打开梦想的瓶子！）",
+            "segments": [
+              {
+                "type": "text",
+                "text": "BottleDream： "
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/bottledreamcom",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/bottledreamcom"
+              },
+              {
+                "type": "text",
+                "text": " | "
+              },
+              {
+                "type": "link",
+                "text": "网站",
+                "url": "http://www.bottledream.com",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "（BottleDream是一个关注梦想者、社会创新、公益创新、社会化设计的网站。我们乐于传播正面能量，与大家一起勇敢地打开梦想的瓶子！）"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "珠三角技术沙龙",
+            "url": "http://www.weibo.com/techparty",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/techparty",
+            "status": "listed",
+            "rawText": "珠三角技术沙龙：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "珠三角技术沙龙："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/techparty",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/techparty"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "Wiser-U中国",
+            "url": "http://www.weibo.com/cnwiseru",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/cnwiseru",
+            "status": "listed",
+            "rawText": "Wiser-U中国：微博（加速释放你的创造力 Wiser-U交流群67841551）",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Wiser-U中国："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/cnwiseru",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/cnwiseru"
+              },
+              {
+                "type": "text",
+                "text": "（加速释放你的创造力 Wiser-U交流群67841551）"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "木棉剧团",
+            "url": "http://www.weibo.com/gzkapok",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/gzkapok",
+            "status": "listed",
+            "rawText": "木棉剧团：微博 | 博客（中国内地首个一人一故事剧团，致力推广应用戏剧及以艺术方式参与社会服务及社会发展的公益团体。通过“一人一故事”、“论坛剧场”等形式进行服务。）",
+            "segments": [
+              {
+                "type": "text",
+                "text": "木棉剧团："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/gzkapok",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/gzkapok"
+              },
+              {
+                "type": "text",
+                "text": " | "
+              },
+              {
+                "type": "link",
+                "text": "博客",
+                "url": "http://blog.sina.com.cn/gzkapok",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://blog.sina.com.cn/gzkapok"
+              },
+              {
+                "type": "text",
+                "text": "（中国内地首个一人一故事剧团，致力推广应用戏剧及以艺术方式参与社会服务及社会发展的公益团体。通过“一人一故事”、“论坛剧场”等形式进行服务。）"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "拜客广州",
+            "url": "http://www.weibo.com/bikegz",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/bikegz",
+            "status": "listed",
+            "rawText": "拜客广州：微博 | 博客（拜客·广州是一个草根环保组织，关注自行车出行环境,也关注社区变化和城市发展。爱拜客，爱广州，与你一起，为广州加油！）",
+            "segments": [
+              {
+                "type": "text",
+                "text": "拜客广州："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/bikegz",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/bikegz"
+              },
+              {
+                "type": "text",
+                "text": " | "
+              },
+              {
+                "type": "link",
+                "text": "博客",
+                "url": "http://bike.gz.blog.163.com/",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://bike.gz.blog.163.com/"
+              },
+              {
+                "type": "text",
+                "text": "（拜客·广州是一个草根环保组织，关注自行车出行环境,也关注社区变化和城市发展。爱拜客，爱广州，与你一起，为广州加油！）"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "粤拍粤掂工作室",
+            "url": "http://www.weibo.com/gzfilms",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/gzfilms",
+            "status": "listed",
+            "rawText": "粤拍粤掂工作室：微博 | 网站（在此拓宽视野，只为更好的了解自己。不同的人，同一个目标：Gzfilms）",
+            "segments": [
+              {
+                "type": "text",
+                "text": "粤拍粤掂工作室："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/gzfilms",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/gzfilms"
+              },
+              {
+                "type": "text",
+                "text": " | "
+              },
+              {
+                "type": "link",
+                "text": "网站",
+                "url": "http://www.weibo.com/gzfilms",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/gzfilms"
+              },
+              {
+                "type": "text",
+                "text": "（在此拓宽视野，只为更好的了解自己。不同的人，同一个目标：Gzfilms）"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "快乐实习生（《城市画报》发起）",
+            "url": "http://www.weibo.com/citypictorialsxs",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/citypictorialsxs",
+            "status": "listed",
+            "rawText": "快乐实习生（《城市画报》发起）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "快乐实习生（《城市画报》发起）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/citypictorialsxs",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/citypictorialsxs"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "广州实习生",
+            "url": "http://www.weibo.com/gzshixisheng",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/gzshixisheng",
+            "status": "listed",
+            "rawText": "广州实习生：微博（实习要从大一开始）",
+            "segments": [
+              {
+                "type": "text",
+                "text": "广州实习生："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/gzshixisheng",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/gzshixisheng"
+              },
+              {
+                "type": "text",
+                "text": "（实习要从大一开始）"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "在广州读大学",
+            "url": "http://www.weibo.com/2100446984",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/2100446984",
+            "status": "listed",
+            "rawText": "在广州读大学：微博（解救大龄青年）",
+            "segments": [
+              {
+                "type": "text",
+                "text": "在广州读大学："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/2100446984",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/2100446984"
+              },
+              {
+                "type": "text",
+                "text": "（解救大龄青年）"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "反转大学城",
+            "url": "http://www.weibo.com/2142351613",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/2142351613",
+            "status": "listed",
+            "rawText": "反转大学城：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "反转大学城："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/2142351613",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/2142351613"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "华农给力团",
+            "url": "http://www.weibo.com/gaoxiaogeilituan",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/gaoxiaogeilituan",
+            "status": "listed",
+            "rawText": "华农给力团：微博（学生团购）",
+            "segments": [
+              {
+                "type": "text",
+                "text": "华农给力团："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/gaoxiaogeilituan",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/gaoxiaogeilituan"
+              },
+              {
+                "type": "text",
+                "text": "（学生团购）"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "华农红满堂",
+            "url": "http://www.weibo.com/scauhometown",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/scauhometown",
+            "status": "listed",
+            "rawText": "华农红满堂：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "华农红满堂："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/scauhometown",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/scauhometown"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "华工烟水亭",
+            "url": "http://www.weibo.com/yanshuiting",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/yanshuiting",
+            "status": "listed",
+            "rawText": "华工烟水亭：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "华工烟水亭："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/yanshuiting",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/yanshuiting"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "广工南国飘香BBS",
+            "url": "http://www.weibo.com/ngpxbbs",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/ngpxbbs",
+            "status": "listed",
+            "rawText": "广工南国飘香BBS：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "广工南国飘香BBS："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/ngpxbbs",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/ngpxbbs"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "广外南国商社团联合会",
+            "url": "http://www.weibo.com/nanguoshelian",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/nanguoshelian",
+            "status": "listed",
+            "rawText": "广外南国商社团联合会：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "广外南国商社团联合会："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/nanguoshelian",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/nanguoshelian"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "拾铺Support（广东中山）",
+            "url": "http://www.weibo.com/supporthp",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/supporthp",
+            "status": "listed",
+            "rawText": "拾铺Support（广东中山）：微博 | 网站（只要你有创意、艺术、商业头脑，假日广场就【撑你】）",
+            "segments": [
+              {
+                "type": "text",
+                "text": "拾铺Support（广东中山）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/supporthp",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/supporthp"
+              },
+              {
+                "type": "text",
+                "text": " | "
+              },
+              {
+                "type": "link",
+                "text": "网站",
+                "url": "http://www.holidayplaza.cn/",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.holidayplaza.cn/"
+              },
+              {
+                "type": "text",
+                "text": "（只要你有创意、艺术、商业头脑，假日广场就【撑你】）"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "提香猜想咖啡生活馆（天河区）",
+            "url": "http://www.weibo.com/tizianofantasy",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/tizianofantasy",
+            "status": "listed",
+            "rawText": "提香猜想咖啡生活馆（天河区）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "提香猜想咖啡生活馆（天河区）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/tizianofantasy",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/tizianofantasy"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "新会本土文化",
+            "url": "http://www.weibo.com/xinhuibentuwenhua",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/xinhuibentuwenhua",
+            "status": "listed",
+            "rawText": "新会本土文化：微博（广东新会——葵树之乡，著名侨乡，梁启超故里，岭南琴派发源地，广东省历史文化名城。以weibo力量宣传新会本土文化）",
+            "segments": [
+              {
+                "type": "text",
+                "text": "新会本土文化："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/xinhuibentuwenhua",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/xinhuibentuwenhua"
+              },
+              {
+                "type": "text",
+                "text": "（广东新会——葵树之乡，著名侨乡，梁启超故里，岭南琴派发源地，广东省历史文化名城。以weibo力量宣传新会本土文化）"
+              }
+            ],
+            "children": []
+          }
+        ],
+        "groups": []
+      },
+      {
+        "id": "youth-2-12",
+        "title": "成都",
+        "intro": [],
+        "items": [
+          {
+            "name": "大学生就业与创业协会（西南交大）",
+            "url": "http://www.weibo.com/dxsjycy",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/dxsjycy",
+            "status": "listed",
+            "rawText": "大学生就业与创业协会（西南交大）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "大学生就业与创业协会（西南交大）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/dxsjycy",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/dxsjycy"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "西南财大就业中心",
+            "url": "http://www.weibo.com/swufejob",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/swufejob",
+            "status": "listed",
+            "rawText": "西南财大就业中心：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "西南财大就业中心："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/swufejob",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/swufejob"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "职场起跑线（西南财大）",
+            "url": "http://www.weibo.com/swufezcqpx",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/swufezcqpx",
+            "status": "listed",
+            "rawText": "职场起跑线（西南财大）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "职场起跑线（西南财大）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/swufezcqpx",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/swufezcqpx"
+              }
+            ],
+            "children": []
+          }
+        ],
+        "groups": []
+      },
+      {
+        "id": "youth-2-13",
+        "title": "西安",
+        "intro": [],
+        "items": [
+          {
+            "name": "中国西安青年创业大赛",
+            "url": "http://www.weibo.com/2254465610",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/2254465610",
+            "status": "listed",
+            "rawText": "中国西安青年创业大赛：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "中国西安青年创业大赛："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/2254465610",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/2254465610"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "西安交通大学就业中心",
+            "url": "http://www.weibo.com/xjtucareer",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/xjtucareer",
+            "status": "listed",
+            "rawText": "西安交通大学就业中心：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "西安交通大学就业中心："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/xjtucareer",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/xjtucareer"
+              }
+            ],
+            "children": []
+          }
+        ],
+        "groups": []
+      },
+      {
+        "id": "youth-2-14",
+        "title": "武汉",
+        "intro": [],
+        "items": [
+          {
+            "name": "华中科技大学MSTC（微软科技俱乐部）",
+            "url": "http://www.weibo.com/hustmstc",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/hustmstc",
+            "status": "listed",
+            "rawText": "华中科技大学MSTC（微软科技俱乐部）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "华中科技大学MSTC（微软科技俱乐部）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/hustmstc",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/hustmstc"
+              }
+            ],
+            "children": []
+          }
+        ],
+        "groups": []
+      },
+      {
+        "id": "youth-2-15",
+        "title": "南京",
+        "intro": [],
+        "items": [
+          {
+            "name": "大学生赛事资讯",
+            "url": "http://weibo.com/studentsaishi",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/studentsaishi",
+            "status": "listed",
+            "rawText": "大学生赛事资讯：微博人人小站人人主页（大学生赛事资讯是一个为在校大学生提供有价值资讯的平台，平台聚合了大学生比赛、大学生竞赛、青年实践项目、志愿者招募、奖学金等资讯。）",
+            "segments": [
+              {
+                "type": "text",
+                "text": "大学生赛事资讯："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/studentsaishi",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/studentsaishi"
+              },
+              {
+                "type": "link",
+                "text": "人人小站",
+                "url": "http://zhan.renren.com/studentsaishi",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://zhan.renren.com/studentsaishi"
+              },
+              {
+                "type": "link",
+                "text": "人人主页",
+                "url": "http://page.renren.com/60132178",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://page.renren.com/60132178"
+              },
+              {
+                "type": "text",
+                "text": "（大学生赛事资讯是一个为在校大学生提供有价值资讯的平台，平台聚合了大学生比赛、大学生竞赛、青年实践项目、志愿者招募、奖学金等资讯。）"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "东南大学俱乐部",
+            "url": "http://www.weibo.com/dongnandaxueclub",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/dongnandaxueclub",
+            "status": "listed",
+            "rawText": "东南大学俱乐部：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "东南大学俱乐部："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/dongnandaxueclub",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/dongnandaxueclub"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "东南大学虎踞龙蟠BBS",
+            "url": "http://www.weibo.com/seubbs",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/seubbs",
+            "status": "listed",
+            "rawText": "东南大学虎踞龙蟠BBS：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "东南大学虎踞龙蟠BBS："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/seubbs",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/seubbs"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "金陵晚报大学生周刊（南京）",
+            "url": "http://www.weibo.com/unews",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/unews",
+            "status": "listed",
+            "rawText": "金陵晚报大学生周刊（南京）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "金陵晚报大学生周刊（南京）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/unews",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/unews"
+              }
+            ],
+            "children": []
+          }
+        ],
+        "groups": []
+      },
+      {
+        "id": "youth-2-16",
+        "title": "大陆其他",
+        "intro": [],
+        "items": [
+          {
+            "name": "间隔年旅行（The-Gap-Year）",
+            "url": "http://www.weibo.com/freegapper",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/freegapper",
+            "status": "listed",
+            "rawText": "间隔年旅行（The-Gap-Year）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "间隔年旅行（The-Gap-Year）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/freegapper",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/freegapper"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "梦想沙伐旅公益社（Dream Safari Charity Society）",
+            "url": "http://www.weibo.com/2377219231",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/2377219231",
+            "status": "listed",
+            "rawText": "梦想沙伐旅公益社（Dream Safari Charity Society）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "梦想沙伐旅公益社（Dream Safari Charity Society）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/2377219231",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/2377219231"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "seeedstudio（深圳）",
+            "url": "http://www.weibo.com/seeedstudio",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/seeedstudio",
+            "status": "listed",
+            "rawText": "seeedstudio（深圳）：微博（激活创新思维，传播开源文化）",
+            "segments": [
+              {
+                "type": "text",
+                "text": "seeedstudio（深圳）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/seeedstudio",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/seeedstudio"
+              },
+              {
+                "type": "text",
+                "text": "（激活创新思维，传播开源文化）"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "积木分享（长沙）",
+            "url": "http://www.weibo.com/jimudonation",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/jimudonation",
+            "status": "listed",
+            "rawText": "积木分享（长沙）：微博 | 网站（为梦想添砖加瓦）",
+            "segments": [
+              {
+                "type": "text",
+                "text": "积木分享（长沙）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/jimudonation",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/jimudonation"
+              },
+              {
+                "type": "text",
+                "text": " | "
+              },
+              {
+                "type": "link",
+                "text": "网站",
+                "url": "http://jimudonation.com/",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://jimudonation.com/"
+              },
+              {
+                "type": "text",
+                "text": "（为梦想添砖加瓦）"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "厦门大学实习联盟",
+            "url": "http://www.weibo.com/1839217807",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/1839217807",
+            "status": "listed",
+            "rawText": "厦门大学实习联盟：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "厦门大学实习联盟："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/1839217807",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/1839217807"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "汕大OHMYSTU",
+            "url": "http://www.weibo.com/ohmystu",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/ohmystu",
+            "status": "listed",
+            "rawText": "汕大OHMYSTU：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "汕大OHMYSTU："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/ohmystu",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/ohmystu"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "未来绿色青年领袖协会（哈尔滨）",
+            "url": "http://www.weibo.com/fl2020",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/fl2020",
+            "status": "listed",
+            "rawText": "未来绿色青年领袖协会（哈尔滨）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "未来绿色青年领袖协会（哈尔滨）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/fl2020",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/fl2020"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "中国科技创业计划大赛（宁波）",
+            "url": "http://www.touchvc.cn/page_User/Default.aspx",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.touchvc.cn/page_User/Default.aspx",
+            "status": "listed",
+            "rawText": "中国科技创业计划大赛（宁波）：网站",
+            "segments": [
+              {
+                "type": "text",
+                "text": "中国科技创业计划大赛（宁波）："
+              },
+              {
+                "type": "link",
+                "text": "网站",
+                "url": "http://www.touchvc.cn/page_User/Default.aspx",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.touchvc.cn/page_User/Default.aspx"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "中国加速（大连）",
+            "url": "http://www.weibo.com/chinaccelerator",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/chinaccelerator",
+            "status": "listed",
+            "rawText": "中国加速（大连）：微博 | 博客 | 网站（中国加速是一个为期四个月的创业孵化项目，通过支持基于网络和技术的创意，帮助创业者迈向成）",
+            "segments": [
+              {
+                "type": "text",
+                "text": "中国加速（大连）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/chinaccelerator",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/chinaccelerator"
+              },
+              {
+                "type": "text",
+                "text": " | "
+              },
+              {
+                "type": "link",
+                "text": "博客",
+                "url": "http://chinaccelerator.com/blog/",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://chinaccelerator.com/blog/"
+              },
+              {
+                "type": "text",
+                "text": " | "
+              },
+              {
+                "type": "link",
+                "text": "网站",
+                "url": "http://www.cnjiasu.com/",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.cnjiasu.com/"
+              },
+              {
+                "type": "text",
+                "text": "（中国加速是一个为期四个月的创业孵化项目，通过支持基于网络和技术的创意，帮助创业者迈向成）"
+              }
+            ],
+            "children": []
+          }
+        ],
+        "groups": []
+      },
+      {
+        "id": "youth-2-17",
+        "title": "香港",
+        "intro": [],
+        "items": [
+          {
+            "name": "MaD创不同（香港）",
+            "url": "http://www.weibo.com/madasia",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/madasia",
+            "status": "listed",
+            "rawText": "MaD创不同（香港）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "MaD创不同（香港）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/madasia",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/madasia"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "香港社会企业挑战赛",
+            "url": "http://www.weibo.com/hksec",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/hksec",
+            "status": "listed",
+            "rawText": "香港社会企业挑战赛：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "香港社会企业挑战赛："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/hksec",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/hksec"
+              }
+            ],
+            "children": []
+          }
+        ],
+        "groups": []
+      },
+      {
+        "id": "youth-2-18",
+        "title": "新加坡",
+        "intro": [],
+        "items": [
+          {
+            "name": "中国青年创业与导师联合会",
+            "url": "http://cyema.org/",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://cyema.org/",
+            "status": "listed",
+            "rawText": "中国青年创业与导师联合会：官网人人",
+            "segments": [
+              {
+                "type": "text",
+                "text": "中国青年创业与导师联合会："
+              },
+              {
+                "type": "link",
+                "text": "官网",
+                "url": "http://cyema.org/",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://cyema.org/"
+              },
+              {
+                "type": "link",
+                "text": "人人",
+                "url": "http://xiaozu.renren.com/xiaozu/156336",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://xiaozu.renren.com/xiaozu/156336"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "通商中国",
+            "url": "http://www.businesschina.org.sg/",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.businesschina.org.sg/",
+            "status": "listed",
+            "rawText": "通商中国：官网",
+            "segments": [
+              {
+                "type": "text",
+                "text": "通商中国："
+              },
+              {
+                "type": "link",
+                "text": "官网",
+                "url": "http://www.businesschina.org.sg/",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.businesschina.org.sg/"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "eYeka",
+            "url": "http://www.weibo.com/eyeka",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/eyeka",
+            "status": "listed",
+            "rawText": "eYeka： 微博 | 网站（欢迎设计人、摄影师、动画制作人、视频制作人、音乐人加入eYeka，参加国际品牌举办的创意活动，赢取丰富奖金、获得宣传机会 :D）",
+            "segments": [
+              {
+                "type": "text",
+                "text": "eYeka： "
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/eyeka",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/eyeka"
+              },
+              {
+                "type": "text",
+                "text": " | "
+              },
+              {
+                "type": "link",
+                "text": "网站",
+                "url": "http://zh.eyeka.asia/",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://zh.eyeka.asia/"
+              },
+              {
+                "type": "text",
+                "text": "（欢迎设计人、摄影师、动画制作人、视频制作人、音乐人加入eYeka，参加国际品牌举办的创意活动，赢取丰富奖金、获得宣传机会 :D）"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "华新中文网（华新社团）",
+            "url": "http://www.huasing.org/",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.huasing.org/",
+            "status": "listed",
+            "rawText": "华新中文网（华新社团）：官网（致力于为新加坡留学生、工作人士及华人同胞提供交流空间和服务平台）",
+            "segments": [
+              {
+                "type": "text",
+                "text": "华新中文网（华新社团）："
+              },
+              {
+                "type": "link",
+                "text": "官网",
+                "url": "http://www.huasing.org/",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.huasing.org/"
+              },
+              {
+                "type": "text",
+                "text": "（致力于为新加坡留学生、工作人士及华人同胞提供交流空间和服务平台）"
+              }
+            ],
+            "children": []
+          }
+        ],
+        "groups": []
+      },
+      {
+        "id": "youth-2-19",
+        "title": "国际",
+        "intro": [],
+        "items": [
+          {
+            "name": "学生竞赛（瑞典）",
+            "url": "http://www.weibo.com/studentcompetitions",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/studentcompetitions",
+            "status": "listed",
+            "rawText": "学生竞赛（瑞典）：微博 | 博客",
+            "segments": [
+              {
+                "type": "text",
+                "text": "学生竞赛（瑞典）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/studentcompetitions",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/studentcompetitions"
+              },
+              {
+                "type": "text",
+                "text": " | "
+              },
+              {
+                "type": "link",
+                "text": "博客",
+                "url": "http://www.studentcompetitions.com/",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.studentcompetitions.com/"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "UO中国青年慈善领袖会（美国，俄勒冈大学）",
+            "url": "http://www.weibo.com/1956004500",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/1956004500",
+            "status": "listed",
+            "rawText": "UO中国青年慈善领袖会（美国，俄勒冈大学）：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "UO中国青年慈善领袖会（美国，俄勒冈大学）："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/1956004500",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/1956004500"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "Your_Big_Year_英国",
+            "url": "http://www.weibo.com/yourbigyear",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/yourbigyear",
+            "status": "listed",
+            "rawText": "Your_Big_Year_英国：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Your_Big_Year_英国："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/yourbigyear",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/yourbigyear"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "麻省理工科技创业",
+            "url": "http://www.weibo.com/mittechnologyreview",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/mittechnologyreview",
+            "status": "listed",
+            "rawText": "麻省理工科技创业：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "麻省理工科技创业："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/mittechnologyreview",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/mittechnologyreview"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "MoneyThink",
+            "url": "http://moneythink.org/",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://moneythink.org/",
+            "status": "listed",
+            "rawText": "MoneyThink（商业教育）",
+            "segments": [
+              {
+                "type": "link",
+                "text": "MoneyThink",
+                "url": "http://moneythink.org/",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://moneythink.org/"
+              },
+              {
+                "type": "text",
+                "text": "（商业教育）"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "另类诺贝尔奖",
+            "url": "http://www.rightlivelihood.org/",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.rightlivelihood.org/",
+            "status": "listed",
+            "rawText": "另类诺贝尔奖：优秀民生奖",
+            "segments": [
+              {
+                "type": "text",
+                "text": "另类诺贝尔奖："
+              },
+              {
+                "type": "link",
+                "text": "优秀民生奖",
+                "url": "http://www.rightlivelihood.org/",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.rightlivelihood.org/"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "New Choices for Youth（英国）",
+            "url": "http://www.ncytrust.org/",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.ncytrust.org/",
+            "status": "listed",
+            "rawText": "New Choices for Youth（英国）：网站",
+            "segments": [
+              {
+                "type": "text",
+                "text": "New Choices for Youth（英国）："
+              },
+              {
+                "type": "link",
+                "text": "网站",
+                "url": "http://www.ncytrust.org/",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.ncytrust.org/"
+              }
+            ],
+            "children": []
+          }
+        ],
+        "groups": []
+      },
+      {
+        "id": "youth-2-20",
+        "title": "新浪校园",
+        "intro": [],
+        "items": [
+          {
+            "name": "北京校园",
+            "url": "http://www.weibo.com/2003217771",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/2003217771",
+            "status": "listed",
+            "rawText": "北京校园：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "北京校园："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/2003217771",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/2003217771"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "上海校园",
+            "url": "http://www.weibo.com/1996630484",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/1996630484",
+            "status": "listed",
+            "rawText": "上海校园：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "上海校园："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/1996630484",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/1996630484"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "杭州校园",
+            "url": "http://www.weibo.com/2003342421",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/2003342421",
+            "status": "listed",
+            "rawText": "杭州校园：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "杭州校园："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/2003342421",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/2003342421"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "南京校园",
+            "url": "http://www.weibo.com/nanjingxiaoyuan",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/nanjingxiaoyuan",
+            "status": "listed",
+            "rawText": "南京校园：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "南京校园："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/nanjingxiaoyuan",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/nanjingxiaoyuan"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "合肥校园",
+            "url": "http://www.weibo.com/anhuicampus",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/anhuicampus",
+            "status": "listed",
+            "rawText": "合肥校园：微博",
+            "segments": [
+              {
+                "type": "text",
+                "text": "合肥校园："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://www.weibo.com/anhuicampus",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/anhuicampus"
+              }
+            ],
+            "children": []
+          }
+        ],
+        "groups": []
+      },
+      {
+        "id": "youth-2-21",
+        "title": "其他青年与社会创新组织",
+        "intro": [],
+        "items": [
+          {
+            "name": "社会创新中心",
+            "url": "http://weibo.com/nsipcenter",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/nsipcenter",
+            "status": "listed",
+            "rawText": "社会创新中心：微博 [QQ群：45482536] [社会创新中心，为普通市民提供社交、学习、互助的公共空间，推动社区建设及居民互助，支持企事业单位的“社会创新基地”，是普通市民、企事业单位学习的专门场]",
+            "segments": [
+              {
+                "type": "text",
+                "text": "社会创新中心："
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/nsipcenter",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/nsipcenter"
+              },
+              {
+                "type": "text",
+                "text": " [QQ群：45482536] [社会创新中心，为普通市民提供社交、学习、互助的公共空间，推动社区建设及居民互助，支持企事业单位的“社会创新基地”，是普通市民、企事业单位学习的专门场]"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "爱在中华义工队",
+            "url": "http://weibo.com/loveincn",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/loveincn",
+            "status": "listed",
+            "rawText": "爱在中华义工队： 微博 [QQ群：54206747] [爱在中华义工队。义工队招募打工者和关心打工者的朋友，促进各民族打工者在互助之中成长，以促进他们在社区中的和睦相处与身心健康。]",
+            "segments": [
+              {
+                "type": "text",
+                "text": "爱在中华义工队： "
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/loveincn",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/loveincn"
+              },
+              {
+                "type": "text",
+                "text": " [QQ群：54206747] [爱在中华义工队。义工队招募打工者和关心打工者的朋友，促进各民族打工者在互助之中成长，以促进他们在社区中的和睦相处与身心健康。]"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "大地之子社区学园",
+            "url": "http://weibo.com/u/2722606240",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/u/2722606240",
+            "status": "listed",
+            "rawText": "大地之子社区学园： 微博 [QQ群：158111147] [大地之子社区学园。让知识学习与生活学习融贯于内在的生命统一体，培育具有独立品格与自由精神、对世界有完整体察与关怀力的真人。]",
+            "segments": [
+              {
+                "type": "text",
+                "text": "大地之子社区学园： "
+              },
+              {
+                "type": "link",
+                "text": "微博",
+                "url": "http://weibo.com/u/2722606240",
+                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/u/2722606240"
+              },
+              {
+                "type": "text",
+                "text": " [QQ群：158111147] [大地之子社区学园。让知识学习与生活学习融贯于内在的生命统一体，培育具有独立品格与自由精神、对世界有完整体察与关怀力的真人。]"
+              }
+            ],
+            "children": []
+          }
+        ],
+        "groups": []
       }
-    ],
-    "subsections": []
-  },
-  {
-    "id": "ngo-7",
-    "library": "ngo",
-    "title": "其他教育NGO列表",
-    "intro": [],
-    "items": [
-      {
-        "name": "NGO网址列表·教育类",
-        "url": "http://www.chinadevelopmentbrief.org.cn/ngoweblinklist.php?newclass=204000000",
-        "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.chinadevelopmentbrief.org.cn/ngoweblinklist.php?newclass=204000000",
-        "status": "listed",
-        "rawText": "中国发展简报：NGO网址列表·教育类",
-        "segments": [
-          {
-            "type": "text",
-            "text": "中国发展简报："
-          },
-          {
-            "type": "link",
-            "text": "NGO网址列表·教育类",
-            "url": "http://www.chinadevelopmentbrief.org.cn/ngoweblinklist.php?newclass=204000000",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.chinadevelopmentbrief.org.cn/ngoweblinklist.php?newclass=204000000"
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "教育NGO在线",
-        "url": "http://www.edungo.org/ngo/",
-        "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.edungo.org/ngo/",
-        "status": "listed",
-        "rawText": "21世纪教育研究院：教育NGO在线",
-        "segments": [
-          {
-            "type": "text",
-            "text": "21世纪教育研究院："
-          },
-          {
-            "type": "link",
-            "text": "教育NGO在线",
-            "url": "http://www.edungo.org/ngo/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.edungo.org/ngo/"
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "资源",
-        "url": "http://zh.ruralchina.org/%E8%B5%84%E6%BA%90",
-        "archiveUrl": "https://web.archive.org/web/20240616053520/http://zh.ruralchina.org/%E8%B5%84%E6%BA%90",
-        "status": "listed",
-        "rawText": "乡村教育促进会：资源",
-        "segments": [
-          {
-            "type": "text",
-            "text": "乡村教育促进会："
-          },
-          {
-            "type": "link",
-            "text": "资源",
-            "url": "http://zh.ruralchina.org/%E8%B5%84%E6%BA%90",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://zh.ruralchina.org/%E8%B5%84%E6%BA%90"
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "教育助学类NGO",
-        "url": "http://www.hudong.com/categorypage/show/%E6%95%99%E8%82%B2%E5%8A%A9%E5%AD%A6%E7%B1%BBNGO/?prd=fenleishequ_zifenlei#focus",
-        "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.hudong.com/categorypage/show/%E6%95%99%E8%82%B2%E5%8A%A9%E5%AD%A6%E7%B1%BBNGO/?prd=fenleishequ_zifenlei#focus",
-        "status": "listed",
-        "rawText": "互动百科：教育助学类NGO",
-        "segments": [
-          {
-            "type": "text",
-            "text": "互动百科："
-          },
-          {
-            "type": "link",
-            "text": "教育助学类NGO",
-            "url": "http://www.hudong.com/categorypage/show/%E6%95%99%E8%82%B2%E5%8A%A9%E5%AD%A6%E7%B1%BBNGO/?prd=fenleishequ_zifenlei#focus",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.hudong.com/categorypage/show/%E6%95%99%E8%82%B2%E5%8A%A9%E5%AD%A6%E7%B1%BBNGO/?prd=fenleishequ_zifenlei#focus"
-          }
-        ],
-        "children": []
-      }
-    ],
-    "subsections": []
-  },
-  {
-    "id": "ngo-8",
-    "library": "ngo",
-    "title": "其他信息",
-    "intro": [
-      {
-        "text": "搜索 复制",
-        "segments": [
-          {
-            "type": "text",
-            "text": "搜索 复制"
-          }
-        ]
-      }
-    ],
-    "items": [
-      {
-        "name": "京师论坛探索全民公益教育体系",
-        "url": "http://gongyi.sina.com.cn/gyzx/2010-11-08/115421325.html",
-        "archiveUrl": "https://web.archive.org/web/20240616053520/http://gongyi.sina.com.cn/gyzx/2010-11-08/115421325.html",
-        "status": "listed",
-        "rawText": "京师论坛探索全民公益教育体系——摘要：清华大学创新和社会责任研究中心主任邓国胜总结了四点挑战：教育供给不足、资源分布不均、教学者脱离实践、人员流失。……资料统计，目前中国有476万公益从业人员，他们是巨大的受教育市场，但真正受过专业培训的人数寥寥。在全国开展公共管理学院的高校中，只有38所开设了非营利组织的课程，除了课程稀缺外，师资力量也严重不足，开课教师兼职开课多，专业开课少。此外，公益教育资源分布倾向于硕士、博士等高端人群，忽视了庞大的本科生群体。邓国胜说，在大学里给本科生开NGO课程很难，听课名额很少，一门课只有50个，学生们必须通过抽签来获得听课机会。教师本身的公益知识也不断受到挑战。大学和政府系统相对封闭，教师本身缺乏公益行业从业经验，在教授实践者时往往心有余而力不足。一旦完成公益教育也并不意味着人才能够进入公益领域发挥作用，由于缺乏具有吸引力的薪资水平和值得尊敬的工作环境，许多人才在毕业后直接进入别的行业，而不是投身公益。",
-        "segments": [
-          {
-            "type": "link",
-            "text": "京师论坛探索全民公益教育体系",
-            "url": "http://gongyi.sina.com.cn/gyzx/2010-11-08/115421325.html",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://gongyi.sina.com.cn/gyzx/2010-11-08/115421325.html"
-          },
-          {
-            "type": "text",
-            "text": "——摘要：清华大学创新和社会责任研究中心主任邓国胜总结了四点挑战：教育供给不足、资源分布不均、教学者脱离实践、人员流失。……资料统计，目前中国有476万公益从业人员，他们是巨大的受教育市场，但真正受过专业培训的人数寥寥。在全国开展公共管理学院的高校中，只有38所开设了非营利组织的课程，除了课程稀缺外，师资力量也严重不足，开课教师兼职开课多，专业开课少。此外，公益教育资源分布倾向于硕士、博士等高端人群，忽视了庞大的本科生群体。邓国胜说，在大学里给本科生开NGO课程很难，听课名额很少，一门课只有50个，学生们必须通过抽签来获得听课机会。教师本身的公益知识也不断受到挑战。大学和政府系统相对封闭，教师本身缺乏公益行业从业经验，在教授实践者时往往心有余而力不足。一旦完成公益教育也并不意味着人才能够进入公益领域发挥作用，由于缺乏具有吸引力的薪资水平和值得尊敬的工作环境，许多人才在毕业后直接进入别的行业，而不是投身公益。"
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "教育NGO在线",
-        "url": "http://edungo.org/ngo",
-        "archiveUrl": "https://web.archive.org/web/20240616053520/http://edungo.org/ngo",
-        "status": "listed",
-        "rawText": "教育NGO在线按照工作领域，对教育NGO大致分为七类：1、公众倡导和政策影响；2、多元教育资源开发和提供；3、教育专业发展与技术支持；4、志愿者组织；5、公益学校；6、特殊教育；7、社会化学习组织。（09年11月27~28日“应对变化：教育NGO的行动与思考”研讨会上梁晓燕老师首次提出该分类，同时“社会化学习”也因为我们介绍教育大发现社区在中小学信息技术教育方面的探索，首次被教育NGO领域所认知。）",
-        "segments": [
-          {
-            "type": "link",
-            "text": "教育NGO在线",
-            "url": "http://edungo.org/ngo",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://edungo.org/ngo"
-          },
-          {
-            "type": "text",
-            "text": "按照工作领域，对教育NGO大致分为七类：1、"
-          },
-          {
-            "type": "link",
-            "text": "公众倡导和政策影响",
-            "url": "http://www.edungo.org/ngo/list.asp?pid=24",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.edungo.org/ngo/list.asp?pid=24"
-          },
-          {
-            "type": "text",
-            "text": "；2、"
-          },
-          {
-            "type": "link",
-            "text": "多元教育资源开发和提供",
-            "url": "http://www.edungo.org/ngo/list.asp?pid=25",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.edungo.org/ngo/list.asp?pid=25"
-          },
-          {
-            "type": "text",
-            "text": "；3、"
-          },
-          {
-            "type": "link",
-            "text": "教育专业发展与技术支持",
-            "url": "http://www.edungo.org/ngo/list.asp?pid=26",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.edungo.org/ngo/list.asp?pid=26"
-          },
-          {
-            "type": "text",
-            "text": "；4、"
-          },
-          {
-            "type": "link",
-            "text": "志愿者组织",
-            "url": "http://www.edungo.org/ngo/list.asp?pid=27",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.edungo.org/ngo/list.asp?pid=27"
-          },
-          {
-            "type": "text",
-            "text": "；5、"
-          },
-          {
-            "type": "link",
-            "text": "公益学校",
-            "url": "http://www.edungo.org/ngo/list.asp?pid=28",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.edungo.org/ngo/list.asp?pid=28"
-          },
-          {
-            "type": "text",
-            "text": "；6、"
-          },
-          {
-            "type": "link",
-            "text": "特殊教育",
-            "url": "http://www.edungo.org/ngo/list.asp?pid=32",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.edungo.org/ngo/list.asp?pid=32"
-          },
-          {
-            "type": "text",
-            "text": "；7、"
-          },
-          {
-            "type": "link",
-            "text": "社会化学习组织",
-            "url": "http://www.edungo.org/ngo/list.asp?pid=29",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.edungo.org/ngo/list.asp?pid=29"
-          },
-          {
-            "type": "text",
-            "text": "。（09年11月27~28日“"
-          },
-          {
-            "type": "link",
-            "text": "应对变化：教育NGO的行动与思考",
-            "url": "http://learning.sohu.com/s2009/jyngo/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://learning.sohu.com/s2009/jyngo/"
-          },
-          {
-            "type": "text",
-            "text": "”研讨会上梁晓燕老师首次提出该分类，同时“社会化学习”也因为我们介绍"
-          },
-          {
-            "type": "link",
-            "text": "教育大发现",
-            "url": "http://sociallearnlab.org/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://sociallearnlab.org/"
-          },
-          {
-            "type": "text",
-            "text": "社区在中小学信息技术教育方面的探索，首次被教育NGO领域所认知。）"
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "中国慈善，在等一条鞭子",
-        "url": "http://www.nfcmag.com/articles/3145/",
-        "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.nfcmag.com/articles/3145/",
-        "status": "listed",
-        "rawText": "中国慈善，在等一条鞭子（南风窗，2011.9）| 附中国公益慈善网（民政部主办）",
-        "segments": [
-          {
-            "type": "link",
-            "text": "中国慈善，在等一条鞭子",
-            "url": "http://www.nfcmag.com/articles/3145/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.nfcmag.com/articles/3145/"
-          },
-          {
-            "type": "text",
-            "text": "（南风窗，2011.9）| 附"
-          },
-          {
-            "type": "link",
-            "text": "中国公益慈善网",
-            "url": "http://www.juanzhu.gov.cn/",
-            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.juanzhu.gov.cn/"
-          },
-          {
-            "type": "text",
-            "text": "（民政部主办）"
-          }
-        ],
-        "children": []
-      }
-    ],
-    "subsections": []
+    ]
   }
 ];

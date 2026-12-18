@@ -17,7 +17,7 @@
           <span class="truncate">一伙人教育资源库</span>
         </a>
         <span class="hidden lg:inline-block text-xs text-white/85 border-l border-white/30 pl-3 truncate">
-          教育素材与课程 · 教育 NGO 与公益项目目录
+          教育素材与课程 · 教育 NGO 与青年发展目录
         </span>
       </div>
 
@@ -59,6 +59,9 @@
       <button onclick="setLibrary('ngo')" data-lib="ngo" class="lib-tab py-2.5 whitespace-nowrap text-[var(--muted-foreground)] hover:text-[#49a5de] cursor-pointer">
         🏛️ 教育 NGO 机构目录 <span id="tabCountNgo" class="text-[11px] font-normal opacity-80"></span>
       </button>
+      <button onclick="setLibrary('youth')" data-lib="youth" class="lib-tab py-2.5 whitespace-nowrap text-[var(--muted-foreground)] hover:text-[#49a5de] cursor-pointer">
+        🧑‍🎓 青年组织目录 <span id="tabCountYouth" class="text-[11px] font-normal opacity-80"></span>
+      </button>
     </div>
   </nav>
 
@@ -96,18 +99,43 @@
   <!-- 主体容器 -->
   <div class="max-w-7xl mx-auto px-4 py-5">
 
+    <!-- 引言 -->
+    <section id="sec-intro" class="panel mb-4">
+      <div class="panel-heading bg-[#f2f8ff]">
+        <span>📖 引言</span>
+        <button onclick="toggleIntro()" id="introToggleBtn" class="text-xs font-normal text-[var(--muted-foreground)] hover:text-[#49a5de] cursor-pointer">收起</button>
+      </div>
+      <div id="introBody" class="panel-body space-y-2 text-xs md:text-[13px] leading-relaxed text-[var(--foreground)]"></div>
+    </section>
+
     <!-- 顶部筛选与统计栏 -->
     <section class="panel mb-4">
-      <div class="panel-body flex flex-wrap items-center justify-between gap-2 text-xs">
-        <div class="flex flex-wrap items-center gap-1.5" id="statusFilterBar">
-          <button onclick="setStatusFilter('ALL')" data-status="ALL" class="status-btn chip-active px-2.5 py-1 rounded border border-[var(--border)]">全部条目</button>
-          <button onclick="setStatusFilter('listed')" data-status="listed" class="status-btn px-2.5 py-1 rounded border border-[var(--border)]">正常收录</button>
-          <button onclick="setStatusFilter('active')" data-status="active" class="status-btn hidden px-2.5 py-1 rounded border border-[var(--border)]">已核实活跃</button>
-          <button onclick="setStatusFilter('archived')" data-status="archived" class="status-btn px-2.5 py-1 rounded border border-[var(--border)]">原标注已停办 / 失效</button>
+      <div class="panel-body space-y-2.5 text-xs">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div class="flex flex-wrap items-center gap-1.5" id="statusFilterBar">
+            <button onclick="setStatusFilter('ALL')" data-status="ALL" class="status-btn chip-active px-2.5 py-1 rounded border border-[var(--border)]">全部条目</button>
+            <button onclick="setStatusFilter('star')" data-status="star" class="status-btn hidden px-2.5 py-1 rounded border border-[var(--border)]">⭐ 重点机构</button>
+            <button onclick="setStatusFilter('new')" data-status="new" class="status-btn hidden px-2.5 py-1 rounded border border-[var(--border)]">新线索 · 待核实</button>
+            <button onclick="setStatusFilter('listed')" data-status="listed" class="status-btn px-2.5 py-1 rounded border border-[var(--border)]">正常收录</button>
+            <button onclick="setStatusFilter('active')" data-status="active" class="status-btn hidden px-2.5 py-1 rounded border border-[var(--border)]">已核实活跃</button>
+            <button onclick="setStatusFilter('archived')" data-status="archived" class="status-btn px-2.5 py-1 rounded border border-[var(--border)]">原标注已停办 / 失效</button>
+          </div>
+          <div class="flex flex-wrap items-center gap-2 text-[11px] text-[var(--muted-foreground)]">
+            <button onclick="openIndexModal()" id="openIndexBtn" class="hidden px-2.5 py-1 rounded border border-[#49a5de]/40 text-[#49a5de] bg-[#49a5de]/5 hover:bg-[#49a5de]/10 font-medium">📋 机构总索引</button>
+            <span id="totalStatsBadge" class="text-[#49a5de] bg-[#49a5de]/10 px-2 py-0.5 rounded"></span>
+            <span id="filterSummary"></span>
+          </div>
         </div>
-        <div class="flex items-center gap-2.5 text-[11px] text-[var(--muted-foreground)]">
-          <span id="totalStatsBadge" class="text-[#49a5de] bg-[#49a5de]/10 px-2 py-0.5 rounded"></span>
-          <span id="filterSummary"></span>
+        <div id="mediaFilterWrapper" class="pt-2 border-t border-dashed border-[var(--border)] flex flex-wrap items-center gap-1.5">
+          <span class="text-[11px] text-[var(--muted-foreground)] mr-1">媒介筛选：</span>
+          <button onclick="setMediaFilter('ALL')" data-media="ALL" class="media-btn chip-active px-2 py-0.5 rounded border border-[var(--border)]">全部媒介</button>
+          <button onclick="setMediaFilter('课程')" data-media="课程" class="media-btn px-2 py-0.5 rounded border border-[var(--border)]">课程</button>
+          <button onclick="setMediaFilter('绘本')" data-media="绘本" class="media-btn px-2 py-0.5 rounded border border-[var(--border)]">绘本</button>
+          <button onclick="setMediaFilter('视频')" data-media="视频" class="media-btn px-2 py-0.5 rounded border border-[var(--border)]">视频</button>
+          <button onclick="setMediaFilter('文章')" data-media="文章" class="media-btn px-2 py-0.5 rounded border border-[var(--border)]">文章</button>
+          <button onclick="setMediaFilter('工作坊')" data-media="工作坊" class="media-btn px-2 py-0.5 rounded border border-[var(--border)]">工作坊</button>
+          <button onclick="setMediaFilter('游戏')" data-media="游戏" class="media-btn px-2 py-0.5 rounded border border-[var(--border)]">游戏</button>
+          <button onclick="setMediaFilter('工具')" data-media="工具" class="media-btn px-2 py-0.5 rounded border border-[var(--border)]">工具</button>
         </div>
       </div>
     </section>
@@ -142,6 +170,26 @@
       </div>
     </footer>
 
+  </div>
+
+  <!-- 附录 C 机构总索引弹窗 -->
+  <div id="indexModal" class="hidden fixed inset-0 z-50 bg-black/50 flex items-center justify-center p-4">
+    <div class="w-full max-w-3xl max-h-[85vh] flex flex-col rounded bg-[var(--card)] border border-[var(--border)] shadow-2xl overflow-hidden">
+      <div class="panel-heading shrink-0">
+        <span>📋 教育 NGO 机构总索引（支持反查多类归属）</span>
+        <button onclick="closeIndexModal()" class="px-2 py-0.5 text-xs rounded border border-[var(--border)] bg-[var(--card)] hover:bg-[#eef7fc]">关闭 ✕</button>
+      </div>
+      <div class="p-3 border-b border-[var(--border)] bg-[var(--background)] shrink-0">
+        <input
+          id="indexSearchInput"
+          type="text"
+          placeholder="输入机构名或类别号（如：满天星、14、新）..."
+          oninput="renderIndexTable(this.value)"
+          class="w-full px-3 py-1.5 text-xs rounded border border-[var(--border)] bg-[var(--card)] focus:outline-none focus:border-[#49a5de]"
+        />
+      </div>
+      <div id="indexTableBody" class="p-4 overflow-y-auto flex-1 text-xs"></div>
+    </div>
   </div>
 
   <script src="./data.js"></script>

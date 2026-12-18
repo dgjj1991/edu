@@ -1,7 +1,9 @@
 const state = {
-  library: 'ALL', // 'ALL' | 'material' | 'ngo'
+  library: 'ALL', // 'ALL' | 'material' | 'ngo' | 'youth'
   query: '',
-  status: 'ALL'
+  status: 'ALL',
+  media: 'ALL',
+  introOpen: true
 };
 
 function escapeHtml(str) {
@@ -18,7 +20,9 @@ function getSearchableText(item) {
     item.summary || '',
     item.rawText || '',
     item.groupTag || '',
+    item.mediaType || '',
     item.platform || '',
+    ...(item.secondaryTags || []),
     ...(item.tags || [])
   ];
   if (item.children && item.children.length) {
@@ -28,7 +32,14 @@ function getSearchableText(item) {
 }
 
 function itemMatches(item) {
-  if (state.status !== 'ALL' && (item.status || 'listed') !== state.status) {
+  if (state.status === 'star') {
+    if (!item.isStar) return false;
+  } else if (state.status === 'new') {
+    if (!item.isNew) return false;
+  } else if (state.status !== 'ALL' && (item.status || 'listed') !== state.status) {
+    return false;
+  }
+  if (state.media !== 'ALL' && item.mediaType !== state.media) {
     return false;
   }
   if (state.query) {
@@ -39,6 +50,7 @@ function itemMatches(item) {
 
 function filterLibrarySections(rawSections, prefixStart = 1) {
   const out = [];
+  const isUnfiltered = !state.query && state.status === 'ALL' && state.media === 'ALL';
   rawSections.forEach((sec, sIdx) => {
     const sNum = `${prefixStart + sIdx}`;
     const directItems = (sec.items || []).filter(itemMatches);
@@ -64,7 +76,7 @@ function filterLibrarySections(rawSections, prefixStart = 1) {
     });
 
     const secTotal = directItems.length + filteredSubs.reduce((acc, sub) => acc + sub.count, 0);
-    if (secTotal > 0) {
+    if (secTotal > 0 || (isUnfiltered && sec.emptyNote)) {
       out.push({ ...sec, num: sNum, items: directItems, subsections: filteredSubs, count: secTotal });
     }
   });
@@ -75,6 +87,8 @@ function countAllRawStats(sections) {
   let total = 0;
   let activeCount = 0;
   let archivedCount = 0;
+  let starCount = 0;
+  let newCount = 0;
   let subCount = 0;
 
   const inspect = list => {
@@ -82,6 +96,8 @@ function countAllRawStats(sections) {
       total += 1;
       if (it.status === 'active') activeCount += 1;
       if (it.status === 'archived') archivedCount += 1;
+      if (it.isStar) starCount += 1;
+      if (it.isNew) newCount += 1;
     });
   };
 
@@ -94,17 +110,29 @@ function countAllRawStats(sections) {
     });
   });
 
-  return { sections: sections.length, subCount, total, activeCount, archivedCount };
+  return { sections: sections.length, subCount, total, activeCount, archivedCount, starCount, newCount };
 }
 
-function renderStatusBadge(status) {
-  if (status === 'active') {
-    return `<span class="inline-block text-[10px] px-1.5 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200 ml-1.5 align-middle">已核实</span>`;
+function renderItemBadges(item) {
+  const badges = [];
+  if (item.mediaType) {
+    badges.push(`<span class="inline-block text-[10px] px-1.5 py-0.5 rounded bg-teal-50 text-teal-700 border border-teal-200 ml-1.5 align-middle font-medium">${escapeHtml(item.mediaType)}</span>`);
   }
-  if (status === 'archived') {
-    return `<span class="inline-block text-[10px] px-1.5 py-0.5 rounded bg-rose-50 text-rose-700 border border-rose-200 ml-1.5 align-middle">已停办/失效</span>`;
+  if (item.isStar) {
+    badges.push(`<span class="inline-block text-[10px] px-1.5 py-0.5 rounded bg-amber-50 text-amber-700 border border-amber-200 ml-1.5 align-middle font-medium">⭐ 重点</span>`);
   }
-  return '';
+  if (item.isNew) {
+    badges.push(`<span class="inline-block text-[10px] px-1.5 py-0.5 rounded bg-sky-50 text-sky-700 border border-sky-200 ml-1.5 align-middle">新·待核实</span>`);
+  }
+  if (item.status === 'active') {
+    badges.push(`<span class="inline-block text-[10px] px-1.5 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200 ml-1.5 align-middle">已核实</span>`);
+  } else if (item.status === 'archived') {
+    badges.push(`<span class="inline-block text-[10px] px-1.5 py-0.5 rounded bg-rose-50 text-rose-700 border border-rose-200 ml-1.5 align-middle">已停办/失效</span>`);
+  }
+  (item.secondaryTags || []).forEach(st => {
+    badges.push(`<span class="inline-block text-[10px] px-1.5 py-0.5 rounded bg-slate-100 text-slate-600 border border-slate-200 ml-1.5 align-middle">${escapeHtml(st)}</span>`);
+  });
+  return badges.join('');
 }
 
 function renderPlatformBadge(platform) {
@@ -112,14 +140,27 @@ function renderPlatformBadge(platform) {
   return `<span class="inline-block text-[10px] px-1.5 py-0.5 rounded bg-[#49a5de]/10 text-[#1d6fa5] border border-[#49a5de]/25 ml-1.5 align-middle">${escapeHtml(platform)}</span>`;
 }
 
+function isExpiredLink(url, text) {
+  const u = String(url || '').toLowerCase();
+  const t = String(text || '');
+  return u.includes('renren.com') || t.includes('人人');
+}
+
+function renderLinkHtml(label, url, archiveUrl) {
+  const targetUrl = url || archiveUrl;
+  if (!targetUrl) return `<span>${escapeHtml(label)}</span>`;
+  const isSimpleEdu = targetUrl.includes('simple-education.org');
+  const finalHref = isSimpleEdu && archiveUrl ? archiveUrl : targetUrl;
+  if (isExpiredLink(targetUrl, label)) {
+    return `<a href="${escapeHtml(finalHref)}" target="_blank" rel="noopener noreferrer" class="text-[var(--muted-foreground)] line-through decoration-rose-400/70 hover:text-rose-600" title="人人网已失效">${escapeHtml(label)}</a><span class="inline-block text-[10px] px-1 py-0 rounded bg-rose-50 text-rose-600 border border-rose-200 ml-1 align-middle">失效</span>`;
+  }
+  return `<a href="${escapeHtml(finalHref)}" target="_blank" rel="noopener noreferrer" class="wiki-link">${escapeHtml(label)}</a>`;
+}
+
 function renderSegments(segments) {
   return segments.map(seg => {
     if (seg.type === 'link') {
-      const targetUrl = seg.url || seg.archiveUrl;
-      if (!targetUrl) return `<span>${escapeHtml(seg.text)}</span>`;
-      const isSimpleEdu = targetUrl.includes('simple-education.org');
-      const finalHref = isSimpleEdu && seg.archiveUrl ? seg.archiveUrl : targetUrl;
-      return `<a href="${escapeHtml(finalHref)}" target="_blank" rel="noopener noreferrer" class="wiki-link">${escapeHtml(seg.text)}</a>`;
+      return renderLinkHtml(seg.text, seg.url, seg.archiveUrl);
     }
     let txt = escapeHtml(seg.text);
     txt = txt.replace(/(已解散|已挂起|已挂|挂掉了|网址失效)/g, '<span class="text-rose-600 font-medium">$1</span>');
@@ -133,11 +174,11 @@ function renderItem(item) {
     contentHtml = renderSegments(item.segments);
   } else {
     const linkPart = item.url
-      ? `<a href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer" class="wiki-link">${escapeHtml(item.name)}</a>`
+      ? renderLinkHtml(item.name, item.url, item.archiveUrl)
       : `<span class="font-semibold">${escapeHtml(item.name)}</span>`;
     const summaryPart = item.summary ? `（${escapeHtml(item.summary)}）` : '';
     const extraPart = (item.extraLinks || []).length
-      ? ' | ' + item.extraLinks.map(l => `<a href="${escapeHtml(l.url)}" target="_blank" rel="noopener noreferrer" class="wiki-link">${escapeHtml(l.label)}</a>`).join(' | ')
+      ? ' | ' + item.extraLinks.map(l => renderLinkHtml(l.label, l.url, l.archiveUrl)).join(' | ')
       : '';
     contentHtml = `${linkPart}${extraPart}${summaryPart}`;
   }
@@ -159,7 +200,7 @@ function renderItem(item) {
   return `
     <li class="dir-item">
       <div class="leading-relaxed">
-        ${contentHtml}${renderPlatformBadge(item.platform)}${renderStatusBadge(item.status)}${archiveBadge}
+        ${contentHtml}${renderPlatformBadge(item.platform)}${renderItemBadges(item)}${archiveBadge}
       </div>
       ${childrenHtml}
     </li>
@@ -217,12 +258,24 @@ function renderToc(filtered) {
 
     let html = '';
     let lastLib = null;
+    let lastPartGroup = null;
 
     filtered.forEach(sec => {
       if (state.library === 'ALL' && sec.library !== lastLib) {
         lastLib = sec.library;
-        const groupLabel = sec.library === 'material' ? '📚 教育素材与课程库' : '🏛️ 教育 NGO 机构目录';
+        lastPartGroup = null;
+        const groupLabel = sec.library === 'material'
+          ? '📚 教育素材与课程库'
+          : sec.library === 'ngo'
+          ? '🏛️ 教育 NGO 机构目录'
+          : '🧑‍🎓 青年组织目录';
         html += `<div class="text-[11px] font-bold text-[#49a5de] pt-2 pb-1 mt-1 border-t first:border-t-0 first:pt-0 border-[var(--border)]">${groupLabel}</div>`;
+      }
+      if (sec.partGroup && sec.partGroup !== lastPartGroup) {
+        lastPartGroup = sec.partGroup;
+        if (sec.partGroup.startsWith('第二部分')) {
+          html += `<div class="text-[11px] font-bold text-amber-800 pt-2 pb-1 mt-1 border-t border-[var(--border)]">👩‍🏫 教师成长与教育视野</div>`;
+        }
       }
 
       html += `
@@ -278,13 +331,17 @@ function renderContent(filtered) {
 
   let html = '';
   let lastLib = null;
+  let lastPartGroup = null;
 
   filtered.forEach(sec => {
     if (state.library === 'ALL' && sec.library !== lastLib) {
       lastLib = sec.library;
+      lastPartGroup = null;
       const bannerTitle = sec.library === 'material'
-        ? '📚 一、教育素材与课程'
-        : '🏛️ 二、教育 NGO 与公益项目目录';
+        ? '📚 一、教育素材与课程库（儿童 14 项议题 · 教师成长与教育视野）'
+        : sec.library === 'ngo'
+        ? '🏛️ 二、教育 NGO 与公益项目目录'
+        : '🧑‍🎓 三、青年发展与学生组织目录';
       html += `
         <div class="px-3.5 py-2 rounded bg-[#49a5de]/10 border border-[#49a5de]/30 text-xs font-bold text-[#1d6fa5]">
           ${bannerTitle}
@@ -292,15 +349,35 @@ function renderContent(filtered) {
       `;
     }
 
-    const headingBg = sec.library === 'material' ? 'bg-[#f2fff9]' : 'bg-[#f2f8ff]';
+    if (sec.partGroup && sec.partGroup !== lastPartGroup) {
+      lastPartGroup = sec.partGroup;
+      const isPart2 = sec.partGroup.startsWith('第二部分');
+      html += isPart2
+        ? `<div class="mt-2 px-3 py-1.5 rounded bg-[#fffbeb] border border-amber-200 text-xs font-bold text-amber-800">${escapeHtml(sec.partGroup)}</div>`
+        : `<div class="text-xs font-bold text-[var(--muted-foreground)] px-1 pt-1">${escapeHtml(sec.partGroup)}</div>`;
+    }
+
+    const headingBg = sec.library === 'material'
+      ? (sec.partGroup && sec.partGroup.startsWith('第二部分') ? 'bg-[#fffbeb]' : 'bg-[#f2fff9]')
+      : sec.library === 'youth'
+      ? 'bg-[#faf5ff]'
+      : 'bg-[#f2f8ff]';
+    const starBadge = sec.isStar
+      ? `<span class="ml-2 text-[11px] font-medium px-1.5 py-0.5 rounded bg-amber-50 text-amber-700 border border-amber-200">⭐ 重点议题</span>`
+      : '';
+    const emptyHint = (!sec.items.length && !sec.subsections.length && sec.emptyNote)
+      ? `<div class="text-xs text-[var(--muted-foreground)] italic py-1">${escapeHtml(sec.emptyNote)}</div>`
+      : '';
+
     html += `
       <section id="${sec.id}" class="panel scroll-mt-28">
         <div class="panel-heading ${headingBg}">
-          <span class="text-base font-bold">${sec.num}. ${escapeHtml(sec.title)}</span>
+          <span class="text-base font-bold">${sec.num}. ${escapeHtml(sec.title)}${starBadge}</span>
           <span class="rank-badge">${sec.count} 项</span>
         </div>
         <div class="panel-body space-y-5">
           ${renderIntroBlocks(sec.intro)}
+          ${emptyHint}
           ${renderGroupedItems(sec.items)}
           ${sec.subsections.map(sub => `
             <div id="${sub.id}" class="scroll-mt-28 pt-2 border-t border-[var(--border)] first:border-t-0 first:pt-0">
@@ -333,40 +410,65 @@ function renderAll() {
     NGO_SECTIONS,
     state.library === 'ALL' ? MATERIAL_SECTIONS.length + 1 : 1
   );
+  const filteredYouth = filterLibrarySections(
+    YOUTH_SECTIONS,
+    state.library === 'ALL' ? MATERIAL_SECTIONS.length + NGO_SECTIONS.length + 1 : 1
+  );
 
   const matHits = filteredMat.reduce((acc, s) => acc + s.count, 0);
   const ngoHits = filteredNgo.reduce((acc, s) => acc + s.count, 0);
-  const allHits = matHits + ngoHits;
+  const youthHits = filteredYouth.reduce((acc, s) => acc + s.count, 0);
+  const allHits = matHits + ngoHits + youthHits;
 
   document.getElementById('tabCountAll').textContent = `(${allHits})`;
   document.getElementById('tabCountMat').textContent = `(${matHits})`;
   document.getElementById('tabCountNgo').textContent = `(${ngoHits})`;
+  document.getElementById('tabCountYouth').textContent = `(${youthHits})`;
 
   let activeFiltered = [];
   if (state.library === 'material') activeFiltered = filteredMat;
   else if (state.library === 'ngo') activeFiltered = filteredNgo;
-  else activeFiltered = [...filteredMat, ...filteredNgo];
+  else if (state.library === 'youth') activeFiltered = filteredYouth;
+  else activeFiltered = [...filteredMat, ...filteredNgo, ...filteredYouth];
 
   const activeSections =
     state.library === 'material'
       ? MATERIAL_SECTIONS
       : state.library === 'ngo'
       ? NGO_SECTIONS
-      : [...MATERIAL_SECTIONS, ...NGO_SECTIONS];
+      : state.library === 'youth'
+      ? YOUTH_SECTIONS
+      : [...MATERIAL_SECTIONS, ...NGO_SECTIONS, ...YOUTH_SECTIONS];
   const rawStats = countAllRawStats(activeSections);
 
   const subText = rawStats.subCount ? ` · ${rawStats.subCount} 个细分领域` : '';
   document.getElementById('totalStatsBadge').textContent =
     `${rawStats.sections} 大板块${subText} · 共 ${rawStats.total} 条收录`;
 
+  const starBtn = document.querySelector('[data-status="star"]');
+  const newBtn = document.querySelector('[data-status="new"]');
   const activeBtn = document.querySelector('[data-status="active"]');
   const archivedBtn = document.querySelector('[data-status="archived"]');
+  if (starBtn) starBtn.classList.toggle('hidden', rawStats.starCount === 0);
+  if (newBtn) newBtn.classList.toggle('hidden', rawStats.newCount === 0);
   if (activeBtn) activeBtn.classList.toggle('hidden', rawStats.activeCount === 0);
   if (archivedBtn) archivedBtn.classList.toggle('hidden', rawStats.archivedCount === 0);
 
+  const mediaWrap = document.getElementById('mediaFilterWrapper');
+  if (mediaWrap) {
+    mediaWrap.classList.toggle('hidden', state.library === 'ngo' || state.library === 'youth');
+  }
+
+  const idxBtn = document.getElementById('openIndexBtn');
+  if (idxBtn && typeof NGO_INDEX !== 'undefined') {
+    const showIdx = (state.library === 'ALL' || state.library === 'ngo') && NGO_INDEX.length > 0;
+    idxBtn.classList.toggle('hidden', !showIdx);
+    idxBtn.textContent = `📋 机构总索引 (${NGO_INDEX.length})`;
+  }
+
   const matchedCount = activeFiltered.reduce((acc, s) => acc + s.count, 0);
   document.getElementById('filterSummary').textContent =
-    (state.query || state.status !== 'ALL')
+    (state.query || state.status !== 'ALL' || state.media !== 'ALL')
       ? `当前筛选匹配 ${matchedCount} 条`
       : `显示全部 ${rawStats.total} 条`;
 
@@ -376,16 +478,30 @@ function renderAll() {
 
 function setLibrary(lib) {
   state.library = lib;
-  if (lib === 'material' && state.status === 'archived') {
+  if ((lib === 'material' || lib === 'youth') && ['archived', 'star', 'new'].includes(state.status)) {
     state.status = 'ALL';
     document.querySelectorAll('.status-btn').forEach(b => {
       b.classList.toggle('chip-active', b.dataset.status === 'ALL');
+    });
+  }
+  if ((lib === 'ngo' || lib === 'youth') && state.media !== 'ALL') {
+    state.media = 'ALL';
+    document.querySelectorAll('.media-btn').forEach(b => {
+      b.classList.toggle('chip-active', b.dataset.media === 'ALL');
     });
   }
   document.querySelectorAll('.lib-tab').forEach(btn => {
     const isActive = btn.dataset.lib === lib;
     btn.classList.toggle('active', isActive);
     btn.classList.toggle('text-[var(--muted-foreground)]', !isActive);
+  });
+  renderAll();
+}
+
+function setMediaFilter(media) {
+  state.media = media;
+  document.querySelectorAll('.media-btn').forEach(b => {
+    b.classList.toggle('chip-active', b.dataset.media === media);
   });
   renderAll();
 }
@@ -417,6 +533,7 @@ function setStatusFilter(status) {
 function resetFilters() {
   state.library = 'ALL';
   state.status = 'ALL';
+  state.media = 'ALL';
   document.querySelectorAll('.lib-tab').forEach(btn => {
     const isActive = btn.dataset.lib === 'ALL';
     btn.classList.toggle('active', isActive);
@@ -425,6 +542,9 @@ function resetFilters() {
   document.querySelectorAll('.status-btn').forEach(b => {
     b.classList.toggle('chip-active', b.dataset.status === 'ALL');
   });
+  document.querySelectorAll('.media-btn').forEach(b => {
+    b.classList.toggle('chip-active', b.dataset.media === 'ALL');
+  });
   clearSearch();
 }
 
@@ -432,11 +552,108 @@ function toggleMobileToc() {
   document.getElementById('mobileTocDrawer').classList.toggle('hidden');
 }
 
+function openIndexModal() {
+  document.getElementById('indexModal').classList.remove('hidden');
+  const inp = document.getElementById('indexSearchInput');
+  inp.value = '';
+  renderIndexTable('');
+  setTimeout(() => inp.focus(), 30);
+}
+
+function closeIndexModal() {
+  document.getElementById('indexModal').classList.add('hidden');
+}
+
+function jumpToOrg(name) {
+  closeIndexModal();
+  const cleanName = name.split(/[（(/｜]/)[0].trim();
+  if (state.library !== 'ngo' && state.library !== 'ALL') {
+    setLibrary('ngo');
+  }
+  onSearchInput(cleanName);
+}
+
+function renderIndexTable(q) {
+  if (typeof NGO_INDEX === 'undefined') return;
+  const term = (q || '').trim().toLowerCase();
+  const rows = term
+    ? NGO_INDEX.filter(r =>
+        `${r.name} ${r.categories} ${r.source}`.toLowerCase().includes(term)
+      )
+    : NGO_INDEX;
+
+  if (!rows.length) {
+    document.getElementById('indexTableBody').innerHTML =
+      `<div class="text-center text-[var(--muted-foreground)] py-8">未找到匹配的机构索引</div>`;
+    return;
+  }
+
+  document.getElementById('indexTableBody').innerHTML = `
+    <table class="w-full border-collapse text-left">
+      <thead>
+        <tr class="border-b border-[var(--border)] text-[var(--muted-foreground)]">
+          <th class="py-1.5 pr-3 font-semibold">机构（点击检索）</th>
+          <th class="py-1.5 px-3 font-semibold w-28">15 类归属</th>
+          <th class="py-1.5 pl-3 font-semibold w-32">来源 / 备注</th>
+        </tr>
+      </thead>
+      <tbody>
+        ${rows.map(r => `
+          <tr class="border-b border-dashed border-[#eef1f5] hover:bg-[var(--background)]">
+            <td class="py-1.5 pr-3">
+              <button onclick="jumpToOrg('${escapeHtml(r.name).replace(/'/g, "\\'")}')" class="text-left text-[#1d6fa5] hover:text-[#49a5de] hover:underline font-medium cursor-pointer">${escapeHtml(r.name)}</button>
+            </td>
+            <td class="py-1.5 px-3 text-[var(--foreground)]">${escapeHtml(r.categories)}</td>
+            <td class="py-1.5 pl-3 text-[var(--muted-foreground)]">${escapeHtml(r.source)}</td>
+          </tr>
+        `).join('')}
+      </tbody>
+    </table>
+  `;
+}
+
+function toggleIntro() {
+  state.introOpen = !state.introOpen;
+  document.getElementById('introBody').classList.toggle('hidden', !state.introOpen);
+  document.getElementById('introToggleBtn').textContent = state.introOpen ? '收起' : '展开';
+}
+
+function renderIntroEssay() {
+  const box = document.getElementById('introBody');
+  if (!box || typeof INTRO_DATA === 'undefined') return;
+
+  const formatParagraph = p => {
+    let html = escapeHtml(p);
+    html = html.replace(
+      'http://simple-education.org/',
+      '<a href="https://web.archive.org/web/20240616054251/http://simple-education.org/" target="_blank" rel="noopener noreferrer" class="wiki-link">http://simple-education.org/</a>'
+    );
+    html = html.replace(
+      'http://edungo.org/ngo',
+      '<a href="https://web.archive.org/web/20240616053520/http://edungo.org/ngo" target="_blank" rel="noopener noreferrer" class="wiki-link">http://edungo.org/ngo</a>'
+    );
+    return `<p>${html}</p>`;
+  };
+
+  const listHtml = `
+    <ol class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-4 gap-y-1 pl-5 list-decimal text-xs bg-[var(--background)] border border-[var(--border)] rounded p-2.5">
+      ${INTRO_DATA.sevenCategories.map(c => `<li>${escapeHtml(c)}</li>`).join('')}
+    </ol>
+  `;
+
+  box.innerHTML = [
+    ...INTRO_DATA.paragraphs.map(formatParagraph),
+    listHtml,
+    ...INTRO_DATA.afterParagraphs.map(formatParagraph)
+  ].join('');
+}
+
 function initMeta() {
   if (typeof RESOURCE_META !== 'undefined') {
     document.getElementById('backHomeLink').href = RESOURCE_META.homeUrl;
     document.getElementById('backHomeLink').textContent = `← ${RESOURCE_META.homeLabel}`;
   }
+  renderIntroEssay();
 }
 
 initMeta();
