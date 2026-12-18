@@ -63,6 +63,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "绘本",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [
           "兼:语言能力"
         ],
@@ -72,6 +73,104 @@ const MATERIAL_SECTIONS = [
             "type": "link",
             "text": "低幼0-3岁",
             "url": "http://mp.weixin.qq.com/s/cZvQPB6UOhX0werHszHPew",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "Serve and Return：回应式互动核心概念与指南",
+        "url": "https://developingchild.harvard.edu/key-concept/serve-and-return/",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "工具",
+        "platform": "哈佛",
+        "lang": "英文",
+        "secondaryTags": [
+          "兼:语言能力"
+        ],
+        "rawText": "哈佛儿童发展中心：Serve and Return：回应式互动核心概念与指南",
+        "segments": [
+          {
+            "type": "text",
+            "text": "哈佛儿童发展中心："
+          },
+          {
+            "type": "link",
+            "text": "Serve and Return：回应式互动核心概念与指南",
+            "url": "https://developingchild.harvard.edu/key-concept/serve-and-return/",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "Vroom：0–5岁日常“大脑建造时刻”互动提示卡",
+        "url": "https://www.vroom.org",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "工具",
+        "platform": "官网",
+        "lang": "英文",
+        "secondaryTags": [
+          "兼:乐学善学"
+        ],
+        "rawText": "Vroom：0–5岁日常“大脑建造时刻”互动提示卡",
+        "segments": [
+          {
+            "type": "link",
+            "text": "Vroom：0–5岁日常“大脑建造时刻”互动提示卡",
+            "url": "https://www.vroom.org",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "Nurturing Care Framework（0–3岁养育照护框架）",
+        "url": "https://nurturing-care.org/",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "工具",
+        "platform": "国际组织",
+        "lang": "英文",
+        "secondaryTags": [
+          "兼:营养与体格发展"
+        ],
+        "rawText": "WHO/UNICEF/世行：Nurturing Care Framework（0–3岁养育照护框架）",
+        "segments": [
+          {
+            "type": "text",
+            "text": "WHO/UNICEF/世行："
+          },
+          {
+            "type": "link",
+            "text": "Nurturing Care Framework（0–3岁养育照护框架）",
+            "url": "https://nurturing-care.org/",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "UNICEF Parenting：婴幼儿发展里程碑与养育指南",
+        "url": "https://www.unicef.org/parenting/",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "文章",
+        "platform": "UNICEF",
+        "lang": "多语种",
+        "secondaryTags": [],
+        "rawText": "联合国儿童基金会：UNICEF Parenting：婴幼儿发展里程碑与养育指南",
+        "segments": [
+          {
+            "type": "text",
+            "text": "联合国儿童基金会："
+          },
+          {
+            "type": "link",
+            "text": "UNICEF Parenting：婴幼儿发展里程碑与养育指南",
+            "url": "https://www.unicef.org/parenting/",
             "archiveUrl": null
           }
         ],
@@ -97,9 +196,97 @@ const MATERIAL_SECTIONS = [
         ]
       }
     ],
-    "items": [],
-    "subsections": [],
-    "emptyNote": "暂无收录，待补充"
+    "items": [
+      {
+        "name": "Kid's Healthy Eating Plate（儿童健康餐盘指南）",
+        "url": "https://nutritionsource.hsph.harvard.edu/kids-healthy-eating-plate/",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "工具",
+        "platform": "哈佛",
+        "lang": "英文",
+        "secondaryTags": [],
+        "rawText": "哈佛公共卫生学院：Kid's Healthy Eating Plate（儿童健康餐盘指南）",
+        "segments": [
+          {
+            "type": "text",
+            "text": "哈佛公共卫生学院："
+          },
+          {
+            "type": "link",
+            "text": "Kid's Healthy Eating Plate（儿童健康餐盘指南）",
+            "url": "https://nutritionsource.hsph.harvard.edu/kids-healthy-eating-plate/",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "5岁以下儿童身体活动、久坐行为与睡眠指南",
+        "url": "https://www.who.int/publications/i/item/9789241550536",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "文章",
+        "platform": "WHO",
+        "lang": "英文",
+        "secondaryTags": [],
+        "rawText": "世界卫生组织：5岁以下儿童身体活动、久坐行为与睡眠指南",
+        "segments": [
+          {
+            "type": "text",
+            "text": "世界卫生组织："
+          },
+          {
+            "type": "link",
+            "text": "5岁以下儿童身体活动、久坐行为与睡眠指南",
+            "url": "https://www.who.int/publications/i/item/9789241550536",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "Active for Life：分龄儿童身体素养与基础动作游戏库",
+        "url": "https://activeforlife.com/activities",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "游戏",
+        "platform": "官网",
+        "lang": "英文",
+        "secondaryTags": [],
+        "rawText": "Active for Life：分龄儿童身体素养与基础动作游戏库",
+        "segments": [
+          {
+            "type": "link",
+            "text": "Active for Life：分龄儿童身体素养与基础动作游戏库",
+            "url": "https://activeforlife.com/activities",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "PHE Canada：加拿大体育与健康教育教学资源",
+        "url": "https://phecanada.ca",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "工具",
+        "platform": "官网",
+        "lang": "英文",
+        "secondaryTags": [],
+        "rawText": "PHE Canada：加拿大体育与健康教育教学资源",
+        "segments": [
+          {
+            "type": "link",
+            "text": "PHE Canada：加拿大体育与健康教育教学资源",
+            "url": "https://phecanada.ca",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      }
+    ],
+    "subsections": []
   },
   {
     "id": "mat-3",
@@ -126,6 +313,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "文章",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [],
         "rawText": "日本性教育",
         "segments": [
@@ -145,6 +333,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "文章",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [],
         "rawText": "关爱农村留守女孩 别忽略“难以启齿”生理困惑",
         "segments": [
@@ -164,6 +353,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "课程",
         "platform": "蜂窝",
+        "lang": null,
         "secondaryTags": [],
         "rawText": "蜂窝：男生女生有什么不同http://fengwo.org.cn/2015/11/07/girlsboys/",
         "segments": [
@@ -187,6 +377,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "视频",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [
           "兼:社会情感"
         ],
@@ -208,6 +399,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "视频",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [],
         "rawText": "性别差异真的存在吗：like a girl",
         "segments": [
@@ -231,6 +423,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "视频",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [],
         "rawText": "洪兰：男女脑结构差异",
         "segments": [
@@ -254,6 +447,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "视频",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [
           "兼:自我认知"
         ],
@@ -275,6 +469,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "游戏",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [
           "兼:人文素养"
         ],
@@ -296,6 +491,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "绘本",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [
           "兼:语言能力"
         ],
@@ -321,6 +517,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "绘本",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [
           "兼:语言能力"
         ],
@@ -336,12 +533,85 @@ const MATERIAL_SECTIONS = [
         "children": []
       },
       {
+        "name": "International Technical Guidance on Sexuality Education（国际性教育技术指导纲要）",
+        "url": "https://www.unesco.org/en/articles/international-technical-guidance-sexuality-education-an-evidence-informed-approach",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "工具",
+        "platform": "UNESCO",
+        "lang": "英文",
+        "secondaryTags": [],
+        "rawText": "联合国教科文组织：International Technical Guidance on Sexuality Education（国际性教育技术指导纲要）",
+        "segments": [
+          {
+            "type": "text",
+            "text": "联合国教科文组织："
+          },
+          {
+            "type": "link",
+            "text": "International Technical Guidance on Sexuality Education（国际性教育技术指导纲要）",
+            "url": "https://www.unesco.org/en/articles/international-technical-guidance-sexuality-education-an-evidence-informed-approach",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "AMAZE：青春期、身体界限与性健康分龄动画",
+        "url": "https://amaze.org",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "视频",
+        "platform": "官网",
+        "lang": "英文",
+        "secondaryTags": [
+          "兼:自我认知"
+        ],
+        "rawText": "AMAZE：青春期、身体界限与性健康分龄动画",
+        "segments": [
+          {
+            "type": "link",
+            "text": "AMAZE：青春期、身体界限与性健康分龄动画",
+            "url": "https://amaze.org",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "Grief Resources：面向幼童的哀伤与死亡主题绘本/视频工具包",
+        "url": "https://sesameworkshop.org/topics/grief/",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "工具",
+        "platform": "官网",
+        "lang": "西英双语",
+        "secondaryTags": [
+          "兼:社会情感"
+        ],
+        "rawText": "芝麻街工作室：Grief Resources：面向幼童的哀伤与死亡主题绘本/视频工具包",
+        "segments": [
+          {
+            "type": "text",
+            "text": "芝麻街工作室："
+          },
+          {
+            "type": "link",
+            "text": "Grief Resources：面向幼童的哀伤与死亡主题绘本/视频工具包",
+            "url": "https://sesameworkshop.org/topics/grief/",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
         "name": "性别差异真的存在吗？",
         "url": "http://mp.weixin.qq.com/s/ep69NCRGcaWAtK6zikOgEQ",
         "archiveUrl": null,
         "status": "listed",
         "mediaType": "课程",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [],
         "rawText": "性别差异真的存在吗？",
         "segments": [
@@ -362,6 +632,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "课程",
         "platform": "蜂窝",
+        "lang": null,
         "secondaryTags": [],
         "rawText": "男生女生有什么不同【一堂课】",
         "segments": [
@@ -382,6 +653,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "视频",
         "platform": null,
+        "lang": null,
         "secondaryTags": [],
         "rawText": "一分钟性教育视频",
         "segments": [
@@ -402,6 +674,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "文章",
         "platform": "知乎",
+        "lang": null,
         "secondaryTags": [],
         "rawText": "如何给孩子进行性教育（分年龄、简单可操作）",
         "segments": [
@@ -422,6 +695,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "文章",
         "platform": null,
+        "lang": null,
         "secondaryTags": [],
         "rawText": "如何回答孩子“我从哪里来”（点击会出现原网址链接，再点“继续浏览”即可）",
         "segments": [
@@ -446,6 +720,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "视频",
         "platform": "腾讯视频",
+        "lang": null,
         "secondaryTags": [],
         "rawText": "我的青春期（2min 动画片）",
         "segments": [
@@ -491,6 +766,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "课程",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [
           "兼:解决问题能力"
         ],
@@ -522,6 +798,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "视频",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [
           "兼:解决问题能力"
         ],
@@ -547,6 +824,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "游戏",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [
           "兼:乐学善学"
         ],
@@ -568,6 +846,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "游戏",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [
           "兼:人文素养"
         ],
@@ -577,6 +856,80 @@ const MATERIAL_SECTIONS = [
             "type": "link",
             "text": "玩·画",
             "url": "http://mp.weixin.qq.com/s/e7OxbC98FoHhtexXtKuaEA",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "The Tinkering Studio：低成本动手造物与科学探究项目库",
+        "url": "https://www.exploratorium.edu/tinkering/projects",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "课程",
+        "platform": "Exploratorium",
+        "lang": "英文",
+        "secondaryTags": [
+          "兼:解决问题能力"
+        ],
+        "rawText": "旧金山探索馆：The Tinkering Studio：低成本动手造物与科学探究项目库",
+        "segments": [
+          {
+            "type": "text",
+            "text": "旧金山探索馆："
+          },
+          {
+            "type": "link",
+            "text": "The Tinkering Studio：低成本动手造物与科学探究项目库",
+            "url": "https://www.exploratorium.edu/tinkering/projects",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "Scratch：儿童图形化创意编程与故事制作平台",
+        "url": "https://scratch.mit.edu/",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "工具",
+        "platform": "MIT",
+        "lang": "多语种",
+        "secondaryTags": [
+          "兼:解决问题能力"
+        ],
+        "rawText": "MIT 媒体实验室：Scratch：儿童图形化创意编程与故事制作平台",
+        "segments": [
+          {
+            "type": "text",
+            "text": "MIT 媒体实验室："
+          },
+          {
+            "type": "link",
+            "text": "Scratch：儿童图形化创意编程与故事制作平台",
+            "url": "https://scratch.mit.edu/",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "The Edible Schoolyard Project：菜园种植与厨房劳动开源教案库",
+        "url": "https://edibleschoolyard.org/curriculum",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "课程",
+        "platform": "官网",
+        "lang": "英文",
+        "secondaryTags": [
+          "兼:营养与体格发展"
+        ],
+        "rawText": "The Edible Schoolyard Project：菜园种植与厨房劳动开源教案库",
+        "segments": [
+          {
+            "type": "link",
+            "text": "The Edible Schoolyard Project：菜园种植与厨房劳动开源教案库",
+            "url": "https://edibleschoolyard.org/curriculum",
             "archiveUrl": null
           }
         ],
@@ -610,6 +963,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "视频",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [
           "兼:解决问题能力"
         ],
@@ -631,6 +985,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "视频",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [
           "兼:解决问题能力"
         ],
@@ -656,6 +1011,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "工具",
         "platform": "石墨文档",
+        "lang": null,
         "secondaryTags": [
           "兼:自我认知"
         ],
@@ -665,6 +1021,54 @@ const MATERIAL_SECTIONS = [
             "type": "link",
             "text": "超能力卡大合集",
             "url": "https://shimo.im/doc/CaM71NAjWJQjb9VH",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "Thinking Routines Toolbox（思维惯例工具箱）",
+        "url": "https://pz.harvard.edu/thinking-routines",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "工具",
+        "platform": "哈佛",
+        "lang": "英文",
+        "secondaryTags": [
+          "兼:解决问题能力"
+        ],
+        "rawText": "哈佛 Project Zero：Thinking Routines Toolbox（思维惯例工具箱）",
+        "segments": [
+          {
+            "type": "text",
+            "text": "哈佛 Project Zero："
+          },
+          {
+            "type": "link",
+            "text": "Thinking Routines Toolbox（思维惯例工具箱）",
+            "url": "https://pz.harvard.edu/thinking-routines",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "TED-Ed：全球教师与动画师共创的启发式微课库",
+        "url": "https://ed.ted.com",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "视频",
+        "platform": "TED",
+        "lang": "多语种",
+        "secondaryTags": [
+          "兼:基础课程"
+        ],
+        "rawText": "TED-Ed：全球教师与动画师共创的启发式微课库",
+        "segments": [
+          {
+            "type": "link",
+            "text": "TED-Ed：全球教师与动画师共创的启发式微课库",
+            "url": "https://ed.ted.com",
             "archiveUrl": null
           }
         ],
@@ -698,6 +1102,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "课程",
         "platform": "蜂窝",
+        "lang": null,
         "secondaryTags": [
           "兼:乐学善学"
         ],
@@ -723,6 +1128,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "课程",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [],
         "rawText": "一年级一学期数学",
         "segments": [
@@ -730,6 +1136,74 @@ const MATERIAL_SECTIONS = [
             "type": "link",
             "text": "一年级一学期数学",
             "url": "http://mp.weixin.qq.com/s/6_eWEJIJ-KSB4oAah9rQ1w",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "Khan Academy（可汗学院）：免费 K-12 全学科自学课程",
+        "url": "https://www.khanacademy.org",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "课程",
+        "platform": "官网",
+        "lang": "多语种",
+        "secondaryTags": [
+          "兼:乐学善学"
+        ],
+        "rawText": "Khan Academy（可汗学院）：免费 K-12 全学科自学课程",
+        "segments": [
+          {
+            "type": "link",
+            "text": "Khan Academy（可汗学院）：免费 K-12 全学科自学课程",
+            "url": "https://www.khanacademy.org",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "PhET Interactive Simulations：物理/化学/数学互动仿真实验",
+        "url": "https://phet.colorado.edu/",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "工具",
+        "platform": "CU Boulder",
+        "lang": "多语种",
+        "secondaryTags": [
+          "兼:动手与劳动"
+        ],
+        "rawText": "科罗拉多大学：PhET Interactive Simulations：物理/化学/数学互动仿真实验",
+        "segments": [
+          {
+            "type": "text",
+            "text": "科罗拉多大学："
+          },
+          {
+            "type": "link",
+            "text": "PhET Interactive Simulations：物理/化学/数学互动仿真实验",
+            "url": "https://phet.colorado.edu/",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "国家中小学智慧教育平台：官方免费基础教育数字课程库",
+        "url": "https://basic.smartedu.cn/",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "课程",
+        "platform": "官网",
+        "lang": null,
+        "secondaryTags": [],
+        "rawText": "国家中小学智慧教育平台：官方免费基础教育数字课程库",
+        "segments": [
+          {
+            "type": "link",
+            "text": "国家中小学智慧教育平台：官方免费基础教育数字课程库",
+            "url": "https://basic.smartedu.cn/",
             "archiveUrl": null
           }
         ],
@@ -763,6 +1237,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "课程",
         "platform": "蜂窝",
+        "lang": null,
         "secondaryTags": [],
         "rawText": "蜂窝：音乐主题课",
         "segments": [
@@ -782,6 +1257,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "课程",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [],
         "rawText": "家庭音乐会",
         "segments": [
@@ -801,6 +1277,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "视频",
         "platform": "B站",
+        "lang": null,
         "secondaryTags": [],
         "rawText": "TED演讲：自然美与感恩",
         "segments": [
@@ -824,6 +1301,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "绘本",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [
           "兼:语言能力"
         ],
@@ -833,6 +1311,102 @@ const MATERIAL_SECTIONS = [
             "type": "link",
             "text": "秋天",
             "url": "http://mp.weixin.qq.com/s/g8_5RhgP2DrFo5MmXByW2Q",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "Tate Kids：艺术游戏、手工创意与名画探索",
+        "url": "https://www.tate.org.uk/kids",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "游戏",
+        "platform": "Tate",
+        "lang": "英文",
+        "secondaryTags": [
+          "兼:动手与劳动"
+        ],
+        "rawText": "泰特美术馆：Tate Kids：艺术游戏、手工创意与名画探索",
+        "segments": [
+          {
+            "type": "text",
+            "text": "泰特美术馆："
+          },
+          {
+            "type": "link",
+            "text": "Tate Kids：艺术游戏、手工创意与名画探索",
+            "url": "https://www.tate.org.uk/kids",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "Chrome Music Lab：零门槛互动音乐实验工具",
+        "url": "https://musiclab.chromeexperiments.com/",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "工具",
+        "platform": "Google",
+        "lang": "英文",
+        "secondaryTags": [],
+        "rawText": "Google：Chrome Music Lab：零门槛互动音乐实验工具",
+        "segments": [
+          {
+            "type": "text",
+            "text": "Google："
+          },
+          {
+            "type": "link",
+            "text": "Chrome Music Lab：零门槛互动音乐实验工具",
+            "url": "https://musiclab.chromeexperiments.com/",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "NGA Education：儿童艺术互动与教师教案库",
+        "url": "https://www.nga.gov/education.html",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "课程",
+        "platform": "NGA",
+        "lang": "英文",
+        "secondaryTags": [],
+        "rawText": "美国国家美术馆：NGA Education：儿童艺术互动与教师教案库",
+        "segments": [
+          {
+            "type": "text",
+            "text": "美国国家美术馆："
+          },
+          {
+            "type": "link",
+            "text": "NGA Education：儿童艺术互动与教师教案库",
+            "url": "https://www.nga.gov/education.html",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "故宫博物院青少网站：传统文化、古建科普与互动手账",
+        "url": "https://young.dpm.org.cn",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "课程",
+        "platform": "故宫",
+        "lang": null,
+        "secondaryTags": [
+          "兼:爱国意识"
+        ],
+        "rawText": "故宫博物院青少网站：传统文化、古建科普与互动手账",
+        "segments": [
+          {
+            "type": "link",
+            "text": "故宫博物院青少网站：传统文化、古建科普与互动手账",
+            "url": "https://young.dpm.org.cn",
             "archiveUrl": null
           }
         ],
@@ -866,6 +1440,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "文章",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [],
         "rawText": "张守礼：0-18岁阅读发展路径",
         "segments": [
@@ -889,6 +1464,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "课程",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [
           "兼:社会情感"
         ],
@@ -914,6 +1490,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "课程",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [
           "兼:人文素养"
         ],
@@ -939,6 +1516,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "课程",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [
           "兼:社会情感"
         ],
@@ -960,6 +1538,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "课程",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [],
         "rawText": "如何给孩子上一堂绘本阅读课：《家》",
         "segments": [
@@ -979,6 +1558,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "课程",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [],
         "rawText": "石头汤：绘本课",
         "segments": [
@@ -1002,6 +1582,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "绘本",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [
           "兼:人文素养"
         ],
@@ -1011,6 +1592,78 @@ const MATERIAL_SECTIONS = [
             "type": "link",
             "text": "男孩的宇宙",
             "url": "http://mp.weixin.qq.com/s/07yBs21menuV7pQVsPuyUA",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "StoryWeaver：开源多语种儿童绘本共读与翻译平台",
+        "url": "https://storyweaver.org.in",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "绘本",
+        "platform": "官网",
+        "lang": "多语种",
+        "secondaryTags": [],
+        "rawText": "Pratham Books：StoryWeaver：开源多语种儿童绘本共读与翻译平台",
+        "segments": [
+          {
+            "type": "text",
+            "text": "Pratham Books："
+          },
+          {
+            "type": "link",
+            "text": "StoryWeaver：开源多语种儿童绘本共读与翻译平台",
+            "url": "https://storyweaver.org.in",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "Literacy Cloud：免费儿童绘本与阅读教学视频库",
+        "url": "https://literacycloud.org",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "绘本",
+        "platform": "官网",
+        "lang": "多语种",
+        "secondaryTags": [],
+        "rawText": "Room to Read：Literacy Cloud：免费儿童绘本与阅读教学视频库",
+        "segments": [
+          {
+            "type": "text",
+            "text": "Room to Read："
+          },
+          {
+            "type": "link",
+            "text": "Literacy Cloud：免费儿童绘本与阅读教学视频库",
+            "url": "https://literacycloud.org",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "Storyline Online：演员朗读英文经典绘本与配套活动指南",
+        "url": "https://storylineonline.net",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "视频",
+        "platform": "官网",
+        "lang": "英文",
+        "secondaryTags": [],
+        "rawText": "SAG-AFTRA Foundation：Storyline Online：演员朗读英文经典绘本与配套活动指南",
+        "segments": [
+          {
+            "type": "text",
+            "text": "SAG-AFTRA Foundation："
+          },
+          {
+            "type": "link",
+            "text": "Storyline Online：演员朗读英文经典绘本与配套活动指南",
+            "url": "https://storylineonline.net",
             "archiveUrl": null
           }
         ],
@@ -1044,6 +1697,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "工作坊",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [
           "兼:社会情感"
         ],
@@ -1099,6 +1753,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "绘本",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [
           "兼:语言能力"
         ],
@@ -1108,6 +1763,54 @@ const MATERIAL_SECTIONS = [
             "type": "link",
             "text": "职业",
             "url": "http://mp.weixin.qq.com/s/LKGdjPTLqSREUaYKgzaOAg",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "Child Mind Institute：儿童青少年心理健康与情绪管理资料库",
+        "url": "https://childmind.org/resources/",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "文章",
+        "platform": "官网",
+        "lang": "英文",
+        "secondaryTags": [
+          "兼:生命教育"
+        ],
+        "rawText": "Child Mind Institute：儿童青少年心理健康与情绪管理资料库",
+        "segments": [
+          {
+            "type": "link",
+            "text": "Child Mind Institute：儿童青少年心理健康与情绪管理资料库",
+            "url": "https://childmind.org/resources/",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "RULER Approach：情绪识别与自我调节框架",
+        "url": "https://rulerapproach.org/",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "工具",
+        "platform": "耶鲁",
+        "lang": "英文",
+        "secondaryTags": [
+          "兼:社会情感"
+        ],
+        "rawText": "耶鲁情商中心：RULER Approach：情绪识别与自我调节框架",
+        "segments": [
+          {
+            "type": "text",
+            "text": "耶鲁情商中心："
+          },
+          {
+            "type": "link",
+            "text": "RULER Approach：情绪识别与自我调节框架",
+            "url": "https://rulerapproach.org/",
             "archiveUrl": null
           }
         ],
@@ -1141,6 +1844,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "文章",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [
           "兼:生命教育"
         ],
@@ -1162,6 +1866,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "文章",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [
           "兼:国际理解"
         ],
@@ -1183,6 +1888,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "课程",
         "platform": "石墨文档",
+        "lang": null,
         "secondaryTags": [],
         "rawText": "董祈奇：红绿灯",
         "segments": [
@@ -1206,6 +1912,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "课程",
         "platform": "石墨文档",
+        "lang": null,
         "secondaryTags": [
           "兼:解决问题能力"
         ],
@@ -1231,6 +1938,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "课程",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [],
         "rawText": "蜂窝：通过互联网一起探讨“友情”，TA们知道了如何与现实中的朋友相处",
         "segments": [
@@ -1254,6 +1962,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "视频",
         "platform": "微博",
+        "lang": null,
         "secondaryTags": [],
         "rawText": "泰国公益广告：弄脏衣服的孩子",
         "segments": [
@@ -1273,6 +1982,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "视频",
         "platform": "B站",
+        "lang": null,
         "secondaryTags": [],
         "rawText": "你的世界我不懂，但我知道我爱你：head over heel头朝下的生活",
         "segments": [
@@ -1296,6 +2006,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "视频",
         "platform": "优酷",
+        "lang": null,
         "secondaryTags": [
           "兼:解决问题能力"
         ],
@@ -1321,6 +2032,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "游戏",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [],
         "rawText": "几个游戏",
         "segments": [
@@ -1328,6 +2040,74 @@ const MATERIAL_SECTIONS = [
             "type": "link",
             "text": "几个游戏",
             "url": "http://mp.weixin.qq.com/s/DswPxUidSmgdUz3ZCnLc-A",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "Greater Good in Education：社会情感学习课堂练习与活动库",
+        "url": "https://ggie.berkeley.edu/",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "课程",
+        "platform": "伯克利",
+        "lang": "英文",
+        "secondaryTags": [],
+        "rawText": "UC Berkeley 大善科学中心：Greater Good in Education：社会情感学习课堂练习与活动库",
+        "segments": [
+          {
+            "type": "text",
+            "text": "UC Berkeley 大善科学中心："
+          },
+          {
+            "type": "link",
+            "text": "Greater Good in Education：社会情感学习课堂练习与活动库",
+            "url": "https://ggie.berkeley.edu/",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "CASEL Framework：国际通用社会情感学习五大核心能力框架",
+        "url": "https://casel.org/what-is-sel/the-casel-framework",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "工具",
+        "platform": "CASEL",
+        "lang": "英文",
+        "secondaryTags": [],
+        "rawText": "CASEL Framework：国际通用社会情感学习五大核心能力框架",
+        "segments": [
+          {
+            "type": "link",
+            "text": "CASEL Framework：国际通用社会情感学习五大核心能力框架",
+            "url": "https://casel.org/what-is-sel/the-casel-framework",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "Making Caring Common：共情力与品格培养家校资源",
+        "url": "https://mcc.gse.harvard.edu/",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "工具",
+        "platform": "哈佛",
+        "lang": "英文",
+        "secondaryTags": [],
+        "rawText": "哈佛教育学院：Making Caring Common：共情力与品格培养家校资源",
+        "segments": [
+          {
+            "type": "text",
+            "text": "哈佛教育学院："
+          },
+          {
+            "type": "link",
+            "text": "Making Caring Common：共情力与品格培养家校资源",
+            "url": "https://mcc.gse.harvard.edu/",
             "archiveUrl": null
           }
         ],
@@ -1361,6 +2141,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "工具",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [],
         "rawText": "“百度一下”就会搜索信息了？孩子需要知道更多搜索策略丨网络素养锦囊",
         "segments": [
@@ -1368,6 +2149,82 @@ const MATERIAL_SECTIONS = [
             "type": "link",
             "text": "“百度一下”就会搜索信息了？孩子需要知道更多搜索策略丨网络素养锦囊",
             "url": "http://mp.weixin.qq.com/s/neY9gQvQPut2YYdBOgx75g",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "Digital Citizenship Curriculum（K-12 数字公民课程）",
+        "url": "https://www.commonsense.org/education/digital-citizenship/curriculum",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "课程",
+        "platform": "官网",
+        "lang": "英文",
+        "secondaryTags": [
+          "兼:社会情感"
+        ],
+        "rawText": "Common Sense Education：Digital Citizenship Curriculum（K-12 数字公民课程）",
+        "segments": [
+          {
+            "type": "text",
+            "text": "Common Sense Education："
+          },
+          {
+            "type": "link",
+            "text": "Digital Citizenship Curriculum（K-12 数字公民课程）",
+            "url": "https://www.commonsense.org/education/digital-citizenship/curriculum",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "Checkology：信息核查与新闻素养虚拟课堂",
+        "url": "https://checkology.org",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "课程",
+        "platform": "官网",
+        "lang": "英文",
+        "secondaryTags": [],
+        "rawText": "News Literacy Project：Checkology：信息核查与新闻素养虚拟课堂",
+        "segments": [
+          {
+            "type": "text",
+            "text": "News Literacy Project："
+          },
+          {
+            "type": "link",
+            "text": "Checkology：信息核查与新闻素养虚拟课堂",
+            "url": "https://checkology.org",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "Day of AI：零基础 K-12 人工智能素养免费课程",
+        "url": "https://dayofai.org",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "课程",
+        "platform": "MIT",
+        "lang": "英文",
+        "secondaryTags": [
+          "兼:解决问题能力"
+        ],
+        "rawText": "MIT RAISE：Day of AI：零基础 K-12 人工智能素养免费课程",
+        "segments": [
+          {
+            "type": "text",
+            "text": "MIT RAISE："
+          },
+          {
+            "type": "link",
+            "text": "Day of AI：零基础 K-12 人工智能素养免费课程",
+            "url": "https://dayofai.org",
             "archiveUrl": null
           }
         ],
@@ -1393,9 +2250,81 @@ const MATERIAL_SECTIONS = [
         ]
       }
     ],
-    "items": [],
-    "subsections": [],
-    "emptyNote": "本议题暂无独立专属条，可优先参考以上标有 `兼:解决问题能力` 的条目：`学生制作自己村子的旅行指南`、`为什么有歧视`、`啊！设计`、`墙中洞`、`闭嘴，听别人说`、`作业答案网上一秒就找到了`"
+    "items": [
+      {
+        "name": "d.school Resources：K-12 设计思维方法卡与创意工具包",
+        "url": "https://dschool.stanford.edu/resources/",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "工具",
+        "platform": "斯坦福",
+        "lang": "英文",
+        "secondaryTags": [],
+        "rawText": "斯坦福设计学院：d.school Resources：K-12 设计思维方法卡与创意工具包",
+        "segments": [
+          {
+            "type": "text",
+            "text": "斯坦福设计学院："
+          },
+          {
+            "type": "link",
+            "text": "d.school Resources：K-12 设计思维方法卡与创意工具包",
+            "url": "https://dschool.stanford.edu/resources/",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "Design for Change（DFC）：全球儿童“I CAN”四步社会创新工具包",
+        "url": "https://www.dfcworld.com",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "工具",
+        "platform": "官网",
+        "lang": "多语种",
+        "secondaryTags": [
+          "兼:社会情感"
+        ],
+        "rawText": "Design for Change（DFC）：全球儿童“I CAN”四步社会创新工具包",
+        "segments": [
+          {
+            "type": "link",
+            "text": "Design for Change（DFC）：全球儿童“I CAN”四步社会创新工具包",
+            "url": "https://www.dfcworld.com",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "PBLWorks：项目式学习（PBL）设计与实施指南",
+        "url": "https://www.pblworks.org",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "课程",
+        "platform": "官网",
+        "lang": "英文",
+        "secondaryTags": [
+          "兼:乐学善学"
+        ],
+        "rawText": "Buck Institute for Education：PBLWorks：项目式学习（PBL）设计与实施指南",
+        "segments": [
+          {
+            "type": "text",
+            "text": "Buck Institute for Education："
+          },
+          {
+            "type": "link",
+            "text": "PBLWorks：项目式学习（PBL）设计与实施指南",
+            "url": "https://www.pblworks.org",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      }
+    ],
+    "subsections": []
   },
   {
     "id": "mat-13",
@@ -1412,11 +2341,78 @@ const MATERIAL_SECTIONS = [
             "text": "国家认同与社会责任。"
           }
         ]
+      },
+      {
+        "text": "交叉参考：`7. 人文素养` 中[故宫博物院青少网站](https://young.dpm.org.cn)（中华传统文化与历史认同，`兼:爱国意识`）。",
+        "segments": [
+          {
+            "type": "text",
+            "text": "交叉参考：`7. 人文素养` 中"
+          },
+          {
+            "type": "link",
+            "text": "故宫博物院青少网站",
+            "url": "https://young.dpm.org.cn",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "（中华传统文化与历史认同，`兼:爱国意识`）。"
+          }
+        ]
       }
     ],
-    "items": [],
-    "subsections": [],
-    "emptyNote": "暂无收录，待补充"
+    "items": [
+      {
+        "name": "Roots & Shoots（根与芽）：青年/儿童社区关怀与环境行动项目",
+        "url": "https://rootsandshoots.global/",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "工具",
+        "platform": "官网",
+        "lang": "多语种",
+        "secondaryTags": [
+          "兼:国际理解"
+        ],
+        "rawText": "珍·古道尔研究会：Roots & Shoots（根与芽）：青年/儿童社区关怀与环境行动项目",
+        "segments": [
+          {
+            "type": "text",
+            "text": "珍·古道尔研究会："
+          },
+          {
+            "type": "link",
+            "text": "Roots & Shoots（根与芽）：青年/儿童社区关怀与环境行动项目",
+            "url": "https://rootsandshoots.global/",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "Learning to Give：K-12 公益精神、社区服务与公民责任教案库",
+        "url": "https://www.learningtogive.org",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "课程",
+        "platform": "官网",
+        "lang": "英文",
+        "secondaryTags": [
+          "兼:社会情感"
+        ],
+        "rawText": "Learning to Give：K-12 公益精神、社区服务与公民责任教案库",
+        "segments": [
+          {
+            "type": "link",
+            "text": "Learning to Give：K-12 公益精神、社区服务与公民责任教案库",
+            "url": "https://www.learningtogive.org",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      }
+    ],
+    "subsections": []
   },
   {
     "id": "mat-14",
@@ -1433,11 +2429,92 @@ const MATERIAL_SECTIONS = [
             "text": "开放心态与国际理解视野。"
           }
         ]
+      },
+      {
+        "text": "交叉参考：`10. 社会情感`《外国人、聋人、以及多元视角的普世性》；`13. 爱国意识`《Roots & Shoots（根与芽）》。",
+        "segments": [
+          {
+            "type": "text",
+            "text": "交叉参考：`10. 社会情感`《外国人、聋人、以及多元视角的普世性》；`13. 爱国意识`《Roots & Shoots（根与芽）》。"
+          }
+        ]
       }
     ],
-    "items": [],
-    "subsections": [],
-    "emptyNote": "暂无独立条目，可参考 `10. 社会情感` 中的《外国人、聋人、以及多元视角的普世性》"
+    "items": [
+      {
+        "name": "The World's Largest Lesson：联合国可持续发展目标（SDGs）开源教案与动画",
+        "url": "https://worldslargestlesson.globalgoals.org/",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "课程",
+        "platform": "UNICEF/UNESCO",
+        "lang": "多语种",
+        "secondaryTags": [
+          "兼:解决问题能力"
+        ],
+        "rawText": "The World's Largest Lesson：联合国可持续发展目标（SDGs）开源教案与动画",
+        "segments": [
+          {
+            "type": "link",
+            "text": "The World's Largest Lesson：联合国可持续发展目标（SDGs）开源教案与动画",
+            "url": "https://worldslargestlesson.globalgoals.org/",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "Dollar Street：用照片看全球不同收入家庭的真实日常",
+        "url": "https://www.gapminder.org/dollar-street/",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "工具",
+        "platform": "官网",
+        "lang": "英文",
+        "secondaryTags": [
+          "兼:社会情感"
+        ],
+        "rawText": "Gapminder：Dollar Street：用照片看全球不同收入家庭的真实日常",
+        "segments": [
+          {
+            "type": "text",
+            "text": "Gapminder："
+          },
+          {
+            "type": "link",
+            "text": "Dollar Street：用照片看全球不同收入家庭的真实日常",
+            "url": "https://www.gapminder.org/dollar-street/",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "Global Citizenship Education（全球公民与和平教育资源）",
+        "url": "https://www.unesco.org/en/global-citizenship-peace-education",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": "工具",
+        "platform": "UNESCO",
+        "lang": "英文",
+        "secondaryTags": [],
+        "rawText": "联合国教科文组织：Global Citizenship Education（全球公民与和平教育资源）",
+        "segments": [
+          {
+            "type": "text",
+            "text": "联合国教科文组织："
+          },
+          {
+            "type": "link",
+            "text": "Global Citizenship Education（全球公民与和平教育资源）",
+            "url": "https://www.unesco.org/en/global-citizenship-peace-education",
+            "archiveUrl": null
+          }
+        ],
+        "children": []
+      }
+    ],
+    "subsections": []
   },
   {
     "id": "mat-15",
@@ -1464,6 +2541,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "文章",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [],
         "rawText": "李玉贵：我在大陆上课很紧张，因为这里见不得冷场|独家",
         "segments": [
@@ -1487,6 +2565,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "文章",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [],
         "rawText": "美国小学老师的一天是怎么过的",
         "segments": [
@@ -1506,6 +2585,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "文章",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [],
         "rawText": "华德福：如何进行儿童观察",
         "segments": [
@@ -1529,6 +2609,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "文章",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [],
         "rawText": "华德福：Sally谈治疗艺术",
         "segments": [
@@ -1552,6 +2633,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "文章",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [],
         "rawText": "华德福：课堂管理观察笔记",
         "segments": [
@@ -1571,6 +2653,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "文章",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [
           "兼:语言能力"
         ],
@@ -1592,6 +2675,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "工作坊",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [],
         "rawText": "希子：滋养童年工作坊",
         "segments": [
@@ -1615,6 +2699,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "工作坊",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [
           "兼:语言能力"
         ],
@@ -1636,6 +2721,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "工作坊",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [],
         "rawText": "Vbus：应用戏剧新公益体验式工作坊",
         "segments": [
@@ -1655,6 +2741,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "工作坊",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [],
         "rawText": "恭明：共生舞",
         "segments": [
@@ -1674,6 +2761,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "工作坊",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [],
         "rawText": "恭明：协作与教学工作坊",
         "segments": [
@@ -1697,6 +2785,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "工作坊",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [],
         "rawText": "恭明：协作与教学工作坊vol2-2角色扮演",
         "segments": [
@@ -1716,6 +2805,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "工作坊",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [],
         "rawText": "恭明：协作与教学工作坊vol2-1激活课堂",
         "segments": [
@@ -1739,6 +2829,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "工作坊",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [],
         "rawText": "恭明：合木第二期",
         "segments": [
@@ -1758,6 +2849,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "工作坊",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [],
         "rawText": "协作与教学工作坊",
         "segments": [
@@ -1777,6 +2869,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "工作坊",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [
           "兼:人文素养"
         ],
@@ -1802,6 +2895,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "视频",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [],
         "rawText": "爱思：师说合集",
         "segments": [
@@ -1852,6 +2946,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "文章",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [],
         "rawText": "王晓峰：面对新教育，家长该如何选择",
         "segments": [
@@ -1875,6 +2970,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "文章",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [],
         "rawText": "梁晓燕：我们在什么样的教育局势下再谈支教",
         "segments": [
@@ -1898,6 +2994,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "文章",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [],
         "rawText": "陈慕天：改造课本",
         "segments": [
@@ -1917,6 +3014,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "视频",
         "platform": "B站",
+        "lang": null,
         "secondaryTags": [],
         "rawText": "你所不了解的西方故事第二集教育",
         "segments": [
@@ -1940,6 +3038,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "视频",
         "platform": "B站",
+        "lang": null,
         "secondaryTags": [],
         "rawText": "纪录片：教育能改变吗？",
         "segments": [
@@ -1963,6 +3062,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "视频",
         "platform": "B站",
+        "lang": null,
         "secondaryTags": [],
         "rawText": "盗火者：中国教育改革调查",
         "segments": [
@@ -1986,6 +3086,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "视频",
         "platform": "豆瓣",
+        "lang": null,
         "secondaryTags": [],
         "rawText": "教育电影：豆列",
         "segments": [
@@ -2030,6 +3131,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "文章",
         "platform": null,
+        "lang": null,
         "secondaryTags": [],
         "rawText": "7-12岁儿童心理发展：你的N岁孩子",
         "segments": [
@@ -2053,6 +3155,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "文章",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [],
         "rawText": "家长-孩子关系模式",
         "segments": [
@@ -2072,6 +3175,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "视频",
         "platform": "B站",
+        "lang": null,
         "secondaryTags": [],
         "rawText": "理解父母对自己的付出，泰国出走女孩",
         "segments": [
@@ -2095,6 +3199,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "视频",
         "platform": "B站",
+        "lang": null,
         "secondaryTags": [],
         "rawText": "泰国广告片：先别着急骂孩子",
         "segments": [
@@ -2118,6 +3223,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "游戏",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [],
         "rawText": "亲子游戏",
         "segments": [
@@ -2158,6 +3264,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "文章",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [],
         "rawText": "ev论坛：乡村夏令营干货汇总",
         "segments": [
@@ -2181,6 +3288,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "课程",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [],
         "rawText": "EV：夏令营一日课程",
         "segments": [
@@ -2204,6 +3312,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "工作坊",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [],
         "rawText": "夏令营一日体验",
         "segments": [
@@ -2223,6 +3332,7 @@ const MATERIAL_SECTIONS = [
         "status": "listed",
         "mediaType": "工具",
         "platform": "公众号",
+        "lang": null,
         "secondaryTags": [],
         "rawText": "EXCEL",
         "segments": [

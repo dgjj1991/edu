@@ -22,6 +22,7 @@ function getSearchableText(item) {
     item.groupTag || '',
     item.mediaType || '',
     item.platform || '',
+    item.lang || '',
     ...(item.secondaryTags || []),
     ...(item.tags || [])
   ];
@@ -117,6 +118,9 @@ function renderItemBadges(item) {
   const badges = [];
   if (item.mediaType) {
     badges.push(`<span class="inline-block text-[10px] px-1.5 py-0.5 rounded bg-teal-50 text-teal-700 border border-teal-200 ml-1.5 align-middle font-medium">${escapeHtml(item.mediaType)}</span>`);
+  }
+  if (item.lang) {
+    badges.push(`<span class="inline-block text-[10px] px-1.5 py-0.5 rounded bg-indigo-50 text-indigo-700 border border-indigo-200 ml-1.5 align-middle">${escapeHtml(item.lang)}</span>`);
   }
   if (item.isStar) {
     badges.push(`<span class="inline-block text-[10px] px-1.5 py-0.5 rounded bg-amber-50 text-amber-700 border border-amber-200 ml-1.5 align-middle font-medium">⭐ 重点</span>`);
