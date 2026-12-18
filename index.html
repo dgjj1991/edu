@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>一伙人教育资源库｜教育素材课程与公益项目目录</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased min-h-screen">
+
+  <!-- 顶部主导航 -->
+  <header class="weilan-navbar sticky top-0 z-40 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 h-14 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-3 min-w-0">
+        <a href="javascript:void(0)" onclick="window.scrollTo({top:0,behavior:'smooth'})" class="flex items-center gap-2 font-bold text-base md:text-lg tracking-wide text-white no-underline shrink-0">
+          <span class="w-8 h-8 rounded bg-white text-[#49a5de] flex items-center justify-center font-extrabold text-sm">库</span>
+          <span class="truncate">一伙人教育资源库</span>
+        </a>
+        <span class="hidden lg:inline-block text-xs text-white/85 border-l border-white/30 pl-3 truncate">
+          教育素材与课程 · 教育 NGO 与公益项目目录
+        </span>
+      </div>
+
+      <div class="flex items-center gap-2.5 shrink-0">
+        <div class="relative hidden sm:block w-56 md:w-64">
+          <input
+            id="searchInput"
+            type="text"
+            placeholder="搜绘本、课程、NGO、关键词..."
+            oninput="onSearchInput(this.value)"
+            class="w-full pl-3 pr-7 py-1.5 text-xs rounded bg-white/95 text-slate-800 placeholder-slate-400 focus:outline-none"
+          />
+          <button
+            id="clearSearchBtn"
+            onclick="clearSearch()"
+            class="hidden absolute right-2 top-1.5 text-xs text-slate-400 hover:text-slate-600"
+            title="清除搜索"
+          >✕</button>
+        </div>
+
+        <a
+          id="backHomeLink"
+          href="https://yihuoren.junjie.live"
+          class="text-xs px-3 py-1.5 rounded bg-white text-[#49a5de] font-semibold hover:bg-white/90 no-underline shrink-0"
+        >← 返回一伙人社区</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- 二级库切换导航 -->
+  <nav class="weilan-appnav sticky top-14 z-30">
+    <div class="max-w-7xl mx-auto px-4 flex items-center gap-5 overflow-x-auto text-sm">
+      <button onclick="setLibrary('ALL')" data-lib="ALL" class="lib-tab active py-2.5 whitespace-nowrap cursor-pointer">
+        🌐 全部资源合集 <span id="tabCountAll" class="text-[11px] font-normal opacity-80"></span>
+      </button>
+      <button onclick="setLibrary('material')" data-lib="material" class="lib-tab py-2.5 whitespace-nowrap text-[var(--muted-foreground)] hover:text-[#49a5de] cursor-pointer">
+        📚 教育素材与课程库 <span id="tabCountMat" class="text-[11px] font-normal opacity-80"></span>
+      </button>
+      <button onclick="setLibrary('ngo')" data-lib="ngo" class="lib-tab py-2.5 whitespace-nowrap text-[var(--muted-foreground)] hover:text-[#49a5de] cursor-pointer">
+        🏛️ 教育 NGO 机构目录 <span id="tabCountNgo" class="text-[11px] font-normal opacity-80"></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- 移动端搜索与目录快捷条 -->
+  <div class="bg-[var(--card)] border-b border-[var(--border)] px-4 py-2.5 flex items-center gap-2 lg:hidden">
+    <div class="relative flex-1">
+      <input
+        id="mobileSearchInput"
+        type="text"
+        placeholder="搜绘本、课程、NGO、关键词..."
+        oninput="onSearchInput(this.value)"
+        class="w-full pl-3 pr-7 py-1.5 text-xs rounded border border-[var(--border)] bg-[var(--background)] focus:outline-none focus:border-[#49a5de]"
+      />
+      <button
+        id="mobileClearSearchBtn"
+        onclick="clearSearch()"
+        class="hidden absolute right-2 top-1.5 text-xs text-slate-400"
+      >✕</button>
+    </div>
+    <button
+      onclick="toggleMobileToc()"
+      class="px-2.5 py-1.5 text-xs rounded border border-[#49a5de] text-[#49a5de] bg-[#49a5de]/5 font-medium shrink-0"
+    >📑 目录导航</button>
+  </div>
+
+  <!-- 移动端折叠目录抽屉 -->
+  <div id="mobileTocDrawer" class="hidden lg:hidden bg-[var(--card)] border-b border-[var(--border)] px-4 py-3 max-h-80 overflow-y-auto">
+    <div class="flex items-center justify-between mb-2 text-xs font-bold">
+      <span>目录索引</span>
+      <button onclick="toggleMobileToc()" class="text-[var(--muted-foreground)]">收起 ✕</button>
+    </div>
+    <div id="mobileTocList" class="space-y-1 text-xs"></div>
+  </div>
+
+  <!-- 主体容器 -->
+  <div class="max-w-7xl mx-auto px-4 py-5">
+
+    <!-- 顶部收录提示与统计栏 -->
+    <section class="panel mb-5">
+      <div class="panel-heading">
+        <div class="flex items-center gap-2 flex-wrap">
+          <span>📚 收录说明与查阅提示</span>
+          <span id="totalStatsBadge" class="text-xs font-normal text-[#49a5de] bg-[#49a5de]/10 px-2 py-0.5 rounded"></span>
+        </div>
+        <button onclick="togglePreface()" id="prefaceToggleBtn" class="text-xs font-normal text-[var(--muted-foreground)] hover:text-[#49a5de]">收起</button>
+      </div>
+      <div id="prefaceBody" class="panel-body space-y-2 text-xs leading-relaxed text-[var(--foreground)]">
+        <div id="prefaceLines" class="space-y-1.5"></div>
+        <div id="statusBarWrapper" class="pt-2.5 mt-2.5 border-t border-dashed border-[var(--border)] flex flex-wrap items-center justify-between gap-2">
+          <div class="flex flex-wrap items-center gap-1.5" id="statusFilterBar">
+            <button onclick="setStatusFilter('ALL')" data-status="ALL" class="status-btn chip-active px-2.5 py-1 rounded border border-[var(--border)]">全部条目</button>
+            <button onclick="setStatusFilter('listed')" data-status="listed" class="status-btn px-2.5 py-1 rounded border border-[var(--border)]">正常收录</button>
+            <button onclick="setStatusFilter('active')" data-status="active" class="status-btn hidden px-2.5 py-1 rounded border border-[var(--border)]">已核实活跃</button>
+            <button onclick="setStatusFilter('archived')" data-status="archived" class="status-btn px-2.5 py-1 rounded border border-[var(--border)]">原标注已停办 / 失效</button>
+          </div>
+          <span id="filterSummary" class="text-[11px] text-[var(--muted-foreground)]"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 双栏主体：左目录树 + 右高密度条目列表 -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+
+      <!-- 左侧吸顶目录树 -->
+      <aside class="hidden lg:block lg:col-span-3 sticky top-28">
+        <div class="panel mb-0">
+          <div class="panel-heading">
+            <span>📑 分类目录（TOC）</span>
+            <span class="text-[11px] font-normal text-[var(--muted-foreground)]">点击跳转</span>
+          </div>
+          <nav id="desktopTocList" class="p-3 max-h-[calc(100vh-160px)] overflow-y-auto space-y-1 text-xs"></nav>
+        </div>
+      </aside>
+
+      <!-- 右侧正文目录 -->
+      <main id="directoryContent" class="lg:col-span-9 space-y-5 min-w-0"></main>
+
+    </div>
+
+    <!-- 页脚 -->
+    <footer class="panel mt-6 mb-2">
+      <div class="panel-body flex flex-wrap items-center justify-between gap-3 text-xs text-[var(--muted-foreground)]">
+        <div class="flex flex-wrap items-center gap-4">
+          <a href="https://yihuoren.junjie.live" class="text-[#49a5de] hover:underline font-medium">← 回到一伙人社区</a>
+          <span>底稿整合：《一起来添加教育素材》 · 新阅读实验室《Education NGOs》</span>
+        </div>
+        <button onclick="window.scrollTo({top:0,behavior:'smooth'})" class="text-[#49a5de] hover:underline">↑ 回到顶部</button>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="./data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
