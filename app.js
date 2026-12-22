@@ -449,14 +449,9 @@ function renderHomeView() {
       <div class="panel-body space-y-3 text-xs md:text-[13px] leading-relaxed text-[var(--foreground)]">
         ${HOME_DATA.paragraphs.map(p => `<p>${formatInlineArchiveLinks(p)}</p>`).join('')}
         <div class="pt-2 border-t border-dashed border-[var(--border)] flex flex-wrap items-center justify-between gap-2.5">
-          <div class="flex flex-wrap items-center gap-2">
-            <button onclick="setLibrary('ALL')" class="px-3 py-1.5 rounded bg-[#49a5de] text-white text-xs font-semibold hover:bg-[#3a94cc] cursor-pointer">
-              🌐 浏览全部 ${totalCount} 条资源
-            </button>
-            <button onclick="openIndexModal()" class="px-3 py-1.5 rounded border border-[#49a5de]/40 text-[#1d6fa5] bg-[#f2f8ff] hover:bg-[#e5f2ff] text-xs font-medium cursor-pointer">
-              📋 打开教育 NGO 机构总索引 (${typeof NGO_INDEX !== 'undefined' ? NGO_INDEX.length : 0})
-            </button>
-          </div>
+          <button onclick="setLibrary('ALL')" class="px-3 py-1.5 rounded bg-[#49a5de] text-white text-xs font-semibold hover:bg-[#3a94cc] cursor-pointer">
+            🌐 浏览全部 ${totalCount} 条资源
+          </button>
           <div class="flex flex-wrap items-center gap-1.5 text-[11px] text-[var(--muted-foreground)]">
             <span>热门直达检索：</span>
             ${quickTags.map(t => `<button onclick="quickSearch('${t}')" class="px-2 py-0.5 rounded border border-[var(--border)] bg-[var(--background)] hover:border-[#49a5de] hover:text-[#49a5de] cursor-pointer">${t}</button>`).join('')}
