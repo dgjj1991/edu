@@ -12,7 +12,7 @@
   <header class="weilan-navbar sticky top-0 z-40 shadow-sm">
     <div class="max-w-7xl mx-auto px-4 h-14 flex items-center justify-between gap-3">
       <div class="flex items-center gap-3 min-w-0">
-        <a href="javascript:void(0)" onclick="window.scrollTo({top:0,behavior:'smooth'})" class="flex items-center gap-2 font-bold text-base md:text-lg tracking-wide text-white no-underline shrink-0">
+        <a href="javascript:void(0)" onclick="setLibrary('HOME');window.scrollTo({top:0,behavior:'smooth'})" class="flex items-center gap-2 font-bold text-base md:text-lg tracking-wide text-white no-underline shrink-0">
           <span class="w-8 h-8 rounded bg-white text-[#49a5de] flex items-center justify-center font-extrabold text-sm">库</span>
           <span class="truncate">一伙人教育资源库</span>
         </a>
@@ -50,8 +50,8 @@
   <!-- 二级库切换导航 -->
   <nav class="weilan-appnav sticky top-14 z-30">
     <div class="max-w-7xl mx-auto px-4 flex items-center gap-5 overflow-x-auto text-sm">
-      <button onclick="setLibrary('ALL')" data-lib="ALL" class="lib-tab active py-2.5 whitespace-nowrap cursor-pointer">
-        🌐 全部资源合集 <span id="tabCountAll" class="text-[11px] font-normal opacity-80"></span>
+      <button onclick="setLibrary('HOME')" data-lib="HOME" class="lib-tab active py-2.5 whitespace-nowrap cursor-pointer">
+        🏠 首页
       </button>
       <button onclick="setLibrary('material')" data-lib="material" class="lib-tab py-2.5 whitespace-nowrap text-[var(--muted-foreground)] hover:text-[#49a5de] cursor-pointer">
         📚 教育素材与课程库 <span id="tabCountMat" class="text-[11px] font-normal opacity-80"></span>
@@ -61,6 +61,9 @@
       </button>
       <button onclick="setLibrary('youth')" data-lib="youth" class="lib-tab py-2.5 whitespace-nowrap text-[var(--muted-foreground)] hover:text-[#49a5de] cursor-pointer">
         🧑‍🎓 青年组织目录 <span id="tabCountYouth" class="text-[11px] font-normal opacity-80"></span>
+      </button>
+      <button onclick="setLibrary('ALL')" data-lib="ALL" class="lib-tab py-2.5 whitespace-nowrap text-[var(--muted-foreground)] hover:text-[#49a5de] cursor-pointer">
+        🌐 全部资源合集 <span id="tabCountAll" class="text-[11px] font-normal opacity-80"></span>
       </button>
     </div>
   </nav>
@@ -82,8 +85,9 @@
       >✕</button>
     </div>
     <button
+      id="mobileTocBtn"
       onclick="toggleMobileToc()"
-      class="px-2.5 py-1.5 text-xs rounded border border-[#49a5de] text-[#49a5de] bg-[#49a5de]/5 font-medium shrink-0"
+      class="hidden px-2.5 py-1.5 text-xs rounded border border-[#49a5de] text-[#49a5de] bg-[#49a5de]/5 font-medium shrink-0"
     >📑 目录导航</button>
   </div>
 
@@ -99,10 +103,16 @@
   <!-- 主体容器 -->
   <div class="max-w-7xl mx-auto px-4 py-5">
 
-    <!-- 引言 -->
+    <!-- 首页概览 -->
+    <div id="homeView" class="space-y-5"></div>
+
+    <!-- 分板块与全库目录视图 -->
+    <div id="directoryView" class="hidden">
+
+    <!-- 分板块导语 -->
     <section id="sec-intro" class="panel mb-4">
-      <div class="panel-heading bg-[#f2f8ff]">
-        <span>📖 引言</span>
+      <div id="introHeadingBar" class="panel-heading bg-[#f2f8ff]">
+        <span id="introHeadingTitle">📖 导语</span>
         <button onclick="toggleIntro()" id="introToggleBtn" class="text-xs font-normal text-[var(--muted-foreground)] hover:text-[#49a5de] cursor-pointer">收起</button>
       </div>
       <div id="introBody" class="panel-body space-y-2 text-xs md:text-[13px] leading-relaxed text-[var(--foreground)]"></div>
@@ -158,6 +168,8 @@
       <main id="directoryContent" class="lg:col-span-9 space-y-5 min-w-0"></main>
 
     </div>
+
+    </div><!-- /#directoryView -->
 
     <!-- 页脚 -->
     <footer class="panel mt-6 mb-2">

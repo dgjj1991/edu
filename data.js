@@ -1,15 +1,15 @@
 /**
  * 一伙人教育资源库 · 结构化目录数据（v2.0）
  * ------------------------------------------------------------
- * 1. INTRO_DATA：引言（00-引言.md）
- * 2. MATERIAL_SECTIONS：教育素材与课程库（01-教育素材与课程库-v2.0.md：儿童 14 项议题 + 教师成长与教育视野）
+ * 1. INTRO_DATA / HOME_DATA / SECTION_INTROS：首页与分板块导语
+ * 2. MATERIAL_SECTIONS：教育素材与课程库（01-教育素材与课程库-v2.0.md：儿童 14 项议题 + 家长/教师/独立教育者）
  * 3. NGO_SECTIONS & NGO_INDEX：教育 NGO 15 类图谱 + 附录（02-教育NGO机构目录-v2.0.md）
  * 4. YOUTH_SECTIONS：青年发展与学生组织目录（03-青年发展与学生组织目录.md）
  */
 
 const RESOURCE_META = {
   "siteName": "一伙人教育资源库",
-  "subtitle": "儿童 14 项教育需求 · 教师成长与视野 · 教育 NGO（15 类图谱）与青年发展目录",
+  "subtitle": "教育素材与课程 · 教育 NGO 机构与青年发展目录",
   "homeUrl": "https://yihuoren.junjie.live",
   "homeLabel": "返回一伙人社区"
 };
@@ -37,11 +37,204 @@ const INTRO_DATA = {
   ]
 };
 
+const HOME_DATA = {
+  "title": "关于一伙人教育资源库",
+  "paragraphs": [
+    "我是教育 NGO 的受益者。后来，我开始慢慢了解教育改革，关注教育里正在发生的事情。",
+    "早年我关注过一个 wiki 网站——小石搭建的「http://simple-education.org/」（第三教育工作室）。我在那个网站上打开了很多视野。后来它停止更新，也下线了，我颇感遗憾。",
+    "搭建这个站点，就是希望把早年珍贵的民间梳理和后来陆续搜集的资源重新结构化保存下来。全站目前按三个板块持续整理，你可以从下方直接进入任意板块，或在顶部搜索框跨全库联合检索。"
+  ],
+  "cards": [
+    {
+      "library": "material",
+      "icon": "📚",
+      "title": "教育素材与课程库",
+      "badge": "v2.0 · 儿童 + 家长 / 教师 / 独立教育者",
+      "accentBg": "#f2fff9",
+      "borderColor": "#a7f3d0",
+      "summary": "前半部分按 ABC《2022 中国教育公益议题扫描报告》14 项儿童教育需求整理开源课程、绘本、视频与工具，并附重要指南与报告索引；下半部分按受众分别整理面向家长、教师与独立教育者/教育改革者的实用资料。",
+      "tags": [
+        "14 项儿童议题全覆盖",
+        "家长·教师·独立教育者",
+        "支持媒介筛选"
+      ],
+      "cta": "进入素材与课程库 →"
+    },
+    {
+      "library": "ngo",
+      "icon": "🏛️",
+      "title": "教育 NGO 机构目录",
+      "badge": "v2.0 · 15 类图谱",
+      "accentBg": "#f2f8ff",
+      "borderColor": "#bae6fd",
+      "summary": "沿用 2009 年梁晓燕老师首倡七类、经 2013/2017 年教育公益双年会补充至 15 类的分类图谱，汇总国内教育公益组织、阅读推广、支教助学、全纳特教与研究支持机构。",
+      "tags": [
+        "15 类图谱式归类",
+        "支持机构总索引反查",
+        "保留历史快照"
+      ],
+      "cta": "进入教育 NGO 目录 →"
+    },
+    {
+      "library": "youth",
+      "icon": "🧑‍🎓",
+      "title": "青年发展与学生组织目录",
+      "badge": "2 大板块",
+      "accentBg": "#faf5ff",
+      "borderColor": "#e9d5ff",
+      "summary": "为了让青年与在校学生找到更多实践和成长通道，调研汇总国内外青年论坛、国际交流项目、创客空间、开源技术社区以及高校和地方青年自组织。",
+      "tags": [
+        "国际青年项目",
+        "创客与开源社区",
+        "各地青年团体"
+      ],
+      "cta": "进入青年组织目录 →"
+    }
+  ]
+};
+
+const SECTION_INTROS = {
+  "ALL": {
+    "heading": "📖 全库导语｜三大板块联合检索",
+    "headingBg": "bg-[#f2f8ff]",
+    "paragraphs": [
+      "当前正在浏览一伙人教育资源库的全部三大板块：01 教育素材与课程库（儿童 14 项需求议题 + 家长/教师/独立教育者资源）、02 教育 NGO 机构目录（15 类图谱）、03 青年发展与学生组织目录。",
+      "你可以使用上方筛选条件按状态或媒介快速过滤，或直接在搜索框输入关键词（如“绘本”“华德福”“支教”“创客”）跨全库联动检索。"
+    ],
+    "list": []
+  },
+  "material": {
+    "heading": "📖 导语｜教育素材与课程库（v2.0）",
+    "headingBg": "bg-[#f2fff9]",
+    "paragraphs": [
+      "另一条线：ABC 美好社会咨询社在《2022 中国教育公益议题扫描报告》里，按“儿童需求”列出了 14 个关键教育需求议题。我搜集到的那些好的儿童课程与学习资源，就按这套议题整理在第一部分（1–14 项，涵盖生理健康基础、教育过程能力塑形与面向未来的教育），并在文首附有「重要指南与研究报告索引」。",
+      "第二部分按受众分为面向家长、面向教师，以及面向独立教育者与教育改革者的资源，集中收纳家庭亲子陪伴、课堂实践与工作坊、营会通用工具与教育视野资料，与儿童端资源同库对照、方便一线备课与教研取用。",
+      "每条条目保留媒介形态（课程 / 绘本 / 视频 / 文章 / 工作坊 / 游戏 / 工具）、来源平台与语种标签，跨议题素材以「兼:...」标注副议题，可使用下方媒介按钮精准筛选。"
+    ],
+    "list": []
+  },
+  "ngo": {
+    "heading": "📖 导语｜教育 NGO 机构目录（v2.0）",
+    "headingBg": "bg-[#f2f8ff]",
+    "paragraphs": [
+      "早年我关注过小石搭建的「http://simple-education.org/」（第三教育工作室），它的内容是照着「http://edungo.org/ngo」（教育 NGO 在线）的分类整理的。那个网站按工作领域，把教育 NGO 大致分成七类：",
+      "这套分类，是 2009 年 11 月 27–28 日“应对变化：教育 NGO 的行动与思考”研讨会上，梁晓燕老师首次提出的。也是在那次会上，“社会化学习”随着教育大发现社区在中小学信息技术教育方面的探索被介绍，第一次被教育 NGO 领域认知。",
+      "后来「教育 NGO 在线」停止更新，2013 年和 2017 年的教育公益组织双年会又对分类做了补充。所以现在的机构目录，我是按 2017 年补充后的 15 类图谱来整理的：同一家机构若涉及多个领域，会在对应类别下分别出现，点击右上方「📋 机构总索引」可一键反查每家机构的全部归属。"
+    ],
+    "list": [
+      "公众倡导和政策影响",
+      "多元教育资源开发和提供",
+      "教育专业发展与技术支持",
+      "志愿者组织",
+      "公益学校",
+      "特殊教育",
+      "社会化学习组织"
+    ]
+  },
+  "youth": {
+    "heading": "📖 导语｜青年发展与学生组织目录",
+    "headingBg": "bg-[#faf5ff]",
+    "paragraphs": [
+      "为了让国内高中生、大学生与青年能够通过更多渠道和机会进行社会实践，我们对国内外提供青年发展支持的各类机构与社群做了一次系统梳理，一方面汇总散落各处的实践入口，另一方面也发掘不同青年组织对自身成长的参考价值。",
+      "本板块重点收录青年议题论坛、国际青年交流与领导力项目、创客空间、开源软硬件社区，以及高校社团和地方青年自组织（若机构核心服务儿童基础教育公益，则归入「教育 NGO 机构目录」）。",
+      "部分早期来自人人网公共主页的历史条目现已无法打开，但我们保留其线索并标注「失效」，方便留存脉络与后续核查替代入口。"
+    ],
+    "list": []
+  }
+};
+
 const MATERIAL_SECTIONS = [
   {
     "id": "mat-1",
     "library": "material",
+    "title": "重要指南与研究报告索引",
+    "customNum": "",
+    "isStar": false,
+    "partGroup": null,
+    "intro": [
+      {
+        "text": "本索引集中登记跨议题或具有总体参考价值的指南、政策文件和研究报告。它是资料索引，不属于 14 项教育议题之外的新分类；每份文件在此登记一次，并标注相关正文位置。",
+        "segments": [
+          {
+            "type": "text",
+            "text": "本索引集中登记跨议题或具有总体参考价值的指南、政策文件和研究报告。它是资料索引，不属于 14 项教育议题之外的新分类；每份文件在此登记一次，并标注相关正文位置。"
+          }
+        ]
+      }
+    ],
+    "items": [
+      {
+        "name": "婴幼儿早期发展服务指南（试行）",
+        "url": "https://app.www.gov.cn/govdata/gov/202502/09/524439/article.html",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": null,
+        "platform": null,
+        "lang": null,
+        "secondaryTags": [],
+        "rawText": "婴幼儿早期发展服务指南（试行）｜国家卫生健康委办公厅，2024 年印发｜官方服务指南，面向 0–3 岁婴幼儿及养育人；整理婴幼儿发展资源时用作范围与内容参照，不另设子类。关联位置：第一组·1. 早期大脑与感知觉发育。",
+        "segments": [
+          {
+            "type": "link",
+            "text": "婴幼儿早期发展服务指南（试行）",
+            "url": "https://app.www.gov.cn/govdata/gov/202502/09/524439/article.html",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "｜国家卫生健康委办公厅，2024 年印发｜官方服务指南，面向 0–3 岁婴幼儿及养育人；整理婴幼儿发展资源时用作范围与内容参照，不另设子类。"
+          },
+          {
+            "type": "bold",
+            "text": "关联位置"
+          },
+          {
+            "type": "text",
+            "text": "：第一组·1. 早期大脑与感知觉发育。"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "2021年中国家庭教育白皮书",
+        "url": "https://edu.southcn.com/node_4d76952560/3007b0ad87.shtml",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": null,
+        "platform": null,
+        "lang": null,
+        "secondaryTags": [],
+        "rawText": "2021年中国家庭教育白皮书｜简知联合壹心理等发起，2021 年发布｜基于 4,259 个调研样本，讨论家长教育态度、教养方式、家庭分工、教育投入与需求等；作为家庭教育现状的调查资料，不作为官方规范。关联位置：第二部分·面向家长。",
+        "segments": [
+          {
+            "type": "link",
+            "text": "2021年中国家庭教育白皮书",
+            "url": "https://edu.southcn.com/node_4d76952560/3007b0ad87.shtml",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "｜简知联合壹心理等发起，2021 年发布｜基于 4,259 个调研样本，讨论家长教育态度、教养方式、家庭分工、教育投入与需求等；作为家庭教育现状的调查资料，不作为官方规范。"
+          },
+          {
+            "type": "bold",
+            "text": "关联位置"
+          },
+          {
+            "type": "text",
+            "text": "：第二部分·面向家长。"
+          }
+        ],
+        "children": []
+      }
+    ],
+    "subsections": []
+  },
+  {
+    "id": "mat-2",
+    "library": "material",
     "title": "早期大脑与感知觉发育",
+    "customNum": "1",
     "isStar": false,
     "partGroup": "第一组：生理健康发展基础（1–4）",
     "intro": [
@@ -55,134 +248,635 @@ const MATERIAL_SECTIONS = [
         ]
       }
     ],
-    "items": [
+    "items": [],
+    "subsections": [
       {
-        "name": "低幼0-3岁",
-        "url": "http://mp.weixin.qq.com/s/cZvQPB6UOhX0werHszHPew",
-        "archiveUrl": null,
-        "status": "listed",
-        "mediaType": "绘本",
-        "platform": "公众号",
-        "lang": null,
-        "secondaryTags": [
-          "兼:语言能力"
-        ],
-        "rawText": "低幼0-3岁",
-        "segments": [
+        "id": "mat-v21-1-sub-1",
+        "title": "可直接参考和使用",
+        "intro": [],
+        "items": [
           {
-            "type": "link",
-            "text": "低幼0-3岁",
+            "name": "国家卫生健康委通知",
+            "url": "https://www.nhc.gov.cn/fys/c100078/202211/f0f764d18bbc4ddea3cf659df6ebf10d.shtml",
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": null,
+            "platform": null,
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "《3岁以下婴幼儿健康养育照护指南（试行）》｜国家卫生健康委通知｜面向家庭及基层服务人员，涵盖亲子交流、游戏、喂养和日常照护。",
+            "segments": [
+              {
+                "type": "bold",
+                "text": "《3岁以下婴幼儿健康养育照护指南（试行）》"
+              },
+              {
+                "type": "text",
+                "text": "｜"
+              },
+              {
+                "type": "link",
+                "text": "国家卫生健康委通知",
+                "url": "https://www.nhc.gov.cn/fys/c100078/202211/f0f764d18bbc4ddea3cf659df6ebf10d.shtml",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "｜面向家庭及基层服务人员，涵盖亲子交流、游戏、喂养和日常照护。"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "北京市卫健委文章",
+            "url": "https://wjw.beijing.gov.cn/jyt2023/jytjksh/202601/t20260119_4445759.html",
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": null,
+            "platform": null,
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "不同月龄宝宝的运动游戏｜北京市卫健委文章｜提供分月龄亲子运动和探索游戏示例。",
+            "segments": [
+              {
+                "type": "bold",
+                "text": "不同月龄宝宝的运动游戏"
+              },
+              {
+                "type": "text",
+                "text": "｜"
+              },
+              {
+                "type": "link",
+                "text": "北京市卫健委文章",
+                "url": "https://wjw.beijing.gov.cn/jyt2023/jytjksh/202601/t20260119_4445759.html",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "｜提供分月龄亲子运动和探索游戏示例。"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "中国儿童中心",
+            "url": "https://www.ccc.org.cn/art/2026/3/31/art_53_231784.html",
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": null,
+            "platform": null,
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "基于回应性理念的婴幼儿照护者语言支持策略研究｜中国儿童中心｜介绍模仿扩展、命名描述、等待回应等语言互动方法。",
+            "segments": [
+              {
+                "type": "bold",
+                "text": "基于回应性理念的婴幼儿照护者语言支持策略研究"
+              },
+              {
+                "type": "text",
+                "text": "｜"
+              },
+              {
+                "type": "link",
+                "text": "中国儿童中心",
+                "url": "https://www.ccc.org.cn/art/2026/3/31/art_53_231784.html",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "｜介绍模仿扩展、命名描述、等待回应等语言互动方法。"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "资源库",
+            "url": "https://www.03action.org.cn/",
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": null,
+            "platform": null,
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "0-3行动网及亲子互动指导课程｜资源库｜课程目录｜提供本土亲子互动工具和课程，主题涉及喂养、生活照护、游戏与阅读。",
+            "segments": [
+              {
+                "type": "bold",
+                "text": "0-3行动网及亲子互动指导课程"
+              },
+              {
+                "type": "text",
+                "text": "｜"
+              },
+              {
+                "type": "link",
+                "text": "资源库",
+                "url": "https://www.03action.org.cn/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "｜"
+              },
+              {
+                "type": "link",
+                "text": "课程目录",
+                "url": "https://www.03action.org.cn/resource/6",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "｜提供本土亲子互动工具和课程，主题涉及喂养、生活照护、游戏与阅读。"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "UNICEF Parenting",
+            "url": "https://www.unicef.org/parenting/child-care/21-learning-activities-babies-and-toddlers",
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": null,
+            "platform": null,
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "21 learning activities for babies and toddlers｜UNICEF Parenting｜按月龄提供亲子对话、动作和探索游戏例子；英文，主要覆盖至2岁左右。",
+            "segments": [
+              {
+                "type": "bold",
+                "text": "21 learning activities for babies and toddlers"
+              },
+              {
+                "type": "text",
+                "text": "｜"
+              },
+              {
+                "type": "link",
+                "text": "UNICEF Parenting",
+                "url": "https://www.unicef.org/parenting/child-care/21-learning-activities-babies-and-toddlers",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "｜按月龄提供亲子对话、动作和探索游戏例子；英文，主要覆盖至2岁左右。"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "可打印材料",
+            "url": "https://www.vroom.org/for-professionals/vroom-materials?tab=Vroom+Tip+Sheets",
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": null,
+            "platform": null,
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "Vroom Tips：日常互动提示卡｜可打印材料｜把吃饭、洗澡和游戏等日常时刻转成简短互动活动；英文。",
+            "segments": [
+              {
+                "type": "bold",
+                "text": "Vroom Tips：日常互动提示卡"
+              },
+              {
+                "type": "text",
+                "text": "｜"
+              },
+              {
+                "type": "link",
+                "text": "可打印材料",
+                "url": "https://www.vroom.org/for-professionals/vroom-materials?tab=Vroom+Tip+Sheets",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "｜把吃饭、洗澡和游戏等日常时刻转成简短互动活动；英文。"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "里程碑页面",
+            "url": "https://www.cdc.gov/act-early/milestones/",
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": null,
+            "platform": null,
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "CDC Developmental Milestones 与 Milestone Tracker App｜里程碑页面｜应用介绍｜帮助家庭观察、记录发展并准备与医务人员沟通；英文，不是诊断工具。",
+            "segments": [
+              {
+                "type": "bold",
+                "text": "CDC Developmental Milestones 与 Milestone Tracker App"
+              },
+              {
+                "type": "text",
+                "text": "｜"
+              },
+              {
+                "type": "link",
+                "text": "里程碑页面",
+                "url": "https://www.cdc.gov/act-early/milestones/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "｜"
+              },
+              {
+                "type": "link",
+                "text": "应用介绍",
+                "url": "https://www.cdc.gov/act-early/milestones-app/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "｜帮助家庭观察、记录发展并准备与医务人员沟通；英文，不是诊断工具。"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "旧版原链接",
             "url": "http://mp.weixin.qq.com/s/cZvQPB6UOhX0werHszHPew",
-            "archiveUrl": null
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": null,
+            "platform": null,
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "“低幼0-3岁”微信绘本条目（旧版保留）｜旧版原链接｜原条目标注为绘本、兼语言能力；标题、发布方和内容待核，暂保留旧版线索。",
+            "segments": [
+              {
+                "type": "bold",
+                "text": "“低幼0-3岁”微信绘本条目（旧版保留）"
+              },
+              {
+                "type": "text",
+                "text": "｜"
+              },
+              {
+                "type": "link",
+                "text": "旧版原链接",
+                "url": "http://mp.weixin.qq.com/s/cZvQPB6UOhX0werHszHPew",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "｜原条目标注为绘本、兼语言能力；标题、发布方和内容待核，暂保留旧版线索。"
+              }
+            ],
+            "children": []
           }
         ],
-        "children": []
+        "groups": []
       },
       {
-        "name": "Serve and Return：回应式互动核心概念与指南",
-        "url": "https://developingchild.harvard.edu/key-concept/serve-and-return/",
-        "archiveUrl": null,
-        "status": "listed",
-        "mediaType": "工具",
-        "platform": "哈佛",
-        "lang": "英文",
-        "secondaryTags": [
-          "兼:语言能力"
-        ],
-        "rawText": "哈佛儿童发展中心：Serve and Return：回应式互动核心概念与指南",
-        "segments": [
+        "id": "mat-v21-1-sub-2",
+        "title": "本土服务案例",
+        "intro": [],
+        "items": [
           {
-            "type": "text",
-            "text": "哈佛儿童发展中心："
+            "name": "心和公益基金会、ABC PDF",
+            "url": "https://www.xinhe.org.cn/Home/Info/download/file_id/494/file_name/0-3%E5%B2%81%E5%84%BF%E7%AB%A5%E6%97%A9%E6%9C%9F%E5%8F%91%E5%B1%95%E6%A1%88%E4%BE%8B%E9%9B%86%EF%BC%88%E5%BF%83%E5%92%8C%E4%B8%8EABC%EF%BC%89.pdf",
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": null,
+            "platform": null,
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "《0-3岁儿童早期发展议题案例集》｜心和公益基金会、ABC PDF｜国内早期发展公益项目案例，帮助了解不同服务模式。",
+            "segments": [
+              {
+                "type": "bold",
+                "text": "《0-3岁儿童早期发展议题案例集》"
+              },
+              {
+                "type": "text",
+                "text": "｜"
+              },
+              {
+                "type": "link",
+                "text": "心和公益基金会、ABC PDF",
+                "url": "https://www.xinhe.org.cn/Home/Info/download/file_id/494/file_name/0-3%E5%B2%81%E5%84%BF%E7%AB%A5%E6%97%A9%E6%9C%9F%E5%8F%91%E5%B1%95%E6%A1%88%E4%BE%8B%E9%9B%86%EF%BC%88%E5%BF%83%E5%92%8C%E4%B8%8EABC%EF%BC%89.pdf",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "｜国内早期发展公益项目案例，帮助了解不同服务模式。"
+              }
+            ],
+            "children": []
           },
           {
-            "type": "link",
-            "text": "Serve and Return：回应式互动核心概念与指南",
+            "name": "中国发展研究基金会PDF",
+            "url": "https://www.cdrf.org.cn/jjh/pdf/2023zhongguoertongfazhanbaogao1217.pdf",
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": null,
+            "platform": null,
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "《中国儿童发展报告2023——促进农村儿童高质量发展》｜中国发展研究基金会PDF｜从研究和项目角度呈现农村儿童发展与早期养育背景。",
+            "segments": [
+              {
+                "type": "bold",
+                "text": "《中国儿童发展报告2023——促进农村儿童高质量发展》"
+              },
+              {
+                "type": "text",
+                "text": "｜"
+              },
+              {
+                "type": "link",
+                "text": "中国发展研究基金会PDF",
+                "url": "https://www.cdrf.org.cn/jjh/pdf/2023zhongguoertongfazhanbaogao1217.pdf",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "｜从研究和项目角度呈现农村儿童发展与早期养育背景。"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "报告相关页",
+            "url": "https://img.cfpa.org.cn/gwfiles/file/20250416/20250416151445_1727.pdf#page=37",
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": null,
+            "platform": null,
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "中国乡村发展基金会2024年度报告：儿童早期发展项目｜报告相关页｜介绍“慧育希望”和“千天童行”等项目的年度服务情况；机构报告数据不等同于发展效果评估。",
+            "segments": [
+              {
+                "type": "bold",
+                "text": "中国乡村发展基金会2024年度报告：儿童早期发展项目"
+              },
+              {
+                "type": "text",
+                "text": "｜"
+              },
+              {
+                "type": "link",
+                "text": "报告相关页",
+                "url": "https://img.cfpa.org.cn/gwfiles/file/20250416/20250416151445_1727.pdf#page=37",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "｜介绍“慧育希望”和“千天童行”等项目的年度服务情况；机构报告数据不等同于发展效果评估。"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "项目阶段性报道",
+            "url": "https://app.xinhuanet.com/news/article.html?articleId=20260720b1ce7e8bc4ff4aec8f6c99815f14665b",
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": null,
+            "platform": null,
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "“照亮0—3”中国儿童早期发展共建项目｜项目阶段性报道｜展示本土养育队伍、县级中心与村镇服务点的协作模式。",
+            "segments": [
+              {
+                "type": "bold",
+                "text": "“照亮0—3”中国儿童早期发展共建项目"
+              },
+              {
+                "type": "text",
+                "text": "｜"
+              },
+              {
+                "type": "link",
+                "text": "项目阶段性报道",
+                "url": "https://app.xinhuanet.com/news/article.html?articleId=20260720b1ce7e8bc4ff4aec8f6c99815f14665b",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "｜展示本土养育队伍、县级中心与村镇服务点的协作模式。"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "项目介绍",
+            "url": "https://www.ccc.org.cn/art/2025/12/25/art_474_231032.html",
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": null,
+            "platform": null,
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "中国儿童中心早期儿童发展部亲子班｜项目介绍｜展示游戏化亲子课程与家长指导的组合；未提供完整教案。",
+            "segments": [
+              {
+                "type": "bold",
+                "text": "中国儿童中心早期儿童发展部亲子班"
+              },
+              {
+                "type": "text",
+                "text": "｜"
+              },
+              {
+                "type": "link",
+                "text": "项目介绍",
+                "url": "https://www.ccc.org.cn/art/2025/12/25/art_474_231032.html",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "｜展示游戏化亲子课程与家长指导的组合；未提供完整教案。"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "中山市妇联项目介绍",
+            "url": "https://www.zswoman.gov.cn/Home/Templategen/article?id=35623",
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": null,
+            "platform": null,
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "“小脚印”家庭养护支持项目｜中山市妇联项目介绍｜长期社区亲子服务案例，并介绍家庭游戏读本《亲子这样玩 宝贝更聪明》；读本获取方式待核。",
+            "segments": [
+              {
+                "type": "bold",
+                "text": "“小脚印”家庭养护支持项目"
+              },
+              {
+                "type": "text",
+                "text": "｜"
+              },
+              {
+                "type": "link",
+                "text": "中山市妇联项目介绍",
+                "url": "https://www.zswoman.gov.cn/Home/Templategen/article?id=35623",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "｜长期社区亲子服务案例，并介绍家庭游戏读本《亲子这样玩 宝贝更聪明》；读本获取方式待核。"
+              }
+            ],
+            "children": []
+          }
+        ],
+        "groups": []
+      },
+      {
+        "id": "mat-v21-1-sub-3",
+        "title": "专业与理念参考",
+        "intro": [],
+        "items": [
+          {
+            "name": "国家卫生健康委办公厅",
+            "url": "https://app.www.gov.cn/govdata/gov/202502/09/524439/article.html",
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": null,
+            "platform": null,
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "《婴幼儿早期发展服务指南（试行）》｜国家卫生健康委办公厅，2024年印发｜面向0—3岁婴幼儿及养育人，为本类资源提供服务范围和内容参照。",
+            "segments": [
+              {
+                "type": "bold",
+                "text": "《婴幼儿早期发展服务指南（试行）》"
+              },
+              {
+                "type": "text",
+                "text": "｜"
+              },
+              {
+                "type": "link",
+                "text": "国家卫生健康委办公厅",
+                "url": "https://app.www.gov.cn/govdata/gov/202502/09/524439/article.html",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "，2024年印发｜面向0—3岁婴幼儿及养育人，为本类资源提供服务范围和内容参照。"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "哈佛大学发展中儿童中心",
             "url": "https://developingchild.harvard.edu/key-concept/serve-and-return/",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "Vroom：0–5岁日常“大脑建造时刻”互动提示卡",
-        "url": "https://www.vroom.org",
-        "archiveUrl": null,
-        "status": "listed",
-        "mediaType": "工具",
-        "platform": "官网",
-        "lang": "英文",
-        "secondaryTags": [
-          "兼:乐学善学"
-        ],
-        "rawText": "Vroom：0–5岁日常“大脑建造时刻”互动提示卡",
-        "segments": [
-          {
-            "type": "link",
-            "text": "Vroom：0–5岁日常“大脑建造时刻”互动提示卡",
-            "url": "https://www.vroom.org",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "Nurturing Care Framework（0–3岁养育照护框架）",
-        "url": "https://nurturing-care.org/",
-        "archiveUrl": null,
-        "status": "listed",
-        "mediaType": "工具",
-        "platform": "国际组织",
-        "lang": "英文",
-        "secondaryTags": [
-          "兼:营养与体格发展"
-        ],
-        "rawText": "WHO/UNICEF/世行：Nurturing Care Framework（0–3岁养育照护框架）",
-        "segments": [
-          {
-            "type": "text",
-            "text": "WHO/UNICEF/世行："
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": null,
+            "platform": null,
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "Serve and Return：回应式互动｜哈佛大学发展中儿童中心｜解释成人回应婴幼儿信号和来回互动的意义；英文理论材料。",
+            "segments": [
+              {
+                "type": "bold",
+                "text": "Serve and Return：回应式互动"
+              },
+              {
+                "type": "text",
+                "text": "｜"
+              },
+              {
+                "type": "link",
+                "text": "哈佛大学发展中儿童中心",
+                "url": "https://developingchild.harvard.edu/key-concept/serve-and-return/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "｜解释成人回应婴幼儿信号和来回互动的意义；英文理论材料。"
+              }
+            ],
+            "children": []
           },
           {
-            "type": "link",
-            "text": "Nurturing Care Framework（0–3岁养育照护框架）",
-            "url": "https://nurturing-care.org/",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "UNICEF Parenting：婴幼儿发展里程碑与养育指南",
-        "url": "https://www.unicef.org/parenting/",
-        "archiveUrl": null,
-        "status": "listed",
-        "mediaType": "文章",
-        "platform": "UNICEF",
-        "lang": "多语种",
-        "secondaryTags": [],
-        "rawText": "联合国儿童基金会：UNICEF Parenting：婴幼儿发展里程碑与养育指南",
-        "segments": [
-          {
-            "type": "text",
-            "text": "联合国儿童基金会："
+            "name": "WHO官方文件页",
+            "url": "https://www.who.int/publications/i/item/9789241514064",
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": null,
+            "platform": null,
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "Nurturing Care Framework（养育照护框架）｜WHO官方文件页｜从健康、营养、安全、回应性照护和早期学习理解儿童发展；英文。",
+            "segments": [
+              {
+                "type": "bold",
+                "text": "Nurturing Care Framework（养育照护框架）"
+              },
+              {
+                "type": "text",
+                "text": "｜"
+              },
+              {
+                "type": "link",
+                "text": "WHO官方文件页",
+                "url": "https://www.who.int/publications/i/item/9789241514064",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "｜从健康、营养、安全、回应性照护和早期学习理解儿童发展；英文。"
+              }
+            ],
+            "children": []
           },
           {
-            "type": "link",
-            "text": "UNICEF Parenting：婴幼儿发展里程碑与养育指南",
-            "url": "https://www.unicef.org/parenting/",
-            "archiveUrl": null
+            "name": "WHO实践指南资料页",
+            "url": "https://resourcecentre.savethechildren.net/document/nurturing-care-practice-guide-strengthening-nurturing-care-through-health-and-nutrition-services/",
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": null,
+            "platform": null,
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "Nurturing Care Practice Guide｜WHO实践指南资料页｜为卫生和营养服务人员提供回应性照护、早期学习及照护者支持建议；英文专业材料。",
+            "segments": [
+              {
+                "type": "bold",
+                "text": "Nurturing Care Practice Guide"
+              },
+              {
+                "type": "text",
+                "text": "｜"
+              },
+              {
+                "type": "link",
+                "text": "WHO实践指南资料页",
+                "url": "https://resourcecentre.savethechildren.net/document/nurturing-care-practice-guide-strengthening-nurturing-care-through-health-and-nutrition-services/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "｜为卫生和营养服务人员提供回应性照护、早期学习及照护者支持建议；英文专业材料。"
+              }
+            ],
+            "children": []
           }
         ],
-        "children": []
+        "groups": []
       }
-    ],
-    "subsections": []
+    ]
   },
   {
-    "id": "mat-2",
+    "id": "mat-3",
     "library": "material",
     "title": "营养与体格发展",
+    "customNum": "2",
     "isStar": false,
     "partGroup": "第一组：生理健康发展基础（1–4）",
     "intro": [
@@ -289,9 +983,10 @@ const MATERIAL_SECTIONS = [
     "subsections": []
   },
   {
-    "id": "mat-3",
+    "id": "mat-4",
     "library": "material",
     "title": "生命教育",
+    "customNum": "3",
     "isStar": false,
     "partGroup": "第一组：生理健康发展基础（1–4）",
     "intro": [
@@ -742,9 +1437,10 @@ const MATERIAL_SECTIONS = [
     "subsections": []
   },
   {
-    "id": "mat-4",
+    "id": "mat-5",
     "library": "material",
     "title": "动手与劳动",
+    "customNum": "4",
     "isStar": false,
     "partGroup": "第一组：生理健康发展基础（1–4）",
     "intro": [
@@ -939,9 +1635,10 @@ const MATERIAL_SECTIONS = [
     "subsections": []
   },
   {
-    "id": "mat-5",
+    "id": "mat-6",
     "library": "material",
     "title": "乐学善学",
+    "customNum": "5",
     "isStar": false,
     "partGroup": "第二组：教育过程的能力塑形（5–8）",
     "intro": [
@@ -1078,9 +1775,10 @@ const MATERIAL_SECTIONS = [
     "subsections": []
   },
   {
-    "id": "mat-6",
+    "id": "mat-7",
     "library": "material",
     "title": "基础课程",
+    "customNum": "6",
     "isStar": false,
     "partGroup": "第二组：教育过程的能力塑形（5–8）",
     "intro": [
@@ -1213,9 +1911,10 @@ const MATERIAL_SECTIONS = [
     "subsections": []
   },
   {
-    "id": "mat-7",
+    "id": "mat-8",
     "library": "material",
     "title": "人文素养",
+    "customNum": "7",
     "isStar": false,
     "partGroup": "第二组：教育过程的能力塑形（5–8）",
     "intro": [
@@ -1416,9 +2115,10 @@ const MATERIAL_SECTIONS = [
     "subsections": []
   },
   {
-    "id": "mat-8",
+    "id": "mat-9",
     "library": "material",
     "title": "语言能力",
+    "customNum": "8",
     "isStar": true,
     "partGroup": "第二组：教育过程的能力塑形（5–8）",
     "intro": [
@@ -1673,9 +2373,10 @@ const MATERIAL_SECTIONS = [
     "subsections": []
   },
   {
-    "id": "mat-9",
+    "id": "mat-10",
     "library": "material",
     "title": "自我认知",
+    "customNum": "9",
     "isStar": false,
     "partGroup": "第三组：面向未来的教育（9–14）",
     "intro": [
@@ -1820,9 +2521,10 @@ const MATERIAL_SECTIONS = [
     "subsections": []
   },
   {
-    "id": "mat-10",
+    "id": "mat-11",
     "library": "material",
     "title": "社会情感",
+    "customNum": "10",
     "isStar": true,
     "partGroup": "第三组：面向未来的教育（9–14）",
     "intro": [
@@ -2117,9 +2819,10 @@ const MATERIAL_SECTIONS = [
     "subsections": []
   },
   {
-    "id": "mat-11",
+    "id": "mat-12",
     "library": "material",
     "title": "信息获取与认知",
+    "customNum": "11",
     "isStar": false,
     "partGroup": "第三组：面向未来的教育（9–14）",
     "intro": [
@@ -2234,9 +2937,10 @@ const MATERIAL_SECTIONS = [
     "subsections": []
   },
   {
-    "id": "mat-12",
+    "id": "mat-13",
     "library": "material",
     "title": "解决问题能力",
+    "customNum": "12",
     "isStar": true,
     "partGroup": "第三组：面向未来的教育（9–14）",
     "intro": [
@@ -2327,9 +3031,10 @@ const MATERIAL_SECTIONS = [
     "subsections": []
   },
   {
-    "id": "mat-13",
+    "id": "mat-14",
     "library": "material",
     "title": "爱国意识",
+    "customNum": "13",
     "isStar": false,
     "partGroup": "第三组：面向未来的教育（9–14）",
     "intro": [
@@ -2415,9 +3120,10 @@ const MATERIAL_SECTIONS = [
     "subsections": []
   },
   {
-    "id": "mat-14",
+    "id": "mat-15",
     "library": "material",
     "title": "国际理解",
+    "customNum": "14",
     "isStar": false,
     "partGroup": "第三组：面向未来的教育（9–14）",
     "intro": [
@@ -2517,836 +3223,860 @@ const MATERIAL_SECTIONS = [
     "subsections": []
   },
   {
-    "id": "mat-15",
-    "library": "material",
-    "title": "教师成长与课堂实践",
-    "isStar": false,
-    "partGroup": "第二部分：教师成长与教育视野（面向教师 · 家长 · 教育改革者）",
-    "intro": [
-      {
-        "text": "课堂观察、教学方法、班级管理、教师工作坊与故事/戏剧/美感赋能。",
-        "segments": [
-          {
-            "type": "text",
-            "text": "课堂观察、教学方法、班级管理、教师工作坊与故事/戏剧/美感赋能。"
-          }
-        ]
-      }
-    ],
-    "items": [
-      {
-        "name": "我在大陆上课很紧张，因为这里见不得冷场|独家",
-        "url": "http://mp.weixin.qq.com/s/vkNuv0a4nd5U6p4FFT6LXg",
-        "archiveUrl": null,
-        "status": "listed",
-        "mediaType": "文章",
-        "platform": "公众号",
-        "lang": null,
-        "secondaryTags": [],
-        "rawText": "李玉贵：我在大陆上课很紧张，因为这里见不得冷场|独家",
-        "segments": [
-          {
-            "type": "text",
-            "text": "李玉贵："
-          },
-          {
-            "type": "link",
-            "text": "我在大陆上课很紧张，因为这里见不得冷场|独家",
-            "url": "http://mp.weixin.qq.com/s/vkNuv0a4nd5U6p4FFT6LXg",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "美国小学老师的一天是怎么过的",
-        "url": "http://mp.weixin.qq.com/s/m0WF7Se4Yze2i8McB7ERPA",
-        "archiveUrl": null,
-        "status": "listed",
-        "mediaType": "文章",
-        "platform": "公众号",
-        "lang": null,
-        "secondaryTags": [],
-        "rawText": "美国小学老师的一天是怎么过的",
-        "segments": [
-          {
-            "type": "link",
-            "text": "美国小学老师的一天是怎么过的",
-            "url": "http://mp.weixin.qq.com/s/m0WF7Se4Yze2i8McB7ERPA",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "如何进行儿童观察",
-        "url": "http://mp.weixin.qq.com/s/MAAbwn0fhHDlHH7XTGv-Mg",
-        "archiveUrl": null,
-        "status": "listed",
-        "mediaType": "文章",
-        "platform": "公众号",
-        "lang": null,
-        "secondaryTags": [],
-        "rawText": "华德福：如何进行儿童观察",
-        "segments": [
-          {
-            "type": "text",
-            "text": "华德福："
-          },
-          {
-            "type": "link",
-            "text": "如何进行儿童观察",
-            "url": "http://mp.weixin.qq.com/s/MAAbwn0fhHDlHH7XTGv-Mg",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "Sally谈治疗艺术",
-        "url": "http://mp.weixin.qq.com/mp/appmsg/show?__biz=MjM5NTgxMjE4MQ%3D%3D&appmsgid=10000317&itemidx=1&sign=6cfcfd6ff01d24d24e972b30&scene=2#wechat_redirect",
-        "archiveUrl": null,
-        "status": "listed",
-        "mediaType": "文章",
-        "platform": "公众号",
-        "lang": null,
-        "secondaryTags": [],
-        "rawText": "华德福：Sally谈治疗艺术",
-        "segments": [
-          {
-            "type": "text",
-            "text": "华德福："
-          },
-          {
-            "type": "link",
-            "text": "Sally谈治疗艺术",
-            "url": "http://mp.weixin.qq.com/mp/appmsg/show?__biz=MjM5NTgxMjE4MQ%3D%3D&appmsgid=10000317&itemidx=1&sign=6cfcfd6ff01d24d24e972b30&scene=2#wechat_redirect",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "华德福：课堂管理观察笔记",
-        "url": "http://mp.weixin.qq.com/mp/appmsg/show?__biz=MjM5NTgxMjE4MQ%3D%3D&appmsgid=10000321&itemidx=1&sign=4703feed1dde7470109ef4644e972b30&scene=2#wechat_redirect",
-        "archiveUrl": null,
-        "status": "listed",
-        "mediaType": "文章",
-        "platform": "公众号",
-        "lang": null,
-        "secondaryTags": [],
-        "rawText": "华德福：课堂管理观察笔记",
-        "segments": [
-          {
-            "type": "link",
-            "text": "华德福：课堂管理观察笔记",
-            "url": "http://mp.weixin.qq.com/mp/appmsg/show?__biz=MjM5NTgxMjE4MQ%3D%3D&appmsgid=10000321&itemidx=1&sign=4703feed1dde7470109ef4644e972b30&scene=2#wechat_redirect",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "华德福：给不同气质类型的孩子讲故事",
-        "url": "http://mp.weixin.qq.com/s/UgCyCW4PTvbbp5gnAgZi5A",
-        "archiveUrl": null,
-        "status": "listed",
-        "mediaType": "文章",
-        "platform": "公众号",
-        "lang": null,
-        "secondaryTags": [
-          "兼:语言能力"
-        ],
-        "rawText": "华德福：给不同气质类型的孩子讲故事",
-        "segments": [
-          {
-            "type": "link",
-            "text": "华德福：给不同气质类型的孩子讲故事",
-            "url": "http://mp.weixin.qq.com/s/UgCyCW4PTvbbp5gnAgZi5A",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "滋养童年工作坊",
-        "url": "http://mp.weixin.qq.com/s/p6s8EWAdseC1Rn_9Ak2M8Q",
-        "archiveUrl": null,
-        "status": "listed",
-        "mediaType": "工作坊",
-        "platform": "公众号",
-        "lang": null,
-        "secondaryTags": [],
-        "rawText": "希子：滋养童年工作坊",
-        "segments": [
-          {
-            "type": "text",
-            "text": "希子："
-          },
-          {
-            "type": "link",
-            "text": "滋养童年工作坊",
-            "url": "http://mp.weixin.qq.com/s/p6s8EWAdseC1Rn_9Ak2M8Q",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "Jessica讲故事工作坊",
-        "url": "http://mp.weixin.qq.com/s/_Dree2msMNn6rIIcGhc5ow",
-        "archiveUrl": null,
-        "status": "listed",
-        "mediaType": "工作坊",
-        "platform": "公众号",
-        "lang": null,
-        "secondaryTags": [
-          "兼:语言能力"
-        ],
-        "rawText": "Jessica讲故事工作坊",
-        "segments": [
-          {
-            "type": "link",
-            "text": "Jessica讲故事工作坊",
-            "url": "http://mp.weixin.qq.com/s/_Dree2msMNn6rIIcGhc5ow",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "Vbus：应用戏剧新公益体验式工作坊",
-        "url": "http://mp.weixin.qq.com/s/vONc5ALv_PeGSFUy5JpR_w",
-        "archiveUrl": null,
-        "status": "listed",
-        "mediaType": "工作坊",
-        "platform": "公众号",
-        "lang": null,
-        "secondaryTags": [],
-        "rawText": "Vbus：应用戏剧新公益体验式工作坊",
-        "segments": [
-          {
-            "type": "link",
-            "text": "Vbus：应用戏剧新公益体验式工作坊",
-            "url": "http://mp.weixin.qq.com/s/vONc5ALv_PeGSFUy5JpR_w",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "恭明：共生舞",
-        "url": "http://mp.weixin.qq.com/s/Sgrydao-GrZqjOS0d4OQGA",
-        "archiveUrl": null,
-        "status": "listed",
-        "mediaType": "工作坊",
-        "platform": "公众号",
-        "lang": null,
-        "secondaryTags": [],
-        "rawText": "恭明：共生舞",
-        "segments": [
-          {
-            "type": "link",
-            "text": "恭明：共生舞",
-            "url": "http://mp.weixin.qq.com/s/Sgrydao-GrZqjOS0d4OQGA",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "协作与教学工作坊",
-        "url": "http://mp.weixin.qq.com/s/gG9scd55VWaNaOX581XaGw",
-        "archiveUrl": null,
-        "status": "listed",
-        "mediaType": "工作坊",
-        "platform": "公众号",
-        "lang": null,
-        "secondaryTags": [],
-        "rawText": "恭明：协作与教学工作坊",
-        "segments": [
-          {
-            "type": "text",
-            "text": "恭明："
-          },
-          {
-            "type": "link",
-            "text": "协作与教学工作坊",
-            "url": "http://mp.weixin.qq.com/s/gG9scd55VWaNaOX581XaGw",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "恭明：协作与教学工作坊vol2-2角色扮演",
-        "url": "http://mp.weixin.qq.com/s/TbzoTINBMJBwC74Rr88_TA",
-        "archiveUrl": null,
-        "status": "listed",
-        "mediaType": "工作坊",
-        "platform": "公众号",
-        "lang": null,
-        "secondaryTags": [],
-        "rawText": "恭明：协作与教学工作坊vol2-2角色扮演",
-        "segments": [
-          {
-            "type": "link",
-            "text": "恭明：协作与教学工作坊vol2-2角色扮演",
-            "url": "http://mp.weixin.qq.com/s/TbzoTINBMJBwC74Rr88_TA",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "协作与教学工作坊vol2-1激活课堂",
-        "url": "http://mp.weixin.qq.com/s/avWjGLf4n8bxF6yNMdZ-_A",
-        "archiveUrl": null,
-        "status": "listed",
-        "mediaType": "工作坊",
-        "platform": "公众号",
-        "lang": null,
-        "secondaryTags": [],
-        "rawText": "恭明：协作与教学工作坊vol2-1激活课堂",
-        "segments": [
-          {
-            "type": "text",
-            "text": "恭明："
-          },
-          {
-            "type": "link",
-            "text": "协作与教学工作坊vol2-1激活课堂",
-            "url": "http://mp.weixin.qq.com/s/avWjGLf4n8bxF6yNMdZ-_A",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "恭明：合木第二期",
-        "url": "http://mp.weixin.qq.com/s/u_PRjzYkjyhyjEtFZcgdNQ",
-        "archiveUrl": null,
-        "status": "listed",
-        "mediaType": "工作坊",
-        "platform": "公众号",
-        "lang": null,
-        "secondaryTags": [],
-        "rawText": "恭明：合木第二期",
-        "segments": [
-          {
-            "type": "link",
-            "text": "恭明：合木第二期",
-            "url": "http://mp.weixin.qq.com/s/u_PRjzYkjyhyjEtFZcgdNQ",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "协作与教学工作坊",
-        "url": "http://mp.weixin.qq.com/s/bwVnXVEZjcXpvjSLw3TgZg",
-        "archiveUrl": null,
-        "status": "listed",
-        "mediaType": "工作坊",
-        "platform": "公众号",
-        "lang": null,
-        "secondaryTags": [],
-        "rawText": "协作与教学工作坊",
-        "segments": [
-          {
-            "type": "link",
-            "text": "协作与教学工作坊",
-            "url": "http://mp.weixin.qq.com/s/bwVnXVEZjcXpvjSLw3TgZg",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "美感教育工作坊",
-        "url": "http://mp.weixin.qq.com/s/P2WrXqG1KklP4jO4T5Lf5w",
-        "archiveUrl": null,
-        "status": "listed",
-        "mediaType": "工作坊",
-        "platform": "公众号",
-        "lang": null,
-        "secondaryTags": [
-          "兼:人文素养"
-        ],
-        "rawText": "乐生源：美感教育工作坊",
-        "segments": [
-          {
-            "type": "text",
-            "text": "乐生源："
-          },
-          {
-            "type": "link",
-            "text": "美感教育工作坊",
-            "url": "http://mp.weixin.qq.com/s/P2WrXqG1KklP4jO4T5Lf5w",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "师说",
-        "url": "http://mp.weixin.qq.com/s/DfU9Aj33eUrZ6-_FXXKwhA",
-        "archiveUrl": null,
-        "status": "listed",
-        "mediaType": "视频",
-        "platform": "公众号",
-        "lang": null,
-        "secondaryTags": [],
-        "rawText": "爱思：师说合集",
-        "segments": [
-          {
-            "type": "text",
-            "text": "爱思："
-          },
-          {
-            "type": "link",
-            "text": "师说",
-            "url": "http://mp.weixin.qq.com/s/DfU9Aj33eUrZ6-_FXXKwhA",
-            "archiveUrl": null
-          },
-          {
-            "type": "link",
-            "text": "合集",
-            "url": "http://mp.weixin.qq.com/s/DyIE1DE5rs-uV7kfEhJ1ZQ",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      }
-    ],
-    "subsections": []
-  },
-  {
     "id": "mat-16",
     "library": "material",
-    "title": "教育视野与教改记录",
+    "title": "面向家长",
+    "customNum": "",
     "isStar": false,
-    "partGroup": "第二部分：教师成长与教育视野（面向教师 · 家长 · 教育改革者）",
-    "intro": [
+    "partGroup": "第二部分：面向家长、教师与独立教育者/教育改革者的资源",
+    "intro": [],
+    "items": [],
+    "subsections": [
       {
-        "text": "支教反思、新教育选择、课本改造、教育纪录片与影单。",
-        "segments": [
+        "id": "mat-16-sub-1",
+        "title": "家庭与亲子陪伴",
+        "intro": [
           {
-            "type": "text",
-            "text": "支教反思、新教育选择、课本改造、教育纪录片与影单。"
+            "text": "亲子关系模式、儿童心理发展参考、家庭沟通与亲子互动游戏。",
+            "segments": [
+              {
+                "type": "text",
+                "text": "亲子关系模式、儿童心理发展参考、家庭沟通与亲子互动游戏。"
+              }
+            ]
           }
-        ]
+        ],
+        "items": [
+          {
+            "name": "你的N岁孩子",
+            "url": "http://9181.367edu.com/?a=wap.article&uid=9181&id=106555&share_wxid=&share_openid=",
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": "文章",
+            "platform": null,
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "7-12岁儿童心理发展：你的N岁孩子",
+            "segments": [
+              {
+                "type": "text",
+                "text": "7-12岁儿童心理发展："
+              },
+              {
+                "type": "link",
+                "text": "你的N岁孩子",
+                "url": "http://9181.367edu.com/?a=wap.article&uid=9181&id=106555&share_wxid=&share_openid=",
+                "archiveUrl": null
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "家长-孩子关系模式",
+            "url": "http://mp.weixin.qq.com/s/mI7XWQNEzwMOFoH7kCfFDA",
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": "文章",
+            "platform": "公众号",
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "家长-孩子关系模式",
+            "segments": [
+              {
+                "type": "link",
+                "text": "家长-孩子关系模式",
+                "url": "http://mp.weixin.qq.com/s/mI7XWQNEzwMOFoH7kCfFDA",
+                "archiveUrl": null
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "泰国出走女孩",
+            "url": "https://www.bilibili.com/video/av10633851/",
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": "视频",
+            "platform": "B站",
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "理解父母对自己的付出，泰国出走女孩",
+            "segments": [
+              {
+                "type": "text",
+                "text": "理解父母对自己的付出，"
+              },
+              {
+                "type": "link",
+                "text": "泰国出走女孩",
+                "url": "https://www.bilibili.com/video/av10633851/",
+                "archiveUrl": null
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "先别着急骂孩子",
+            "url": "https://www.bilibili.com/video/av8844994/",
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": "视频",
+            "platform": "B站",
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "泰国广告片：先别着急骂孩子",
+            "segments": [
+              {
+                "type": "text",
+                "text": "泰国广告片："
+              },
+              {
+                "type": "link",
+                "text": "先别着急骂孩子",
+                "url": "https://www.bilibili.com/video/av8844994/",
+                "archiveUrl": null
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "亲子游戏",
+            "url": "http://mp.weixin.qq.com/s/yTHZwQgXME0Wq7AhZqCXOA",
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": "游戏",
+            "platform": "公众号",
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "亲子游戏",
+            "segments": [
+              {
+                "type": "link",
+                "text": "亲子游戏",
+                "url": "http://mp.weixin.qq.com/s/yTHZwQgXME0Wq7AhZqCXOA",
+                "archiveUrl": null
+              }
+            ],
+            "children": []
+          }
+        ],
+        "groups": []
       }
-    ],
-    "items": [
-      {
-        "name": "面对新教育，家长该如何选择",
-        "url": "http://mp.weixin.qq.com/s/oVG1ncdd_sj7fr509iwXzg",
-        "archiveUrl": null,
-        "status": "listed",
-        "mediaType": "文章",
-        "platform": "公众号",
-        "lang": null,
-        "secondaryTags": [],
-        "rawText": "王晓峰：面对新教育，家长该如何选择",
-        "segments": [
-          {
-            "type": "text",
-            "text": "王晓峰："
-          },
-          {
-            "type": "link",
-            "text": "面对新教育，家长该如何选择",
-            "url": "http://mp.weixin.qq.com/s/oVG1ncdd_sj7fr509iwXzg",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "我们在什么样的教育局势下再谈支教",
-        "url": "http://mp.weixin.qq.com/s/0SVvs8sztD2F48O-Het2LQ",
-        "archiveUrl": null,
-        "status": "listed",
-        "mediaType": "文章",
-        "platform": "公众号",
-        "lang": null,
-        "secondaryTags": [],
-        "rawText": "梁晓燕：我们在什么样的教育局势下再谈支教",
-        "segments": [
-          {
-            "type": "text",
-            "text": "梁晓燕："
-          },
-          {
-            "type": "link",
-            "text": "我们在什么样的教育局势下再谈支教",
-            "url": "http://mp.weixin.qq.com/s/0SVvs8sztD2F48O-Het2LQ",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "陈慕天：改造课本",
-        "url": "http://mp.weixin.qq.com/s/JiOzsreONc82nPYYQMUxFg",
-        "archiveUrl": null,
-        "status": "listed",
-        "mediaType": "文章",
-        "platform": "公众号",
-        "lang": null,
-        "secondaryTags": [],
-        "rawText": "陈慕天：改造课本",
-        "segments": [
-          {
-            "type": "link",
-            "text": "陈慕天：改造课本",
-            "url": "http://mp.weixin.qq.com/s/JiOzsreONc82nPYYQMUxFg",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "第二集教育",
-        "url": "https://www.bilibili.com/video/av6009278?from=search&seid=4209498631688759003",
-        "archiveUrl": null,
-        "status": "listed",
-        "mediaType": "视频",
-        "platform": "B站",
-        "lang": null,
-        "secondaryTags": [],
-        "rawText": "你所不了解的西方故事第二集教育",
-        "segments": [
-          {
-            "type": "text",
-            "text": "你所不了解的西方故事"
-          },
-          {
-            "type": "link",
-            "text": "第二集教育",
-            "url": "https://www.bilibili.com/video/av6009278?from=search&seid=4209498631688759003",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "教育能改变吗？",
-        "url": "https://www.bilibili.com/video/av7149234?from=search&seid=3180975651527305952",
-        "archiveUrl": null,
-        "status": "listed",
-        "mediaType": "视频",
-        "platform": "B站",
-        "lang": null,
-        "secondaryTags": [],
-        "rawText": "纪录片：教育能改变吗？",
-        "segments": [
-          {
-            "type": "text",
-            "text": "纪录片："
-          },
-          {
-            "type": "link",
-            "text": "教育能改变吗？",
-            "url": "https://www.bilibili.com/video/av7149234?from=search&seid=3180975651527305952",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "中国教育改革调查",
-        "url": "https://www.bilibili.com/video/av2217757?from=search&seid=18038445388680233978",
-        "archiveUrl": null,
-        "status": "listed",
-        "mediaType": "视频",
-        "platform": "B站",
-        "lang": null,
-        "secondaryTags": [],
-        "rawText": "盗火者：中国教育改革调查",
-        "segments": [
-          {
-            "type": "text",
-            "text": "盗火者："
-          },
-          {
-            "type": "link",
-            "text": "中国教育改革调查",
-            "url": "https://www.bilibili.com/video/av2217757?from=search&seid=18038445388680233978",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "豆列",
-        "url": "https://www.douban.com/doulist/49250700/",
-        "archiveUrl": null,
-        "status": "listed",
-        "mediaType": "视频",
-        "platform": "豆瓣",
-        "lang": null,
-        "secondaryTags": [],
-        "rawText": "教育电影：豆列",
-        "segments": [
-          {
-            "type": "text",
-            "text": "教育电影："
-          },
-          {
-            "type": "link",
-            "text": "豆列",
-            "url": "https://www.douban.com/doulist/49250700/",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      }
-    ],
-    "subsections": []
+    ]
   },
   {
     "id": "mat-17",
     "library": "material",
-    "title": "家庭与亲子陪伴",
+    "title": "面向教师",
+    "customNum": "",
     "isStar": false,
-    "partGroup": "第二部分：教师成长与教育视野（面向教师 · 家长 · 教育改革者）",
-    "intro": [
+    "partGroup": "第二部分：面向家长、教师与独立教育者/教育改革者的资源",
+    "intro": [],
+    "items": [],
+    "subsections": [
       {
-        "text": "亲子关系模式、儿童心理发展参考、家庭沟通与亲子互动游戏。",
-        "segments": [
+        "id": "mat-17-sub-1",
+        "title": "教师成长与课堂实践",
+        "intro": [
           {
-            "type": "text",
-            "text": "亲子关系模式、儿童心理发展参考、家庭沟通与亲子互动游戏。"
+            "text": "课堂观察、教学方法、班级管理、教师工作坊与故事/戏剧/美感赋能。",
+            "segments": [
+              {
+                "type": "text",
+                "text": "课堂观察、教学方法、班级管理、教师工作坊与故事/戏剧/美感赋能。"
+              }
+            ]
           }
-        ]
+        ],
+        "items": [
+          {
+            "name": "我在大陆上课很紧张，因为这里见不得冷场|独家",
+            "url": "http://mp.weixin.qq.com/s/vkNuv0a4nd5U6p4FFT6LXg",
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": "文章",
+            "platform": "公众号",
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "李玉贵：我在大陆上课很紧张，因为这里见不得冷场|独家",
+            "segments": [
+              {
+                "type": "text",
+                "text": "李玉贵："
+              },
+              {
+                "type": "link",
+                "text": "我在大陆上课很紧张，因为这里见不得冷场|独家",
+                "url": "http://mp.weixin.qq.com/s/vkNuv0a4nd5U6p4FFT6LXg",
+                "archiveUrl": null
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "美国小学老师的一天是怎么过的",
+            "url": "http://mp.weixin.qq.com/s/m0WF7Se4Yze2i8McB7ERPA",
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": "文章",
+            "platform": "公众号",
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "美国小学老师的一天是怎么过的",
+            "segments": [
+              {
+                "type": "link",
+                "text": "美国小学老师的一天是怎么过的",
+                "url": "http://mp.weixin.qq.com/s/m0WF7Se4Yze2i8McB7ERPA",
+                "archiveUrl": null
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "如何进行儿童观察",
+            "url": "http://mp.weixin.qq.com/s/MAAbwn0fhHDlHH7XTGv-Mg",
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": "文章",
+            "platform": "公众号",
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "华德福：如何进行儿童观察",
+            "segments": [
+              {
+                "type": "text",
+                "text": "华德福："
+              },
+              {
+                "type": "link",
+                "text": "如何进行儿童观察",
+                "url": "http://mp.weixin.qq.com/s/MAAbwn0fhHDlHH7XTGv-Mg",
+                "archiveUrl": null
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "Sally谈治疗艺术",
+            "url": "http://mp.weixin.qq.com/mp/appmsg/show?__biz=MjM5NTgxMjE4MQ%3D%3D&appmsgid=10000317&itemidx=1&sign=6cfcfd6ff01d24d24e972b30&scene=2#wechat_redirect",
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": "文章",
+            "platform": "公众号",
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "华德福：Sally谈治疗艺术",
+            "segments": [
+              {
+                "type": "text",
+                "text": "华德福："
+              },
+              {
+                "type": "link",
+                "text": "Sally谈治疗艺术",
+                "url": "http://mp.weixin.qq.com/mp/appmsg/show?__biz=MjM5NTgxMjE4MQ%3D%3D&appmsgid=10000317&itemidx=1&sign=6cfcfd6ff01d24d24e972b30&scene=2#wechat_redirect",
+                "archiveUrl": null
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "华德福：课堂管理观察笔记",
+            "url": "http://mp.weixin.qq.com/mp/appmsg/show?__biz=MjM5NTgxMjE4MQ%3D%3D&appmsgid=10000321&itemidx=1&sign=4703feed1dde7470109ef4644e972b30&scene=2#wechat_redirect",
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": "文章",
+            "platform": "公众号",
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "华德福：课堂管理观察笔记",
+            "segments": [
+              {
+                "type": "link",
+                "text": "华德福：课堂管理观察笔记",
+                "url": "http://mp.weixin.qq.com/mp/appmsg/show?__biz=MjM5NTgxMjE4MQ%3D%3D&appmsgid=10000321&itemidx=1&sign=4703feed1dde7470109ef4644e972b30&scene=2#wechat_redirect",
+                "archiveUrl": null
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "华德福：给不同气质类型的孩子讲故事",
+            "url": "http://mp.weixin.qq.com/s/UgCyCW4PTvbbp5gnAgZi5A",
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": "文章",
+            "platform": "公众号",
+            "lang": null,
+            "secondaryTags": [
+              "兼:语言能力"
+            ],
+            "rawText": "华德福：给不同气质类型的孩子讲故事",
+            "segments": [
+              {
+                "type": "link",
+                "text": "华德福：给不同气质类型的孩子讲故事",
+                "url": "http://mp.weixin.qq.com/s/UgCyCW4PTvbbp5gnAgZi5A",
+                "archiveUrl": null
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "滋养童年工作坊",
+            "url": "http://mp.weixin.qq.com/s/p6s8EWAdseC1Rn_9Ak2M8Q",
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": "工作坊",
+            "platform": "公众号",
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "希子：滋养童年工作坊",
+            "segments": [
+              {
+                "type": "text",
+                "text": "希子："
+              },
+              {
+                "type": "link",
+                "text": "滋养童年工作坊",
+                "url": "http://mp.weixin.qq.com/s/p6s8EWAdseC1Rn_9Ak2M8Q",
+                "archiveUrl": null
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "Jessica讲故事工作坊",
+            "url": "http://mp.weixin.qq.com/s/_Dree2msMNn6rIIcGhc5ow",
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": "工作坊",
+            "platform": "公众号",
+            "lang": null,
+            "secondaryTags": [
+              "兼:语言能力"
+            ],
+            "rawText": "Jessica讲故事工作坊",
+            "segments": [
+              {
+                "type": "link",
+                "text": "Jessica讲故事工作坊",
+                "url": "http://mp.weixin.qq.com/s/_Dree2msMNn6rIIcGhc5ow",
+                "archiveUrl": null
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "Vbus：应用戏剧新公益体验式工作坊",
+            "url": "http://mp.weixin.qq.com/s/vONc5ALv_PeGSFUy5JpR_w",
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": "工作坊",
+            "platform": "公众号",
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "Vbus：应用戏剧新公益体验式工作坊",
+            "segments": [
+              {
+                "type": "link",
+                "text": "Vbus：应用戏剧新公益体验式工作坊",
+                "url": "http://mp.weixin.qq.com/s/vONc5ALv_PeGSFUy5JpR_w",
+                "archiveUrl": null
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "恭明：共生舞",
+            "url": "http://mp.weixin.qq.com/s/Sgrydao-GrZqjOS0d4OQGA",
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": "工作坊",
+            "platform": "公众号",
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "恭明：共生舞",
+            "segments": [
+              {
+                "type": "link",
+                "text": "恭明：共生舞",
+                "url": "http://mp.weixin.qq.com/s/Sgrydao-GrZqjOS0d4OQGA",
+                "archiveUrl": null
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "协作与教学工作坊",
+            "url": "http://mp.weixin.qq.com/s/gG9scd55VWaNaOX581XaGw",
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": "工作坊",
+            "platform": "公众号",
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "恭明：协作与教学工作坊",
+            "segments": [
+              {
+                "type": "text",
+                "text": "恭明："
+              },
+              {
+                "type": "link",
+                "text": "协作与教学工作坊",
+                "url": "http://mp.weixin.qq.com/s/gG9scd55VWaNaOX581XaGw",
+                "archiveUrl": null
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "恭明：协作与教学工作坊vol2-2角色扮演",
+            "url": "http://mp.weixin.qq.com/s/TbzoTINBMJBwC74Rr88_TA",
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": "工作坊",
+            "platform": "公众号",
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "恭明：协作与教学工作坊vol2-2角色扮演",
+            "segments": [
+              {
+                "type": "link",
+                "text": "恭明：协作与教学工作坊vol2-2角色扮演",
+                "url": "http://mp.weixin.qq.com/s/TbzoTINBMJBwC74Rr88_TA",
+                "archiveUrl": null
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "协作与教学工作坊vol2-1激活课堂",
+            "url": "http://mp.weixin.qq.com/s/avWjGLf4n8bxF6yNMdZ-_A",
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": "工作坊",
+            "platform": "公众号",
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "恭明：协作与教学工作坊vol2-1激活课堂",
+            "segments": [
+              {
+                "type": "text",
+                "text": "恭明："
+              },
+              {
+                "type": "link",
+                "text": "协作与教学工作坊vol2-1激活课堂",
+                "url": "http://mp.weixin.qq.com/s/avWjGLf4n8bxF6yNMdZ-_A",
+                "archiveUrl": null
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "恭明：合木第二期",
+            "url": "http://mp.weixin.qq.com/s/u_PRjzYkjyhyjEtFZcgdNQ",
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": "工作坊",
+            "platform": "公众号",
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "恭明：合木第二期",
+            "segments": [
+              {
+                "type": "link",
+                "text": "恭明：合木第二期",
+                "url": "http://mp.weixin.qq.com/s/u_PRjzYkjyhyjEtFZcgdNQ",
+                "archiveUrl": null
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "协作与教学工作坊",
+            "url": "http://mp.weixin.qq.com/s/bwVnXVEZjcXpvjSLw3TgZg",
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": "工作坊",
+            "platform": "公众号",
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "协作与教学工作坊",
+            "segments": [
+              {
+                "type": "link",
+                "text": "协作与教学工作坊",
+                "url": "http://mp.weixin.qq.com/s/bwVnXVEZjcXpvjSLw3TgZg",
+                "archiveUrl": null
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "美感教育工作坊",
+            "url": "http://mp.weixin.qq.com/s/P2WrXqG1KklP4jO4T5Lf5w",
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": "工作坊",
+            "platform": "公众号",
+            "lang": null,
+            "secondaryTags": [
+              "兼:人文素养"
+            ],
+            "rawText": "乐生源：美感教育工作坊",
+            "segments": [
+              {
+                "type": "text",
+                "text": "乐生源："
+              },
+              {
+                "type": "link",
+                "text": "美感教育工作坊",
+                "url": "http://mp.weixin.qq.com/s/P2WrXqG1KklP4jO4T5Lf5w",
+                "archiveUrl": null
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "师说",
+            "url": "http://mp.weixin.qq.com/s/DfU9Aj33eUrZ6-_FXXKwhA",
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": "视频",
+            "platform": "公众号",
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "爱思：师说合集",
+            "segments": [
+              {
+                "type": "text",
+                "text": "爱思："
+              },
+              {
+                "type": "link",
+                "text": "师说",
+                "url": "http://mp.weixin.qq.com/s/DfU9Aj33eUrZ6-_FXXKwhA",
+                "archiveUrl": null
+              },
+              {
+                "type": "link",
+                "text": "合集",
+                "url": "http://mp.weixin.qq.com/s/DyIE1DE5rs-uV7kfEhJ1ZQ",
+                "archiveUrl": null
+              }
+            ],
+            "children": []
+          }
+        ],
+        "groups": []
       }
-    ],
-    "items": [
-      {
-        "name": "你的N岁孩子",
-        "url": "http://9181.367edu.com/?a=wap.article&uid=9181&id=106555&share_wxid=&share_openid=",
-        "archiveUrl": null,
-        "status": "listed",
-        "mediaType": "文章",
-        "platform": null,
-        "lang": null,
-        "secondaryTags": [],
-        "rawText": "7-12岁儿童心理发展：你的N岁孩子",
-        "segments": [
-          {
-            "type": "text",
-            "text": "7-12岁儿童心理发展："
-          },
-          {
-            "type": "link",
-            "text": "你的N岁孩子",
-            "url": "http://9181.367edu.com/?a=wap.article&uid=9181&id=106555&share_wxid=&share_openid=",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "家长-孩子关系模式",
-        "url": "http://mp.weixin.qq.com/s/mI7XWQNEzwMOFoH7kCfFDA",
-        "archiveUrl": null,
-        "status": "listed",
-        "mediaType": "文章",
-        "platform": "公众号",
-        "lang": null,
-        "secondaryTags": [],
-        "rawText": "家长-孩子关系模式",
-        "segments": [
-          {
-            "type": "link",
-            "text": "家长-孩子关系模式",
-            "url": "http://mp.weixin.qq.com/s/mI7XWQNEzwMOFoH7kCfFDA",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "泰国出走女孩",
-        "url": "https://www.bilibili.com/video/av10633851/",
-        "archiveUrl": null,
-        "status": "listed",
-        "mediaType": "视频",
-        "platform": "B站",
-        "lang": null,
-        "secondaryTags": [],
-        "rawText": "理解父母对自己的付出，泰国出走女孩",
-        "segments": [
-          {
-            "type": "text",
-            "text": "理解父母对自己的付出，"
-          },
-          {
-            "type": "link",
-            "text": "泰国出走女孩",
-            "url": "https://www.bilibili.com/video/av10633851/",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "先别着急骂孩子",
-        "url": "https://www.bilibili.com/video/av8844994/",
-        "archiveUrl": null,
-        "status": "listed",
-        "mediaType": "视频",
-        "platform": "B站",
-        "lang": null,
-        "secondaryTags": [],
-        "rawText": "泰国广告片：先别着急骂孩子",
-        "segments": [
-          {
-            "type": "text",
-            "text": "泰国广告片："
-          },
-          {
-            "type": "link",
-            "text": "先别着急骂孩子",
-            "url": "https://www.bilibili.com/video/av8844994/",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "亲子游戏",
-        "url": "http://mp.weixin.qq.com/s/yTHZwQgXME0Wq7AhZqCXOA",
-        "archiveUrl": null,
-        "status": "listed",
-        "mediaType": "游戏",
-        "platform": "公众号",
-        "lang": null,
-        "secondaryTags": [],
-        "rawText": "亲子游戏",
-        "segments": [
-          {
-            "type": "link",
-            "text": "亲子游戏",
-            "url": "http://mp.weixin.qq.com/s/yTHZwQgXME0Wq7AhZqCXOA",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      }
-    ],
-    "subsections": []
+    ]
   },
   {
     "id": "mat-18",
     "library": "material",
-    "title": "营会组织与通用工具",
+    "title": "面向独立教育者与教育改革者",
+    "customNum": "",
     "isStar": false,
-    "partGroup": "第二部分：教师成长与教育视野（面向教师 · 家长 · 教育改革者）",
-    "intro": [
+    "partGroup": "第二部分：面向家长、教师与独立教育者/教育改革者的资源",
+    "intro": [],
+    "items": [],
+    "subsections": [
       {
-        "text": "乡村夏令营筹备、营会体验与团队通用效率工具。",
-        "segments": [
+        "id": "mat-18-sub-1",
+        "title": "营会组织与通用工具",
+        "intro": [
           {
-            "type": "text",
-            "text": "乡村夏令营筹备、营会体验与团队通用效率工具。"
+            "text": "乡村夏令营筹备、营会体验与团队通用效率工具。",
+            "segments": [
+              {
+                "type": "text",
+                "text": "乡村夏令营筹备、营会体验与团队通用效率工具。"
+              }
+            ]
           }
-        ]
-      }
-    ],
-    "items": [
-      {
-        "name": "乡村夏令营干货汇总",
-        "url": "http://mp.weixin.qq.com/s/kjQB8zbHH8OEqgIkRBAjlA",
-        "archiveUrl": null,
-        "status": "listed",
-        "mediaType": "文章",
-        "platform": "公众号",
-        "lang": null,
-        "secondaryTags": [],
-        "rawText": "ev论坛：乡村夏令营干货汇总",
-        "segments": [
+        ],
+        "items": [
           {
-            "type": "text",
-            "text": "ev论坛："
-          },
-          {
-            "type": "link",
-            "text": "乡村夏令营干货汇总",
+            "name": "乡村夏令营干货汇总",
             "url": "http://mp.weixin.qq.com/s/kjQB8zbHH8OEqgIkRBAjlA",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "夏令营一日课程",
-        "url": "http://mp.weixin.qq.com/s/gcBVVZeJV93FJJR_dx7Hgw",
-        "archiveUrl": null,
-        "status": "listed",
-        "mediaType": "课程",
-        "platform": "公众号",
-        "lang": null,
-        "secondaryTags": [],
-        "rawText": "EV：夏令营一日课程",
-        "segments": [
-          {
-            "type": "text",
-            "text": "EV："
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": "文章",
+            "platform": "公众号",
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "ev论坛：乡村夏令营干货汇总",
+            "segments": [
+              {
+                "type": "text",
+                "text": "ev论坛："
+              },
+              {
+                "type": "link",
+                "text": "乡村夏令营干货汇总",
+                "url": "http://mp.weixin.qq.com/s/kjQB8zbHH8OEqgIkRBAjlA",
+                "archiveUrl": null
+              }
+            ],
+            "children": []
           },
           {
-            "type": "link",
-            "text": "夏令营一日课程",
+            "name": "夏令营一日课程",
             "url": "http://mp.weixin.qq.com/s/gcBVVZeJV93FJJR_dx7Hgw",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "夏令营一日体验",
-        "url": "http://mp.weixin.qq.com/s/iFH7CLTvuy5OAxt52pgEVQ",
-        "archiveUrl": null,
-        "status": "listed",
-        "mediaType": "工作坊",
-        "platform": "公众号",
-        "lang": null,
-        "secondaryTags": [],
-        "rawText": "夏令营一日体验",
-        "segments": [
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": "课程",
+            "platform": "公众号",
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "EV：夏令营一日课程",
+            "segments": [
+              {
+                "type": "text",
+                "text": "EV："
+              },
+              {
+                "type": "link",
+                "text": "夏令营一日课程",
+                "url": "http://mp.weixin.qq.com/s/gcBVVZeJV93FJJR_dx7Hgw",
+                "archiveUrl": null
+              }
+            ],
+            "children": []
+          },
           {
-            "type": "link",
-            "text": "夏令营一日体验",
+            "name": "夏令营一日体验",
             "url": "http://mp.weixin.qq.com/s/iFH7CLTvuy5OAxt52pgEVQ",
-            "archiveUrl": null
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": "工作坊",
+            "platform": "公众号",
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "夏令营一日体验",
+            "segments": [
+              {
+                "type": "link",
+                "text": "夏令营一日体验",
+                "url": "http://mp.weixin.qq.com/s/iFH7CLTvuy5OAxt52pgEVQ",
+                "archiveUrl": null
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "EXCEL",
+            "url": "http://mp.weixin.qq.com/s/8WTUr0UftFmPMuP_-wyl0g",
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": "工具",
+            "platform": "公众号",
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "EXCEL",
+            "segments": [
+              {
+                "type": "link",
+                "text": "EXCEL",
+                "url": "http://mp.weixin.qq.com/s/8WTUr0UftFmPMuP_-wyl0g",
+                "archiveUrl": null
+              }
+            ],
+            "children": []
           }
         ],
-        "children": []
+        "groups": []
       },
       {
-        "name": "EXCEL",
-        "url": "http://mp.weixin.qq.com/s/8WTUr0UftFmPMuP_-wyl0g",
-        "archiveUrl": null,
-        "status": "listed",
-        "mediaType": "工具",
-        "platform": "公众号",
-        "lang": null,
-        "secondaryTags": [],
-        "rawText": "EXCEL",
-        "segments": [
+        "id": "mat-18-sub-2",
+        "title": "教育视野与教改记录",
+        "intro": [
           {
-            "type": "link",
-            "text": "EXCEL",
-            "url": "http://mp.weixin.qq.com/s/8WTUr0UftFmPMuP_-wyl0g",
-            "archiveUrl": null
+            "text": "支教反思、新教育选择、课本改造、教育纪录片与影单。",
+            "segments": [
+              {
+                "type": "text",
+                "text": "支教反思、新教育选择、课本改造、教育纪录片与影单。"
+              }
+            ]
           }
         ],
-        "children": []
+        "items": [
+          {
+            "name": "面对新教育，家长该如何选择",
+            "url": "http://mp.weixin.qq.com/s/oVG1ncdd_sj7fr509iwXzg",
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": "文章",
+            "platform": "公众号",
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "王晓峰：面对新教育，家长该如何选择",
+            "segments": [
+              {
+                "type": "text",
+                "text": "王晓峰："
+              },
+              {
+                "type": "link",
+                "text": "面对新教育，家长该如何选择",
+                "url": "http://mp.weixin.qq.com/s/oVG1ncdd_sj7fr509iwXzg",
+                "archiveUrl": null
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "我们在什么样的教育局势下再谈支教",
+            "url": "http://mp.weixin.qq.com/s/0SVvs8sztD2F48O-Het2LQ",
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": "文章",
+            "platform": "公众号",
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "梁晓燕：我们在什么样的教育局势下再谈支教",
+            "segments": [
+              {
+                "type": "text",
+                "text": "梁晓燕："
+              },
+              {
+                "type": "link",
+                "text": "我们在什么样的教育局势下再谈支教",
+                "url": "http://mp.weixin.qq.com/s/0SVvs8sztD2F48O-Het2LQ",
+                "archiveUrl": null
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "陈慕天：改造课本",
+            "url": "http://mp.weixin.qq.com/s/JiOzsreONc82nPYYQMUxFg",
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": "文章",
+            "platform": "公众号",
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "陈慕天：改造课本",
+            "segments": [
+              {
+                "type": "link",
+                "text": "陈慕天：改造课本",
+                "url": "http://mp.weixin.qq.com/s/JiOzsreONc82nPYYQMUxFg",
+                "archiveUrl": null
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "第二集教育",
+            "url": "https://www.bilibili.com/video/av6009278?from=search&seid=4209498631688759003",
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": "视频",
+            "platform": "B站",
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "你所不了解的西方故事第二集教育",
+            "segments": [
+              {
+                "type": "text",
+                "text": "你所不了解的西方故事"
+              },
+              {
+                "type": "link",
+                "text": "第二集教育",
+                "url": "https://www.bilibili.com/video/av6009278?from=search&seid=4209498631688759003",
+                "archiveUrl": null
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "教育能改变吗？",
+            "url": "https://www.bilibili.com/video/av7149234?from=search&seid=3180975651527305952",
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": "视频",
+            "platform": "B站",
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "纪录片：教育能改变吗？",
+            "segments": [
+              {
+                "type": "text",
+                "text": "纪录片："
+              },
+              {
+                "type": "link",
+                "text": "教育能改变吗？",
+                "url": "https://www.bilibili.com/video/av7149234?from=search&seid=3180975651527305952",
+                "archiveUrl": null
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "中国教育改革调查",
+            "url": "https://www.bilibili.com/video/av2217757?from=search&seid=18038445388680233978",
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": "视频",
+            "platform": "B站",
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "盗火者：中国教育改革调查",
+            "segments": [
+              {
+                "type": "text",
+                "text": "盗火者："
+              },
+              {
+                "type": "link",
+                "text": "中国教育改革调查",
+                "url": "https://www.bilibili.com/video/av2217757?from=search&seid=18038445388680233978",
+                "archiveUrl": null
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "豆列",
+            "url": "https://www.douban.com/doulist/49250700/",
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": "视频",
+            "platform": "豆瓣",
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "教育电影：豆列",
+            "segments": [
+              {
+                "type": "text",
+                "text": "教育电影："
+              },
+              {
+                "type": "link",
+                "text": "豆列",
+                "url": "https://www.douban.com/doulist/49250700/",
+                "archiveUrl": null
+              }
+            ],
+            "children": []
+          }
+        ],
+        "groups": []
       }
-    ],
-    "subsections": []
+    ]
   }
 ];
 

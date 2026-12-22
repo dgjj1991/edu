@@ -1,5 +1,5 @@
 const state = {
-  library: 'ALL', // 'ALL' | 'material' | 'ngo' | 'youth'
+  library: 'HOME', // 'HOME' | 'material' | 'ngo' | 'youth' | 'ALL'
   query: '',
   status: 'ALL',
   media: 'ALL',
@@ -53,12 +53,12 @@ function filterLibrarySections(rawSections, prefixStart = 1) {
   const out = [];
   const isUnfiltered = !state.query && state.status === 'ALL' && state.media === 'ALL';
   rawSections.forEach((sec, sIdx) => {
-    const sNum = `${prefixStart + sIdx}`;
+    const sNum = sec.customNum !== undefined ? sec.customNum : `${prefixStart + sIdx}`;
     const directItems = (sec.items || []).filter(itemMatches);
     const filteredSubs = [];
 
     (sec.subsections || []).forEach((sub, subIdx) => {
-      const subNum = `${sNum}.${subIdx + 1}`;
+      const subNum = sNum ? `${sNum}.${subIdx + 1}` : `${subIdx + 1}`;
       const subItems = (sub.items || []).filter(itemMatches);
       const filteredGroups = [];
 
@@ -166,6 +166,9 @@ function renderSegments(segments) {
     if (seg.type === 'link') {
       return renderLinkHtml(seg.text, seg.url, seg.archiveUrl);
     }
+    if (seg.type === 'bold') {
+      return `<strong class="font-semibold text-[var(--foreground)]">${escapeHtml(seg.text)}</strong>`;
+    }
     let txt = escapeHtml(seg.text);
     txt = txt.replace(/(已解散|已挂起|已挂|挂掉了|网址失效)/g, '<span class="text-rose-600 font-medium">$1</span>');
     return `<span>${txt}</span>`;
@@ -271,21 +274,21 @@ function renderToc(filtered) {
         const groupLabel = sec.library === 'material'
           ? '📚 教育素材与课程库'
           : sec.library === 'ngo'
-          ? '🏛️ 教育 NGO 机构目录'
-          : '🧑‍🎓 青年组织目录';
+            ? '🏛️ 教育 NGO 机构目录'
+            : '🧑‍🎓 青年组织目录';
         html += `<div class="text-[11px] font-bold text-[#49a5de] pt-2 pb-1 mt-1 border-t first:border-t-0 first:pt-0 border-[var(--border)]">${groupLabel}</div>`;
       }
       if (sec.partGroup && sec.partGroup !== lastPartGroup) {
         lastPartGroup = sec.partGroup;
         if (sec.partGroup.startsWith('第二部分')) {
-          html += `<div class="text-[11px] font-bold text-amber-800 pt-2 pb-1 mt-1 border-t border-[var(--border)]">👩‍🏫 教师成长与教育视野</div>`;
+          html += `<div class="text-[11px] font-bold text-amber-800 pt-2 pb-1 mt-1 border-t border-[var(--border)]">👩‍🏫 家长 · 教师 · 独立教育者</div>`;
         }
       }
 
       html += `
         <div class="mb-1">
           <a href="#${sec.id}" ${isMobile ? 'onclick="toggleMobileToc()"' : ''} class="flex items-center justify-between py-1 px-1.5 rounded hover:bg-[var(--background)] font-semibold text-[var(--foreground)] hover:text-[#49a5de] no-underline">
-            <span class="truncate">${sec.num}. ${escapeHtml(sec.title)}</span>
+            <span class="truncate">${sec.num ? sec.num + '. ' : ''}${escapeHtml(sec.title)}</span>
             <span class="text-[10px] text-[var(--muted-foreground)] ml-1 shrink-0">${sec.count}</span>
           </a>
           ${sec.subsections.length ? `
@@ -342,10 +345,10 @@ function renderContent(filtered) {
       lastLib = sec.library;
       lastPartGroup = null;
       const bannerTitle = sec.library === 'material'
-        ? '📚 一、教育素材与课程库（儿童 14 项议题 · 教师成长与教育视野）'
+        ? '📚 一、教育素材与课程库（儿童 14 项议题 · 家长 / 教师 / 独立教育者）'
         : sec.library === 'ngo'
-        ? '🏛️ 二、教育 NGO 与公益项目目录'
-        : '🧑‍🎓 三、青年发展与学生组织目录';
+          ? '🏛️ 二、教育 NGO 与公益项目目录'
+          : '🧑‍🎓 三、青年发展与学生组织目录';
       html += `
         <div class="px-3.5 py-2 rounded bg-[#49a5de]/10 border border-[#49a5de]/30 text-xs font-bold text-[#1d6fa5]">
           ${bannerTitle}
@@ -364,8 +367,8 @@ function renderContent(filtered) {
     const headingBg = sec.library === 'material'
       ? (sec.partGroup && sec.partGroup.startsWith('第二部分') ? 'bg-[#fffbeb]' : 'bg-[#f2fff9]')
       : sec.library === 'youth'
-      ? 'bg-[#faf5ff]'
-      : 'bg-[#f2f8ff]';
+        ? 'bg-[#faf5ff]'
+        : 'bg-[#f2f8ff]';
     const starBadge = sec.isStar
       ? `<span class="ml-2 text-[11px] font-medium px-1.5 py-0.5 rounded bg-amber-50 text-amber-700 border border-amber-200">⭐ 重点议题</span>`
       : '';
@@ -376,7 +379,7 @@ function renderContent(filtered) {
     html += `
       <section id="${sec.id}" class="panel scroll-mt-28">
         <div class="panel-heading ${headingBg}">
-          <span class="text-base font-bold">${sec.num}. ${escapeHtml(sec.title)}${starBadge}</span>
+          <span class="text-base font-bold">${sec.num ? sec.num + '. ' : ''}${escapeHtml(sec.title)}${starBadge}</span>
           <span class="rank-badge">${sec.count} 项</span>
         </div>
         <div class="panel-body space-y-5">
@@ -408,6 +411,87 @@ function renderContent(filtered) {
   container.innerHTML = html;
 }
 
+function formatInlineArchiveLinks(text) {
+  let html = escapeHtml(text);
+  html = html.replace(
+    'http://simple-education.org/',
+    '<a href="https://web.archive.org/web/20240616054251/http://simple-education.org/" target="_blank" rel="noopener noreferrer" class="wiki-link">http://simple-education.org/</a>'
+  );
+  html = html.replace(
+    'http://edungo.org/ngo',
+    '<a href="https://web.archive.org/web/20240616053520/http://edungo.org/ngo" target="_blank" rel="noopener noreferrer" class="wiki-link">http://edungo.org/ngo</a>'
+  );
+  return html;
+}
+
+function renderHomeView() {
+  const container = document.getElementById('homeView');
+  if (!container || typeof HOME_DATA === 'undefined') return;
+
+  const matStats = countAllRawStats(MATERIAL_SECTIONS);
+  const ngoStats = countAllRawStats(NGO_SECTIONS);
+  const youthStats = countAllRawStats(YOUTH_SECTIONS);
+  const totalCount = matStats.total + ngoStats.total + youthStats.total;
+  const quickTags = ['绘本', '华德福', '支教', '阅读', '创客', 'UNESCO'];
+
+  const statsMap = {
+    material: `${matStats.sections} 板块 · ${matStats.total} 条收录`,
+    ngo: `${ngoStats.sections} 板块 · ${ngoStats.total} 条收录`,
+    youth: `${youthStats.sections} 大板块 · ${youthStats.total} 条收录`
+  };
+
+  container.innerHTML = `
+    <section class="panel">
+      <div class="panel-heading bg-[#f2f8ff]">
+        <span>🌊 ${escapeHtml(HOME_DATA.title)}</span>
+        <span class="rank-badge">共收录 ${totalCount} 条</span>
+      </div>
+      <div class="panel-body space-y-3 text-xs md:text-[13px] leading-relaxed text-[var(--foreground)]">
+        ${HOME_DATA.paragraphs.map(p => `<p>${formatInlineArchiveLinks(p)}</p>`).join('')}
+        <div class="pt-2 border-t border-dashed border-[var(--border)] flex flex-wrap items-center justify-between gap-2.5">
+          <div class="flex flex-wrap items-center gap-2">
+            <button onclick="setLibrary('ALL')" class="px-3 py-1.5 rounded bg-[#49a5de] text-white text-xs font-semibold hover:bg-[#3a94cc] cursor-pointer">
+              🌐 浏览全部 ${totalCount} 条资源
+            </button>
+            <button onclick="openIndexModal()" class="px-3 py-1.5 rounded border border-[#49a5de]/40 text-[#1d6fa5] bg-[#f2f8ff] hover:bg-[#e5f2ff] text-xs font-medium cursor-pointer">
+              📋 打开教育 NGO 机构总索引 (${typeof NGO_INDEX !== 'undefined' ? NGO_INDEX.length : 0})
+            </button>
+          </div>
+          <div class="flex flex-wrap items-center gap-1.5 text-[11px] text-[var(--muted-foreground)]">
+            <span>热门直达检索：</span>
+            ${quickTags.map(t => `<button onclick="quickSearch('${t}')" class="px-2 py-0.5 rounded border border-[var(--border)] bg-[var(--background)] hover:border-[#49a5de] hover:text-[#49a5de] cursor-pointer">${t}</button>`).join('')}
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 items-stretch">
+      ${HOME_DATA.cards.map(card => `
+        <section class="panel flex flex-col justify-between transition hover:shadow-md">
+          <div>
+            <div class="panel-heading" style="background-color: ${card.accentBg}; border-bottom-color: ${card.borderColor};">
+              <span class="font-bold text-sm">${card.icon} ${escapeHtml(card.title)}</span>
+              <span class="text-[11px] font-medium px-2 py-0.5 rounded bg-white/90 border border-[var(--border)] text-[var(--foreground)] shrink-0">${statsMap[card.library] || ''}</span>
+            </div>
+            <div class="panel-body space-y-2.5 text-xs leading-relaxed">
+              <div class="text-[11px] font-semibold text-[#1d6fa5]">${escapeHtml(card.badge)}</div>
+              <p class="text-[var(--foreground)]">${escapeHtml(card.summary)}</p>
+              <div class="flex flex-wrap gap-1.5 pt-1">
+                ${(card.tags || []).map(tag => `<span class="text-[10px] px-2 py-0.5 rounded bg-[var(--background)] border border-[var(--border)] text-[var(--muted-foreground)]">${escapeHtml(tag)}</span>`).join('')}
+              </div>
+            </div>
+          </div>
+          <div class="px-4 py-2.5 border-t border-[var(--border)] bg-[var(--background)] flex items-center justify-end">
+            <button onclick="setLibrary('${card.library}')" class="text-xs font-semibold text-[#1d6fa5] hover:text-[#49a5de] hover:underline cursor-pointer">
+              ${escapeHtml(card.cta)}
+            </button>
+          </div>
+        </section>
+      `).join('')}
+    </div>
+  `;
+}
+
 function renderAll() {
   const filteredMat = filterLibrarySections(MATERIAL_SECTIONS, 1);
   const filteredNgo = filterLibrarySections(
@@ -429,6 +513,23 @@ function renderAll() {
   document.getElementById('tabCountNgo').textContent = `(${ngoHits})`;
   document.getElementById('tabCountYouth').textContent = `(${youthHits})`;
 
+  const isHome = state.library === 'HOME';
+  const homeEl = document.getElementById('homeView');
+  const dirEl = document.getElementById('directoryView');
+  const mobTocBtn = document.getElementById('mobileTocBtn');
+  if (homeEl) homeEl.classList.toggle('hidden', !isHome);
+  if (dirEl) dirEl.classList.toggle('hidden', isHome);
+  if (mobTocBtn) mobTocBtn.classList.toggle('hidden', isHome);
+
+  if (isHome) {
+    const mobDrawer = document.getElementById('mobileTocDrawer');
+    if (mobDrawer) mobDrawer.classList.add('hidden');
+    renderHomeView();
+    return;
+  }
+
+  renderIntroEssay();
+
   let activeFiltered = [];
   if (state.library === 'material') activeFiltered = filteredMat;
   else if (state.library === 'ngo') activeFiltered = filteredNgo;
@@ -439,10 +540,10 @@ function renderAll() {
     state.library === 'material'
       ? MATERIAL_SECTIONS
       : state.library === 'ngo'
-      ? NGO_SECTIONS
-      : state.library === 'youth'
-      ? YOUTH_SECTIONS
-      : [...MATERIAL_SECTIONS, ...NGO_SECTIONS, ...YOUTH_SECTIONS];
+        ? NGO_SECTIONS
+        : state.library === 'youth'
+          ? YOUTH_SECTIONS
+          : [...MATERIAL_SECTIONS, ...NGO_SECTIONS, ...YOUTH_SECTIONS];
   const rawStats = countAllRawStats(activeSections);
 
   const subText = rawStats.subCount ? ` · ${rawStats.subCount} 个细分领域` : '';
@@ -480,6 +581,14 @@ function renderAll() {
   renderContent(activeFiltered);
 }
 
+function syncTabButtons() {
+  document.querySelectorAll('.lib-tab').forEach(btn => {
+    const isActive = btn.dataset.lib === state.library;
+    btn.classList.toggle('active', isActive);
+    btn.classList.toggle('text-[var(--muted-foreground)]', !isActive);
+  });
+}
+
 function setLibrary(lib) {
   state.library = lib;
   if ((lib === 'material' || lib === 'youth') && ['archived', 'star', 'new'].includes(state.status)) {
@@ -494,12 +603,16 @@ function setLibrary(lib) {
       b.classList.toggle('chip-active', b.dataset.media === 'ALL');
     });
   }
-  document.querySelectorAll('.lib-tab').forEach(btn => {
-    const isActive = btn.dataset.lib === lib;
-    btn.classList.toggle('active', isActive);
-    btn.classList.toggle('text-[var(--muted-foreground)]', !isActive);
-  });
+  syncTabButtons();
   renderAll();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function quickSearch(term) {
+  state.library = 'ALL';
+  syncTabButtons();
+  onSearchInput(term);
+  window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
 function setMediaFilter(media) {
@@ -512,6 +625,10 @@ function setMediaFilter(media) {
 
 function onSearchInput(val) {
   state.query = val.trim().toLowerCase();
+  if (state.query && state.library === 'HOME') {
+    state.library = 'ALL';
+    syncTabButtons();
+  }
   const sInput = document.getElementById('searchInput');
   const mInput = document.getElementById('mobileSearchInput');
   if (sInput.value !== val) sInput.value = val;
@@ -582,8 +699,8 @@ function renderIndexTable(q) {
   const term = (q || '').trim().toLowerCase();
   const rows = term
     ? NGO_INDEX.filter(r =>
-        `${r.name} ${r.categories} ${r.source}`.toLowerCase().includes(term)
-      )
+      `${r.name} ${r.categories} ${r.source}`.toLowerCase().includes(term)
+    )
     : NGO_INDEX;
 
   if (!rows.length) {
@@ -624,21 +741,33 @@ function toggleIntro() {
 
 function renderIntroEssay() {
   const box = document.getElementById('introBody');
-  if (!box || typeof INTRO_DATA === 'undefined') return;
+  const headingTitle = document.getElementById('introHeadingTitle');
+  const headingBar = document.getElementById('introHeadingBar');
+  if (!box) return;
 
-  const formatParagraph = p => {
-    let html = escapeHtml(p);
-    html = html.replace(
-      'http://simple-education.org/',
-      '<a href="https://web.archive.org/web/20240616054251/http://simple-education.org/" target="_blank" rel="noopener noreferrer" class="wiki-link">http://simple-education.org/</a>'
-    );
-    html = html.replace(
-      'http://edungo.org/ngo',
-      '<a href="https://web.archive.org/web/20240616053520/http://edungo.org/ngo" target="_blank" rel="noopener noreferrer" class="wiki-link">http://edungo.org/ngo</a>'
-    );
-    return `<p>${html}</p>`;
-  };
+  if (typeof SECTION_INTROS !== 'undefined' && SECTION_INTROS[state.library]) {
+    const secIntro = SECTION_INTROS[state.library];
+    if (headingTitle) headingTitle.textContent = secIntro.heading;
+    if (headingBar) {
+      headingBar.className = `panel-heading ${secIntro.headingBg || 'bg-[#f2f8ff]'}`;
+    }
 
+    const parts = [];
+    (secIntro.paragraphs || []).forEach((p, idx) => {
+      parts.push(`<p>${formatInlineArchiveLinks(p)}</p>`);
+      if (idx === 0 && secIntro.list && secIntro.list.length) {
+        parts.push(`
+          <ol class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-4 gap-y-1 pl-5 list-decimal text-xs bg-[var(--background)] border border-[var(--border)] rounded p-2.5">
+            ${secIntro.list.map(c => `<li>${escapeHtml(c)}</li>`).join('')}
+          </ol>
+        `);
+      }
+    });
+    box.innerHTML = parts.join('');
+    return;
+  }
+
+  if (typeof INTRO_DATA === 'undefined') return;
   const listHtml = `
     <ol class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-4 gap-y-1 pl-5 list-decimal text-xs bg-[var(--background)] border border-[var(--border)] rounded p-2.5">
       ${INTRO_DATA.sevenCategories.map(c => `<li>${escapeHtml(c)}</li>`).join('')}
@@ -646,9 +775,9 @@ function renderIntroEssay() {
   `;
 
   box.innerHTML = [
-    ...INTRO_DATA.paragraphs.map(formatParagraph),
+    ...INTRO_DATA.paragraphs.map(p => `<p>${formatInlineArchiveLinks(p)}</p>`),
     listHtml,
-    ...INTRO_DATA.afterParagraphs.map(formatParagraph)
+    ...INTRO_DATA.afterParagraphs.map(p => `<p>${formatInlineArchiveLinks(p)}</p>`)
   ].join('');
 }
 
@@ -657,7 +786,6 @@ function initMeta() {
     document.getElementById('backHomeLink').href = RESOURCE_META.homeUrl;
     document.getElementById('backHomeLink').textContent = `← ${RESOURCE_META.homeLabel}`;
   }
-  renderIntroEssay();
 }
 
 initMeta();
