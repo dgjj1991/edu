@@ -2,9 +2,10 @@
  * 一伙人教育资源库 · 结构化目录数据（v2.0）
  * ------------------------------------------------------------
  * 1. INTRO_DATA / HOME_DATA / SECTION_INTROS：首页与分板块导语
- * 2. MATERIAL_SECTIONS：教育素材与课程库（01-教育素材与课程库-v2.0.md：儿童 14 项议题 + 家长/教师/独立教育者）
- * 3. NGO_SECTIONS & NGO_INDEX：教育 NGO 15 类图谱 + 附录（02-教育NGO机构目录-v2.0.md）
- * 4. YOUTH_SECTIONS：青年发展与学生组织目录（03-青年发展与学生组织目录.md）
+ * 2. HAPPENING_ITEMS：正在发生（04-正在发生.md）
+ * 3. MATERIAL_SECTIONS：教育素材与课程库（01-教育素材与课程库-v2.0.md + v2.1）
+ * 4. NGO_SECTIONS & NGO_INDEX：教育 NGO 15 类图谱 + 附录（02-教育NGO机构目录-v2.0.md）
+ * 5. YOUTH_SECTIONS：青年发展与学生组织目录（03-青年发展与学生组织目录.md）
  */
 
 const RESOURCE_META = {
@@ -142,6 +143,53 @@ const SECTION_INTROS = {
     "list": []
   }
 };
+
+const HAPPENING_ITEMS = [
+  {
+    "id": "hap-1",
+    "title": "PEER 毅恒挚友｜挚行者 & 友毅思导师招募",
+    "linkLabel": "挚行者 & 友毅思导师招募推文",
+    "url": "https://mp.weixin.qq.com/s/TZah3JSr7vbvyZ1fcCMyag",
+    "updatedAt": "2026-12-23",
+    "recruitWindow": "即日起–1月下旬",
+    "deadline": "2027-01-31",
+    "status": "active",
+    "tags": [
+      "志愿招募",
+      "支教/驻校",
+      "朋辈导师"
+    ],
+    "relatedOrg": "PEER 毅恒挚友",
+    "details": [
+      {
+        "text": "**挚行者**：服务一学年（2027年3月～2028年1月，正常寒暑假）；服务一学期（2027年春季学期3～7月）；优先录取驻地服务一学年的伙伴。",
+        "segments": [
+          {
+            "type": "bold",
+            "text": "挚行者"
+          },
+          {
+            "type": "text",
+            "text": "：服务一学年（2027年3月～2028年1月，正常寒暑假）；服务一学期（2027年春季学期3～7月）；优先录取驻地服务一学年的伙伴。"
+          }
+        ]
+      },
+      {
+        "text": "**友毅思导师**：2027年春季学期4～6月（项目滚动招募，秋季学期招募期为27年6～7月）。",
+        "segments": [
+          {
+            "type": "bold",
+            "text": "友毅思导师"
+          },
+          {
+            "type": "text",
+            "text": "：2027年春季学期4～6月（项目滚动招募，秋季学期招募期为27年6～7月）。"
+          }
+        ]
+      }
+    ]
+  }
+];
 
 const MATERIAL_SECTIONS = [
   {

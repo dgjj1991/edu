@@ -1,8 +1,9 @@
 const state = {
-  library: 'HOME', // 'HOME' | 'material' | 'ngo' | 'youth' | 'ALL'
+  library: 'HOME', // 'HOME' | 'happening' | 'material' | 'ngo' | 'youth' | 'ALL'
   query: '',
   status: 'ALL',
   media: 'ALL',
+  happeningFilter: 'ALL', // 'ALL' | 'active' | 'ended'
   introOpen: true
 };
 
@@ -508,18 +509,33 @@ function renderAll() {
   document.getElementById('tabCountNgo').textContent = `(${ngoHits})`;
   document.getElementById('tabCountYouth').textContent = `(${youthHits})`;
 
+  const hapList = typeof HAPPENING_ITEMS !== 'undefined' ? HAPPENING_ITEMS : [];
+  const activeHapCount = hapList.filter(it => !isHappeningExpired(it)).length;
+  const hapTabEl = document.getElementById('tabCountHappening');
+  if (hapTabEl) hapTabEl.textContent = hapList.length ? `(${activeHapCount})` : '';
+
   const isHome = state.library === 'HOME';
+  const isHappening = state.library === 'happening';
   const homeEl = document.getElementById('homeView');
+  const hapEl = document.getElementById('happeningView');
   const dirEl = document.getElementById('directoryView');
   const mobTocBtn = document.getElementById('mobileTocBtn');
   if (homeEl) homeEl.classList.toggle('hidden', !isHome);
-  if (dirEl) dirEl.classList.toggle('hidden', isHome);
-  if (mobTocBtn) mobTocBtn.classList.toggle('hidden', isHome);
+  if (hapEl) hapEl.classList.toggle('hidden', !isHappening);
+  if (dirEl) dirEl.classList.toggle('hidden', isHome || isHappening);
+  if (mobTocBtn) mobTocBtn.classList.toggle('hidden', isHome || isHappening);
 
   if (isHome) {
     const mobDrawer = document.getElementById('mobileTocDrawer');
     if (mobDrawer) mobDrawer.classList.add('hidden');
     renderHomeView();
+    return;
+  }
+
+  if (isHappening) {
+    const mobDrawer = document.getElementById('mobileTocDrawer');
+    if (mobDrawer) mobDrawer.classList.add('hidden');
+    renderHappeningView();
     return;
   }
 
@@ -574,6 +590,145 @@ function renderAll() {
 
   renderToc(activeFiltered);
   renderContent(activeFiltered);
+}
+
+function isHappeningExpired(item) {
+  if (item.status === 'ended') return true;
+  if (!item.deadline || item.deadline === 'ongoing') return false;
+  const now = new Date();
+  const today = [
+    now.getFullYear(),
+    String(now.getMonth() + 1).padStart(2, '0'),
+    String(now.getDate()).padStart(2, '0')
+  ].join('-');
+  return item.deadline < today;
+}
+
+function setHappeningFilter(filter) {
+  state.happeningFilter = filter;
+  renderHappeningView();
+}
+
+function renderHappeningView() {
+  const container = document.getElementById('happeningView');
+  if (!container) return;
+  const raw = typeof HAPPENING_ITEMS !== 'undefined' ? HAPPENING_ITEMS : [];
+
+  const sorted = raw.slice().sort((a, b) => {
+    const expA = isHappeningExpired(a) ? 1 : 0;
+    const expB = isHappeningExpired(b) ? 1 : 0;
+    if (expA !== expB) return expA - expB;
+    return (b.updatedAt || '').localeCompare(a.updatedAt || '');
+  });
+
+  const activeTotal = sorted.filter(it => !isHappeningExpired(it)).length;
+  const endedTotal = sorted.length - activeTotal;
+
+  const filtered = sorted.filter(it => {
+    const expired = isHappeningExpired(it);
+    if (state.happeningFilter === 'active' && expired) return false;
+    if (state.happeningFilter === 'ended' && !expired) return false;
+    if (state.query) {
+      const hay = [
+        it.title,
+        it.recruitWindow,
+        it.relatedOrg,
+        it.updatedAt,
+        ...(it.tags || []),
+        ...(it.details || []).map(d => d.text)
+      ].join(' ').toLowerCase();
+      return hay.includes(state.query);
+    }
+    return true;
+  });
+
+  const btnCls = (key) => state.happeningFilter === key
+    ? 'chip-active px-2.5 py-1 rounded border border-[var(--border)] cursor-pointer'
+    : 'px-2.5 py-1 rounded border border-[var(--border)] bg-[var(--card)] hover:border-[#49a5de] cursor-pointer';
+
+  const cardsHtml = filtered.length
+    ? filtered.map(item => {
+        const expired = isHappeningExpired(item);
+        const statusPill = expired
+          ? `<span class="inline-block text-[11px] font-semibold px-2 py-0.5 rounded bg-slate-100 text-slate-500 border border-slate-200 shrink-0">已截止</span>`
+          : `<span class="inline-block text-[11px] font-semibold px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200 shrink-0">🔥 进行中</span>`;
+        const headerBg = expired ? 'bg-slate-50' : 'bg-[#fffbeb]';
+        const bodyCls = expired ? 'opacity-65' : '';
+        const titleHtml = item.url
+          ? `<a href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer" class="text-sm md:text-base font-bold ${expired ? 'text-slate-600' : 'text-[#1d6fa5] hover:text-[#49a5de]'} hover:underline">${escapeHtml(item.title)}</a>`
+          : `<span class="text-sm md:text-base font-bold">${escapeHtml(item.title)}</span>`;
+
+        const tagsHtml = (item.tags || []).map(t =>
+          `<span class="inline-block text-[10px] px-1.5 py-0.5 rounded bg-teal-50 text-teal-700 border border-teal-200">${escapeHtml(t)}</span>`
+        ).join('');
+
+        const detailsHtml = (item.details || []).length
+          ? `<ul class="list-disc pl-5 space-y-1 text-xs leading-relaxed text-[var(--foreground)]">
+               ${item.details.map(d => `<li>${d.segments ? renderSegments(d.segments) : escapeHtml(d.text)}</li>`).join('')}
+             </ul>`
+          : '';
+
+        const orgBtn = item.relatedOrg
+          ? `<button onclick="jumpToOrg('${escapeHtml(item.relatedOrg).replace(/'/g, "\\'")}')" class="text-xs text-[#1d6fa5] hover:text-[#49a5de] hover:underline font-medium cursor-pointer">🏛️ 在目录中查看关联机构：${escapeHtml(item.relatedOrg)} →</button>`
+          : '<span></span>';
+
+        const sourceBtn = item.url
+          ? `<a href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer" class="px-3 py-1 rounded bg-[#49a5de] text-white text-xs font-semibold hover:bg-[#3a94cc] no-underline shrink-0">${escapeHtml(item.linkLabel || '查看原文详情')} ↗</a>`
+          : '';
+
+        return `
+          <section class="panel overflow-hidden">
+            <div class="panel-heading ${headerBg} flex-wrap gap-2">
+              <div class="flex items-center flex-wrap gap-2 min-w-0">
+                ${statusPill}
+                ${titleHtml}
+              </div>
+              <span class="text-[11px] font-normal text-[var(--muted-foreground)] shrink-0">更新时间：${escapeHtml(item.updatedAt || '未知')}</span>
+            </div>
+            <div class="panel-body space-y-3 ${bodyCls}">
+              <div class="flex flex-wrap items-center gap-2 text-xs">
+                ${item.recruitWindow ? `<span class="px-2 py-0.5 rounded bg-[#eef7fc] text-[#1d6fa5] border border-[#49a5de]/30 font-medium">📅 招募 / 活动时间：${escapeHtml(item.recruitWindow)}</span>` : ''}
+                ${tagsHtml}
+              </div>
+              ${detailsHtml}
+              <div class="pt-2 border-t border-dashed border-[var(--border)] flex flex-wrap items-center justify-between gap-2">
+                ${orgBtn}
+                ${sourceBtn}
+              </div>
+            </div>
+          </section>
+        `;
+      }).join('')
+    : `
+      <section class="panel">
+        <div class="panel-body py-10 text-center text-xs text-[var(--muted-foreground)] space-y-2">
+          <div>当前筛选条件下暂无匹配的动态项目。</div>
+          ${state.happeningFilter !== 'ALL' || state.query ? `<button onclick="state.happeningFilter='ALL';clearSearch();" class="px-3 py-1.5 rounded bg-[#49a5de] text-white font-medium cursor-pointer">显示全部动态</button>` : ''}
+        </div>
+      </section>
+    `;
+
+  container.innerHTML = `
+    <section class="panel">
+      <div class="panel-heading bg-[#fffbeb]">
+        <span>🔥 导语｜正在发生（行动与招募切入口）</span>
+        <span class="rank-badge">进行中 ${activeTotal} 项</span>
+      </div>
+      <div class="panel-body space-y-2.5 text-xs md:text-[13px] leading-relaxed text-[var(--foreground)]">
+        <p>这里集中记录教育资源库中<strong>当前有明确时间窗口、可立刻参与</strong>的志愿者招募、导师计划、工作坊与营会动态，默认按<strong>更新时间从新到旧</strong>排序。</p>
+        <p class="text-xs text-[var(--muted-foreground)]">已过截止时间的项目会自动标灰为「已截止」并沉底归档；点击卡片左下角可直接跳转到机构目录查看完整背景。</p>
+        <div class="pt-2 border-t border-dashed border-[var(--border)] flex flex-wrap items-center justify-between gap-2 text-xs">
+          <div class="flex flex-wrap items-center gap-1.5">
+            <button onclick="setHappeningFilter('ALL')" class="${btnCls('ALL')}">全部 (${sorted.length})</button>
+            <button onclick="setHappeningFilter('active')" class="${btnCls('active')}">🔥 进行中 (${activeTotal})</button>
+            <button onclick="setHappeningFilter('ended')" class="${btnCls('ended')}">已截止 (${endedTotal})</button>
+          </div>
+          <span class="text-[11px] text-[var(--muted-foreground)]">按更新时间倒序</span>
+        </div>
+      </div>
+    </section>
+    <div class="space-y-4">${cardsHtml}</div>
+  `;
 }
 
 function syncTabButtons() {
