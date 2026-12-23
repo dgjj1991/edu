@@ -1043,450 +1043,454 @@ const MATERIAL_SECTIONS = [
     "partGroupDesc": "",
     "intro": [
       {
-        "text": "卫生与健康意识、安全意识、性别意识、性知识教育及生死观启蒙。",
+        "text": "儿童健康与安全、身体与性教育、性别平等、心理支持，以及对生命、失落和死亡的认识。",
         "segments": [
           {
             "type": "text",
-            "text": "卫生与健康意识、安全意识、性别意识、性知识教育及生死观启蒙。"
+            "text": "儿童健康与安全、身体与性教育、性别平等、心理支持，以及对生命、失落和死亡的认识。"
           }
         ]
       }
     ],
-    "items": [
+    "items": [],
+    "subsections": [
       {
-        "name": "日本性教育",
-        "url": "http://mp.weixin.qq.com/s/imu7MNkl0IQO2d0ESzaZnw",
-        "archiveUrl": null,
-        "status": "listed",
-        "mediaType": "文章",
-        "platform": "公众号",
-        "lang": null,
-        "secondaryTags": [],
-        "rawText": "日本性教育",
-        "segments": [
+        "id": "mat-v21-2-sub-1",
+        "title": "可直接参考和使用",
+        "intro": [],
+        "items": [
           {
-            "type": "link",
-            "text": "日本性教育",
-            "url": "http://mp.weixin.qq.com/s/imu7MNkl0IQO2d0ESzaZnw",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "关爱农村留守女孩 别忽略“难以启齿”生理困惑",
-        "url": "http://mp.weixin.qq.com/s/WnQx5rddbRhrPSOtbiWrPA",
-        "archiveUrl": null,
-        "status": "listed",
-        "mediaType": "文章",
-        "platform": "公众号",
-        "lang": null,
-        "secondaryTags": [],
-        "rawText": "关爱农村留守女孩 别忽略“难以启齿”生理困惑",
-        "segments": [
-          {
-            "type": "link",
-            "text": "关爱农村留守女孩 别忽略“难以启齿”生理困惑",
-            "url": "http://mp.weixin.qq.com/s/WnQx5rddbRhrPSOtbiWrPA",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "http://fengwo.org.cn/2015/11/07/girlsboys/",
-        "url": "http://fengwo.org.cn/2015/11/07/girlsboys/",
-        "archiveUrl": null,
-        "status": "listed",
-        "mediaType": "课程",
-        "platform": "蜂窝",
-        "lang": null,
-        "secondaryTags": [],
-        "rawText": "蜂窝：男生女生有什么不同http://fengwo.org.cn/2015/11/07/girlsboys/",
-        "segments": [
-          {
-            "type": "text",
-            "text": "蜂窝：男生女生有什么不同"
+            "name": "课程演示与课件",
+            "url": "https://safetynetchina.org/interactive-edu/courses/",
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": null,
+            "platform": null,
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "安域儿童与青少年性教育课程｜课程演示与课件｜提供分龄课程，涉及身体发育、人际关系、性别平等、心理健康与自我保护；页面说明课件可用于教学。",
+            "segments": [
+              {
+                "type": "bold",
+                "text": "安域儿童与青少年性教育课程"
+              },
+              {
+                "type": "text",
+                "text": "｜"
+              },
+              {
+                "type": "link",
+                "text": "课程演示与课件",
+                "url": "https://safetynetchina.org/interactive-edu/courses/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "｜提供分龄课程，涉及身体发育、人际关系、性别平等、心理健康与自我保护；页面说明课件可用于教学。"
+              }
+            ],
+            "children": []
           },
           {
-            "type": "link",
-            "text": "http://fengwo.org.cn/2015/11/07/girlsboys/",
-            "url": "http://fengwo.org.cn/2015/11/07/girlsboys/",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "性骚扰实验",
-        "url": "http://mp.weixin.qq.com/s/7XDL5huF5Zqenp70GbrY5A",
-        "archiveUrl": null,
-        "status": "listed",
-        "mediaType": "视频",
-        "platform": "公众号",
-        "lang": null,
-        "secondaryTags": [
-          "兼:社会情感"
-        ],
-        "rawText": "性骚扰实验",
-        "segments": [
-          {
-            "type": "link",
-            "text": "性骚扰实验",
-            "url": "http://mp.weixin.qq.com/s/7XDL5huF5Zqenp70GbrY5A",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "like a girl",
-        "url": "http://mp.weixin.qq.com/s/ep69NCRGcaWAtK6zikOgEQ",
-        "archiveUrl": null,
-        "status": "listed",
-        "mediaType": "视频",
-        "platform": "公众号",
-        "lang": null,
-        "secondaryTags": [],
-        "rawText": "性别差异真的存在吗：like a girl",
-        "segments": [
-          {
-            "type": "text",
-            "text": "性别差异真的存在吗："
+            "name": "教育者资源",
+            "url": "https://amaze.org/educators/",
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": null,
+            "platform": null,
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "AMAZE：青春期与身体界限教育资源｜教育者资源｜分主题课程｜提供配合动画使用的教案、讨论问题和活动材料；主要为英文资源，页面提供简体中文语言选项。",
+            "segments": [
+              {
+                "type": "bold",
+                "text": "AMAZE：青春期与身体界限教育资源"
+              },
+              {
+                "type": "text",
+                "text": "｜"
+              },
+              {
+                "type": "link",
+                "text": "教育者资源",
+                "url": "https://amaze.org/educators/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "｜"
+              },
+              {
+                "type": "link",
+                "text": "分主题课程",
+                "url": "https://amaze.org/lessons/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "｜提供配合动画使用的教案、讨论问题和活动材料；主要为英文资源，页面提供简体中文语言选项。"
+              }
+            ],
+            "children": []
           },
           {
-            "type": "link",
-            "text": "like a girl",
-            "url": "http://mp.weixin.qq.com/s/ep69NCRGcaWAtK6zikOgEQ",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "男女脑结构差异",
-        "url": "http://mp.weixin.qq.com/s/NudUfslZJk_s41tCAMQNgg",
-        "archiveUrl": null,
-        "status": "listed",
-        "mediaType": "视频",
-        "platform": "公众号",
-        "lang": null,
-        "secondaryTags": [],
-        "rawText": "洪兰：男女脑结构差异",
-        "segments": [
-          {
-            "type": "text",
-            "text": "洪兰："
+            "name": "Always 官方频道视频",
+            "url": "https://www.youtube.com/watch?v=joRjb5WOmbM",
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": null,
+            "platform": null,
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "#LikeAGirl：挑战性别刻板印象｜Always 官方频道视频｜通过成人与女孩对“像女孩一样跑、投掷”等指令的不同表现，引出语言如何强化性别刻板印象；可作为讨论引子，不应当作生理性别差异的证据。",
+            "segments": [
+              {
+                "type": "bold",
+                "text": "#LikeAGirl：挑战性别刻板印象"
+              },
+              {
+                "type": "text",
+                "text": "｜"
+              },
+              {
+                "type": "link",
+                "text": "Always 官方频道视频",
+                "url": "https://www.youtube.com/watch?v=joRjb5WOmbM",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "｜通过成人与女孩对“像女孩一样跑、投掷”等指令的不同表现，引出语言如何强化性别刻板印象；可作为讨论引子，不应当作生理性别差异的证据。"
+              }
+            ],
+            "children": []
           },
           {
-            "type": "link",
-            "text": "男女脑结构差异",
-            "url": "http://mp.weixin.qq.com/s/NudUfslZJk_s41tCAMQNgg",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "生命是一条马拉松？",
-        "url": "http://mp.weixin.qq.com/s/aLdbukQNIWEK6Y2wBKvLOA",
-        "archiveUrl": null,
-        "status": "listed",
-        "mediaType": "视频",
-        "platform": "公众号",
-        "lang": null,
-        "secondaryTags": [
-          "兼:自我认知"
-        ],
-        "rawText": "生命是一条马拉松？",
-        "segments": [
-          {
-            "type": "link",
-            "text": "生命是一条马拉松？",
-            "url": "http://mp.weixin.qq.com/s/aLdbukQNIWEK6Y2wBKvLOA",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "卫生巾·绘画",
-        "url": "http://mp.weixin.qq.com/s/iVZ5k6ajrPzm2n3SwwgSjQ",
-        "archiveUrl": null,
-        "status": "listed",
-        "mediaType": "游戏",
-        "platform": "公众号",
-        "lang": null,
-        "secondaryTags": [
-          "兼:人文素养"
-        ],
-        "rawText": "卫生巾·绘画",
-        "segments": [
-          {
-            "type": "link",
-            "text": "卫生巾·绘画",
-            "url": "http://mp.weixin.qq.com/s/iVZ5k6ajrPzm2n3SwwgSjQ",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "《好好哭泣》",
-        "url": "http://mp.weixin.qq.com/s/0_6UI5nkOaRqevNCJWn7uw",
-        "archiveUrl": null,
-        "status": "listed",
-        "mediaType": "绘本",
-        "platform": "公众号",
-        "lang": null,
-        "secondaryTags": [
-          "兼:语言能力"
-        ],
-        "rawText": "死亡：《好好哭泣》",
-        "segments": [
-          {
-            "type": "text",
-            "text": "死亡："
+            "name": "原公众号链接",
+            "url": "https://mp.weixin.qq.com/s/WnQx5rddbRhrPSOtbiWrPA",
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": null,
+            "platform": null,
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "关爱农村留守女孩，关注生理困惑｜原公众号链接｜保留旧版资源入口；正文和发布机构尚未核实，使用前需确认内容、服务对象与实际建议。",
+            "segments": [
+              {
+                "type": "bold",
+                "text": "关爱农村留守女孩，关注生理困惑"
+              },
+              {
+                "type": "text",
+                "text": "｜"
+              },
+              {
+                "type": "link",
+                "text": "原公众号链接",
+                "url": "https://mp.weixin.qq.com/s/WnQx5rddbRhrPSOtbiWrPA",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "｜保留旧版资源入口；正文和发布机构尚未核实，使用前需确认内容、服务对象与实际建议。"
+              }
+            ],
+            "children": []
           },
           {
-            "type": "link",
-            "text": "《好好哭泣》",
-            "url": "http://mp.weixin.qq.com/s/0_6UI5nkOaRqevNCJWn7uw",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "《当鸭子遇上死神》",
-        "url": "http://mp.weixin.qq.com/mp/appmsg/show?__biz=MzA4MzMzMDcyOQ==&appmsgid=200083453&itemidx=2&sign=3ebe57003609a9d24a7c583da485394f&scene=2#wechat_redirect",
-        "archiveUrl": null,
-        "status": "listed",
-        "mediaType": "绘本",
-        "platform": "公众号",
-        "lang": null,
-        "secondaryTags": [
-          "兼:语言能力"
-        ],
-        "rawText": "《当鸭子遇上死神》",
-        "segments": [
-          {
-            "type": "link",
-            "text": "《当鸭子遇上死神》",
-            "url": "http://mp.weixin.qq.com/mp/appmsg/show?__biz=MzA4MzMzMDcyOQ==&appmsgid=200083453&itemidx=2&sign=3ebe57003609a9d24a7c583da485394f&scene=2#wechat_redirect",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "International Technical Guidance on Sexuality Education（国际性教育技术指导纲要）",
-        "url": "https://www.unesco.org/en/articles/international-technical-guidance-sexuality-education-an-evidence-informed-approach",
-        "archiveUrl": null,
-        "status": "listed",
-        "mediaType": "工具",
-        "platform": "UNESCO",
-        "lang": "英文",
-        "secondaryTags": [],
-        "rawText": "联合国教科文组织：International Technical Guidance on Sexuality Education（国际性教育技术指导纲要）",
-        "segments": [
-          {
-            "type": "text",
-            "text": "联合国教科文组织："
+            "name": "绘本书目信息",
+            "url": "https://www.xiaohuasheng.cn/book?id=8720680b09b6cd73",
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": null,
+            "platform": null,
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "《当鸭子遇见死神》｜绘本书目信息｜以鸭子与死神的相遇展开生死对话，可由成人陪伴孩子讨论死亡、告别与失落。",
+            "segments": [
+              {
+                "type": "bold",
+                "text": "《当鸭子遇见死神》"
+              },
+              {
+                "type": "text",
+                "text": "｜"
+              },
+              {
+                "type": "link",
+                "text": "绘本书目信息",
+                "url": "https://www.xiaohuasheng.cn/book?id=8720680b09b6cd73",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "｜以鸭子与死神的相遇展开生死对话，可由成人陪伴孩子讨论死亡、告别与失落。"
+              }
+            ],
+            "children": []
           },
           {
-            "type": "link",
-            "text": "International Technical Guidance on Sexuality Education（国际性教育技术指导纲要）",
-            "url": "https://www.unesco.org/en/articles/international-technical-guidance-sexuality-education-an-evidence-informed-approach",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "AMAZE：青春期、身体界限与性健康分龄动画",
-        "url": "https://amaze.org",
-        "archiveUrl": null,
-        "status": "listed",
-        "mediaType": "视频",
-        "platform": "官网",
-        "lang": "英文",
-        "secondaryTags": [
-          "兼:自我认知"
-        ],
-        "rawText": "AMAZE：青春期、身体界限与性健康分龄动画",
-        "segments": [
-          {
-            "type": "link",
-            "text": "AMAZE：青春期、身体界限与性健康分龄动画",
-            "url": "https://amaze.org",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "Grief Resources：面向幼童的哀伤与死亡主题绘本/视频工具包",
-        "url": "https://sesameworkshop.org/topics/grief/",
-        "archiveUrl": null,
-        "status": "listed",
-        "mediaType": "工具",
-        "platform": "官网",
-        "lang": "西英双语",
-        "secondaryTags": [
-          "兼:社会情感"
-        ],
-        "rawText": "芝麻街工作室：Grief Resources：面向幼童的哀伤与死亡主题绘本/视频工具包",
-        "segments": [
-          {
-            "type": "text",
-            "text": "芝麻街工作室："
+            "name": "旧版公众号介绍",
+            "url": "https://mp.weixin.qq.com/s/0_6UI5nkOaRqevNCJWn7uw",
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": null,
+            "platform": null,
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "《好好哭泣》（Cry, Heart, But Never Break）｜旧版公众号介绍｜绘本内容介绍｜围绕孩子面对祖母离世的故事，呈现哀伤与告别；绘本活动单含表达悲伤和陪伴他人的讨论问题。",
+            "segments": [
+              {
+                "type": "bold",
+                "text": "《好好哭泣》（Cry, Heart, But Never Break）"
+              },
+              {
+                "type": "text",
+                "text": "｜"
+              },
+              {
+                "type": "link",
+                "text": "旧版公众号介绍",
+                "url": "https://mp.weixin.qq.com/s/0_6UI5nkOaRqevNCJWn7uw",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "｜"
+              },
+              {
+                "type": "link",
+                "text": "绘本内容介绍",
+                "url": "https://www.qingdaonews.com/content/2016-04/09/content_11555096.htm",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "｜围绕孩子面对祖母离世的故事，呈现哀伤与告别；"
+              },
+              {
+                "type": "link",
+                "text": "绘本活动单",
+                "url": "https://counseling.just.edu.tw/ezfiles/49/1049/img/374/181655506.pdf#page=116",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "含表达悲伤和陪伴他人的讨论问题。"
+              }
+            ],
+            "children": []
           },
           {
-            "type": "link",
-            "text": "Grief Resources：面向幼童的哀伤与死亡主题绘本/视频工具包",
+            "name": "Grief Resources",
             "url": "https://sesameworkshop.org/topics/grief/",
-            "archiveUrl": null
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": null,
+            "platform": null,
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "芝麻街工作室：儿童哀伤支持资源｜Grief Resources｜为幼儿及照护者提供视频、互动活动和可打印材料；主要为英语和西班牙语。",
+            "segments": [
+              {
+                "type": "bold",
+                "text": "芝麻街工作室：儿童哀伤支持资源"
+              },
+              {
+                "type": "text",
+                "text": "｜"
+              },
+              {
+                "type": "link",
+                "text": "Grief Resources",
+                "url": "https://sesameworkshop.org/topics/grief/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "｜为幼儿及照护者提供视频、互动活动和可打印材料；主要为英语和西班牙语。"
+              }
+            ],
+            "children": []
           }
         ],
-        "children": []
+        "groups": []
       },
       {
-        "name": "性别差异真的存在吗？",
-        "url": "http://mp.weixin.qq.com/s/ep69NCRGcaWAtK6zikOgEQ",
-        "archiveUrl": null,
-        "status": "listed",
-        "mediaType": "课程",
-        "platform": "公众号",
-        "lang": null,
-        "secondaryTags": [],
-        "rawText": "性别差异真的存在吗？",
-        "segments": [
+        "id": "mat-v21-2-sub-2",
+        "title": "专业与理念参考",
+        "intro": [],
+        "items": [
           {
-            "type": "link",
-            "text": "性别差异真的存在吗？",
-            "url": "http://mp.weixin.qq.com/s/ep69NCRGcaWAtK6zikOgEQ",
-            "archiveUrl": null
-          }
-        ],
-        "children": [],
-        "groupTag": "青春期男生女生课程专题"
-      },
-      {
-        "name": "男生女生有什么不同【一堂课】",
-        "url": "http://fengwo.org.cn/2015/11/07/girlsboys/",
-        "archiveUrl": null,
-        "status": "listed",
-        "mediaType": "课程",
-        "platform": "蜂窝",
-        "lang": null,
-        "secondaryTags": [],
-        "rawText": "男生女生有什么不同【一堂课】",
-        "segments": [
-          {
-            "type": "link",
-            "text": "男生女生有什么不同【一堂课】",
-            "url": "http://fengwo.org.cn/2015/11/07/girlsboys/",
-            "archiveUrl": null
-          }
-        ],
-        "children": [],
-        "groupTag": "青春期男生女生课程专题"
-      },
-      {
-        "name": "一分钟性教育视频",
-        "url": "http://www.360kan.com/ct/OUPrbcWlMo7yDz.html",
-        "archiveUrl": null,
-        "status": "listed",
-        "mediaType": "视频",
-        "platform": null,
-        "lang": null,
-        "secondaryTags": [],
-        "rawText": "一分钟性教育视频",
-        "segments": [
-          {
-            "type": "link",
-            "text": "一分钟性教育视频",
-            "url": "http://www.360kan.com/ct/OUPrbcWlMo7yDz.html",
-            "archiveUrl": null
-          }
-        ],
-        "children": [],
-        "groupTag": "青春期男生女生课程专题"
-      },
-      {
-        "name": "如何给孩子进行性教育（分年龄、简单可操作）",
-        "url": "https://zhuanlan.zhihu.com/p/20193583?refer=sexuality",
-        "archiveUrl": null,
-        "status": "listed",
-        "mediaType": "文章",
-        "platform": "知乎",
-        "lang": null,
-        "secondaryTags": [],
-        "rawText": "如何给孩子进行性教育（分年龄、简单可操作）",
-        "segments": [
-          {
-            "type": "link",
-            "text": "如何给孩子进行性教育（分年龄、简单可操作）",
-            "url": "https://zhuanlan.zhihu.com/p/20193583?refer=sexuality",
-            "archiveUrl": null
-          }
-        ],
-        "children": [],
-        "groupTag": "青春期男生女生课程专题"
-      },
-      {
-        "name": "如何回答孩子“我从哪里来”",
-        "url": "http://t.im/149ib",
-        "archiveUrl": null,
-        "status": "listed",
-        "mediaType": "文章",
-        "platform": null,
-        "lang": null,
-        "secondaryTags": [],
-        "rawText": "如何回答孩子“我从哪里来”（点击会出现原网址链接，再点“继续浏览”即可）",
-        "segments": [
-          {
-            "type": "link",
-            "text": "如何回答孩子“我从哪里来”",
-            "url": "http://t.im/149ib",
-            "archiveUrl": null
+            "name": "UNESCO 指南介绍",
+            "url": "https://www.unesco.org/en/articles/international-technical-guidance-sexuality-education-evidence-informed-approach",
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": null,
+            "platform": null,
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "《国际性教育技术指导纲要》｜UNESCO 指南介绍｜按年龄阶段提出循序渐进的性教育主题与学习目标，可用于参照课程内容和年龄适宜性。",
+            "segments": [
+              {
+                "type": "bold",
+                "text": "《国际性教育技术指导纲要》"
+              },
+              {
+                "type": "text",
+                "text": "｜"
+              },
+              {
+                "type": "link",
+                "text": "UNESCO 指南介绍",
+                "url": "https://www.unesco.org/en/articles/international-technical-guidance-sexuality-education-evidence-informed-approach",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "｜按年龄阶段提出循序渐进的性教育主题与学习目标，可用于参照课程内容和年龄适宜性。"
+              }
+            ],
+            "children": []
           },
           {
-            "type": "text",
-            "text": "（点击会出现原网址链接，再点“继续浏览”即可）"
-          }
-        ],
-        "children": [],
-        "groupTag": "青春期男生女生课程专题"
-      },
-      {
-        "name": "我的青春期",
-        "url": "http://v.qq.com/boke/page/t/0/d/t0163bfxd4d.html",
-        "archiveUrl": null,
-        "status": "listed",
-        "mediaType": "视频",
-        "platform": "腾讯视频",
-        "lang": null,
-        "secondaryTags": [],
-        "rawText": "我的青春期（2min 动画片）",
-        "segments": [
-          {
-            "type": "link",
-            "text": "我的青春期",
-            "url": "http://v.qq.com/boke/page/t/0/d/t0163bfxd4d.html",
-            "archiveUrl": null
+            "name": "教育部通知",
+            "url": "https://www.moe.gov.cn/srcsite/A26/s8001/202111/t20211115_579815.html",
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": null,
+            "platform": null,
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "《生命安全与健康教育进中小学课程教材指南》｜教育部通知｜提供中小学课程和教材建设的政策框架，涵盖健康、安全、青春期和自我保护等内容；适合作为课程覆盖范围参照，不是直接教案。",
+            "segments": [
+              {
+                "type": "bold",
+                "text": "《生命安全与健康教育进中小学课程教材指南》"
+              },
+              {
+                "type": "text",
+                "text": "｜"
+              },
+              {
+                "type": "link",
+                "text": "教育部通知",
+                "url": "https://www.moe.gov.cn/srcsite/A26/s8001/202111/t20211115_579815.html",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "｜提供中小学课程和教材建设的政策框架，涵盖健康、安全、青春期和自我保护等内容；适合作为课程覆盖范围参照，不是直接教案。"
+              }
+            ],
+            "children": []
           },
           {
-            "type": "text",
-            "text": "（2min 动画片）"
+            "name": "日本网“日本的性教育”专题",
+            "url": "https://www.nippon.com/cn/series/c066",
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": null,
+            "platform": null,
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "日本性教育｜日本网“日本的性教育”专题｜作为日本性教育背景和争议的比较阅读，不是儿童课程。",
+            "segments": [
+              {
+                "type": "bold",
+                "text": "日本性教育"
+              },
+              {
+                "type": "text",
+                "text": "｜"
+              },
+              {
+                "type": "link",
+                "text": "日本网“日本的性教育”专题",
+                "url": "https://www.nippon.com/cn/series/c066",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "｜作为日本性教育背景和争议的比较阅读，不是儿童课程。"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "公众号文章",
+            "url": "https://mp.weixin.qq.com/s?__biz=MzI1NzE4ODA5Ng==&mid=2651012439&idx=1&sn=81f8253d7335485d805d8ca9695d5f71&source=41&poc_token=HD5PK2ujx3FMTsiqeGgQYTpZkHEyy_wZuBBQmlqP",
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": null,
+            "platform": null,
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "性骚扰实验｜公众号文章｜可核对到的同主题报道是职场反性骚扰实验，讨论成人同事间的言语边界，并非儿童课程；相关报道。",
+            "segments": [
+              {
+                "type": "bold",
+                "text": "性骚扰实验"
+              },
+              {
+                "type": "text",
+                "text": "｜"
+              },
+              {
+                "type": "link",
+                "text": "公众号文章",
+                "url": "https://mp.weixin.qq.com/s?__biz=MzI1NzE4ODA5Ng==&mid=2651012439&idx=1&sn=81f8253d7335485d805d8ca9695d5f71&source=41&poc_token=HD5PK2ujx3FMTsiqeGgQYTpZkHEyy_wZuBBQmlqP",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "｜可核对到的同主题报道是职场反性骚扰实验，讨论成人同事间的言语边界，并非儿童课程；"
+              },
+              {
+                "type": "link",
+                "text": "相关报道",
+                "url": "https://m.huxiu.com/article/454565.html",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "。"
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "B站视频",
+            "url": "https://www.bilibili.com/video/BV1s7411v75C/",
+            "archiveUrl": null,
+            "status": "listed",
+            "mediaType": null,
+            "platform": null,
+            "lang": null,
+            "secondaryTags": [],
+            "rawText": "洪兰：男女脑结构差异｜B站视频",
+            "segments": [
+              {
+                "type": "bold",
+                "text": "洪兰：男女脑结构差异"
+              },
+              {
+                "type": "text",
+                "text": "｜"
+              },
+              {
+                "type": "link",
+                "text": "B站视频",
+                "url": "https://www.bilibili.com/video/BV1s7411v75C/",
+                "archiveUrl": null
+              }
+            ],
+            "children": []
           }
         ],
-        "children": [],
-        "groupTag": "青春期男生女生课程专题"
+        "groups": []
       }
-    ],
-    "subsections": []
+    ]
   },
   {
     "id": "mat-5",
