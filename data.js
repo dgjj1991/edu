@@ -3802,9 +3802,73 @@ const MATERIAL_SECTIONS = [
         ]
       }
     ],
-    "items": [],
-    "subsections": [],
-    "emptyNote": "暂无收录，待补充 — 商业支持教育项目、企业开放教育资源与社会协同实践"
+    "items": [
+      {
+        "name": "课程介绍",
+        "url": "https://mp.weixin.qq.com/s/L3VWWlEF3699HHrlPFFUWA",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": null,
+        "platform": null,
+        "lang": null,
+        "secondaryTags": [],
+        "rawText": "C计划思辨课｜课程介绍｜通过绘本、经典读物和现实议题讨论，引导儿童深度阅读、独立思考、论证表达与写作；课程类型及适用年龄因课型而异。",
+        "segments": [
+          {
+            "type": "bold",
+            "text": "C计划思辨课"
+          },
+          {
+            "type": "text",
+            "text": "｜"
+          },
+          {
+            "type": "link",
+            "text": "课程介绍",
+            "url": "https://mp.weixin.qq.com/s/L3VWWlEF3699HHrlPFFUWA",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "｜通过绘本、经典读物和现实议题讨论，引导儿童深度阅读、独立思考、论证表达与写作；课程类型及适用年龄因课型而异。"
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "介绍文章（微信公众号）",
+        "url": "https://mp.weixin.qq.com/s/iHOxnUYrpaWGS3hg1xxp8g",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": null,
+        "platform": null,
+        "lang": null,
+        "secondaryTags": [],
+        "rawText": "Domath 数学实验室｜介绍文章（微信公众号）｜面向学校、家庭与教育从业者开展数学课程、主题营会、工程项目和数学文化活动，通过游戏、制作、表达和真实问题，引导孩子探索数学与工程。",
+        "segments": [
+          {
+            "type": "bold",
+            "text": "Domath 数学实验室"
+          },
+          {
+            "type": "text",
+            "text": "｜"
+          },
+          {
+            "type": "link",
+            "text": "介绍文章（微信公众号）",
+            "url": "https://mp.weixin.qq.com/s/iHOxnUYrpaWGS3hg1xxp8g",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "｜面向学校、家庭与教育从业者开展数学课程、主题营会、工程项目和数学文化活动，通过游戏、制作、表达和真实问题，引导孩子探索数学与工程。"
+          }
+        ],
+        "children": []
+      }
+    ],
+    "subsections": []
   },
   {
     "id": "mat-19",
@@ -3986,6 +4050,48 @@ const MATERIAL_SECTIONS = [
             "text": "豆列",
             "url": "https://www.douban.com/doulist/49250700/",
             "archiveUrl": null
+          }
+        ],
+        "children": []
+      },
+      {
+        "name": "爱奇艺播放",
+        "url": "https://www.iqiyi.com/a_2d80m0p3v2d.html",
+        "archiveUrl": null,
+        "status": "listed",
+        "mediaType": null,
+        "platform": null,
+        "lang": null,
+        "secondaryTags": [],
+        "rawText": "纪录片《斯民小学》｜爱奇艺播放｜哔哩哔哩播放｜以传唱数代的校歌、儿歌串起百年校史，通过老校友寻访与孩子们的校园生活，呈现一所乡村小学从生源低谷到开放办学、重新吸引城市家庭的经历。",
+        "segments": [
+          {
+            "type": "bold",
+            "text": "纪录片《斯民小学》"
+          },
+          {
+            "type": "text",
+            "text": "｜"
+          },
+          {
+            "type": "link",
+            "text": "爱奇艺播放",
+            "url": "https://www.iqiyi.com/a_2d80m0p3v2d.html",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "｜"
+          },
+          {
+            "type": "link",
+            "text": "哔哩哔哩播放",
+            "url": "https://www.bilibili.com/video/BV1Bh4y117Rf/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": "｜以传唱数代的校歌、儿歌串起百年校史，通过老校友寻访与孩子们的校园生活，呈现一所乡村小学从生源低谷到开放办学、重新吸引城市家庭的经历。"
           }
         ],
         "children": []
