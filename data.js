@@ -147,8 +147,8 @@ const SECTION_INTROS = {
 const HAPPENING_ITEMS = [
   {
     "id": "hap-1",
-    "title": "PEER 毅恒挚友｜挚行者 & 友毅思导师招募",
-    "linkLabel": "挚行者 & 友毅思导师招募推文",
+    "title": "PEER 毅恒挚友｜成为中学生的成长伙伴 | 2027春季挚行者&友毅思导师等你加入",
+    "linkLabel": "查看招募推文",
     "url": "https://mp.weixin.qq.com/s/TZah3JSr7vbvyZ1fcCMyag",
     "updatedAt": "2026-12-23",
     "recruitWindow": "即日起–1月下旬",
