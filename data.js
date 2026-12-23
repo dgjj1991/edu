@@ -2207,7 +2207,7 @@ const MATERIAL_SECTIONS = [
       },
       {
         "name": "《石头汤》的2周上法",
-        "url": "http://mp.weixin.qq.com/s/kSMA6TYRbP9LCmfGTstJIw",
+        "url": "https://mp.weixin.qq.com/s/yga1XOssxYtC5jZ1s0uGFw",
         "archiveUrl": null,
         "status": "listed",
         "mediaType": "课程",
@@ -2225,7 +2225,7 @@ const MATERIAL_SECTIONS = [
           {
             "type": "link",
             "text": "《石头汤》的2周上法",
-            "url": "http://mp.weixin.qq.com/s/kSMA6TYRbP9LCmfGTstJIw",
+            "url": "https://mp.weixin.qq.com/s/yga1XOssxYtC5jZ1s0uGFw",
             "archiveUrl": null
           }
         ],
@@ -2294,30 +2294,6 @@ const MATERIAL_SECTIONS = [
             "type": "link",
             "text": "如何给孩子上一堂绘本阅读课：《家》",
             "url": "http://mp.weixin.qq.com/s/bBapG3brI-KLs7oWKDmFoQ",
-            "archiveUrl": null
-          }
-        ],
-        "children": []
-      },
-      {
-        "name": "绘本课",
-        "url": "http://mp.weixin.qq.com/s?__biz=MjM5MzU3OTY4OQ==&mid=2654174609&idx=1&sn=bbce46949a64cba5898dcb10cfa4775b&mpshare=1&scene=1&srcid=1212tWywhdr5VAfyff2mz58M#rd",
-        "archiveUrl": null,
-        "status": "listed",
-        "mediaType": "课程",
-        "platform": "公众号",
-        "lang": null,
-        "secondaryTags": [],
-        "rawText": "石头汤：绘本课",
-        "segments": [
-          {
-            "type": "text",
-            "text": "石头汤："
-          },
-          {
-            "type": "link",
-            "text": "绘本课",
-            "url": "http://mp.weixin.qq.com/s?__biz=MjM5MzU3OTY4OQ==&mid=2654174609&idx=1&sn=bbce46949a64cba5898dcb10cfa4775b&mpshare=1&scene=1&srcid=1212tWywhdr5VAfyff2mz58M#rd",
             "archiveUrl": null
           }
         ],
