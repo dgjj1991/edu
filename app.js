@@ -267,11 +267,13 @@ function renderToc(filtered) {
     let html = '';
     let lastLib = null;
     let lastPartGroup = null;
+    let shownStudentBanner = false;
 
     filtered.forEach(sec => {
       if (state.library === 'ALL' && sec.library !== lastLib) {
         lastLib = sec.library;
         lastPartGroup = null;
+        shownStudentBanner = false;
         const groupLabel = sec.library === 'material'
           ? '📚 教育素材与课程库'
           : sec.library === 'ngo'
@@ -279,10 +281,20 @@ function renderToc(filtered) {
             : '🧑‍🎓 青年组织目录';
         html += `<div class="text-[11px] font-bold text-[#49a5de] pt-2 pb-1 mt-1 border-t first:border-t-0 first:pt-0 border-[var(--border)]">${groupLabel}</div>`;
       }
+      if (sec.library === 'material' && !shownStudentBanner && sec.partGroup && sec.partGroup.startsWith('第一组')) {
+        shownStudentBanner = true;
+        html += `<div class="text-[11px] font-bold text-teal-700 pt-2 pb-1 mt-1 border-t border-[var(--border)]">🧒 面向学生 · 孩子自己需要什么？</div>`;
+      }
       if (sec.partGroup && sec.partGroup !== lastPartGroup) {
         lastPartGroup = sec.partGroup;
-        if (sec.partGroup.startsWith('第二部分')) {
-          html += `<div class="text-[11px] font-bold text-amber-800 pt-2 pb-1 mt-1 border-t border-[var(--border)]">👩‍🏫 家长 · 教师 · 独立教育者</div>`;
+        if (sec.partGroup === '面向家长') {
+          html += `<div class="text-[11px] font-bold text-amber-800 pt-2 pb-1 mt-1 border-t border-[var(--border)]">🏡 面向家长 · 教育在家庭</div>`;
+        } else if (sec.partGroup === '面向教师') {
+          html += `<div class="text-[11px] font-bold text-[#1d6fa5] pt-2 pb-1 mt-1 border-t border-[var(--border)]">🏫 面向教师 · 学习在学校</div>`;
+        } else if (sec.partGroup === '面向社会') {
+          html += `<div class="text-[11px] font-bold text-emerald-700 pt-2 pb-1 mt-1 border-t border-[var(--border)]">🤝 面向社会 · 商业支持教育</div>`;
+        } else if (sec.partGroup === '教育视野与方法工具') {
+          html += `<div class="text-[11px] font-bold text-violet-700 pt-2 pb-1 mt-1 border-t border-[var(--border)]">🔭 教育视野与方法工具</div>`;
         }
       }
 
@@ -340,13 +352,15 @@ function renderContent(filtered) {
   let html = '';
   let lastLib = null;
   let lastPartGroup = null;
+  let shownStudentHeader = false;
 
   filtered.forEach(sec => {
     if (state.library === 'ALL' && sec.library !== lastLib) {
       lastLib = sec.library;
       lastPartGroup = null;
+      shownStudentHeader = false;
       const bannerTitle = sec.library === 'material'
-        ? '📚 一、教育素材与课程库（儿童 14 项议题 · 家长 / 教师 / 独立教育者）'
+        ? '📚 一、教育素材与课程库（面向学生 · 家长 · 教师 · 社会 & 教育视野与方法工具）'
         : sec.library === 'ngo'
           ? '🏛️ 二、教育 NGO 与公益项目目录'
           : '🧑‍🎓 三、青年发展与学生组织目录';
@@ -357,16 +371,49 @@ function renderContent(filtered) {
       `;
     }
 
+    if (sec.library === 'material' && !shownStudentHeader && sec.partGroup && sec.partGroup.startsWith('第一组')) {
+      shownStudentHeader = true;
+      html += `
+        <div class="mt-1 px-3 py-2 rounded bg-[#f2fff9] border border-teal-200 text-xs">
+          <div class="font-bold text-teal-800">🧒 面向学生｜孩子自己需要什么？</div>
+          <div class="text-[11px] text-teal-700 mt-0.5">按 ABC《2022 中国教育公益议题扫描报告》14 项儿童教育需求议题整理，分三组排列。</div>
+        </div>
+      `;
+    }
+
     if (sec.partGroup && sec.partGroup !== lastPartGroup) {
       lastPartGroup = sec.partGroup;
-      const isPart2 = sec.partGroup.startsWith('第二部分');
-      html += isPart2
-        ? `<div class="mt-2 px-3 py-1.5 rounded bg-[#fffbeb] border border-amber-200 text-xs font-bold text-amber-800">${escapeHtml(sec.partGroup)}</div>`
-        : `<div class="text-xs font-bold text-[var(--muted-foreground)] px-1 pt-1">${escapeHtml(sec.partGroup)}</div>`;
+      const groupBannerStyles = {
+        '面向家长': { wrap: 'bg-[#fffbeb] border-amber-200', title: 'text-amber-800', icon: '🏡 ' },
+        '面向教师': { wrap: 'bg-[#eef7fc] border-[#49a5de]/30', title: 'text-[#1d6fa5]', icon: '🏫 ' },
+        '面向社会': { wrap: 'bg-emerald-50 border-emerald-200', title: 'text-emerald-800', icon: '🤝 ' },
+        '教育视野与方法工具': { wrap: 'bg-[#f5f3ff] border-violet-200', title: 'text-violet-800', icon: '🔭 ' }
+      };
+      const st = groupBannerStyles[sec.partGroup];
+      if (st) {
+        html += `
+          <div class="mt-2 px-3 py-2 rounded border ${st.wrap} text-xs">
+            <div class="font-bold ${st.title}">${st.icon}${escapeHtml(sec.partGroup)}</div>
+            ${sec.partGroupDesc ? `<div class="text-[11px] text-[var(--foreground)]/80 mt-0.5">${escapeHtml(sec.partGroupDesc)}</div>` : ''}
+          </div>
+        `;
+      } else {
+        html += `<div class="text-xs font-bold text-[var(--muted-foreground)] px-1 pt-1">${escapeHtml(sec.partGroup)}</div>`;
+      }
     }
 
     const headingBg = sec.library === 'material'
-      ? (sec.partGroup && sec.partGroup.startsWith('第二部分') ? 'bg-[#fffbeb]' : 'bg-[#f2fff9]')
+      ? (sec.partGroup === '面向家长'
+        ? 'bg-[#fffbeb]'
+        : sec.partGroup === '面向教师'
+          ? 'bg-[#eef7fc]'
+          : sec.partGroup === '面向社会'
+            ? 'bg-emerald-50'
+            : sec.partGroup === '教育视野与方法工具'
+              ? 'bg-[#f5f3ff]'
+              : !sec.partGroup
+                ? 'bg-[#f2f8ff]'
+                : 'bg-[#f2fff9]')
       : sec.library === 'youth'
         ? 'bg-[#faf5ff]'
         : 'bg-[#f2f8ff]';
