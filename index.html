@@ -53,9 +53,6 @@
       <button onclick="setLibrary('HOME')" data-lib="HOME" class="lib-tab active py-2.5 whitespace-nowrap cursor-pointer">
         🏠 首页
       </button>
-      <button onclick="setLibrary('happening')" data-lib="happening" class="lib-tab py-2.5 whitespace-nowrap text-[var(--muted-foreground)] hover:text-[#49a5de] cursor-pointer">
-        🔥 正在发生 <span id="tabCountHappening" class="text-[11px] font-normal opacity-80"></span>
-      </button>
       <button onclick="setLibrary('material')" data-lib="material" class="lib-tab py-2.5 whitespace-nowrap text-[var(--muted-foreground)] hover:text-[#49a5de] cursor-pointer">
         📚 教育素材与课程库 <span id="tabCountMat" class="text-[11px] font-normal opacity-80"></span>
       </button>
@@ -108,9 +105,6 @@
 
     <!-- 首页概览 -->
     <div id="homeView" class="space-y-5"></div>
-
-    <!-- 正在发生 -->
-    <div id="happeningView" class="hidden space-y-4"></div>
 
     <!-- 分板块与全库目录视图 -->
     <div id="directoryView" class="hidden">
