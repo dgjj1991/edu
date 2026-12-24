@@ -12758,6 +12758,7 @@ const YOUTH_SECTIONS = [
     "id": "youth-1",
     "library": "youth",
     "title": "青年发展概览与议题",
+    "customNum": "1",
     "intro": [
       {
         "text": "青年发展组织和相关资源：为了让国内青年能够通过各种渠道和机会进行实践，特对国内外提供青年发展的各类机构做一个调研，一方面是汇总各种散落在各处的资源，另外一方面也在搜集资源过程发掘各类机构和项目对于青年发展过程的一些参考和价值。",
@@ -12772,7 +12773,7 @@ const YOUTH_SECTIONS = [
     "items": [],
     "subsections": [
       {
-        "id": "youth-1-1",
+        "id": "youth-1-sub-1",
         "title": "青年议题",
         "intro": [],
         "items": [
@@ -12805,11 +12806,12 @@ const YOUTH_SECTIONS = [
     "id": "youth-2",
     "library": "youth",
     "title": "青年组织",
+    "customNum": "2",
     "intro": [],
     "items": [],
     "subsections": [
       {
-        "id": "youth-2-1",
+        "id": "youth-2-sub-1",
         "title": "维基列表",
         "intro": [],
         "items": [
@@ -12849,7 +12851,7 @@ const YOUTH_SECTIONS = [
         "groups": []
       },
       {
-        "id": "youth-2-2",
+        "id": "youth-2-sub-2",
         "title": "AIESEC中国",
         "intro": [],
         "items": [
@@ -13884,24 +13886,14 @@ const YOUTH_SECTIONS = [
           },
           {
             "name": "AIESEC 对外经贸大学",
-            "url": "http://www.aiesecuibe.com/",
-            "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.aiesecuibe.com/",
+            "url": "http://weibo.com/aiesecuibe",
+            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/aiesecuibe",
             "status": "listed",
-            "rawText": "AIESEC 对外经贸大学：[1]|微博|人人公共主页|贸大海外实习人人主页",
+            "rawText": "AIESEC 对外经贸大学：[[1]](http://www.aiesecuibe.com/)|微博|人人公共主页|贸大海外实习人人主页",
             "segments": [
               {
                 "type": "text",
-                "text": "AIESEC 对外经贸大学："
-              },
-              {
-                "type": "link",
-                "text": "[1]",
-                "url": "http://www.aiesecuibe.com/",
-                "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.aiesecuibe.com/"
-              },
-              {
-                "type": "text",
-                "text": "|"
+                "text": "AIESEC 对外经贸大学：[[1]](http://www.aiesecuibe.com/)|"
               },
               {
                 "type": "link",
@@ -14332,11 +14324,11 @@ const YOUTH_SECTIONS = [
             "wechat": "AIESEC NKU"
           },
           {
-            "name": "另参",
-            "url": "http://simple-education.org/w/AIESEC",
-            "archiveUrl": "https://web.archive.org/web/20190613153511/http://simple-education.org/w/AIESEC",
+            "name": "新阅读实验室的AIESEC资料页面",
+            "url": "https://web.archive.org/web/20190613153511/http://simple-education.org/w/AIESEC",
+            "archiveUrl": null,
             "status": "listed",
-            "rawText": "另参：新阅读实验室的AIESEC资料页面",
+            "rawText": "另参：新阅读实验室的AIESEC资料页面 快照",
             "segments": [
               {
                 "type": "text",
@@ -14345,8 +14337,18 @@ const YOUTH_SECTIONS = [
               {
                 "type": "link",
                 "text": "新阅读实验室的AIESEC资料页面",
-                "url": "http://simple-education.org/w/AIESEC",
-                "archiveUrl": "https://web.archive.org/web/20190613153511/http://simple-education.org/w/AIESEC"
+                "url": "https://web.archive.org/web/20190613153511/http://simple-education.org/w/AIESEC",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": " "
+              },
+              {
+                "type": "link",
+                "text": "快照",
+                "url": "https://web.archive.org/web/20190613153511/http://simple-education.org/w/AIESEC",
+                "archiveUrl": null
               }
             ],
             "children": []
@@ -14355,16 +14357,42 @@ const YOUTH_SECTIONS = [
         "groups": []
       },
       {
-        "id": "youth-2-3",
+        "id": "youth-2-sub-3",
         "title": "SIFE中国（陆续添加）",
-        "intro": [],
+        "intro": [
+          {
+            "text": "体系入口（各高校团队无独立官网证据）：[Enactus全球](https://www.enactus.org/) ｜ [创行中国官网（历史入口）](http://www.enactuschina.cn/)",
+            "segments": [
+              {
+                "type": "text",
+                "text": "体系入口（各高校团队无独立官网证据）："
+              },
+              {
+                "type": "link",
+                "text": "Enactus全球",
+                "url": "https://www.enactus.org/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": " ｜ "
+              },
+              {
+                "type": "link",
+                "text": "创行中国官网（历史入口）",
+                "url": "http://www.enactuschina.cn/",
+                "archiveUrl": null
+              }
+            ]
+          }
+        ],
         "items": [
           {
-            "name": "赛扶中国_SIFEChina（上海）",
+            "name": "赛扶中国_SIFEChina",
             "url": "http://www.weibo.com/sifechina",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/sifechina",
             "status": "listed",
-            "rawText": "赛扶中国_SIFEChina（上海）：微博",
+            "rawText": "赛扶中国_SIFEChina（上海）：微博 ｜ Enactus全球官网 ｜ 创行中国机构介绍",
             "segments": [
               {
                 "type": "text",
@@ -14375,6 +14403,26 @@ const YOUTH_SECTIONS = [
                 "text": "微博",
                 "url": "http://www.weibo.com/sifechina",
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/sifechina"
+              },
+              {
+                "type": "text",
+                "text": " ｜ "
+              },
+              {
+                "type": "link",
+                "text": "Enactus全球官网",
+                "url": "https://enactus.org/who-we-are/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": " ｜ "
+              },
+              {
+                "type": "link",
+                "text": "创行中国机构介绍",
+                "url": "https://www.chinadevelopmentbrief.org.cn/company/detail/5777.html",
+                "archiveUrl": null
               }
             ],
             "children": []
@@ -14765,7 +14813,7 @@ const YOUTH_SECTIONS = [
             "groupTag": "华东地区"
           },
           {
-            "name": "SIFE全球官方网站",
+            "name": "http://www.sife.org（英文）",
             "url": "http://www.sife.org%EF%BC%88%E8%8B%B1%E6%96%87%EF%BC%89/",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.sife.org%EF%BC%88%E8%8B%B1%E6%96%87%EF%BC%89/",
             "status": "listed",
@@ -14786,7 +14834,7 @@ const YOUTH_SECTIONS = [
             "groupTag": "华东地区"
           },
           {
-            "name": "SIFE官方网站网址",
+            "name": "http://www.sifechina.org/（中文）",
             "url": "http://www.sifechina.org/%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.sifechina.org/%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89",
             "status": "listed",
@@ -14972,11 +15020,22 @@ const YOUTH_SECTIONS = [
         "groups": []
       },
       {
-        "id": "youth-2-4",
+        "id": "youth-2-sub-4",
         "title": "TED中国（陆续丰富）",
         "intro": [
           {
-            "text": "若有疏漏，还请大家联系@ActionThinker进行添加。",
+            "text": "[TED官方活动目录](https://www.ted.com/tedx/events)",
+            "segments": [
+              {
+                "type": "link",
+                "text": "TED官方活动目录",
+                "url": "https://www.ted.com/tedx/events",
+                "archiveUrl": null
+              }
+            ]
+          },
+          {
+            "text": "若有疏漏，还请大家联系[@ActionThinker](http://weibo.com/chenluaihr)进行添加。",
             "segments": [
               {
                 "type": "text",
@@ -14986,7 +15045,7 @@ const YOUTH_SECTIONS = [
                 "type": "link",
                 "text": "@ActionThinker",
                 "url": "http://weibo.com/chenluaihr",
-                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/chenluaihr"
+                "archiveUrl": null
               },
               {
                 "type": "text",
@@ -15031,11 +15090,11 @@ const YOUTH_SECTIONS = [
             "children": []
           },
           {
-            "name": "TEDxBeijing（北京）",
+            "name": "TEDxBeijing",
             "url": "http://weibo.com/tedxbeijing",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxbeijing",
             "status": "listed",
-            "rawText": "TEDxBeijing（北京）：微博（荐）",
+            "rawText": "TEDxBeijing（北京）：微博（荐） ｜ TED官方活动页",
             "segments": [
               {
                 "type": "text",
@@ -15049,7 +15108,13 @@ const YOUTH_SECTIONS = [
               },
               {
                 "type": "text",
-                "text": "（荐）"
+                "text": "（荐） ｜ "
+              },
+              {
+                "type": "link",
+                "text": "TED官方活动页",
+                "url": "https://www.ted.com/tedx/events/9826",
+                "archiveUrl": null
               }
             ],
             "children": [],
@@ -15057,11 +15122,11 @@ const YOUTH_SECTIONS = [
             "wechat": "TEDxBeijing"
           },
           {
-            "name": "TEDxChengdu(成都）",
+            "name": "TEDxChengdu",
             "url": "http://weibo.com/tedxchengdu",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxchengdu",
             "status": "listed",
-            "rawText": "TEDxChengdu(成都）：微博",
+            "rawText": "TEDxChengdu(成都）：微博 ｜ TED官方活动页 ｜ TED官方活动页",
             "segments": [
               {
                 "type": "text",
@@ -15072,6 +15137,26 @@ const YOUTH_SECTIONS = [
                 "text": "微博",
                 "url": "http://weibo.com/tedxchengdu",
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxchengdu"
+              },
+              {
+                "type": "text",
+                "text": " ｜ "
+              },
+              {
+                "type": "link",
+                "text": "TED官方活动页",
+                "url": "https://www.ted.com/tedx/events/54969",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": " ｜ "
+              },
+              {
+                "type": "link",
+                "text": "TED官方活动页",
+                "url": "https://www.ted.com/tedx/events/22456",
+                "archiveUrl": null
               }
             ],
             "children": [],
@@ -15079,7 +15164,7 @@ const YOUTH_SECTIONS = [
             "wechat": "TEDxChengdu"
           },
           {
-            "name": "TEDxCanton（广州）",
+            "name": "TEDxCanton",
             "url": "http://weibo.com/tedxsouthchina",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxsouthchina",
             "status": "listed",
@@ -15100,11 +15185,11 @@ const YOUTH_SECTIONS = [
             "groupTag": "地区汇总"
           },
           {
-            "name": "TEDxNanjing（南京）",
+            "name": "TEDxNanjing",
             "url": "http://www.weibo.com/tedxnanjing",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/tedxnanjing",
             "status": "listed",
-            "rawText": "TEDxNanjing（南京）：微博（荐)",
+            "rawText": "TEDxNanjing（南京）：微博（荐) ｜ TED官方活动页",
             "segments": [
               {
                 "type": "text",
@@ -15118,7 +15203,13 @@ const YOUTH_SECTIONS = [
               },
               {
                 "type": "text",
-                "text": "（荐)"
+                "text": "（荐) ｜ "
+              },
+              {
+                "type": "link",
+                "text": "TED官方活动页",
+                "url": "https://www.ted.com/tedx/events/68275",
+                "archiveUrl": null
               }
             ],
             "children": [],
@@ -15126,7 +15217,7 @@ const YOUTH_SECTIONS = [
             "wechat": "TEDxNanjing"
           },
           {
-            "name": "TED演讲（香港）",
+            "name": "TED演讲",
             "url": "http://weibo.com/tedtalks",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedtalks",
             "status": "listed",
@@ -15151,7 +15242,7 @@ const YOUTH_SECTIONS = [
             "groupTag": "地区汇总"
           },
           {
-            "name": "TEDxYUE（广东）",
+            "name": "TEDxYUE",
             "url": "http://weibo.com/tedxyue",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxyue",
             "status": "listed",
@@ -15172,7 +15263,7 @@ const YOUTH_SECTIONS = [
             "groupTag": "地区汇总"
           },
           {
-            "name": "TEDxWuxi（无锡）",
+            "name": "TEDxWuxi",
             "url": "http://www.weibo.com/tedxwuxi",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/tedxwuxi",
             "status": "listed",
@@ -15193,11 +15284,11 @@ const YOUTH_SECTIONS = [
             "groupTag": "地区汇总"
           },
           {
-            "name": "TEDxFuzhou（福州）",
+            "name": "TEDxFuzhou",
             "url": "http://weibo.com/tedxfuzhou",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxfuzhou",
             "status": "listed",
-            "rawText": "TEDxFuzhou（福州）：微博",
+            "rawText": "TEDxFuzhou（福州）：微博 ｜ TED官方活动页",
             "segments": [
               {
                 "type": "text",
@@ -15208,13 +15299,23 @@ const YOUTH_SECTIONS = [
                 "text": "微博",
                 "url": "http://weibo.com/tedxfuzhou",
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxfuzhou"
+              },
+              {
+                "type": "text",
+                "text": " ｜ "
+              },
+              {
+                "type": "link",
+                "text": "TED官方活动页",
+                "url": "https://www.ted.com/tedx/events/6757",
+                "archiveUrl": null
               }
             ],
             "children": [],
             "groupTag": "地区汇总"
           },
           {
-            "name": "TEDxSuzhou（苏州）",
+            "name": "TEDxSuzhou",
             "url": "http://weibo.com/tedxsuzhou",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxsuzhou",
             "status": "listed",
@@ -15236,7 +15337,7 @@ const YOUTH_SECTIONS = [
             "wechat": "TEDxSuzhou"
           },
           {
-            "name": "TEDxChongqing（重庆）",
+            "name": "TEDxChongqing",
             "url": "http://weibo.com/tedxchongqing",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxchongqing",
             "status": "listed",
@@ -15279,7 +15380,7 @@ const YOUTH_SECTIONS = [
             "wechat": "TEDxShanghai"
           },
           {
-            "name": "TEDxFactory798（北京798艺术区）",
+            "name": "TEDxFactory798",
             "url": "http://weibo.com/tedxfactory798",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxfactory798",
             "status": "listed",
@@ -15305,7 +15406,7 @@ const YOUTH_SECTIONS = [
             "wechat": "TEDxFactory798"
           },
           {
-            "name": "TEDxFSS（上海创智天地）",
+            "name": "TEDxFSS",
             "url": "http://weibo.com/tedxfss",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxfss",
             "status": "listed",
@@ -15326,7 +15427,7 @@ const YOUTH_SECTIONS = [
             "groupTag": "城市地标"
           },
           {
-            "name": "TEDx大学汇（广州）",
+            "name": "TEDx大学汇",
             "url": "http://www.weibo.com/tedxuday",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/tedxuday",
             "status": "listed",
@@ -15347,7 +15448,7 @@ const YOUTH_SECTIONS = [
             "groupTag": "大学汇总"
           },
           {
-            "name": "TEDxUIC（北师大-香港浸会大学联合国际学院）",
+            "name": "TEDxUIC",
             "url": "http://weibo.com/tedxuic",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxuic",
             "status": "listed",
@@ -15372,7 +15473,7 @@ const YOUTH_SECTIONS = [
             "groupTag": "大学汇总"
           },
           {
-            "name": "TEDxGZU（贵州大学）",
+            "name": "TEDxGZU",
             "url": "http://www.weibo.com/tedxgzuniversity",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/tedxgzuniversity",
             "status": "listed",
@@ -15393,7 +15494,7 @@ const YOUTH_SECTIONS = [
             "groupTag": "大学汇总"
           },
           {
-            "name": "TEDxGDUFS（广外）",
+            "name": "TEDxGDUFS",
             "url": "http://www.weibo.com/tedxgdufs",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/tedxgdufs",
             "status": "listed",
@@ -15428,7 +15529,7 @@ const YOUTH_SECTIONS = [
             "groupTag": "大学汇总"
           },
           {
-            "name": "微博",
+            "name": "TEDxUIC",
             "url": "http://www.weibo.com/tedxuic",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/tedxuic",
             "status": "listed",
@@ -15449,7 +15550,7 @@ const YOUTH_SECTIONS = [
             "groupTag": "大学汇总"
           },
           {
-            "name": "TEDxSCCC（四川，泸州）",
+            "name": "TEDxSCCC",
             "url": "http://www.weibo.com/tedxsccc",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/tedxsccc",
             "status": "listed",
@@ -15470,7 +15571,7 @@ const YOUTH_SECTIONS = [
             "groupTag": "大学汇总"
           },
           {
-            "name": "TEDxBLCU（北语）",
+            "name": "TEDxBLCU",
             "url": "http://weibo.com/tedxblcu",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxblcu",
             "status": "listed",
@@ -15533,7 +15634,7 @@ const YOUTH_SECTIONS = [
             "groupTag": "大学汇总"
           },
           {
-            "name": "TEDx_NCIST(华北科技学院）",
+            "name": "TEDx_NCIST",
             "url": "http://weibo.com/tedxncist",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxncist",
             "status": "listed",
@@ -15575,28 +15676,22 @@ const YOUTH_SECTIONS = [
             "groupTag": "大学汇总"
           },
           {
-            "name": "TEDx青岛（青岛科技大学）",
-            "url": "http://weibo.com/u/2042228150",
-            "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/u/2042228150",
+            "name": "TEDx青岛",
+            "url": "",
+            "archiveUrl": null,
             "status": "listed",
-            "rawText": "TEDx青岛（青岛科技大学）：[2]",
+            "rawText": "TEDx青岛（青岛科技大学）：[[2]](http://weibo.com/u/2042228150)",
             "segments": [
               {
                 "type": "text",
-                "text": "TEDx青岛（青岛科技大学）："
-              },
-              {
-                "type": "link",
-                "text": "[2]",
-                "url": "http://weibo.com/u/2042228150",
-                "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/u/2042228150"
+                "text": "TEDx青岛（青岛科技大学）：[[2]](http://weibo.com/u/2042228150)"
               }
             ],
             "children": [],
             "groupTag": "大学汇总"
           },
           {
-            "name": "TEDx_山政_PMA（山东政法学院）",
+            "name": "TEDx_山政_PMA",
             "url": "http://weibo.com/u/2078985245",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/u/2078985245",
             "status": "listed",
@@ -15617,7 +15712,7 @@ const YOUTH_SECTIONS = [
             "groupTag": "大学汇总"
           },
           {
-            "name": "TEDxHZ（杭州）",
+            "name": "TEDxHZ",
             "url": "http://weibo.com/tedxhz",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxhz",
             "status": "listed",
@@ -15643,7 +15738,7 @@ const YOUTH_SECTIONS = [
             "url": "http://weibo.com/tedxguangzhou",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxguangzhou",
             "status": "listed",
-            "rawText": "TEDxGuangzhou：微博",
+            "rawText": "TEDxGuangzhou：微博 ｜ TED官方活动页",
             "segments": [
               {
                 "type": "text",
@@ -15654,6 +15749,16 @@ const YOUTH_SECTIONS = [
                 "text": "微博",
                 "url": "http://weibo.com/tedxguangzhou",
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxguangzhou"
+              },
+              {
+                "type": "text",
+                "text": " ｜ "
+              },
+              {
+                "type": "link",
+                "text": "TED官方活动页",
+                "url": "https://www.ted.com/tedx/events/68141",
+                "archiveUrl": null
               }
             ],
             "children": [],
@@ -15661,11 +15766,11 @@ const YOUTH_SECTIONS = [
             "wechat": "TEDxGZ → Idea Echo（idea_echo）（有（已更名/原团队结束））"
           },
           {
-            "name": "TEDxRUC（人大）",
+            "name": "TEDxRUC",
             "url": "http://weibo.com/tedxruc",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxruc",
             "status": "listed",
-            "rawText": "TEDxRUC（人大）：微博",
+            "rawText": "TEDxRUC（人大）：微博 ｜ TED官方活动页 ｜ TED官方活动页",
             "segments": [
               {
                 "type": "text",
@@ -15676,17 +15781,37 @@ const YOUTH_SECTIONS = [
                 "text": "微博",
                 "url": "http://weibo.com/tedxruc",
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxruc"
+              },
+              {
+                "type": "text",
+                "text": " ｜ "
+              },
+              {
+                "type": "link",
+                "text": "TED官方活动页",
+                "url": "https://www.ted.com/tedx/events/9774",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": " ｜ "
+              },
+              {
+                "type": "link",
+                "text": "TED官方活动页",
+                "url": "https://www.ted.com/tedx/events/1653",
+                "archiveUrl": null
               }
             ],
             "children": [],
             "groupTag": "大学汇总"
           },
           {
-            "name": "TEDxFDU（复旦大学）",
+            "name": "TEDxFDU",
             "url": "http://weibo.com/tedxfdu",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxfdu",
             "status": "listed",
-            "rawText": "TEDxFDU（复旦大学）：微博",
+            "rawText": "TEDxFDU（复旦大学）：微博 ｜ TED官方活动页",
             "segments": [
               {
                 "type": "text",
@@ -15697,13 +15822,23 @@ const YOUTH_SECTIONS = [
                 "text": "微博",
                 "url": "http://weibo.com/tedxfdu",
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxfdu"
+              },
+              {
+                "type": "text",
+                "text": " ｜ "
+              },
+              {
+                "type": "link",
+                "text": "TED官方活动页",
+                "url": "https://www.ted.com/tedx/events/10995",
+                "archiveUrl": null
               }
             ],
             "children": [],
             "groupTag": "大学汇总"
           },
           {
-            "name": "TEDxGZAC（华南理工大学广州学院）",
+            "name": "TEDxGZAC",
             "url": "http://weibo.com/u/1795196194",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/u/1795196194",
             "status": "listed",
@@ -15724,7 +15859,7 @@ const YOUTH_SECTIONS = [
             "groupTag": "大学汇总"
           },
           {
-            "name": "TEDxBNU（北京师范大学）",
+            "name": "TEDxBNU",
             "url": "http://weibo.com/tedxbnu",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxbnu",
             "status": "listed",
@@ -15745,7 +15880,7 @@ const YOUTH_SECTIONS = [
             "groupTag": "大学汇总"
           },
           {
-            "name": "TEDxNNU（南京师范大学）",
+            "name": "TEDxNNU",
             "url": "http://weibo.com/tedxnnu",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxnnu",
             "status": "listed",
@@ -15766,7 +15901,7 @@ const YOUTH_SECTIONS = [
             "groupTag": "大学汇总"
           },
           {
-            "name": "TEDxBFU（北京林业大学）",
+            "name": "TEDxBFU",
             "url": "http://weibo.com/tedxbfu",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxbfu",
             "status": "listed",
@@ -15787,7 +15922,7 @@ const YOUTH_SECTIONS = [
             "groupTag": "大学汇总"
           },
           {
-            "name": "TEDxXMU（厦门大学）",
+            "name": "TEDxXMU",
             "url": "http://weibo.com/tedxxmu",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxxmu",
             "status": "listed",
@@ -15808,7 +15943,7 @@ const YOUTH_SECTIONS = [
             "groupTag": "大学汇总"
           },
           {
-            "name": "TEDxTJU（天津大学）",
+            "name": "TEDxTJU",
             "url": "http://weibo.com/tedxtju",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxtju",
             "status": "listed",
@@ -15850,7 +15985,7 @@ const YOUTH_SECTIONS = [
             "groupTag": "大学汇总"
           },
           {
-            "name": "TEDxTangjiabay（珠海）",
+            "name": "TEDxTangjiabay",
             "url": "http://weibo.com/tedxtangjiabay",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxtangjiabay",
             "status": "listed",
@@ -15871,7 +16006,7 @@ const YOUTH_SECTIONS = [
             "groupTag": "大学汇总"
           },
           {
-            "name": "TEDxSYSU（中山大学）",
+            "name": "TEDxSYSU",
             "url": "http://weibo.com/tedxsysusouth",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxsysusouth",
             "status": "listed",
@@ -15892,7 +16027,7 @@ const YOUTH_SECTIONS = [
             "groupTag": "大学汇总"
           },
           {
-            "name": "TEDxGDUT（广东工业大学）",
+            "name": "TEDxGDUT",
             "url": "http://weibo.com/tedxgdut",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxgdut",
             "status": "listed",
@@ -15913,7 +16048,7 @@ const YOUTH_SECTIONS = [
             "groupTag": "大学汇总"
           },
           {
-            "name": "TEDxFICZU（郑州大学佛罗里达国际学院）",
+            "name": "TEDxFICZU",
             "url": "http://weibo.com/tedxficzu",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxficzu",
             "status": "listed",
@@ -15934,7 +16069,7 @@ const YOUTH_SECTIONS = [
             "groupTag": "大学汇总"
           },
           {
-            "name": "TEDxTUC（天津商业大学）",
+            "name": "TEDxTUC",
             "url": "http://weibo.com/tedxtuc",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxtuc",
             "status": "listed",
@@ -15955,7 +16090,7 @@ const YOUTH_SECTIONS = [
             "groupTag": "大学汇总"
           },
           {
-            "name": "TEDxHUST（华中科技大学）",
+            "name": "TEDxHUST",
             "url": "http://weibo.com/tedxhust",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxhust",
             "status": "listed",
@@ -15977,7 +16112,7 @@ const YOUTH_SECTIONS = [
             "wechat": "TEDxHUST"
           },
           {
-            "name": "TEDxZUFE（浙财）",
+            "name": "TEDxZUFE",
             "url": "http://weibo.com/tedxzufe",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxzufe",
             "status": "listed",
@@ -15998,7 +16133,7 @@ const YOUTH_SECTIONS = [
             "groupTag": "大学汇总"
           },
           {
-            "name": "TEDxSWUST（西南科大）",
+            "name": "TEDxSWUST",
             "url": "http://weibo.com/u/2043912107",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/u/2043912107",
             "status": "listed",
@@ -16019,7 +16154,7 @@ const YOUTH_SECTIONS = [
             "groupTag": "大学汇总"
           },
           {
-            "name": "TEDxCCNU（华中师范大学）",
+            "name": "TEDxCCNU",
             "url": "http://weibo.com/tedxccnu",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxccnu",
             "status": "listed",
@@ -16061,7 +16196,7 @@ const YOUTH_SECTIONS = [
             "groupTag": "大学汇总"
           },
           {
-            "name": "TEDxCUMT（中国矿业大学）",
+            "name": "TEDxCUMT",
             "url": "http://weibo.com/tedxcumt",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxcumt",
             "status": "listed",
@@ -16082,7 +16217,7 @@ const YOUTH_SECTIONS = [
             "groupTag": "大学汇总"
           },
           {
-            "name": "TEDxECNU（华东师范大学）",
+            "name": "TEDxECNU",
             "url": "http://weibo.com/tedxecnu",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxecnu",
             "status": "listed",
@@ -16103,11 +16238,11 @@ const YOUTH_SECTIONS = [
             "groupTag": "大学汇总"
           },
           {
-            "name": "TEDxWHU（武汉大学）",
+            "name": "TEDxWHU",
             "url": "http://weibo.com/tedxwhu",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxwhu",
             "status": "listed",
-            "rawText": "TEDxWHU（武汉大学）：微博",
+            "rawText": "TEDxWHU（武汉大学）：微博 ｜ TED官方活动页",
             "segments": [
               {
                 "type": "text",
@@ -16118,17 +16253,27 @@ const YOUTH_SECTIONS = [
                 "text": "微博",
                 "url": "http://weibo.com/tedxwhu",
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxwhu"
+              },
+              {
+                "type": "text",
+                "text": " ｜ "
+              },
+              {
+                "type": "link",
+                "text": "TED官方活动页",
+                "url": "https://www.ted.com/tedx/events/8105",
+                "archiveUrl": null
               }
             ],
             "children": [],
             "groupTag": "大学汇总"
           },
           {
-            "name": "TEDxNJU（南京大学）",
+            "name": "TEDxNJU",
             "url": "http://weibo.com/tedxnju",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxnju",
             "status": "listed",
-            "rawText": "TEDxNJU（南京大学）：微博",
+            "rawText": "TEDxNJU（南京大学）：微博 ｜ TED官方活动页 ｜ TED官方活动页",
             "segments": [
               {
                 "type": "text",
@@ -16139,13 +16284,33 @@ const YOUTH_SECTIONS = [
                 "text": "微博",
                 "url": "http://weibo.com/tedxnju",
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxnju"
+              },
+              {
+                "type": "text",
+                "text": " ｜ "
+              },
+              {
+                "type": "link",
+                "text": "TED官方活动页",
+                "url": "https://www.ted.com/tedx/events/2719",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": " ｜ "
+              },
+              {
+                "type": "link",
+                "text": "TED官方活动页",
+                "url": "https://www.ted.com/tedx/events/17772",
+                "archiveUrl": null
               }
             ],
             "children": [],
             "groupTag": "大学汇总"
           },
           {
-            "name": "TEDxCCNU（华中师范大学）",
+            "name": "TEDxCCNU",
             "url": "http://weibo.com/tedxccnu",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxccnu",
             "status": "listed",
@@ -16166,7 +16331,7 @@ const YOUTH_SECTIONS = [
             "groupTag": "大学汇总"
           },
           {
-            "name": "TedxSHzU（石河子大学）",
+            "name": "TedxSHzU",
             "url": "http://weibo.com/u/2087660531",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/u/2087660531",
             "status": "listed",
@@ -16187,7 +16352,7 @@ const YOUTH_SECTIONS = [
             "groupTag": "大学汇总"
           },
           {
-            "name": "TEDxGUBS（广东商学院）",
+            "name": "TEDxGUBS",
             "url": "http://weibo.com/tedxgubs",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxgubs",
             "status": "listed",
@@ -16208,7 +16373,7 @@ const YOUTH_SECTIONS = [
             "groupTag": "大学汇总"
           },
           {
-            "name": "TEDxCSIT（常熟理工学院）",
+            "name": "TEDxCSIT",
             "url": "http://weibo.com/tedxcsit",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxcsit",
             "status": "listed",
@@ -16229,7 +16394,7 @@ const YOUTH_SECTIONS = [
             "groupTag": "大学汇总"
           },
           {
-            "name": "TEDxJYU（嘉应学院）",
+            "name": "TEDxJYU",
             "url": "http://weibo.com/tedxjyu",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxjyu",
             "status": "listed",
@@ -16250,7 +16415,7 @@ const YOUTH_SECTIONS = [
             "groupTag": "大学汇总"
           },
           {
-            "name": "TEDxHEU（哈尔滨工程大学）",
+            "name": "TEDxHEU",
             "url": "http://weibo.com/tedxheu",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/tedxheu",
             "status": "listed",
@@ -16274,9 +16439,48 @@ const YOUTH_SECTIONS = [
         "groups": []
       },
       {
-        "id": "youth-2-5",
+        "id": "youth-2-sub-5",
         "title": "青年成就JAChina",
         "intro": [
+          {
+            "text": "体系入口：[JA中国官网](https://www.jachina.org/) ｜ [JA校园事务平台](https://community.jachina.org/) ｜ [责任创业中心](https://cpe.jachina.org/)（分会入口）",
+            "segments": [
+              {
+                "type": "text",
+                "text": "体系入口："
+              },
+              {
+                "type": "link",
+                "text": "JA中国官网",
+                "url": "https://www.jachina.org/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": " ｜ "
+              },
+              {
+                "type": "link",
+                "text": "JA校园事务平台",
+                "url": "https://community.jachina.org/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": " ｜ "
+              },
+              {
+                "type": "link",
+                "text": "责任创业中心",
+                "url": "https://cpe.jachina.org/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "（分会入口）"
+              }
+            ]
+          },
           {
             "text": "（既面向大学，也面向中小学）",
             "segments": [
@@ -16334,7 +16538,7 @@ const YOUTH_SECTIONS = [
             "wechat": "JA中国（JAChina）"
           },
           {
-            "name": "JABCCC（JA北京高校校园大使委员会）",
+            "name": "JABCCC",
             "url": "http://www.weibo.com/jabccc",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/jabccc",
             "status": "listed",
@@ -16354,7 +16558,7 @@ const YOUTH_SECTIONS = [
             "children": []
           },
           {
-            "name": "JA北京SVC（北京大学生志愿者委员会）",
+            "name": "JA北京SVC",
             "url": "http://www.weibo.com/jabjsvc",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/jabjsvc",
             "status": "listed",
@@ -16394,7 +16598,7 @@ const YOUTH_SECTIONS = [
             "children": []
           },
           {
-            "name": "JA石化（北京）",
+            "name": "JA石化",
             "url": "http://www.weibo.com/1757357553",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/1757357553",
             "status": "listed",
@@ -16414,7 +16618,7 @@ const YOUTH_SECTIONS = [
             "children": []
           },
           {
-            "name": "JASCCC（JA中国上海校园大使委员会）",
+            "name": "JASCCC",
             "url": "http://www.weibo.com/jasccc",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/jasccc",
             "status": "listed",
@@ -16434,7 +16638,7 @@ const YOUTH_SECTIONS = [
             "children": []
           },
           {
-            "name": "申城JASVC（JA上海大学生志愿者委员会）",
+            "name": "申城JASVC",
             "url": "http://www.weibo.com/jashsvc",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/jashsvc",
             "status": "listed",
@@ -16454,7 +16658,7 @@ const YOUTH_SECTIONS = [
             "children": []
           },
           {
-            "name": "我爱JAFD（复旦大学）",
+            "name": "我爱JAFD",
             "url": "http://www.weibo.com/jafudan",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/jafudan",
             "status": "listed",
@@ -16474,7 +16678,7 @@ const YOUTH_SECTIONS = [
             "children": []
           },
           {
-            "name": "JASISU（上外，松江区）",
+            "name": "JASISU",
             "url": "http://www.weibo.com/2136005653",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/2136005653",
             "status": "listed",
@@ -16494,7 +16698,7 @@ const YOUTH_SECTIONS = [
             "children": []
           },
           {
-            "name": "JA外贸团队（上海，松江区）",
+            "name": "JA外贸团队",
             "url": "http://www.weibo.com/jasift",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/jasift",
             "status": "listed",
@@ -16514,7 +16718,7 @@ const YOUTH_SECTIONS = [
             "children": []
           },
           {
-            "name": "东华JA（上海，长宁区）",
+            "name": "东华JA",
             "url": "http://www.weibo.com/jadhu",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/jadhu",
             "status": "listed",
@@ -16534,7 +16738,7 @@ const YOUTH_SECTIONS = [
             "children": []
           },
           {
-            "name": "JA中科院长宁（上海，长宁区）",
+            "name": "JA中科院长宁",
             "url": "http://www.weibo.com/2386671011",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/2386671011",
             "status": "listed",
@@ -16554,7 +16758,7 @@ const YOUTH_SECTIONS = [
             "children": []
           },
           {
-            "name": "金汇JAE（上海，闵行区）",
+            "name": "金汇JAE",
             "url": "http://www.weibo.com/1960973660",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/1960973660",
             "status": "listed",
@@ -16654,7 +16858,7 @@ const YOUTH_SECTIONS = [
             "children": []
           },
           {
-            "name": "二工大JA（浦东新区）",
+            "name": "二工大JA",
             "url": "http://www.weibo.com/sspuja",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/sspuja",
             "status": "listed",
@@ -16734,7 +16938,7 @@ const YOUTH_SECTIONS = [
             "children": []
           },
           {
-            "name": "JA华工（广州）",
+            "name": "JA华工",
             "url": "http://www.weibo.com/2075467071",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/2075467071",
             "status": "listed",
@@ -16754,7 +16958,7 @@ const YOUTH_SECTIONS = [
             "children": []
           },
           {
-            "name": "华农JA校园大使团队（广州）",
+            "name": "华农JA校园大使团队",
             "url": "http://www.weibo.com/jaccscau",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/jaccscau",
             "status": "listed",
@@ -16834,7 +17038,7 @@ const YOUTH_SECTIONS = [
             "children": []
           },
           {
-            "name": "西华师大JA（四川，南充）",
+            "name": "西华师大JA",
             "url": "http://www.weibo.com/2143851051",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/2143851051",
             "status": "listed",
@@ -16857,9 +17061,25 @@ const YOUTH_SECTIONS = [
         "groups": []
       },
       {
-        "id": "youth-2-6",
+        "id": "youth-2-sub-6",
         "title": "创客空间",
-        "intro": [],
+        "intro": [
+          {
+            "text": "教育向 STEM / 创客项目另见 [02-教育NGO机构目录 · 创客空间和STEM教育](./02-教育NGO机构目录.md#1161-创客空间和stem教育)",
+            "segments": [
+              {
+                "type": "text",
+                "text": "教育向 STEM / 创客项目另见 "
+              },
+              {
+                "type": "link",
+                "text": "02-教育NGO机构目录 · 创客空间和STEM教育",
+                "url": "?lib=ngo&q=创客空间",
+                "archiveUrl": null
+              }
+            ]
+          }
+        ],
         "items": [
           {
             "name": "新车间",
@@ -16942,7 +17162,7 @@ const YOUTH_SECTIONS = [
             "wechat": "bjmakerspace / bjmaker"
           },
           {
-            "name": "柴火创客空间（深圳）",
+            "name": "柴火创客空间",
             "url": "http://www.weibo.com/chaihuomakerspace",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/chaihuomakerspace",
             "status": "listed",
@@ -16966,7 +17186,7 @@ const YOUTH_SECTIONS = [
         "groups": []
       },
       {
-        "id": "youth-2-7",
+        "id": "youth-2-sub-7",
         "title": "开源运动",
         "intro": [],
         "items": [
@@ -17091,7 +17311,7 @@ const YOUTH_SECTIONS = [
             "children": []
           },
           {
-            "name": "附",
+            "name": "Ubuntu/Linux 中文社区一览表",
             "url": "http://wowubuntu.com/community.html",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://wowubuntu.com/community.html",
             "status": "listed",
@@ -17114,12 +17334,12 @@ const YOUTH_SECTIONS = [
         "groups": []
       },
       {
-        "id": "youth-2-8",
+        "id": "youth-2-sub-8",
         "title": "北京",
         "intro": [],
         "items": [
           {
-            "name": "多背一公斤（1kg）",
+            "name": "多背一公斤",
             "url": "http://weibo.com/1kgorg",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/1kgorg",
             "status": "listed",
@@ -17153,7 +17373,7 @@ const YOUTH_SECTIONS = [
             "url": "http://www.weibo.com/go2eu",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/go2eu",
             "status": "listed",
-            "rawText": "穷游网：微博",
+            "rawText": "穷游网：微博 ｜ 官网",
             "segments": [
               {
                 "type": "text",
@@ -17164,17 +17384,27 @@ const YOUTH_SECTIONS = [
                 "text": "微博",
                 "url": "http://www.weibo.com/go2eu",
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/go2eu"
+              },
+              {
+                "type": "text",
+                "text": " ｜ "
+              },
+              {
+                "type": "link",
+                "text": "官网",
+                "url": "https://www.qyer.com/",
+                "archiveUrl": null
               }
             ],
             "children": [],
             "wechat": "穷游网（qyer2012）；穷游锦囊（qyerguide）"
           },
           {
-            "name": "WildAid（野生救援）",
+            "name": "WildAid",
             "url": "http://www.weibo.com/1960155261",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/1960155261",
             "status": "listed",
-            "rawText": "WildAid（野生救援）：微博",
+            "rawText": "WildAid（野生救援）：微博 ｜ 官网",
             "segments": [
               {
                 "type": "text",
@@ -17185,6 +17415,16 @@ const YOUTH_SECTIONS = [
                 "text": "微博",
                 "url": "http://www.weibo.com/1960155261",
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/1960155261"
+              },
+              {
+                "type": "text",
+                "text": " ｜ "
+              },
+              {
+                "type": "link",
+                "text": "官网",
+                "url": "https://wildaidchina.org.cn/",
+                "archiveUrl": null
               }
             ],
             "children": [],
@@ -17257,7 +17497,7 @@ const YOUTH_SECTIONS = [
             "wechat": "青年志Youthology（openyouthology001）（依托）"
           },
           {
-            "name": "TopU",
+            "name": "TopUCollege学院",
             "url": "http://www.weibo.com/2346631713",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/2346631713",
             "status": "listed",
@@ -17481,7 +17721,7 @@ const YOUTH_SECTIONS = [
             "url": "http://www.weibo.com/farmersmarketbj",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/farmersmarketbj",
             "status": "listed",
-            "rawText": "北京有机农夫市集：微博",
+            "rawText": "北京有机农夫市集：微博 ｜ 机构介绍",
             "segments": [
               {
                 "type": "text",
@@ -17492,6 +17732,16 @@ const YOUTH_SECTIONS = [
                 "text": "微博",
                 "url": "http://www.weibo.com/farmersmarketbj",
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/farmersmarketbj"
+              },
+              {
+                "type": "text",
+                "text": " ｜ "
+              },
+              {
+                "type": "link",
+                "text": "机构介绍",
+                "url": "https://www.chinadevelopmentbrief.org.cn/news/detail/11075.html",
+                "archiveUrl": null
               }
             ],
             "children": [],
@@ -17558,7 +17808,7 @@ const YOUTH_SECTIONS = [
             "url": "http://www.weibo.com/1876901775",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/1876901775",
             "status": "listed",
-            "rawText": "农民之子文化发展中心：微博",
+            "rawText": "农民之子文化发展中心：微博 ｜ 北京市园林绿化局机构介绍",
             "segments": [
               {
                 "type": "text",
@@ -17569,6 +17819,16 @@ const YOUTH_SECTIONS = [
                 "text": "微博",
                 "url": "http://www.weibo.com/1876901775",
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/1876901775"
+              },
+              {
+                "type": "text",
+                "text": " ｜ "
+              },
+              {
+                "type": "link",
+                "text": "北京市园林绿化局机构介绍",
+                "url": "https://yllhj.beijing.gov.cn/ztxx/kpjd/202401/t20240104_3526028.shtml",
+                "archiveUrl": null
               }
             ],
             "children": [],
@@ -17616,7 +17876,7 @@ const YOUTH_SECTIONS = [
             "wechat": "北京(LEAD)阳光志愿者"
           },
           {
-            "name": "大未青年（Big Appetite Network）",
+            "name": "大未青年",
             "url": "http://www.weibo.com/bigappetite",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/bigappetite",
             "status": "listed",
@@ -17751,7 +18011,7 @@ const YOUTH_SECTIONS = [
             "children": []
           },
           {
-            "name": "单向街沙龙",
+            "name": "豆瓣小站",
             "url": "http://site.douban.com/onewaystreet/room/30669/",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://site.douban.com/onewaystreet/room/30669/",
             "status": "listed",
@@ -17836,7 +18096,7 @@ const YOUTH_SECTIONS = [
             "children": []
           },
           {
-            "name": "创想计划（Creatorsproject）",
+            "name": "创想计划",
             "url": "http://www.weibo.com/creatorsproject",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/creatorsproject",
             "status": "listed",
@@ -17871,11 +18131,11 @@ const YOUTH_SECTIONS = [
             "wechat": "创想计划（tcpvice / Tcpvice）"
           },
           {
-            "name": "尤伦斯当代艺术中心",
+            "name": "豆瓣小站",
             "url": "http://site.douban.com/ucca/",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://site.douban.com/ucca/",
             "status": "listed",
-            "rawText": "尤伦斯当代艺术中心：豆瓣小站 | 网站（一座非营利的综合艺术中心，由收藏家尤伦斯夫妇出资建造，2007年11月正式开幕。艺术中心推出包括全球知名和年轻艺术家的展览，致力于打造一个通过教育、研究项目分享当代艺术体验的平台。）",
+            "rawText": "尤伦斯当代艺术中心：豆瓣小站 | 网站（一座非营利的综合艺术中心，由收藏家尤伦斯夫妇出资建造，2007年11月正式开幕。艺术中心推出包括全球知名和年轻艺术家的展览，致力于打造一个通过教育、研究项目分享当代艺术体验的平台。） ｜ UCCA官网",
             "segments": [
               {
                 "type": "text",
@@ -17899,14 +18159,20 @@ const YOUTH_SECTIONS = [
               },
               {
                 "type": "text",
-                "text": "（一座非营利的综合艺术中心，由收藏家尤伦斯夫妇出资建造，2007年11月正式开幕。艺术中心推出包括全球知名和年轻艺术家的展览，致力于打造一个通过教育、研究项目分享当代艺术体验的平台。）"
+                "text": "（一座非营利的综合艺术中心，由收藏家尤伦斯夫妇出资建造，2007年11月正式开幕。艺术中心推出包括全球知名和年轻艺术家的展览，致力于打造一个通过教育、研究项目分享当代艺术体验的平台。） ｜ "
+              },
+              {
+                "type": "link",
+                "text": "UCCA官网",
+                "url": "https://ucca.org.cn/about/",
+                "archiveUrl": null
               }
             ],
             "children": [],
             "wechat": "UCCA尤伦斯当代艺术中心"
           },
           {
-            "name": "NOTCH（艺术节）",
+            "name": "NOTCH",
             "url": "http://www.weibo.com/notch",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/notch",
             "status": "listed",
@@ -17926,7 +18192,7 @@ const YOUTH_SECTIONS = [
             "children": []
           },
           {
-            "name": "leewiART（艺 术社区）",
+            "name": "leewiART",
             "url": "http://www.weibo.com/leewiart",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/leewiart",
             "status": "listed",
@@ -18019,7 +18285,7 @@ const YOUTH_SECTIONS = [
             "url": "http://www.weibo.com/ucdchina",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/ucdchina",
             "status": "listed",
-            "rawText": "UCDChina：微博（知名设计社区网站）",
+            "rawText": "UCDChina：微博（知名设计社区网站） ｜ 官网 ｜ UCD书友会介绍",
             "segments": [
               {
                 "type": "text",
@@ -18033,7 +18299,23 @@ const YOUTH_SECTIONS = [
               },
               {
                 "type": "text",
-                "text": "（知名设计社区网站）"
+                "text": "（知名设计社区网站） ｜ "
+              },
+              {
+                "type": "link",
+                "text": "官网",
+                "url": "https://ucdchina.com/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": " ｜ "
+              },
+              {
+                "type": "link",
+                "text": "UCD书友会介绍",
+                "url": "https://ucdchina.com/club/about/",
+                "archiveUrl": null
               }
             ],
             "children": [],
@@ -18044,7 +18326,7 @@ const YOUTH_SECTIONS = [
             "url": "http://www.weibo.com/infoqchina",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/infoqchina",
             "status": "listed",
-            "rawText": "InfoQ：微博（时刻关注企业软件开发领域的变化与创新，包括Java、.NET、SOA、敏捷、架构、运维、Ruby等领域）",
+            "rawText": "InfoQ：微博（时刻关注企业软件开发领域的变化与创新，包括Java、.NET、SOA、敏捷、架构、运维、Ruby等领域） ｜ 官网 ｜ 官方账号页（微信公众号 ID：infoqchina）",
             "segments": [
               {
                 "type": "text",
@@ -18058,7 +18340,27 @@ const YOUTH_SECTIONS = [
               },
               {
                 "type": "text",
-                "text": "（时刻关注企业软件开发领域的变化与创新，包括Java、.NET、SOA、敏捷、架构、运维、Ruby等领域）"
+                "text": "（时刻关注企业软件开发领域的变化与创新，包括Java、.NET、SOA、敏捷、架构、运维、Ruby等领域） ｜ "
+              },
+              {
+                "type": "link",
+                "text": "官网",
+                "url": "https://www.infoq.cn/",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": " ｜ "
+              },
+              {
+                "type": "link",
+                "text": "官方账号页",
+                "url": "https://www.infoq.cn/official/account",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "（微信公众号 ID：infoqchina）"
               }
             ],
             "children": [],
@@ -18124,7 +18426,7 @@ const YOUTH_SECTIONS = [
             "url": "http://www.weibo.com/naradafoundation",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/naradafoundation",
             "status": "listed",
-            "rawText": "南都公益基金会：微博",
+            "rawText": "南都公益基金会：微博 ｜ 官网",
             "segments": [
               {
                 "type": "text",
@@ -18135,6 +18437,16 @@ const YOUTH_SECTIONS = [
                 "text": "微博",
                 "url": "http://www.weibo.com/naradafoundation",
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/naradafoundation"
+              },
+              {
+                "type": "text",
+                "text": " ｜ "
+              },
+              {
+                "type": "link",
+                "text": "官网",
+                "url": "https://nandufoundation.org/",
+                "archiveUrl": null
               }
             ],
             "children": [],
@@ -18200,7 +18512,7 @@ const YOUTH_SECTIONS = [
             "url": "http://www.weibo.com/2105388861",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/2105388861",
             "status": "listed",
-            "rawText": "倍能中心：微博（组织能力建设和组织评估专家）",
+            "rawText": "倍能中心：微博（组织能力建设和组织评估专家） ｜ 中国发展简报机构介绍",
             "segments": [
               {
                 "type": "text",
@@ -18214,7 +18526,13 @@ const YOUTH_SECTIONS = [
               },
               {
                 "type": "text",
-                "text": "（组织能力建设和组织评估专家）"
+                "text": "（组织能力建设和组织评估专家） ｜ "
+              },
+              {
+                "type": "link",
+                "text": "中国发展简报机构介绍",
+                "url": "https://www.chinadevelopmentbrief.org.cn/poster/institution.html?id=2247",
+                "archiveUrl": null
               }
             ],
             "children": [],
@@ -18266,7 +18584,7 @@ const YOUTH_SECTIONS = [
             "url": "http://www.weibo.com/startupweekendbj",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/startupweekendbj",
             "status": "listed",
-            "rawText": "北京创业周末：微博",
+            "rawText": "北京创业周末：微博 ｜ 创业周末活动页（2019）",
             "segments": [
               {
                 "type": "text",
@@ -18277,6 +18595,16 @@ const YOUTH_SECTIONS = [
                 "text": "微博",
                 "url": "http://www.weibo.com/startupweekendbj",
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/startupweekendbj"
+              },
+              {
+                "type": "text",
+                "text": " ｜ "
+              },
+              {
+                "type": "link",
+                "text": "创业周末活动页（2019）",
+                "url": "https://app.glueup.cn/en/event/startup-weekend-beijing-21527/",
+                "archiveUrl": null
               }
             ],
             "children": []
@@ -18434,7 +18762,7 @@ const YOUTH_SECTIONS = [
             "url": "http://www.weibo.com/univs",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/univs",
             "status": "listed",
-            "rawText": "中国大学生在线：微博",
+            "rawText": "中国大学生在线：微博 ｜ 教育部主管主办网站",
             "segments": [
               {
                 "type": "text",
@@ -18445,6 +18773,16 @@ const YOUTH_SECTIONS = [
                 "text": "微博",
                 "url": "http://www.weibo.com/univs",
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/univs"
+              },
+              {
+                "type": "text",
+                "text": " ｜ "
+              },
+              {
+                "type": "link",
+                "text": "教育部主管主办网站",
+                "url": "https://dxs.moe.gov.cn/zx/dblj/gywm/",
+                "archiveUrl": null
               }
             ],
             "children": [],
@@ -18522,7 +18860,7 @@ const YOUTH_SECTIONS = [
         "groups": []
       },
       {
-        "id": "youth-2-9",
+        "id": "youth-2-sub-9",
         "title": "上海",
         "intro": [],
         "items": [
@@ -18698,7 +19036,7 @@ const YOUTH_SECTIONS = [
             "children": []
           },
           {
-            "name": "应届生求职网（上海）",
+            "name": "应届生求职网",
             "url": "http://www.weibo.com/yjsqzw",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/yjsqzw",
             "status": "listed",
@@ -18722,7 +19060,7 @@ const YOUTH_SECTIONS = [
         "groups": []
       },
       {
-        "id": "youth-2-10",
+        "id": "youth-2-sub-10",
         "title": "杭州",
         "intro": [],
         "items": [
@@ -18750,7 +19088,7 @@ const YOUTH_SECTIONS = [
         "groups": []
       },
       {
-        "id": "youth-2-11",
+        "id": "youth-2-sub-11",
         "title": "广州/广东",
         "intro": [],
         "items": [
@@ -18793,7 +19131,7 @@ const YOUTH_SECTIONS = [
             "url": "http://www.weibo.com/bottledreamcom",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/bottledreamcom",
             "status": "listed",
-            "rawText": "BottleDream： 微博 | [ttp://www.bottledream.com 网站]（BottleDream是一个关注梦想者、社会创新、公益创新、社会化设计的网站。我们乐于传播正面能量，与大家一起勇敢地打开梦想的瓶子！）",
+            "rawText": "BottleDream： 微博 | 网站（BottleDream是一个关注梦想者、社会创新、公益创新、社会化设计的网站。我们乐于传播正面能量，与大家一起勇敢地打开梦想的瓶子！）",
             "segments": [
               {
                 "type": "text",
@@ -18973,7 +19311,7 @@ const YOUTH_SECTIONS = [
             "children": []
           },
           {
-            "name": "快乐实习生（《城市画报》发起）",
+            "name": "快乐实习生",
             "url": "http://www.weibo.com/citypictorialsxs",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/citypictorialsxs",
             "status": "listed",
@@ -19166,7 +19504,7 @@ const YOUTH_SECTIONS = [
             "children": []
           },
           {
-            "name": "拾铺Support（广东中山）",
+            "name": "拾铺Support",
             "url": "http://www.weibo.com/supporthp",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/supporthp",
             "status": "listed",
@@ -19200,7 +19538,7 @@ const YOUTH_SECTIONS = [
             "children": []
           },
           {
-            "name": "提香猜想咖啡生活馆（天河区）",
+            "name": "提香猜想咖啡生活馆",
             "url": "http://www.weibo.com/tizianofantasy",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/tizianofantasy",
             "status": "listed",
@@ -19247,12 +19585,12 @@ const YOUTH_SECTIONS = [
         "groups": []
       },
       {
-        "id": "youth-2-12",
+        "id": "youth-2-sub-12",
         "title": "成都",
         "intro": [],
         "items": [
           {
-            "name": "大学生就业与创业协会（西南交大）",
+            "name": "大学生就业与创业协会",
             "url": "http://www.weibo.com/dxsjycy",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/dxsjycy",
             "status": "listed",
@@ -19293,7 +19631,7 @@ const YOUTH_SECTIONS = [
             "wechat": "西财就业（swufe_xcjy）/ 西财校招（swufejyzx）"
           },
           {
-            "name": "职场起跑线（西南财大）",
+            "name": "职场起跑线",
             "url": "http://www.weibo.com/swufezcqpx",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/swufezcqpx",
             "status": "listed",
@@ -19316,7 +19654,7 @@ const YOUTH_SECTIONS = [
         "groups": []
       },
       {
-        "id": "youth-2-13",
+        "id": "youth-2-sub-13",
         "title": "西安",
         "intro": [],
         "items": [
@@ -19365,12 +19703,12 @@ const YOUTH_SECTIONS = [
         "groups": []
       },
       {
-        "id": "youth-2-14",
+        "id": "youth-2-sub-14",
         "title": "武汉",
         "intro": [],
         "items": [
           {
-            "name": "华中科技大学MSTC（微软科技俱乐部）",
+            "name": "华中科技大学MSTC",
             "url": "http://www.weibo.com/hustmstc",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/hustmstc",
             "status": "listed",
@@ -19393,7 +19731,7 @@ const YOUTH_SECTIONS = [
         "groups": []
       },
       {
-        "id": "youth-2-15",
+        "id": "youth-2-sub-15",
         "title": "南京",
         "intro": [],
         "items": [
@@ -19474,7 +19812,7 @@ const YOUTH_SECTIONS = [
             "children": []
           },
           {
-            "name": "金陵晚报大学生周刊（南京）",
+            "name": "金陵晚报大学生周刊",
             "url": "http://www.weibo.com/unews",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/unews",
             "status": "listed",
@@ -19497,12 +19835,12 @@ const YOUTH_SECTIONS = [
         "groups": []
       },
       {
-        "id": "youth-2-16",
+        "id": "youth-2-sub-16",
         "title": "大陆其他",
         "intro": [],
         "items": [
           {
-            "name": "间隔年旅行（The-Gap-Year）",
+            "name": "间隔年旅行",
             "url": "http://www.weibo.com/freegapper",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/freegapper",
             "status": "listed",
@@ -19522,7 +19860,7 @@ const YOUTH_SECTIONS = [
             "children": []
           },
           {
-            "name": "梦想沙伐旅公益社（Dream Safari Charity Society）",
+            "name": "梦想沙伐旅公益社",
             "url": "http://www.weibo.com/2377219231",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/2377219231",
             "status": "listed",
@@ -19542,7 +19880,7 @@ const YOUTH_SECTIONS = [
             "children": []
           },
           {
-            "name": "seeedstudio（深圳）",
+            "name": "seeedstudio",
             "url": "http://www.weibo.com/seeedstudio",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/seeedstudio",
             "status": "listed",
@@ -19567,7 +19905,7 @@ const YOUTH_SECTIONS = [
             "wechat": "矽递科技SeeedStudio / seeedstudio"
           },
           {
-            "name": "积木分享（长沙）",
+            "name": "积木分享",
             "url": "http://www.weibo.com/jimudonation",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/jimudonation",
             "status": "listed",
@@ -19641,7 +19979,7 @@ const YOUTH_SECTIONS = [
             "children": []
           },
           {
-            "name": "未来绿色青年领袖协会（哈尔滨）",
+            "name": "未来绿色青年领袖协会",
             "url": "http://www.weibo.com/fl2020",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/fl2020",
             "status": "listed",
@@ -19661,7 +19999,7 @@ const YOUTH_SECTIONS = [
             "children": []
           },
           {
-            "name": "中国科技创业计划大赛（宁波）",
+            "name": "中国科技创业计划大赛",
             "url": "http://www.touchvc.cn/page_User/Default.aspx",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.touchvc.cn/page_User/Default.aspx",
             "status": "listed",
@@ -19681,7 +20019,7 @@ const YOUTH_SECTIONS = [
             "children": []
           },
           {
-            "name": "中国加速（大连）",
+            "name": "中国加速",
             "url": "http://www.weibo.com/chinaccelerator",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/chinaccelerator",
             "status": "listed",
@@ -19728,12 +20066,12 @@ const YOUTH_SECTIONS = [
         "groups": []
       },
       {
-        "id": "youth-2-17",
+        "id": "youth-2-sub-17",
         "title": "香港",
         "intro": [],
         "items": [
           {
-            "name": "MaD创不同（香港）",
+            "name": "MaD创不同",
             "url": "http://www.weibo.com/madasia",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/madasia",
             "status": "listed",
@@ -19776,7 +20114,7 @@ const YOUTH_SECTIONS = [
         "groups": []
       },
       {
-        "id": "youth-2-18",
+        "id": "youth-2-sub-18",
         "title": "新加坡",
         "intro": [],
         "items": [
@@ -19862,7 +20200,7 @@ const YOUTH_SECTIONS = [
             "children": []
           },
           {
-            "name": "华新中文网（华新社团）",
+            "name": "华新中文网",
             "url": "http://www.huasing.org/",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.huasing.org/",
             "status": "listed",
@@ -19889,12 +20227,12 @@ const YOUTH_SECTIONS = [
         "groups": []
       },
       {
-        "id": "youth-2-19",
+        "id": "youth-2-sub-19",
         "title": "国际",
         "intro": [],
         "items": [
           {
-            "name": "学生竞赛（瑞典）",
+            "name": "学生竞赛",
             "url": "http://www.weibo.com/studentcompetitions",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/studentcompetitions",
             "status": "listed",
@@ -19924,7 +20262,7 @@ const YOUTH_SECTIONS = [
             "children": []
           },
           {
-            "name": "UO中国青年慈善领袖会（美国，俄勒冈大学）",
+            "name": "UO中国青年慈善领袖会",
             "url": "http://www.weibo.com/1956004500",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/1956004500",
             "status": "listed",
@@ -20005,7 +20343,7 @@ const YOUTH_SECTIONS = [
             "children": []
           },
           {
-            "name": "另类诺贝尔奖",
+            "name": "优秀民生奖",
             "url": "http://www.rightlivelihood.org/",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.rightlivelihood.org/",
             "status": "listed",
@@ -20025,7 +20363,7 @@ const YOUTH_SECTIONS = [
             "children": []
           },
           {
-            "name": "New Choices for Youth（英国）",
+            "name": "New Choices for Youth",
             "url": "http://www.ncytrust.org/",
             "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.ncytrust.org/",
             "status": "listed",
@@ -20048,9 +20386,29 @@ const YOUTH_SECTIONS = [
         "groups": []
       },
       {
-        "id": "youth-2-20",
+        "id": "youth-2-sub-20",
         "title": "新浪校园",
-        "intro": [],
+        "intro": [
+          {
+            "text": "体系入口：[新浪校园认证页](https://edu.sina.com.cn/renzheng/index.htm)（地方校园账号属微博校园体系）",
+            "segments": [
+              {
+                "type": "text",
+                "text": "体系入口："
+              },
+              {
+                "type": "link",
+                "text": "新浪校园认证页",
+                "url": "https://edu.sina.com.cn/renzheng/index.htm",
+                "archiveUrl": null
+              },
+              {
+                "type": "text",
+                "text": "（地方校园账号属微博校园体系）"
+              }
+            ]
+          }
+        ],
         "items": [
           {
             "name": "北京校园",
@@ -20156,7 +20514,7 @@ const YOUTH_SECTIONS = [
         "groups": []
       },
       {
-        "id": "youth-2-21",
+        "id": "youth-2-sub-21",
         "title": "其他青年与社会创新组织",
         "intro": [],
         "items": [
