@@ -64,14 +64,14 @@ const HOME_DATA = {
       "library": "ngo",
       "icon": "🏛️",
       "title": "教育 NGO 机构目录",
-      "badge": "v2.0 · 15 类图谱",
+      "badge": "v2.1 · 15 类图谱 + 公众号",
       "accentBg": "#f2f8ff",
       "borderColor": "#bae6fd",
-      "summary": "沿用 2009 年梁晓燕老师首倡七类、经 2013/2017 年教育公益双年会补充至 15 类的分类图谱，汇总国内教育公益组织、阅读推广、支教助学、全纳特教与研究支持机构。",
+      "summary": "沿用 2009 年梁晓燕老师首倡七类、经 2013/2017 年教育公益双年会补充至 15 类的分类图谱，汇总国内教育公益组织、阅读推广、支教助学、全纳特教与研究支持机构，并标注核查到的官网与公众号。",
       "tags": [
         "15 类图谱式归类",
-        "支持机构总索引反查",
-        "保留历史快照"
+        "机构总索引反查",
+        "附公众号与快照"
       ],
       "cta": "进入教育 NGO 目录 →"
     },
@@ -79,14 +79,14 @@ const HOME_DATA = {
       "library": "youth",
       "icon": "🧑‍🎓",
       "title": "青年发展与学生组织目录",
-      "badge": "2 大板块",
+      "badge": "v2.1 · 2 大板块 + 公众号",
       "accentBg": "#faf5ff",
       "borderColor": "#e9d5ff",
-      "summary": "为了让青年与在校学生找到更多实践和成长通道，调研汇总国内外青年论坛、国际交流项目、创客空间、开源技术社区以及高校和地方青年自组织。",
+      "summary": "为了让青年与在校学生找到更多实践和成长通道，调研汇总国内外青年论坛、国际交流项目、创客空间、开源技术社区以及高校和地方青年自组织，并补充核查后的公众号入口。",
       "tags": [
         "国际青年项目",
         "创客与开源社区",
-        "各地青年团体"
+        "附公众号与快照"
       ],
       "cta": "进入青年组织目录 →"
     }
@@ -114,7 +114,7 @@ const SECTION_INTROS = {
     "list": []
   },
   "ngo": {
-    "heading": "📖 导语｜教育 NGO 机构目录（v2.0）",
+    "heading": "📖 导语｜教育 NGO 机构目录（v2.1）",
     "headingBg": "bg-[#f2f8ff]",
     "paragraphs": [
       "早年我关注过小石搭建的「http://simple-education.org/」（第三教育工作室），它的内容是照着「http://edungo.org/ngo」（教育 NGO 在线）的分类整理的。那个网站按工作领域，把教育 NGO 大致分成七类：",
@@ -132,12 +132,12 @@ const SECTION_INTROS = {
     ]
   },
   "youth": {
-    "heading": "📖 导语｜青年发展与学生组织目录",
+    "heading": "📖 导语｜青年发展与学生组织目录（v2.1）",
     "headingBg": "bg-[#faf5ff]",
     "paragraphs": [
       "为了让国内高中生、大学生与青年能够通过更多渠道和机会进行社会实践，我们对国内外提供青年发展支持的各类机构与社群做了一次系统梳理，一方面汇总散落各处的实践入口，另一方面也发掘不同青年组织对自身成长的参考价值。",
       "本板块重点收录青年议题论坛、国际青年交流与领导力项目、创客空间、开源软硬件社区，以及高校社团和地方青年自组织（若机构核心服务儿童基础教育公益，则归入「教育 NGO 机构目录」）。",
-      "部分早期来自人人网公共主页的历史条目现已无法打开，但我们保留其线索并标注「失效」，方便留存脉络与后续核查替代入口。"
+      "v2.1 已补充对各组织微信公众号的核查，并在条目后直接标注已确认的公众号；早期人人网、新浪/网易/搜狐/百度博客等已停运平台的旧链接均以删除线保留作为历史线索。"
     ],
     "list": []
   }
@@ -4173,6 +4173,7 @@ const NGO_SECTIONS = [
     "id": "ngo-1",
     "library": "ngo",
     "title": "公众倡导和政策影响",
+    "customNum": "1",
     "intro": [
       {
         "text": "不直接服务孩子，而是通过研究、政策建言、行业平台、传播倡导影响教育生态。",
@@ -4192,7 +4193,7 @@ const NGO_SECTIONS = [
         "status": "listed",
         "isNew": true,
         "isStar": false,
-        "rawText": "21世纪教育研究院（\"教育公平\"倡导，民办教育政策研究与谏言，杨东平创办）⚠️ *据 2026 线索：2025.4 因\"未经登记擅自以民非名义活动\"被北京市民政部门取缔，\"二十一世纪教育研究院\"名义仍以其他形态活动，法律主体待核实 *",
+        "rawText": "21世纪教育研究院（\"教育公平\"倡导，民办教育政策研究与谏言，杨东平创办）⚠️ 据 2026 线索：2025.4 因\"未经登记擅自以民非名义活动\"被北京市民政部门取缔，\"二十一世纪教育研究院\"名义仍以其他形态活动，法律主体待核实",
         "segments": [
           {
             "type": "link",
@@ -4202,10 +4203,11 @@ const NGO_SECTIONS = [
           },
           {
             "type": "text",
-            "text": "（\"教育公平\"倡导，民办教育政策研究与谏言，杨东平创办）⚠️ *据 2026 线索：2025.4 因\"未经登记擅自以民非名义活动\"被北京市民政部门取缔，\"二十一世纪教育研究院\"名义仍以其他形态活动，法律主体待核实 *"
+            "text": "（\"教育公平\"倡导，民办教育政策研究与谏言，杨东平创办）⚠️ 据 2026 线索：2025.4 因\"未经登记擅自以民非名义活动\"被北京市民政部门取缔，\"二十一世纪教育研究院\"名义仍以其他形态活动，法律主体待核实"
           }
         ],
-        "children": []
+        "children": [],
+        "wechat": "21世纪教育研究院（eduyanjiuyuan）"
       },
       {
         "name": "立场-教育对话",
@@ -4246,7 +4248,7 @@ const NGO_SECTIONS = [
             "type": "link",
             "text": "益学会",
             "url": "http://fanyi.edu2do.com/",
-            "archiveUrl": null
+            "archiveUrl": "https://web.archive.org/web/20240616053520/http://fanyi.edu2do.com/"
           },
           {
             "type": "text",
@@ -4285,7 +4287,8 @@ const NGO_SECTIONS = [
             "text": "（另类科普、科学传播）"
           }
         ],
-        "children": []
+        "children": [],
+        "wechat": "果壳（Guokr42）/ 果壳阅读（gk_reading）"
       },
       {
         "name": "达尔问自然求知社",
@@ -4300,7 +4303,7 @@ const NGO_SECTIONS = [
             "type": "link",
             "text": "达尔问自然求知社",
             "url": "http://www.bjep.org.cn/",
-            "archiveUrl": null
+            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.bjep.org.cn/"
           },
           {
             "type": "text",
@@ -4344,7 +4347,7 @@ const NGO_SECTIONS = [
             "type": "link",
             "text": "新阅读实验室",
             "url": "https://web.archive.org/web/20240616053520/http://simple-education.org/",
-            "archiveUrl": null
+            "archiveUrl": "https://web.archive.org/web/20240616053520/http://simple-education.org/"
           },
           {
             "type": "text",
@@ -4355,7 +4358,7 @@ const NGO_SECTIONS = [
       },
       {
         "name": "教育在线论坛",
-        "url": "http://bbs.eduol.cn/bbs_index.html",
+        "url": "http://bbs.eduol.cn/portal.php?mod=list&catid=26",
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
@@ -4365,7 +4368,7 @@ const NGO_SECTIONS = [
           {
             "type": "link",
             "text": "教育在线论坛",
-            "url": "http://bbs.eduol.cn/bbs_index.html",
+            "url": "http://bbs.eduol.cn/portal.php?mod=list&catid=26",
             "archiveUrl": null
           },
           {
@@ -4373,39 +4376,54 @@ const NGO_SECTIONS = [
             "text": "（新教育实验）"
           }
         ],
-        "children": []
+        "children": [],
+        "wechat": "守望新教育（swxjy_cdq）"
       },
       {
         "name": "中国教育三十人论坛",
-        "url": "",
+        "url": "https://mp.sohu.com/profile?xpt=RTlBOTY1N0ZFOEE0RTQxNjI2MUY5NzJCRkU5MEFBMDRAcXEuc29odS5jb20=&spm=smpc.content.author.1.1798088610545TuPNUeV",
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
         "isStar": false,
-        "rawText": "中国教育三十人论坛：2014 成立，跨界教育智库，已办至第十三届（2025 主题\"人工智能与教育变革\"），指导\"炬光\"教育公益奖。",
+        "rawText": "中国教育三十人论坛：2014 成立，跨界教育智库，已办至第十三届（2025 主题\"人工智能与教育变革\"），指导\"炬光\"教育公益奖。 ｜ 论坛搜狐主页",
         "segments": [
           {
             "type": "text",
-            "text": "中国教育三十人论坛：2014 成立，跨界教育智库，已办至第十三届（2025 主题\"人工智能与教育变革\"），指导\"炬光\"教育公益奖。"
+            "text": "中国教育三十人论坛：2014 成立，跨界教育智库，已办至第十三届（2025 主题\"人工智能与教育变革\"），指导\"炬光\"教育公益奖。 ｜ "
+          },
+          {
+            "type": "link",
+            "text": "论坛搜狐主页",
+            "url": "https://mp.sohu.com/profile?xpt=RTlBOTY1N0ZFOEE0RTQxNjI2MUY5NzJCRkU5MEFBMDRAcXEuc29odS5jb20=&spm=smpc.content.author.1.1798088610545TuPNUeV",
+            "archiveUrl": null
           }
         ],
-        "children": []
+        "children": [],
+        "wechat": "中国教育三十人论坛（ce30ce）"
       },
       {
         "name": "善达网",
-        "url": "",
+        "url": "https://www.shanda960.com/",
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
         "isStar": false,
-        "rawText": "善达网：公益媒体/传播平台，2025 发起\"炬光\"教育公益奖。",
+        "rawText": "善达网：公益媒体/传播平台，2025 发起\"炬光\"教育公益奖。 ｜ 官网",
         "segments": [
           {
             "type": "text",
-            "text": "善达网：公益媒体/传播平台，2025 发起\"炬光\"教育公益奖。"
+            "text": "善达网：公益媒体/传播平台，2025 发起\"炬光\"教育公益奖。 ｜ "
+          },
+          {
+            "type": "link",
+            "text": "官网",
+            "url": "https://www.shanda960.com/",
+            "archiveUrl": null
           }
         ],
-        "children": []
+        "children": [],
+        "wechat": "善达网"
       },
       {
         "name": "中国教育公益组织双年会",
@@ -4421,20 +4439,51 @@ const NGO_SECTIONS = [
             "text": "中国教育公益组织双年会：西部阳光 + 21世纪教育研究院发起，每两年一届；第五届 2018 杭州 → 第六届 2020 线上 → 第七届 2023 长沙 → 第八届 2026 郑州。历届议程是挖机构的金矿。"
           }
         ],
-        "children": []
+        "children": [],
+        "wechat": "21世纪教育研究院：21世纪教育研究院（eduyanjiuyuan）；中国教育公益组织双年会：教育公益组织双年会"
       },
       {
         "name": "深圳国际公益学院",
-        "url": "",
+        "url": "https://www.cgpi.org.cn/",
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
         "isStar": false,
-        "rawText": "深圳国际公益学院、北师大中国教育创新研究院、东北师大中国农村教育发展研究院、现代教育研究院（储朝晖）",
+        "rawText": "深圳国际公益学院、北师大中国教育创新研究院、东北师大中国农村教育发展研究院、现代教育研究院（储朝晖） ｜ 官网 ｜ 官网 ｜ 研究平台 ｜ 同名微信公众号（入口待补）",
         "segments": [
           {
             "type": "text",
-            "text": "深圳国际公益学院、北师大中国教育创新研究院、东北师大中国农村教育发展研究院、现代教育研究院（储朝晖）"
+            "text": "深圳国际公益学院、北师大中国教育创新研究院、东北师大中国农村教育发展研究院、现代教育研究院（储朝晖） ｜ "
+          },
+          {
+            "type": "link",
+            "text": "官网",
+            "url": "https://www.cgpi.org.cn/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": " ｜ "
+          },
+          {
+            "type": "link",
+            "text": "官网",
+            "url": "http://www.esidea.bnu.edu.cn/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": " ｜ "
+          },
+          {
+            "type": "link",
+            "text": "研究平台",
+            "url": "https://edu.nenu.edu.cn/xkxs/yjpt.htm",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": " ｜ 同名微信公众号（入口待补）"
           }
         ],
         "children": []
@@ -4446,6 +4495,7 @@ const NGO_SECTIONS = [
     "id": "ngo-2",
     "library": "ngo",
     "title": "多元教育资源开发和提供",
+    "customNum": "2",
     "intro": [
       {
         "text": "直接开发图书、课程、教案、绘本、教具等教育资源并推广。",
@@ -4489,7 +4539,8 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "图书室与阅读资源"
+        "groupTag": "图书室与阅读资源",
+        "wechat": "中国滋根"
       },
       {
         "name": "乡村教育促进会（OCEF）",
@@ -4512,7 +4563,8 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "图书室与阅读资源"
+        "groupTag": "图书室与阅读资源",
+        "wechat": "OCEF（OCEFOCEF）"
       },
       {
         "name": "海外中国教育基金会（RCEF）",
@@ -4535,7 +4587,8 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "图书室与阅读资源"
+        "groupTag": "图书室与阅读资源",
+        "wechat": "OCEF"
       },
       {
         "name": "青树教育基金会",
@@ -4577,7 +4630,8 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "图书室与阅读资源"
+        "groupTag": "图书室与阅读资源",
+        "wechat": "上海微笑区域阅读中心（微笑图书室）"
       },
       {
         "name": "梦想行动",
@@ -4600,7 +4654,8 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "图书室与阅读资源"
+        "groupTag": "图书室与阅读资源",
+        "wechat": "梦想行动"
       },
       {
         "name": "立人乡村图书馆",
@@ -4615,7 +4670,7 @@ const NGO_SECTIONS = [
             "type": "link",
             "text": "立人乡村图书馆",
             "url": "http://www.xctsg.org/",
-            "archiveUrl": null
+            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.xctsg.org/"
           },
           {
             "type": "text",
@@ -4656,7 +4711,8 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "图书室与阅读资源"
+        "groupTag": "图书室与阅读资源",
+        "wechat": "上海蒲公英儿童图书馆"
       },
       {
         "name": "健华图书馆",
@@ -4725,7 +4781,8 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "图书室与阅读资源"
+        "groupTag": "图书室与阅读资源",
+        "wechat": "格桑花西部助学"
       },
       {
         "name": "启明书社",
@@ -4744,7 +4801,8 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "图书室与阅读资源"
+        "groupTag": "图书室与阅读资源",
+        "wechat": "上海启明书社 / qimingyuejuan"
       },
       {
         "name": "真爱梦想基金会",
@@ -4767,7 +4825,8 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "图书室与阅读资源"
+        "groupTag": "图书室与阅读资源",
+        "wechat": "真爱梦想"
       },
       {
         "name": "麦田计划",
@@ -4790,7 +4849,8 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "图书室与阅读资源"
+        "groupTag": "图书室与阅读资源",
+        "wechat": "麦田计划（maitianjihua）/ 麦田教育基金会（mtjy2014）"
       },
       {
         "name": "乐助会",
@@ -4813,7 +4873,8 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "图书室与阅读资源"
+        "groupTag": "图书室与阅读资源",
+        "wechat": "ahelp2004"
       },
       {
         "name": "广州小蜜蜂文化传播中心",
@@ -4836,7 +4897,8 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "图书室与阅读资源"
+        "groupTag": "图书室与阅读资源",
+        "wechat": "华南师大小蜜蜂图书馆"
       },
       {
         "name": "担当者行动",
@@ -4859,7 +4921,8 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "图书室与阅读资源"
+        "groupTag": "图书室与阅读资源",
+        "wechat": "担当者行动（dandangzhe2004）"
       },
       {
         "name": "纯山教育基金会",
@@ -4882,7 +4945,8 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "图书室与阅读资源"
+        "groupTag": "图书室与阅读资源",
+        "wechat": "chunshan0609"
       },
       {
         "name": "华益助弱服务中心",
@@ -4951,7 +5015,8 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "图书室与阅读资源"
+        "groupTag": "图书室与阅读资源",
+        "wechat": "北京桂馨慈善基金会（greenandshine）"
       },
       {
         "name": "一书一时代",
@@ -5054,7 +5119,7 @@ const NGO_SECTIONS = [
             "type": "link",
             "text": "一公斤捐书网",
             "url": "http://1kgbook.org/",
-            "archiveUrl": null
+            "archiveUrl": "https://web.archive.org/web/20240616053520/http://1kgbook.org/"
           },
           {
             "type": "text",
@@ -5062,7 +5127,8 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "图书室与阅读资源"
+        "groupTag": "图书室与阅读资源",
+        "wechat": "上海一公斤（依托）"
       },
       {
         "name": "多背一公斤",
@@ -5105,7 +5171,8 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "图书室与阅读资源"
+        "groupTag": "图书室与阅读资源",
+        "wechat": "一公斤盒子"
       },
       {
         "name": "我们的自由天空",
@@ -5128,7 +5195,8 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "图书室与阅读资源"
+        "groupTag": "图书室与阅读资源",
+        "wechat": "我们的自由天空（OFS-info）/ 北京成英公益基金会"
       },
       {
         "name": "贵州人公益行动网络",
@@ -5197,41 +5265,56 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "图书室与阅读资源"
+        "groupTag": "图书室与阅读资源",
+        "wechat": "cunxiao4u"
       },
       {
         "name": "满天星青少年公益发展中心",
-        "url": "",
+        "url": "https://www.starscn.org.cn/",
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
         "isStar": true,
-        "rawText": "满天星青少年公益发展中心：星囊阅读包、县域儿童阅读推广联盟、分级阅读课程；\"阅同行计划\"发起方；2024 取得公募资质。starscn.org",
+        "rawText": "满天星青少年公益发展中心：星囊阅读包、县域儿童阅读推广联盟、分级阅读课程；\"阅同行计划\"发起方；2024 取得公募资质。starscn.org ｜ 官网",
         "segments": [
           {
             "type": "text",
-            "text": "满天星青少年公益发展中心：星囊阅读包、县域儿童阅读推广联盟、分级阅读课程；\"阅同行计划\"发起方；2024 取得公募资质。starscn.org"
+            "text": "满天星青少年公益发展中心：星囊阅读包、县域儿童阅读推广联盟、分级阅读课程；\"阅同行计划\"发起方；2024 取得公募资质。starscn.org ｜ "
+          },
+          {
+            "type": "link",
+            "text": "官网",
+            "url": "https://www.starscn.org.cn/",
+            "archiveUrl": null
           }
         ],
         "children": [],
-        "groupTag": "新增资源开发机构"
+        "groupTag": "新增资源开发机构",
+        "wechat": "满天星公益（mtx_stars）"
       },
       {
         "name": "上海多阅公益",
-        "url": "",
+        "url": "https://www.duoyue.org/",
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
         "isStar": false,
-        "rawText": "上海多阅公益（多阅阅读桥）：书香城市、苗苗阅读、远程阅读课；服务云南等地 30 校 4.1 万儿童。",
+        "rawText": "上海多阅公益（多阅阅读桥）：书香城市、苗苗阅读、远程阅读课；服务云南等地 30 校 4.1 万儿童。 ｜ 官网",
         "segments": [
           {
             "type": "text",
-            "text": "上海多阅公益（多阅阅读桥）：书香城市、苗苗阅读、远程阅读课；服务云南等地 30 校 4.1 万儿童。"
+            "text": "上海多阅公益（多阅阅读桥）：书香城市、苗苗阅读、远程阅读课；服务云南等地 30 校 4.1 万儿童。 ｜ "
+          },
+          {
+            "type": "link",
+            "text": "官网",
+            "url": "https://www.duoyue.org/",
+            "archiveUrl": null
           }
         ],
         "children": [],
-        "groupTag": "新增资源开发机构"
+        "groupTag": "新增资源开发机构",
+        "wechat": "多阅公益"
       },
       {
         "name": "成都书语公益",
@@ -5248,24 +5331,32 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "新增资源开发机构"
+        "groupTag": "新增资源开发机构",
+        "wechat": "成都书语（具体微信号未公开）"
       },
       {
         "name": "亲近母语公益",
-        "url": "",
+        "url": "https://www.qjmy.cn/gongyi/aboutus/jgjj/",
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
         "isStar": false,
-        "rawText": "亲近母语公益（星星点灯书香校园）、远川教育阅读研究院",
+        "rawText": "亲近母语公益（星星点灯书香校园）、远川教育阅读研究院 ｜ 机构介绍",
         "segments": [
           {
             "type": "text",
-            "text": "亲近母语公益（星星点灯书香校园）、远川教育阅读研究院"
+            "text": "亲近母语公益（星星点灯书香校园）、远川教育阅读研究院 ｜ "
+          },
+          {
+            "type": "link",
+            "text": "机构介绍",
+            "url": "https://www.qjmy.cn/gongyi/aboutus/jgjj/",
+            "archiveUrl": null
           }
         ],
         "children": [],
-        "groupTag": "新增资源开发机构"
+        "groupTag": "新增资源开发机构",
+        "wechat": "亲近母语公益：亲近母语公益（qjmy_gy）/ 点灯人教育（qjmyddr）/ 亲近母语（qjmygfwx）；远川教育阅读研究院：四川远川教育（订阅号）/ 远川教育（服务号）"
       },
       {
         "name": "浙江三门有为图书馆",
@@ -5282,92 +5373,138 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "新增资源开发机构"
+        "groupTag": "新增资源开发机构",
+        "wechat": "smxywtsg（三门县有为图书馆）"
       },
       {
         "name": "是光四季诗歌",
-        "url": "",
+        "url": "http://www.shiguang.org.cn/",
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
         "isStar": true,
-        "rawText": "是光四季诗歌（大山里的小诗人）：以现代诗歌做乡村儿童情感表达；覆盖 30 省、4000+ 教师、22 万+ 学生。",
+        "rawText": "是光四季诗歌（大山里的小诗人）：以现代诗歌做乡村儿童情感表达；覆盖 30 省、4000+ 教师、22 万+ 学生。 ｜ 官网",
         "segments": [
           {
             "type": "text",
-            "text": "是光四季诗歌（大山里的小诗人）：以现代诗歌做乡村儿童情感表达；覆盖 30 省、4000+ 教师、22 万+ 学生。"
+            "text": "是光四季诗歌（大山里的小诗人）：以现代诗歌做乡村儿童情感表达；覆盖 30 省、4000+ 教师、22 万+ 学生。 ｜ "
+          },
+          {
+            "type": "link",
+            "text": "官网",
+            "url": "http://www.shiguang.org.cn/",
+            "archiveUrl": null
           }
         ],
         "children": [],
-        "groupTag": "新增资源开发机构"
+        "groupTag": "新增资源开发机构",
+        "wechat": "是光诗歌"
       },
       {
         "name": "上海晨光公益基金会",
-        "url": "",
+        "url": "https://www.mgrainbowfund.com/",
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
         "isStar": true,
-        "rawText": "上海晨光公益基金会（美时美课）：标准化视频教案 + 课程包、\"心理+美育\"；覆盖 1076 所乡村小学。",
+        "rawText": "上海晨光公益基金会（美时美课）：标准化视频教案 + 课程包、\"心理+美育\"；覆盖 1076 所乡村小学。 ｜ 官网 ｜ 美时美课",
         "segments": [
           {
             "type": "text",
-            "text": "上海晨光公益基金会（美时美课）：标准化视频教案 + 课程包、\"心理+美育\"；覆盖 1076 所乡村小学。"
+            "text": "上海晨光公益基金会（美时美课）：标准化视频教案 + 课程包、\"心理+美育\"；覆盖 1076 所乡村小学。 ｜ "
+          },
+          {
+            "type": "link",
+            "text": "官网",
+            "url": "https://www.mgrainbowfund.com/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": " ｜ "
+          },
+          {
+            "type": "link",
+            "text": "美时美课",
+            "url": "https://www.mgrainbowfund.com/news/18/",
+            "archiveUrl": null
           }
         ],
         "children": [],
-        "groupTag": "新增资源开发机构"
+        "groupTag": "新增资源开发机构",
+        "wechat": "晨光公益基金会"
       },
       {
         "name": "田字格公益",
-        "url": "",
+        "url": "https://tianzigengo.com/",
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
         "isStar": true,
-        "rawText": "田字格公益：肖诗坚创办；乡土人本教育、\"吾乡吾土\"丛书、\"1+5\"课程。",
+        "rawText": "田字格公益：肖诗坚创办；乡土人本教育、\"吾乡吾土\"丛书、\"1+5\"课程。 ｜ 官网",
         "segments": [
           {
             "type": "text",
-            "text": "田字格公益：肖诗坚创办；乡土人本教育、\"吾乡吾土\"丛书、\"1+5\"课程。"
+            "text": "田字格公益：肖诗坚创办；乡土人本教育、\"吾乡吾土\"丛书、\"1+5\"课程。 ｜ "
+          },
+          {
+            "type": "link",
+            "text": "官网",
+            "url": "https://tianzigengo.com/",
+            "archiveUrl": null
           }
         ],
         "children": [],
-        "groupTag": "新增资源开发机构"
+        "groupTag": "新增资源开发机构",
+        "wechat": "田字格公益"
       },
       {
         "name": "向荣公益基金会",
-        "url": "",
+        "url": "https://www.nhfoundation.cn/index.php",
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
         "isStar": false,
-        "rawText": "向荣公益基金会：\"乡土育未来\"、\"云上的诗田\"乡村诗教；2023 十大华夏公益项目。",
+        "rawText": "向荣公益基金会：\"乡土育未来\"、\"云上的诗田\"乡村诗教；2023 十大华夏公益项目。 ｜ 官网",
         "segments": [
           {
             "type": "text",
-            "text": "向荣公益基金会：\"乡土育未来\"、\"云上的诗田\"乡村诗教；2023 十大华夏公益项目。"
+            "text": "向荣公益基金会：\"乡土育未来\"、\"云上的诗田\"乡村诗教；2023 十大华夏公益项目。 ｜ "
+          },
+          {
+            "type": "link",
+            "text": "官网",
+            "url": "https://www.nhfoundation.cn/index.php",
+            "archiveUrl": null
           }
         ],
         "children": [],
-        "groupTag": "新增资源开发机构"
+        "groupTag": "新增资源开发机构",
+        "wechat": "北京向荣公益"
       },
       {
         "name": "简基金",
-        "url": "",
+        "url": "http://www.sdfpa.org.cn/",
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
         "isStar": false,
-        "rawText": "简基金（乡村合唱美育）、浙江传爱公益基金会（艺术疗愈）、西安小葵花乡村儿童戏剧公益行",
+        "rawText": "简基金（乡村合唱美育）、浙江传爱公益基金会（艺术疗愈）、西安小葵花乡村儿童戏剧公益行 ｜ 官网",
         "segments": [
           {
             "type": "text",
-            "text": "简基金（乡村合唱美育）、浙江传爱公益基金会（艺术疗愈）、西安小葵花乡村儿童戏剧公益行"
+            "text": "简基金（乡村合唱美育）、浙江传爱公益基金会（艺术疗愈）、西安小葵花乡村儿童戏剧公益行 ｜ "
+          },
+          {
+            "type": "link",
+            "text": "官网",
+            "url": "http://www.sdfpa.org.cn/",
+            "archiveUrl": null
           }
         ],
         "children": [],
-        "groupTag": "新增资源开发机构"
+        "groupTag": "新增资源开发机构",
+        "wechat": "传爱基金会（基金会公众号）"
       },
       {
         "name": "善淘 Buy42\"大问题小公民\"",
@@ -5376,11 +5513,11 @@ const NGO_SECTIONS = [
         "status": "listed",
         "isNew": true,
         "isStar": false,
-        "rawText": "善淘 Buy42\"大问题小公民\"：慈善通识教育课程。",
+        "rawText": "善淘 Buy42\"大问题小公民\"：慈善通识教育课程。 ｜ 微信公众号（入口待补）",
         "segments": [
           {
             "type": "text",
-            "text": "善淘 Buy42\"大问题小公民\"：慈善通识教育课程。"
+            "text": "善淘 Buy42\"大问题小公民\"：慈善通识教育课程。 ｜ 微信公众号（入口待补）"
           }
         ],
         "children": [],
@@ -5393,11 +5530,11 @@ const NGO_SECTIONS = [
         "status": "listed",
         "isNew": false,
         "isStar": false,
-        "rawText": "附：数字阅读导航（百道网，商业公司）",
+        "rawText": "*附：数字阅读导航*（百道网，商业公司）",
         "segments": [
           {
             "type": "text",
-            "text": "附：数字阅读导航（"
+            "text": "*附：数字阅读导航*（"
           },
           {
             "type": "link",
@@ -5420,6 +5557,7 @@ const NGO_SECTIONS = [
     "id": "ngo-3",
     "library": "ngo",
     "title": "教育专业发展与技术支持",
+    "customNum": "3",
     "intro": [
       {
         "text": "不直接面对孩子，而是\"赋能赋能者\"——培训教师、研发教法、搭建教研网络、提供数字化/科学/AI 技术支持。",
@@ -5453,7 +5591,8 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "教师培训与专业发展"
+        "groupTag": "教师培训与专业发展",
+        "wechat": "OCEF（OCEFOCEF）"
       },
       {
         "name": "西雅图明日中华教育基金会",
@@ -5499,7 +5638,8 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "教师培训与专业发展"
+        "groupTag": "教师培训与专业发展",
+        "wechat": "担当者行动（dandangzhe2004）"
       },
       {
         "name": "北京桂馨慈善基金会",
@@ -5522,7 +5662,8 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "教师培训与专业发展"
+        "groupTag": "教师培训与专业发展",
+        "wechat": "北京桂馨慈善基金会（greenandshine）"
       },
       {
         "name": "活知识立群社",
@@ -5614,7 +5755,8 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "教师培训与专业发展"
+        "groupTag": "教师培训与专业发展",
+        "wechat": "为中国而教 / 为华而教支教老师 / TFC未来教育家"
       },
       {
         "name": "社区参与行动服务中心",
@@ -5637,7 +5779,8 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "教师培训与专业发展"
+        "groupTag": "教师培训与专业发展",
+        "wechat": "社区参与行动（myssca）"
       },
       {
         "name": "罗伯特议事规则",
@@ -5660,7 +5803,8 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "教师培训与专业发展"
+        "groupTag": "教师培训与专业发展",
+        "wechat": "《罗伯特议事规则》"
       },
       {
         "name": "未来教育家工作坊",
@@ -5675,7 +5819,7 @@ const NGO_SECTIONS = [
             "type": "link",
             "text": "未来教育家工作坊",
             "url": "https://web.archive.org/web/20240616053520/http://simple-education.org/w/%E9%A6%96%E9%A1%B5",
-            "archiveUrl": null
+            "archiveUrl": "https://web.archive.org/web/20240616053520/http://simple-education.org/w/%E9%A6%96%E9%A1%B5"
           }
         ],
         "children": [],
@@ -5683,16 +5827,32 @@ const NGO_SECTIONS = [
       },
       {
         "name": "青椒计划",
-        "url": "",
+        "url": "https://cter.bnu.edu.cn/skfw/gyfw/qjjh/index.html",
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
         "isStar": true,
-        "rawText": "青椒计划：友成企业家乡村发展基金会 + 北师大 2017 发起，一年制线上陪伴成长，重点特岗教师，已办至第十届。",
+        "rawText": "青椒计划：友成企业家乡村发展基金会 + 北师大 2017 发起，一年制线上陪伴成长，重点特岗教师，已办至第十届。 ｜ 北师大项目页 ｜ 友成项目介绍",
         "segments": [
           {
             "type": "text",
-            "text": "青椒计划：友成企业家乡村发展基金会 + 北师大 2017 发起，一年制线上陪伴成长，重点特岗教师，已办至第十届。"
+            "text": "青椒计划：友成企业家乡村发展基金会 + 北师大 2017 发起，一年制线上陪伴成长，重点特岗教师，已办至第十届。 ｜ "
+          },
+          {
+            "type": "link",
+            "text": "北师大项目页",
+            "url": "https://cter.bnu.edu.cn/skfw/gyfw/qjjh/index.html",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": " ｜ "
+          },
+          {
+            "type": "link",
+            "text": "友成项目介绍",
+            "url": "https://www.youcheng.org/news_detail.php?id=1186",
+            "archiveUrl": null
           }
         ],
         "children": [],
@@ -5700,16 +5860,22 @@ const NGO_SECTIONS = [
       },
       {
         "name": "强师在线",
-        "url": "",
+        "url": "https://qsgc.bnu.edu.cn/xwdt/36795784658440319c46167b21c8aa5f.htm",
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
         "isStar": false,
-        "rawText": "强师在线（高师基础教育支持乡村振兴平台）：北师大\"强师工程\"线上举措，2022 上线，40 余所高师院校共建。",
+        "rawText": "强师在线（高师基础教育支持乡村振兴平台）：北师大\"强师工程\"线上举措，2022 上线，40 余所高师院校共建。 ｜ 北师大介绍",
         "segments": [
           {
             "type": "text",
-            "text": "强师在线（高师基础教育支持乡村振兴平台）：北师大\"强师工程\"线上举措，2022 上线，40 余所高师院校共建。"
+            "text": "强师在线（高师基础教育支持乡村振兴平台）：北师大\"强师工程\"线上举措，2022 上线，40 余所高师院校共建。 ｜ "
+          },
+          {
+            "type": "link",
+            "text": "北师大介绍",
+            "url": "https://qsgc.bnu.edu.cn/xwdt/36795784658440319c46167b21c8aa5f.htm",
+            "archiveUrl": null
           }
         ],
         "children": [],
@@ -5717,37 +5883,51 @@ const NGO_SECTIONS = [
       },
       {
         "name": "希沃教师数字化能力提升项目",
-        "url": "",
+        "url": "https://www.seewo.com/article/detail/1723",
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
         "isStar": false,
-        "rawText": "希沃教师数字化能力提升项目：教育部教师工作司 + 中国教育发展基金会 + 视源股份；中华慈善奖。",
+        "rawText": "希沃教师数字化能力提升项目：教育部教师工作司 + 中国教育发展基金会 + 视源股份；中华慈善奖。 ｜ 项目介绍",
         "segments": [
           {
             "type": "text",
-            "text": "希沃教师数字化能力提升项目：教育部教师工作司 + 中国教育发展基金会 + 视源股份；中华慈善奖。"
+            "text": "希沃教师数字化能力提升项目：教育部教师工作司 + 中国教育发展基金会 + 视源股份；中华慈善奖。 ｜ "
+          },
+          {
+            "type": "link",
+            "text": "项目介绍",
+            "url": "https://www.seewo.com/article/detail/1723",
+            "archiveUrl": null
           }
         ],
         "children": [],
-        "groupTag": "教师培训与专业发展"
+        "groupTag": "教师培训与专业发展",
+        "wechat": "CEDF2006"
       },
       {
         "name": "中国教师发展基金会",
-        "url": "",
+        "url": "https://www.ctdf.org.cn/",
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
         "isStar": false,
-        "rawText": "中国教师发展基金会（县中头雁、星星计划、未来教师 AI 素养）",
+        "rawText": "中国教师发展基金会（县中头雁、星星计划、未来教师 AI 素养） ｜ 官网",
         "segments": [
           {
             "type": "text",
-            "text": "中国教师发展基金会（县中头雁、星星计划、未来教师 AI 素养）"
+            "text": "中国教师发展基金会（县中头雁、星星计划、未来教师 AI 素养） ｜ "
+          },
+          {
+            "type": "link",
+            "text": "官网",
+            "url": "https://www.ctdf.org.cn/",
+            "archiveUrl": null
           }
         ],
         "children": [],
-        "groupTag": "教师培训与专业发展"
+        "groupTag": "教师培训与专业发展",
+        "wechat": "中国教师发展基金会 / 感谢思师你我同行"
       },
       {
         "name": "流浪教研",
@@ -5764,7 +5944,8 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "教师培训与专业发展"
+        "groupTag": "教师培训与专业发展",
+        "wechat": "流浪花卷"
       },
       {
         "name": "九坤科学启航",
@@ -5781,7 +5962,8 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "科学教育与 STEM"
+        "groupTag": "科学教育与 STEM",
+        "wechat": "九坤科学启航：北京九坤公益基金会（微信公众号）（依托）；九坤公益基金会：北京九坤公益基金会"
       },
       {
         "name": "青少年科技素养提升计划",
@@ -5798,7 +5980,8 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "科学教育与 STEM"
+        "groupTag": "科学教育与 STEM",
+        "wechat": "青少年科技素养Junior Science"
       },
       {
         "name": "启智未来学堂",
@@ -5815,7 +5998,8 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "AI / 数字化教育（2022 后新爆发）"
+        "groupTag": "AI / 数字化教育（2022 后新爆发）",
+        "wechat": "快手公益基金会"
       },
       {
         "name": "趋势",
@@ -5892,7 +6076,8 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "教研网络与教师共同体"
+        "groupTag": "教研网络与教师共同体",
+        "wechat": "桂馨毛毛虫阅读共同体：毛毛虫桂馨阅读联盟（具体号名待核实）；慢学校（安猪）：SlowSchool"
       }
     ],
     "subsections": []
@@ -5901,6 +6086,7 @@ const NGO_SECTIONS = [
     "id": "ngo-4",
     "library": "ngo",
     "title": "志愿者组织（支教、助学）",
+    "customNum": "4",
     "intro": [
       {
         "text": "从\"派遣型支教\"走向\"线上云支教/陪伴、企业高校组织化、赋能当地教育者\"。",
@@ -5934,7 +6120,8 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "支教与陪伴"
+        "groupTag": "支教与陪伴",
+        "wechat": "梦想行动"
       },
       {
         "name": "立人乡村图书馆",
@@ -5949,7 +6136,7 @@ const NGO_SECTIONS = [
             "type": "link",
             "text": "立人乡村图书馆",
             "url": "http://www.xctsg.org/",
-            "archiveUrl": null
+            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.xctsg.org/"
           }
         ],
         "children": [],
@@ -5976,7 +6163,8 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "支教与陪伴"
+        "groupTag": "支教与陪伴",
+        "wechat": "上海蒲公英儿童图书馆"
       },
       {
         "name": "健华图书馆",
@@ -6022,7 +6210,8 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "支教与陪伴"
+        "groupTag": "支教与陪伴",
+        "wechat": "麦田计划（maitianjihua）/ 麦田教育基金会（mtjy2014）"
       },
       {
         "name": "广州小蜜蜂文化传播中心",
@@ -6045,7 +6234,8 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "支教与陪伴"
+        "groupTag": "支教与陪伴",
+        "wechat": "华南师大小蜜蜂图书馆"
       },
       {
         "name": "纯山教育基金会",
@@ -6068,7 +6258,8 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "支教与陪伴"
+        "groupTag": "支教与陪伴",
+        "wechat": "chunshan0609"
       },
       {
         "name": "我们的自由天空",
@@ -6091,7 +6282,8 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "支教与陪伴"
+        "groupTag": "支教与陪伴",
+        "wechat": "我们的自由天空（OFS-info）/ 北京成英公益基金会"
       },
       {
         "name": "北京益微青年公益发展中心",
@@ -6114,7 +6306,8 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "支教与陪伴"
+        "groupTag": "支教与陪伴",
+        "wechat": "evlife / 益微青年"
       },
       {
         "name": "PEER 毅恒挚友",
@@ -6137,7 +6330,8 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "支教与陪伴"
+        "groupTag": "支教与陪伴",
+        "wechat": "PEER毅恒挚友"
       },
       {
         "name": "为中国而教",
@@ -6160,7 +6354,8 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "支教与陪伴"
+        "groupTag": "支教与陪伴",
+        "wechat": "为中国而教 / 为华而教支教老师 / TFC未来教育家"
       },
       {
         "name": "美丽中国",
@@ -6183,7 +6378,8 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "支教与陪伴"
+        "groupTag": "支教与陪伴",
+        "wechat": "美丽中国"
       },
       {
         "name": "灯塔计划",
@@ -6206,7 +6402,8 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "支教与陪伴"
+        "groupTag": "支教与陪伴",
+        "wechat": "Lighthouse_Union"
       },
       {
         "name": "贵州人公益行动网络",
@@ -6275,7 +6472,8 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "支教与陪伴"
+        "groupTag": "支教与陪伴",
+        "wechat": "Edu-Future / itongnian2009 / i-tongnian"
       },
       {
         "name": "希望之光",
@@ -6294,7 +6492,8 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "支教与陪伴"
+        "groupTag": "支教与陪伴",
+        "wechat": "希望之光助学网（loh_cn）"
       },
       {
         "name": "心守家园",
@@ -6313,7 +6512,8 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "支教与陪伴"
+        "groupTag": "支教与陪伴",
+        "wechat": "you2v-xsjy（心守家园）"
       },
       {
         "name": "守望志愿团体",
@@ -6359,7 +6559,8 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "支教与陪伴"
+        "groupTag": "支教与陪伴",
+        "wechat": "百蹊助学（baixingo）/ 百蹊教育基金会服务号（有（已更名））"
       },
       {
         "name": "华中师大·圣兵爱心社",
@@ -6382,7 +6583,8 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "支教与陪伴"
+        "groupTag": "支教与陪伴",
+        "wechat": "圣兵爱心社（具体号名待核实）"
       },
       {
         "name": "壹个村小",
@@ -6405,7 +6607,8 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "支教与陪伴"
+        "groupTag": "支教与陪伴",
+        "wechat": "cunxiao4u"
       },
       {
         "name": "北京美新路公益基金会",
@@ -6428,7 +6631,8 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "支教与陪伴"
+        "groupTag": "支教与陪伴",
+        "wechat": "newpathfound"
       },
       {
         "name": "大学生支教",
@@ -6447,7 +6651,7 @@ const NGO_SECTIONS = [
             "type": "link",
             "text": "大学生支教",
             "url": "https://web.archive.org/web/20240616053520/http://simple-education.org/w/Supporting_Education",
-            "archiveUrl": null
+            "archiveUrl": "https://web.archive.org/web/20240616053520/http://simple-education.org/w/Supporting_Education"
           }
         ],
         "children": [],
@@ -6455,20 +6659,27 @@ const NGO_SECTIONS = [
       },
       {
         "name": "中国大学生知行促进计划·云支教",
-        "url": "",
+        "url": "https://www.zhixingjihua.com/project.asp",
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
         "isStar": false,
-        "rawText": "中国大学生知行促进计划·云支教：2018 设\"云支教助学计划\"，覆盖 1400+ 高校。",
+        "rawText": "中国大学生知行促进计划·云支教：2018 设\"云支教助学计划\"，覆盖 1400+ 高校。 ｜ 云支教项目",
         "segments": [
           {
             "type": "text",
-            "text": "中国大学生知行促进计划·云支教：2018 设\"云支教助学计划\"，覆盖 1400+ 高校。"
+            "text": "中国大学生知行促进计划·云支教：2018 设\"云支教助学计划\"，覆盖 1400+ 高校。 ｜ "
+          },
+          {
+            "type": "link",
+            "text": "云支教项目",
+            "url": "https://www.zhixingjihua.com/project.asp",
+            "archiveUrl": null
           }
         ],
         "children": [],
-        "groupTag": "新增支教/助学机构"
+        "groupTag": "新增支教/助学机构",
+        "wechat": "知行计划官微"
       },
       {
         "name": "童年一课",
@@ -6485,7 +6696,8 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "新增支教/助学机构"
+        "groupTag": "新增支教/助学机构",
+        "wechat": "童年一课 / 北京童年一课助学发展中心"
       },
       {
         "name": "山育未来",
@@ -6494,11 +6706,11 @@ const NGO_SECTIONS = [
         "status": "listed",
         "isNew": true,
         "isStar": false,
-        "rawText": "山育未来（尚思行发起，云南红河）、吾辈青年计划（云南青年志愿者）",
+        "rawText": "山育未来（尚思行发起，云南红河）、吾辈青年计划（云南青年志愿者） ｜ 微信公众号（入口待补）",
         "segments": [
           {
             "type": "text",
-            "text": "山育未来（尚思行发起，云南红河）、吾辈青年计划（云南青年志愿者）"
+            "text": "山育未来（尚思行发起，云南红河）、吾辈青年计划（云南青年志愿者） ｜ 微信公众号（入口待补）"
           }
         ],
         "children": [],
@@ -6519,7 +6731,8 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "新增支教/助学机构"
+        "groupTag": "新增支教/助学机构",
+        "wechat": "CTA助学与助教"
       },
       {
         "name": "由我教育 WoW Education",
@@ -6540,20 +6753,37 @@ const NGO_SECTIONS = [
       },
       {
         "name": "有爱有未来企业志愿行动",
-        "url": "",
+        "url": "https://www.sharethecare.cn/",
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
         "isStar": false,
-        "rawText": "有爱有未来企业志愿行动、CSR 中国教育联盟",
+        "rawText": "有爱有未来企业志愿行动、CSR 中国教育联盟 ｜ 官网 ｜ 官网",
         "segments": [
           {
             "type": "text",
-            "text": "有爱有未来企业志愿行动、CSR 中国教育联盟"
+            "text": "有爱有未来企业志愿行动、CSR 中国教育联盟 ｜ "
+          },
+          {
+            "type": "link",
+            "text": "官网",
+            "url": "https://www.sharethecare.cn/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": " ｜ "
+          },
+          {
+            "type": "link",
+            "text": "官网",
+            "url": "http://www.csraward.cn/",
+            "archiveUrl": null
           }
         ],
         "children": [],
-        "groupTag": "新增支教/助学机构"
+        "groupTag": "新增支教/助学机构",
+        "wechat": "有爱有未来企业志愿行动：有爱有未来企业志愿行动；CSR 中国教育联盟：责任100（CSR中国教育榜）（依托）"
       }
     ],
     "subsections": []
@@ -6562,6 +6792,7 @@ const NGO_SECTIONS = [
     "id": "ngo-5",
     "library": "ngo",
     "title": "公益学校",
+    "customNum": "5",
     "intro": [],
     "items": [
       {
@@ -6584,7 +6815,8 @@ const NGO_SECTIONS = [
             "text": "（流浪孤残贫困失学儿童，免费寄宿制，心理艺术文化素质教育）"
           }
         ],
-        "children": []
+        "children": [],
+        "wechat": "北京光爱学校（具体微信号未公开）"
       },
       {
         "name": "青海吉美坚赞福利学校",
@@ -6628,7 +6860,8 @@ const NGO_SECTIONS = [
             "text": "（家政）"
           }
         ],
-        "children": []
+        "children": [],
+        "wechat": "北京富平学校（具体微信号待核实）"
       },
       {
         "name": "百年职校",
@@ -6646,7 +6879,8 @@ const NGO_SECTIONS = [
             "archiveUrl": null
           }
         ],
-        "children": []
+        "children": [],
+        "wechat": "百年职校（BNVS2005）"
       },
       {
         "name": "浙江省义乌工商职业技术学院",
@@ -6674,20 +6908,27 @@ const NGO_SECTIONS = [
             "archiveUrl": null
           }
         ],
-        "children": []
+        "children": [],
+        "wechat": "义乌工商职业技术学院（另设「义乌工商学院信息中心」「义乌工商职业技术学院图书馆」等）"
       },
       {
         "name": "工人大学",
-        "url": "",
+        "url": "https://www.chinadevelopmentbrief.org.cn/abutment/detail/4356.html",
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
         "isStar": false,
-        "rawText": "工人大学",
+        "rawText": "工人大学 ｜ 机构介绍",
         "segments": [
           {
             "type": "text",
-            "text": "工人大学"
+            "text": "工人大学 ｜ "
+          },
+          {
+            "type": "link",
+            "text": "机构介绍",
+            "url": "https://www.chinadevelopmentbrief.org.cn/abutment/detail/4356.html",
+            "archiveUrl": null
           }
         ],
         "children": []
@@ -6712,7 +6953,8 @@ const NGO_SECTIONS = [
             "text": "（碧桂园创办，面向全国招收品学兼优的贫困学生，免费）"
           }
         ],
-        "children": []
+        "children": [],
+        "wechat": "guohuazhongxue（国华纪念中学）"
       },
       {
         "name": "南科大",
@@ -6740,7 +6982,8 @@ const NGO_SECTIONS = [
             "archiveUrl": null
           }
         ],
-        "children": []
+        "children": [],
+        "wechat": "南方科技大学（另有「南科大招生」等）"
       },
       {
         "name": "工友之家",
@@ -6749,30 +6992,38 @@ const NGO_SECTIONS = [
         "status": "archived",
         "isNew": false,
         "isStar": false,
-        "rawText": "工友之家（同心学校）、打工之友/打工子弟学校 、科蚪实务学堂（打工子弟职业教育探索，欧阳艳琴等）、千乡万才工程（职业中学，电脑课）",
+        "rawText": "工友之家（同心学校）、打工之友/打工子弟学校 、科蚪实务学堂（打工子弟职业教育探索，欧阳艳琴等）、千乡万才工程（职业中学，电脑课） ｜ 微信公众号（入口待补；联劝记录显示项目已结束）",
         "segments": [
           {
             "type": "text",
-            "text": "工友之家（同心学校）、打工之友/打工子弟学校 、科蚪实务学堂（打工子弟职业教育探索，欧阳艳琴等）、千乡万才工程（职业中学，电脑课）"
+            "text": "工友之家（同心学校）、打工之友/打工子弟学校 、科蚪实务学堂（打工子弟职业教育探索，欧阳艳琴等）、千乡万才工程（职业中学，电脑课） ｜ 微信公众号（入口待补；联劝记录显示项目已结束）"
           }
         ],
-        "children": []
+        "children": [],
+        "wechat": "kidsdoit（科蚪实务学堂）"
       },
       {
         "name": "田字格兴隆实验小学",
-        "url": "",
+        "url": "https://www.tianzigengo.com/h-col-202.html",
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
         "isStar": false,
-        "rawText": "田字格兴隆实验小学（贵州正安）：接手公办村小做教改，未来村小/乡土人本。",
+        "rawText": "田字格兴隆实验小学（贵州正安）：接手公办村小做教改，未来村小/乡土人本。 ｜ 学校介绍",
         "segments": [
           {
             "type": "text",
-            "text": "田字格兴隆实验小学（贵州正安）：接手公办村小做教改，未来村小/乡土人本。"
+            "text": "田字格兴隆实验小学（贵州正安）：接手公办村小做教改，未来村小/乡土人本。 ｜ "
+          },
+          {
+            "type": "link",
+            "text": "学校介绍",
+            "url": "https://www.tianzigengo.com/h-col-202.html",
+            "archiveUrl": null
           }
         ],
-        "children": []
+        "children": [],
+        "wechat": "田字格公益：田字格公益；田字格兴隆实验小学：田字格公益官方公众号（具体号名待核实）（依托）"
       },
       {
         "name": "南明教育晨山学校",
@@ -6788,23 +7039,31 @@ const NGO_SECTIONS = [
             "text": "南明教育晨山学校（安徽休宁）"
           }
         ],
-        "children": []
+        "children": [],
+        "wechat": "chenshan_school（晨山学校双语部）"
       },
       {
         "name": "金龙鱼烹饪班",
-        "url": "",
+        "url": "https://jjh.jinlongyu.cn/project/jinlongyupengban",
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
         "isStar": false,
-        "rawText": "金龙鱼烹饪班：金龙鱼慈善公益基金会 × 中国烹协，2016 起，职业教育，累计帮扶乡村少年 970 名。",
+        "rawText": "金龙鱼烹饪班：金龙鱼慈善公益基金会 × 中国烹协，2016 起，职业教育，累计帮扶乡村少年 970 名。 ｜ 项目介绍",
         "segments": [
           {
             "type": "text",
-            "text": "金龙鱼烹饪班：金龙鱼慈善公益基金会 × 中国烹协，2016 起，职业教育，累计帮扶乡村少年 970 名。"
+            "text": "金龙鱼烹饪班：金龙鱼慈善公益基金会 × 中国烹协，2016 起，职业教育，累计帮扶乡村少年 970 名。 ｜ "
+          },
+          {
+            "type": "link",
+            "text": "项目介绍",
+            "url": "https://jjh.jinlongyu.cn/project/jinlongyupengban",
+            "archiveUrl": null
           }
         ],
-        "children": []
+        "children": [],
+        "wechat": "金龙鱼慈善公益基金会"
       }
     ],
     "subsections": []
@@ -6813,6 +7072,7 @@ const NGO_SECTIONS = [
     "id": "ngo-6",
     "library": "ngo",
     "title": "特殊教育",
+    "customNum": "6",
     "intro": [
       {
         "text": "公益主体很大一块是\"心智障碍者家长自组织\"——由家长抱团发起，是与其他类别很不同的线索。",
@@ -6846,7 +7106,8 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "行业枢纽与技术支持层"
+        "groupTag": "行业枢纽与技术支持层",
+        "wechat": "乐朗乐读"
       },
       {
         "name": "北京星星雨教育研究所",
@@ -6869,7 +7130,8 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "行业枢纽与技术支持层"
+        "groupTag": "行业枢纽与技术支持层",
+        "wechat": "xxy19930315（星星雨）/ ActionForAutism（志愿者服务号）"
       },
       {
         "name": "北京市盲人学校",
@@ -7005,7 +7267,8 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "行业枢纽与技术支持层"
+        "groupTag": "行业枢纽与技术支持层",
+        "wechat": "gengfoundation（北京市晓更助残基金会）"
       },
       {
         "name": "融爱融乐",
@@ -7022,7 +7285,8 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "行业枢纽与技术支持层"
+        "groupTag": "行业枢纽与技术支持层",
+        "wechat": "融爱融乐（具体号名待核实）"
       },
       {
         "name": "中国残疾人福利基金会",
@@ -7031,15 +7295,16 @@ const NGO_SECTIONS = [
         "status": "listed",
         "isNew": true,
         "isStar": true,
-        "rawText": "中国残疾人福利基金会（另见附录 B 基金会）：助学/助听/我送盲童一本书/孤独症社区支持；国家级孤独症儿童（南方）康复基地（海口）。",
+        "rawText": "中国残疾人福利基金会 （另见附录 B 基金会）：助学/助听/我送盲童一本书/孤独症社区支持；国家级孤独症儿童（南方）康复基地（海口）。",
         "segments": [
           {
             "type": "text",
-            "text": "中国残疾人福利基金会（另见附录 B 基金会）：助学/助听/我送盲童一本书/孤独症社区支持；国家级孤独症儿童（南方）康复基地（海口）。"
+            "text": "中国残疾人福利基金会 （另见附录 B 基金会）：助学/助听/我送盲童一本书/孤独症社区支持；国家级孤独症儿童（南方）康复基地（海口）。"
           }
         ],
         "children": [],
-        "groupTag": "行业枢纽与技术支持层"
+        "groupTag": "行业枢纽与技术支持层",
+        "wechat": "中国残疾人福利基金会：中国残疾人福利基金会；中国残疾人福利基金会：cfdp1984 / 中国残疾人福利基金会"
       },
       {
         "name": "北京光爱学校",
@@ -7062,7 +7327,8 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "孤残、流浪、特殊病儿童教育"
+        "groupTag": "孤残、流浪、特殊病儿童教育",
+        "wechat": "北京光爱学校（具体微信号未公开）"
       },
       {
         "name": "丽江人子生活馆",
@@ -7154,24 +7420,32 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "孤残、流浪、特殊病儿童教育"
+        "groupTag": "孤残、流浪、特殊病儿童教育",
+        "wechat": "chinadollscn"
       },
       {
-        "name": "心智障碍者家庭资源中心网络",
-        "url": "",
+        "name": "资源手册",
+        "url": "https://www.gengfoundation.com/zysc",
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
         "isStar": false,
-        "rawText": "心智障碍者家庭资源中心网络：重庆汇爱、广州扬爱、都江堰锦康唐氏、宁波星宝、肇庆自闭症互助、厦门小蜗牛、唐山蓝凤凰、温州同星园、合肥春雨、福州心启航、上海星乐家园、大连爱纳、沈阳康纳洲、兰州德爱、长沙唐果之家、融爱融乐、惠州星望、西安满天星、郑州汇爱、杭州星觉醒。（壹基金《心智障碍者家庭支持资源手册》）",
+        "rawText": "心智障碍者家庭资源中心网络：重庆汇爱、广州扬爱、都江堰锦康唐氏、宁波星宝、肇庆自闭症互助、厦门小蜗牛、唐山蓝凤凰、温州同星园、合肥春雨、福州心启航、上海星乐家园、大连爱纳、沈阳康纳洲、兰州德爱、长沙唐果之家、融爱融乐、惠州星望、西安满天星、郑州汇爱、杭州星觉醒。（壹基金《心智障碍者家庭支持资源手册》） ｜ 资源手册",
         "segments": [
           {
             "type": "text",
-            "text": "心智障碍者家庭资源中心网络：重庆汇爱、广州扬爱、都江堰锦康唐氏、宁波星宝、肇庆自闭症互助、厦门小蜗牛、唐山蓝凤凰、温州同星园、合肥春雨、福州心启航、上海星乐家园、大连爱纳、沈阳康纳洲、兰州德爱、长沙唐果之家、融爱融乐、惠州星望、西安满天星、郑州汇爱、杭州星觉醒。（壹基金《心智障碍者家庭支持资源手册》）"
+            "text": "心智障碍者家庭资源中心网络：重庆汇爱、广州扬爱、都江堰锦康唐氏、宁波星宝、肇庆自闭症互助、厦门小蜗牛、唐山蓝凤凰、温州同星园、合肥春雨、福州心启航、上海星乐家园、大连爱纳、沈阳康纳洲、兰州德爱、长沙唐果之家、融爱融乐、惠州星望、西安满天星、郑州汇爱、杭州星觉醒。（壹基金《心智障碍者家庭支持资源手册》） ｜ "
+          },
+          {
+            "type": "link",
+            "text": "资源手册",
+            "url": "https://www.gengfoundation.com/zysc",
+            "archiveUrl": null
           }
         ],
         "children": [],
-        "groupTag": "新增：家长自组织网络与大龄服务"
+        "groupTag": "新增：家长自组织网络与大龄服务",
+        "wechat": "融爱融乐：融爱融乐（具体号名待核实）；壹基金：壹基金"
       },
       {
         "name": "大龄心智障碍者就业/托养",
@@ -7222,7 +7496,8 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "新增：家长自组织网络与大龄服务"
+        "groupTag": "新增：家长自组织网络与大龄服务",
+        "wechat": "金盲杖：金盲杖自立生活；声波残障社会服务中心：金盲杖自立生活（依托）"
       }
     ],
     "subsections": []
@@ -7231,6 +7506,7 @@ const NGO_SECTIONS = [
     "id": "ngo-7",
     "library": "ngo",
     "title": "社会化学习组织",
+    "customNum": "7",
     "intro": [
       {
         "text": "走出校园的、社区/营地/项目式/实践共同体的学习。与 2017 年新增的第 14 类\"县域儿童学习中心\"相邻。",
@@ -7256,7 +7532,7 @@ const NGO_SECTIONS = [
             "type": "link",
             "text": "立人乡村图书馆",
             "url": "http://www.xctsg.org/",
-            "archiveUrl": null
+            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.xctsg.org/"
           },
           {
             "type": "text",
@@ -7300,14 +7576,15 @@ const NGO_SECTIONS = [
             "type": "link",
             "text": "北京农民之子文化发展中心",
             "url": "http://www.bjnmzz.org/",
-            "archiveUrl": null
+            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.bjnmzz.org/"
           },
           {
             "type": "text",
             "text": "（自然教育-燕山学堂，流动儿童教育，社区教育-半塔社区学习中心）"
           }
         ],
-        "children": []
+        "children": [],
+        "wechat": "北京农民之子文化发展中心：农民之子（微信号 bjnmzz；亦称「北京农民之子」）；半塔社区学习中心：农民之子（微信号 bjnmzz；亦称「北京农民之子」）（依托）"
       },
       {
         "name": "活力社区",
@@ -7329,7 +7606,8 @@ const NGO_SECTIONS = [
             "text": "（活力亲子园，活力学堂）"
           }
         ],
-        "children": []
+        "children": [],
+        "wechat": "活力社区（具体号名待核实）"
       },
       {
         "name": "常青藤社会工作服务中心",
@@ -7351,7 +7629,8 @@ const NGO_SECTIONS = [
             "text": " / 常青藤可持续发展研究所（在城长生活馆、小木屋成长营、校外艺术教育）"
           }
         ],
-        "children": []
+        "children": [],
+        "wechat": "常青藤公众号 / 小木屋公众号"
       },
       {
         "name": "上海久牵志愿者服务社",
@@ -7373,7 +7652,8 @@ const NGO_SECTIONS = [
             "text": "（音乐艺术、人文阅读，家乡拼图、回乡之旅）"
           }
         ],
-        "children": []
+        "children": [],
+        "wechat": "上海久牵志愿者服务社"
       },
       {
         "name": "我学网",
@@ -7417,7 +7697,8 @@ const NGO_SECTIONS = [
             "text": "（homeschooling）"
           }
         ],
-        "children": []
+        "children": [],
+        "wechat": "在家上学联盟（微信号 chinahomeschooling）"
       },
       {
         "name": "华德福教育网络",
@@ -7432,7 +7713,7 @@ const NGO_SECTIONS = [
             "type": "link",
             "text": "华德福教育网络",
             "url": "https://web.archive.org/web/20240616053520/http://simple-education.org/w/Waldorf_Education",
-            "archiveUrl": null
+            "archiveUrl": "https://web.archive.org/web/20240616053520/http://simple-education.org/w/Waldorf_Education"
           },
           {
             "type": "text",
@@ -7605,7 +7886,8 @@ const NGO_SECTIONS = [
             "text": "（社区文化中心）、半塔社区学习中心"
           }
         ],
-        "children": []
+        "children": [],
+        "wechat": "农民之子（微信号 bjnmzz；亦称「北京农民之子」）（依托）"
       },
       {
         "name": "新阅读实验室",
@@ -7620,44 +7902,58 @@ const NGO_SECTIONS = [
             "type": "link",
             "text": "新阅读实验室",
             "url": "https://web.archive.org/web/20240616053520/http://simple-education.org/",
-            "archiveUrl": null
+            "archiveUrl": "https://web.archive.org/web/20240616053520/http://simple-education.org/"
           }
         ],
         "children": []
       },
       {
         "name": "巴别梦想家实践共同体",
-        "url": "",
+        "url": "https://www.naradafoundation.org/content/9962?type=org",
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
         "isStar": false,
-        "rawText": "巴别梦想家实践共同体（广西，2009 支教志愿者创立、2016 注册）：乡村留守儿童社会化学习实践共同体，好公益平台。",
+        "rawText": "巴别梦想家实践共同体 （广西，2009 支教志愿者创立、2016 注册）：乡村留守儿童社会化学习实践共同体，好公益平台。 ｜ 南都机构介绍",
         "segments": [
           {
             "type": "text",
-            "text": "巴别梦想家实践共同体（广西，2009 支教志愿者创立、2016 注册）：乡村留守儿童社会化学习实践共同体，好公益平台。"
+            "text": "巴别梦想家实践共同体 （广西，2009 支教志愿者创立、2016 注册）：乡村留守儿童社会化学习实践共同体，好公益平台。 ｜ "
+          },
+          {
+            "type": "link",
+            "text": "南都机构介绍",
+            "url": "https://www.naradafoundation.org/content/9962?type=org",
+            "archiveUrl": null
           }
         ],
         "children": [],
-        "groupTag": "新增社会化学习机构"
+        "groupTag": "新增社会化学习机构",
+        "wechat": "巴别梦想家（具体号名待核实）"
       },
       {
         "name": "种太阳",
-        "url": "",
+        "url": "https://www.naradafoundation.org/content/10344?type=org",
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
         "isStar": false,
-        "rawText": "种太阳（种太阳社会发展与创新中心）：2008 李可欣发起，乡村儿童素质教育，PBL + 乡村营地；17 年覆盖 99 城 489 校。",
+        "rawText": "种太阳（种太阳社会发展与创新中心）：2008 李可欣发起，乡村儿童素质教育，PBL + 乡村营地；17 年覆盖 99 城 489 校。 ｜ 南都机构介绍",
         "segments": [
           {
             "type": "text",
-            "text": "种太阳（种太阳社会发展与创新中心）：2008 李可欣发起，乡村儿童素质教育，PBL + 乡村营地；17 年覆盖 99 城 489 校。"
+            "text": "种太阳（种太阳社会发展与创新中心）：2008 李可欣发起，乡村儿童素质教育，PBL + 乡村营地；17 年覆盖 99 城 489 校。 ｜ "
+          },
+          {
+            "type": "link",
+            "text": "南都机构介绍",
+            "url": "https://www.naradafoundation.org/content/10344?type=org",
+            "archiveUrl": null
           }
         ],
         "children": [],
-        "groupTag": "新增社会化学习机构"
+        "groupTag": "新增社会化学习机构",
+        "wechat": "种太阳Sunners"
       },
       {
         "name": "大问题小公民",
@@ -7666,11 +7962,11 @@ const NGO_SECTIONS = [
         "status": "listed",
         "isNew": true,
         "isStar": false,
-        "rawText": "大问题小公民（善淘 Buy42 发起，南都支持）：慈善通识教育课程，PBL + 营地课 + 公益桌游。",
+        "rawText": "大问题小公民（善淘 Buy42 发起，南都支持）：慈善通识教育课程，PBL + 营地课 + 公益桌游。 ｜ 微信公众号（入口待补）",
         "segments": [
           {
             "type": "text",
-            "text": "大问题小公民（善淘 Buy42 发起，南都支持）：慈善通识教育课程，PBL + 营地课 + 公益桌游。"
+            "text": "大问题小公民（善淘 Buy42 发起，南都支持）：慈善通识教育课程，PBL + 营地课 + 公益桌游。 ｜ 微信公众号（入口待补）"
           }
         ],
         "children": [],
@@ -7691,20 +7987,27 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "新增社会化学习机构"
+        "groupTag": "新增社会化学习机构",
+        "wechat": "在地自然教育"
       },
       {
         "name": "农村社区学习中心",
-        "url": "",
+        "url": "https://inruled.bnu.edu.cn/zw/",
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
         "isStar": false,
-        "rawText": "农村社区学习中心（CLC）能力建设：联合国教科文组织 + 中国成人教育协会 + 国家开放大学，第五期 2026–2030。",
+        "rawText": "农村社区学习中心（CLC）能力建设：联合国教科文组织 + 中国成人教育协会 + 国家开放大学，第五期 2026–2030。 ｜ 北师大项目入口",
         "segments": [
           {
             "type": "text",
-            "text": "农村社区学习中心（CLC）能力建设：联合国教科文组织 + 中国成人教育协会 + 国家开放大学，第五期 2026–2030。"
+            "text": "农村社区学习中心（CLC）能力建设：联合国教科文组织 + 中国成人教育协会 + 国家开放大学，第五期 2026–2030。 ｜ "
+          },
+          {
+            "type": "link",
+            "text": "北师大项目入口",
+            "url": "https://inruled.bnu.edu.cn/zw/",
+            "archiveUrl": null
           }
         ],
         "children": [],
@@ -7729,20 +8032,27 @@ const NGO_SECTIONS = [
       },
       {
         "name": "广州善导公益发展中心/社工中心",
-        "url": "",
+        "url": "https://www.shandaogongyi.com/",
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
         "isStar": false,
-        "rawText": "广州善导公益发展中心/社工中心（2008，参与式/协作技术，累计 200+ 伙伴、20+ 议题网络）。",
+        "rawText": "广州善导公益发展中心/社工中心 （2008，参与式/协作技术，累计 200+ 伙伴、20+ 议题网络）。 ｜ 官网",
         "segments": [
           {
             "type": "text",
-            "text": "广州善导公益发展中心/社工中心（2008，参与式/协作技术，累计 200+ 伙伴、20+ 议题网络）。"
+            "text": "广州善导公益发展中心/社工中心 （2008，参与式/协作技术，累计 200+ 伙伴、20+ 议题网络）。 ｜ "
+          },
+          {
+            "type": "link",
+            "text": "官网",
+            "url": "https://www.shandaogongyi.com/",
+            "archiveUrl": null
           }
         ],
         "children": [],
-        "groupTag": "新增社会化学习机构"
+        "groupTag": "新增社会化学习机构",
+        "wechat": "善导公益发展（v-bus1205）"
       }
     ],
     "subsections": []
@@ -7751,6 +8061,7 @@ const NGO_SECTIONS = [
     "id": "ngo-8",
     "library": "ngo",
     "title": "基于学科或综合素养的课程发展（2013 新增）",
+    "customNum": "8",
     "intro": [],
     "items": [
       {
@@ -7773,7 +8084,8 @@ const NGO_SECTIONS = [
             "text": "（梦想课）"
           }
         ],
-        "children": []
+        "children": [],
+        "wechat": "真爱梦想"
       },
       {
         "name": "多背一公斤",
@@ -7805,7 +8117,8 @@ const NGO_SECTIONS = [
             "text": "（一公斤盒子，课程盒子）"
           }
         ],
-        "children": []
+        "children": [],
+        "wechat": "一公斤盒子"
       },
       {
         "name": "中国孩子合唱队",
@@ -7873,11 +8186,12 @@ const NGO_SECTIONS = [
             "archiveUrl": null
           }
         ],
-        "children": []
+        "children": [],
+        "wechat": "gzmmjt"
       },
       {
         "name": "音画梦想",
-        "url": "http://www.artdreamchina.org/",
+        "url": "https://www.artdream.org.cn/",
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
@@ -7891,7 +8205,7 @@ const NGO_SECTIONS = [
           {
             "type": "link",
             "text": "音画梦想",
-            "url": "http://www.artdreamchina.org/",
+            "url": "https://www.artdream.org.cn/",
             "archiveUrl": null
           },
           {
@@ -7899,7 +8213,8 @@ const NGO_SECTIONS = [
             "text": "（艺术教育）"
           }
         ],
-        "children": []
+        "children": [],
+        "wechat": "artdreambeijing"
       },
       {
         "name": "北京荷风艺术基金会",
@@ -7921,7 +8236,8 @@ const NGO_SECTIONS = [
             "text": "（李风发起）"
           }
         ],
-        "children": []
+        "children": [],
+        "wechat": "HeFengService（北京荷风艺术基金会）"
       },
       {
         "name": "北京阳光未来艺术教育基金会",
@@ -7943,7 +8259,8 @@ const NGO_SECTIONS = [
             "text": "（杨澜发起，\"爱的启蒙\"儿童美育）"
           }
         ],
-        "children": []
+        "children": [],
+        "wechat": "阳光未来艺术教育基金会"
       },
       {
         "name": "天下溪教育咨询中心",
@@ -7991,7 +8308,8 @@ const NGO_SECTIONS = [
             "text": "（爷爷奶奶一堂课）"
           }
         ],
-        "children": []
+        "children": [],
+        "wechat": "爷爷奶奶一堂课"
       },
       {
         "name": "成都蝶趣文化中心",
@@ -8049,7 +8367,8 @@ const NGO_SECTIONS = [
             "text": "（乡土艺术教育课程体系、《全民植物地图》）"
           }
         ],
-        "children": []
+        "children": [],
+        "wechat": "helinshe（禾邻社）"
       },
       {
         "name": "台湾宜兰乡土教材",
@@ -8075,37 +8394,51 @@ const NGO_SECTIONS = [
       },
       {
         "name": "满天星分级阅读课程",
-        "url": "",
+        "url": "http://www.shiguang.org.cn/",
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
         "isStar": false,
-        "rawText": "满天星分级阅读课程、担当者科学盒子/橡果科学课堂、是光四季诗歌、晨光美时美课、田字格\"1+5\"课程、向荣\"乡土育未来\"",
+        "rawText": "满天星分级阅读课程、担当者科学盒子/橡果科学课堂、是光四季诗歌、晨光美时美课、田字格\"1+5\"课程、向荣\"乡土育未来\" ｜ 官网",
         "segments": [
           {
             "type": "text",
-            "text": "满天星分级阅读课程、担当者科学盒子/橡果科学课堂、是光四季诗歌、晨光美时美课、田字格\"1+5\"课程、向荣\"乡土育未来\""
+            "text": "满天星分级阅读课程、担当者科学盒子/橡果科学课堂、是光四季诗歌、晨光美时美课、田字格\"1+5\"课程、向荣\"乡土育未来\" ｜ "
+          },
+          {
+            "type": "link",
+            "text": "官网",
+            "url": "http://www.shiguang.org.cn/",
+            "archiveUrl": null
           }
         ],
         "children": [],
-        "groupTag": "新增课程"
+        "groupTag": "新增课程",
+        "wechat": "是光诗歌"
       },
       {
         "name": "简基金",
-        "url": "",
+        "url": "http://www.sdfpa.org.cn/",
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
         "isStar": false,
-        "rawText": "简基金（乡村合唱美育）、浙江传爱公益基金会（艺术疗愈）、西安小葵花乡村儿童戏剧",
+        "rawText": "简基金（乡村合唱美育）、浙江传爱公益基金会（艺术疗愈）、西安小葵花乡村儿童戏剧 ｜ 官网",
         "segments": [
           {
             "type": "text",
-            "text": "简基金（乡村合唱美育）、浙江传爱公益基金会（艺术疗愈）、西安小葵花乡村儿童戏剧"
+            "text": "简基金（乡村合唱美育）、浙江传爱公益基金会（艺术疗愈）、西安小葵花乡村儿童戏剧 ｜ "
+          },
+          {
+            "type": "link",
+            "text": "官网",
+            "url": "http://www.sdfpa.org.cn/",
+            "archiveUrl": null
           }
         ],
         "children": [],
-        "groupTag": "新增课程"
+        "groupTag": "新增课程",
+        "wechat": "传爱基金会（基金会公众号）"
       },
       {
         "name": "善淘 Buy42\"大问题小公民\"",
@@ -8122,7 +8455,8 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "新增课程"
+        "groupTag": "新增课程",
+        "wechat": "九坤科学启航：北京九坤公益基金会（微信公众号）（依托）；青少年科技素养提升计划：青少年科技素养Junior Science"
       },
       {
         "name": "北京歌路营教育咨询中心",
@@ -8145,7 +8479,8 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "groupTag": "新增课程"
+        "groupTag": "新增课程",
+        "wechat": "歌路营（北京歌路营慈善基金会；具体号名待核实）（有（已更名））"
       }
     ],
     "subsections": []
@@ -8154,6 +8489,7 @@ const NGO_SECTIONS = [
     "id": "ngo-9",
     "library": "ngo",
     "title": "以留守关爱为中心的综合支持（2013 新增）",
+    "customNum": "9",
     "intro": [],
     "items": [
       {
@@ -8176,7 +8512,8 @@ const NGO_SECTIONS = [
             "text": "（留守儿童/住校生，\"一千零一夜\"睡前故事）"
           }
         ],
-        "children": []
+        "children": [],
+        "wechat": "歌路营（北京歌路营慈善基金会；具体号名待核实）（有（已更名））"
       },
       {
         "name": "新公民计划",
@@ -8191,14 +8528,15 @@ const NGO_SECTIONS = [
             "type": "link",
             "text": "新公民计划",
             "url": "http://www.xingongmin.org.cn/",
-            "archiveUrl": null
+            "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.xingongmin.org.cn/"
           },
           {
             "type": "text",
             "text": "（流动儿童综合支持；园丁奖-已挂，微澜计划运行中）"
           }
         ],
-        "children": []
+        "children": [],
+        "wechat": "新公民计划"
       },
       {
         "name": "活力社区",
@@ -8220,23 +8558,31 @@ const NGO_SECTIONS = [
             "text": "（活力亲子园）"
           }
         ],
-        "children": []
+        "children": [],
+        "wechat": "活力社区（具体号名待核实）"
       },
       {
         "name": "广州青草青少年成长服务中心",
-        "url": "",
+        "url": "https://cloveryouth.org/",
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
         "isStar": false,
-        "rawText": "广州青草青少年成长服务中心",
+        "rawText": "广州青草青少年成长服务中心 ｜ 官网",
         "segments": [
           {
             "type": "text",
-            "text": "广州青草青少年成长服务中心"
+            "text": "广州青草青少年成长服务中心 ｜ "
+          },
+          {
+            "type": "link",
+            "text": "官网",
+            "url": "https://cloveryouth.org/",
+            "archiveUrl": null
           }
         ],
-        "children": []
+        "children": [],
+        "wechat": "cloveryouth"
       },
       {
         "name": "太阳村",
@@ -8256,19 +8602,26 @@ const NGO_SECTIONS = [
       },
       {
         "name": "巴别梦想家实践共同体",
-        "url": "",
+        "url": "https://www.naradafoundation.org/content/9962?type=org",
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
         "isStar": false,
-        "rawText": "巴别梦想家实践共同体（乡村留守儿童社会化学习）",
+        "rawText": "巴别梦想家实践共同体（乡村留守儿童社会化学习） ｜ 南都机构介绍",
         "segments": [
           {
             "type": "text",
-            "text": "巴别梦想家实践共同体（乡村留守儿童社会化学习）"
+            "text": "巴别梦想家实践共同体（乡村留守儿童社会化学习） ｜ "
+          },
+          {
+            "type": "link",
+            "text": "南都机构介绍",
+            "url": "https://www.naradafoundation.org/content/9962?type=org",
+            "archiveUrl": null
           }
         ],
-        "children": []
+        "children": [],
+        "wechat": "巴别梦想家（具体号名待核实）"
       },
       {
         "name": "山育未来",
@@ -8277,11 +8630,11 @@ const NGO_SECTIONS = [
         "status": "listed",
         "isNew": true,
         "isStar": false,
-        "rawText": "山育未来（云南红河教育支持）",
+        "rawText": "山育未来（云南红河教育支持） ｜ 微信公众号（入口待补）",
         "segments": [
           {
             "type": "text",
-            "text": "山育未来（云南红河教育支持）"
+            "text": "山育未来（云南红河教育支持） ｜ 微信公众号（入口待补）"
           }
         ],
         "children": []
@@ -8293,6 +8646,7 @@ const NGO_SECTIONS = [
     "id": "ngo-10",
     "library": "ngo",
     "title": "3–6 岁学前教育（2013 新增）",
+    "customNum": "10",
     "intro": [
       {
         "text": "2009 年前关注学前教育的公益组织几乎没有，到 2013 年已具相当规模。此类机构在目录中偏少，多与特教、社区教育交叉。",
@@ -8379,7 +8733,8 @@ const NGO_SECTIONS = [
             "text": "活力社区·活力亲子园"
           }
         ],
-        "children": []
+        "children": [],
+        "wechat": "活力社区（具体号名待核实）"
       }
     ],
     "subsections": []
@@ -8388,6 +8743,7 @@ const NGO_SECTIONS = [
     "id": "ngo-11",
     "library": "ngo",
     "title": "教育信息化手段的技术支持与培训（2013 新增）",
+    "customNum": "11",
     "intro": [],
     "items": [
       {
@@ -8536,7 +8892,8 @@ const NGO_SECTIONS = [
             "archiveUrl": null
           }
         ],
-        "children": []
+        "children": [],
+        "wechat": "renyue1416（1416教室）"
       },
       {
         "name": "教育大发现",
@@ -8600,20 +8957,37 @@ const NGO_SECTIONS = [
             "text": "（网络教室）"
           }
         ],
-        "children": []
+        "children": [],
+        "wechat": "Edu-Future / itongnian2009 / i-tongnian"
       },
       {
         "name": "强师在线",
-        "url": "",
+        "url": "https://qsgc.bnu.edu.cn/xwdt/36795784658440319c46167b21c8aa5f.htm",
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
         "isStar": false,
-        "rawText": "强师在线、希沃教师数字化能力提升项目",
+        "rawText": "强师在线、希沃教师数字化能力提升项目 ｜ 北师大介绍 ｜ 项目介绍",
         "segments": [
           {
             "type": "text",
-            "text": "强师在线、希沃教师数字化能力提升项目"
+            "text": "强师在线、希沃教师数字化能力提升项目 ｜ "
+          },
+          {
+            "type": "link",
+            "text": "北师大介绍",
+            "url": "https://qsgc.bnu.edu.cn/xwdt/36795784658440319c46167b21c8aa5f.htm",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": " ｜ "
+          },
+          {
+            "type": "link",
+            "text": "项目介绍",
+            "url": "https://www.seewo.com/article/detail/1723",
+            "archiveUrl": null
           }
         ],
         "children": []
@@ -8641,6 +9015,7 @@ const NGO_SECTIONS = [
     "id": "ngo-12",
     "library": "ngo",
     "title": "规模化的教育产品研发与推广（2017）",
+    "customNum": "12",
     "intro": [
       {
         "text": "与第 2、3、8 类重叠，突出的是\"可复制、可推广的产品\"这一运作特征，而非单纯捐资源。",
@@ -8671,19 +9046,36 @@ const NGO_SECTIONS = [
       },
       {
         "name": "上海晨光公益基金会\"美时美课\"",
-        "url": "",
+        "url": "https://www.mgrainbowfund.com/",
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
         "isStar": false,
-        "rawText": "上海晨光公益基金会\"美时美课\"（标准化视频教案 + 课程包，覆盖 1076 校）",
+        "rawText": "上海晨光公益基金会\"美时美课\"（标准化视频教案 + 课程包，覆盖 1076 校） ｜ 官网 ｜ 美时美课",
         "segments": [
           {
             "type": "text",
-            "text": "上海晨光公益基金会\"美时美课\"（标准化视频教案 + 课程包，覆盖 1076 校）"
+            "text": "上海晨光公益基金会\"美时美课\"（标准化视频教案 + 课程包，覆盖 1076 校） ｜ "
+          },
+          {
+            "type": "link",
+            "text": "官网",
+            "url": "https://www.mgrainbowfund.com/",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": " ｜ "
+          },
+          {
+            "type": "link",
+            "text": "美时美课",
+            "url": "https://www.mgrainbowfund.com/news/18/",
+            "archiveUrl": null
           }
         ],
-        "children": []
+        "children": [],
+        "wechat": "晨光公益基金会"
       },
       {
         "name": "一公斤盒子",
@@ -8699,20 +9091,37 @@ const NGO_SECTIONS = [
             "text": "一公斤盒子（课程盒子 + 教师成长赋能 + \"区域创育者共同体\"）"
           }
         ],
-        "children": []
+        "children": [],
+        "wechat": "一公斤盒子"
       },
       {
         "name": "青椒计划",
-        "url": "",
+        "url": "https://cter.bnu.edu.cn/skfw/gyfw/qjjh/index.html",
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
         "isStar": false,
-        "rawText": "青椒计划（一年制线上陪伴，已办十届）",
+        "rawText": "青椒计划（一年制线上陪伴，已办十届） ｜ 北师大项目页 ｜ 友成项目介绍",
         "segments": [
           {
             "type": "text",
-            "text": "青椒计划（一年制线上陪伴，已办十届）"
+            "text": "青椒计划（一年制线上陪伴，已办十届） ｜ "
+          },
+          {
+            "type": "link",
+            "text": "北师大项目页",
+            "url": "https://cter.bnu.edu.cn/skfw/gyfw/qjjh/index.html",
+            "archiveUrl": null
+          },
+          {
+            "type": "text",
+            "text": " ｜ "
+          },
+          {
+            "type": "link",
+            "text": "友成项目介绍",
+            "url": "https://www.youcheng.org/news_detail.php?id=1186",
+            "archiveUrl": null
           }
         ],
         "children": []
@@ -8747,7 +9156,8 @@ const NGO_SECTIONS = [
             "text": "童年一课\"云教室\"（双师直播素质课，规模化授课）"
           }
         ],
-        "children": []
+        "children": [],
+        "wechat": "童年一课 / 北京童年一课助学发展中心"
       }
     ],
     "subsections": []
@@ -8756,6 +9166,7 @@ const NGO_SECTIONS = [
     "id": "ngo-13",
     "library": "ngo",
     "title": "基于创新的综合业务（互联网支教、新型学校、多元学习空间）（2017）",
+    "customNum": "13",
     "intro": [],
     "items": [
       {
@@ -8778,7 +9189,8 @@ const NGO_SECTIONS = [
             "text": "（支教、挚友计划）"
           }
         ],
-        "children": []
+        "children": [],
+        "wechat": "PEER毅恒挚友"
       },
       {
         "name": "美丽中国",
@@ -8800,7 +9212,8 @@ const NGO_SECTIONS = [
             "text": "（派遣型支教，转型教育赋能）"
           }
         ],
-        "children": []
+        "children": [],
+        "wechat": "美丽中国"
       },
       {
         "name": "灯塔计划",
@@ -8822,7 +9235,8 @@ const NGO_SECTIONS = [
             "text": "（短期支教，夏令营课程）"
           }
         ],
-        "children": []
+        "children": [],
+        "wechat": "Lighthouse_Union"
       },
       {
         "name": "另一个美丽的世界",
@@ -8871,7 +9285,7 @@ const NGO_SECTIONS = [
       {
         "name": "华德福教育网络",
         "url": "https://web.archive.org/web/20240616053520/http://simple-education.org/w/Waldorf_Education",
-        "archiveUrl": null,
+        "archiveUrl": "https://web.archive.org/web/20240616053520/http://simple-education.org/w/Waldorf_Education",
         "status": "listed",
         "isNew": false,
         "isStar": false,
@@ -8881,7 +9295,7 @@ const NGO_SECTIONS = [
             "type": "link",
             "text": "华德福教育网络",
             "url": "https://web.archive.org/web/20240616053520/http://simple-education.org/w/Waldorf_Education",
-            "archiveUrl": null
+            "archiveUrl": "https://web.archive.org/web/20240616053520/http://simple-education.org/w/Waldorf_Education"
           },
           {
             "type": "text",
@@ -9113,19 +9527,26 @@ const NGO_SECTIONS = [
       },
       {
         "name": "知行计划云支教",
-        "url": "",
+        "url": "https://www.naradafoundation.org/content/10344?type=org",
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
         "isStar": false,
-        "rawText": "知行计划云支教、童年一课（互联网支教）、南明教育晨山学校（新型学校）、种太阳（PBL + 乡村营地）、中关村互联网教育创新中心",
+        "rawText": "知行计划云支教、童年一课（互联网支教）、南明教育晨山学校（新型学校）、种太阳（PBL + 乡村营地）、中关村互联网教育创新中心 ｜ 南都机构介绍",
         "segments": [
           {
             "type": "text",
-            "text": "知行计划云支教、童年一课（互联网支教）、南明教育晨山学校（新型学校）、种太阳（PBL + 乡村营地）、中关村互联网教育创新中心"
+            "text": "知行计划云支教、童年一课（互联网支教）、南明教育晨山学校（新型学校）、种太阳（PBL + 乡村营地）、中关村互联网教育创新中心 ｜ "
+          },
+          {
+            "type": "link",
+            "text": "南都机构介绍",
+            "url": "https://www.naradafoundation.org/content/10344?type=org",
+            "archiveUrl": null
           }
         ],
-        "children": []
+        "children": [],
+        "wechat": "童年一课：童年一课 / 北京童年一课助学发展中心；南明教育晨山学校：chenshan_school（晨山学校双语部）；种太阳：种太阳Sunners；中关村互联网教育创新中心：zgc-mtb（中关村互联网教育创新中心）"
       }
     ],
     "subsections": []
@@ -9134,6 +9555,7 @@ const NGO_SECTIONS = [
     "id": "ngo-14",
     "library": "ngo",
     "title": "县城乡镇社区的儿童学习中心（2017）",
+    "customNum": "14",
     "intro": [
       {
         "text": "梁晓燕 2017 年称作\"未来教育公益非常大的增长点\"。与第 7 类\"社区学习中心\"名称接近。",
@@ -9194,7 +9616,8 @@ const NGO_SECTIONS = [
             "text": "半塔社区学习中心"
           }
         ],
-        "children": []
+        "children": [],
+        "wechat": "农民之子（微信号 bjnmzz；亦称「北京农民之子」）（依托）"
       },
       {
         "name": "常青藤\"在城长生活馆\"",
@@ -9210,7 +9633,8 @@ const NGO_SECTIONS = [
             "text": "常青藤\"在城长生活馆\"（0–12 岁流动儿童社区公益空间）"
           }
         ],
-        "children": []
+        "children": [],
+        "wechat": "常青藤公众号 / 小木屋公众号"
       },
       {
         "name": "浙江三门有为图书馆",
@@ -9226,23 +9650,31 @@ const NGO_SECTIONS = [
             "text": "浙江三门有为图书馆"
           }
         ],
-        "children": []
+        "children": [],
+        "wechat": "smxywtsg（三门县有为图书馆）"
       },
       {
         "name": "农村社区学习中心",
-        "url": "",
+        "url": "https://inruled.bnu.edu.cn/zw/",
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
         "isStar": false,
-        "rawText": "农村社区学习中心（CLC）能力建设、社区共学养老、成都益邻课堂、在地自然",
+        "rawText": "农村社区学习中心（CLC）能力建设、社区共学养老、成都益邻课堂、在地自然 ｜ 北师大项目入口",
         "segments": [
           {
             "type": "text",
-            "text": "农村社区学习中心（CLC）能力建设、社区共学养老、成都益邻课堂、在地自然"
+            "text": "农村社区学习中心（CLC）能力建设、社区共学养老、成都益邻课堂、在地自然 ｜ "
+          },
+          {
+            "type": "link",
+            "text": "北师大项目入口",
+            "url": "https://inruled.bnu.edu.cn/zw/",
+            "archiveUrl": null
           }
         ],
-        "children": []
+        "children": [],
+        "wechat": "在地自然教育"
       },
       {
         "name": "满天星县域儿童阅读推广联盟",
@@ -9267,6 +9699,7 @@ const NGO_SECTIONS = [
     "id": "ngo-15",
     "library": "ngo",
     "title": "社会企业和教师自组织（2017）",
+    "customNum": "15",
     "intro": [],
     "items": [
       {
@@ -9289,7 +9722,8 @@ const NGO_SECTIONS = [
             "text": "（教育公益组织支持平台，项目型基金会）"
           }
         ],
-        "children": []
+        "children": [],
+        "wechat": "bwsf2006"
       },
       {
         "name": "NPP 新公益伙伴",
@@ -9339,7 +9773,8 @@ const NGO_SECTIONS = [
             "text": "（公益咨询，本报告出品方）"
           }
         ],
-        "children": []
+        "children": [],
+        "wechat": "ABC美好社会咨询社（具体微信号未公开）"
       },
       {
         "name": "NPI 公益组织发展中心",
@@ -9357,7 +9792,8 @@ const NGO_SECTIONS = [
             "archiveUrl": null
           }
         ],
-        "children": []
+        "children": [],
+        "wechat": "NPI恩派 / 恩派基金会 / 吕朝说公益 / 社会创业家"
       },
       {
         "name": "北京益微青年公益发展中心",
@@ -9379,7 +9815,8 @@ const NGO_SECTIONS = [
             "text": "（支教组织培训）"
           }
         ],
-        "children": []
+        "children": [],
+        "wechat": "evlife / 益微青年"
       },
       {
         "name": "北京青少年社团发展促进中心",
@@ -9417,7 +9854,8 @@ const NGO_SECTIONS = [
             "text": "（参与式培训）"
           }
         ],
-        "children": []
+        "children": [],
+        "wechat": "社区参与行动（myssca）"
       },
       {
         "name": "流浪教研",
@@ -9433,23 +9871,31 @@ const NGO_SECTIONS = [
             "text": "流浪教研（教师自组织）"
           }
         ],
-        "children": []
+        "children": [],
+        "wechat": "流浪花卷"
       },
       {
         "name": "广州善导公益发展中心",
-        "url": "",
+        "url": "https://www.shandaogongyi.com/",
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
         "isStar": false,
-        "rawText": "广州善导公益发展中心",
+        "rawText": "广州善导公益发展中心 ｜ 官网",
         "segments": [
           {
             "type": "text",
-            "text": "广州善导公益发展中心"
+            "text": "广州善导公益发展中心 ｜ "
+          },
+          {
+            "type": "link",
+            "text": "官网",
+            "url": "https://www.shandaogongyi.com/",
+            "archiveUrl": null
           }
         ],
-        "children": []
+        "children": [],
+        "wechat": "善导公益发展（v-bus1205）"
       },
       {
         "name": "中国教育公益组织双年会",
@@ -9465,7 +9911,8 @@ const NGO_SECTIONS = [
             "text": "中国教育公益组织双年会（行业平台）"
           }
         ],
-        "children": []
+        "children": [],
+        "wechat": "教育公益组织双年会"
       },
       {
         "name": "心智障碍者家长自组织网络",
@@ -9481,7 +9928,8 @@ const NGO_SECTIONS = [
             "text": "心智障碍者家长自组织网络"
           }
         ],
-        "children": []
+        "children": [],
+        "wechat": "gengfoundation（融合中国项目网络）（依托）"
       }
     ],
     "subsections": []
@@ -9490,21 +9938,12 @@ const NGO_SECTIONS = [
     "id": "ngo-16",
     "library": "ngo",
     "title": "国际机构、基金会、研究与补充目录（附录 B）",
-    "intro": [
-      {
-        "text": "这些机构不是按\"运作方式\"进入 15 类，而是按性质单独保留，避免归类牵强（例如把盖茨基金会塞进\"公众倡导\"）。",
-        "segments": [
-          {
-            "type": "text",
-            "text": "这些机构不是按\"运作方式\"进入 15 类，而是按性质单独保留，避免归类牵强（例如把盖茨基金会塞进\"公众倡导\"）。"
-          }
-        ]
-      }
-    ],
+    "customNum": "16",
+    "intro": [],
     "items": [],
     "subsections": [
       {
-        "id": "ngo-16-1",
+        "id": "ngo-16-sub-1",
         "title": "B1. 国际教育 NGOs",
         "intro": [
           {
@@ -9637,7 +10076,8 @@ const NGO_SECTIONS = [
               }
             ],
             "children": [],
-            "groupTag": "经典项目"
+            "groupTag": "经典项目",
+            "wechat": "上海根与芽（依托）"
           },
           {
             "name": "JAChina 国际青年成就",
@@ -9660,7 +10100,8 @@ const NGO_SECTIONS = [
               }
             ],
             "children": [],
-            "groupTag": "经典项目"
+            "groupTag": "经典项目",
+            "wechat": "JA中国（JAChina）"
           },
           {
             "name": "雷励计划",
@@ -9683,7 +10124,8 @@ const NGO_SECTIONS = [
               }
             ],
             "children": [],
-            "groupTag": "经典项目"
+            "groupTag": "经典项目",
+            "wechat": "Raleighcn / 雷励公益"
           },
           {
             "name": "2061 计划",
@@ -9771,7 +10213,8 @@ const NGO_SECTIONS = [
               }
             ],
             "children": [],
-            "groupTag": "经典项目"
+            "groupTag": "经典项目",
+            "wechat": "TEDtoChina"
           },
           {
             "name": "Teach For America",
@@ -9840,7 +10283,8 @@ const NGO_SECTIONS = [
               }
             ],
             "children": [],
-            "groupTag": "经典项目"
+            "groupTag": "经典项目",
+            "wechat": "香港乐施会Oxfam（oxfamhongkong_china）"
           },
           {
             "name": "联合国教科文组织的教育统计",
@@ -9953,7 +10397,8 @@ const NGO_SECTIONS = [
               }
             ],
             "children": [],
-            "groupTag": "新锐项目"
+            "groupTag": "新锐项目",
+            "wechat": "网易公开课（open163）/ 网易公开课服务号（gkk_163）"
           },
           {
             "name": "Vigyan Ashram（学生之家）",
@@ -10235,7 +10680,8 @@ const NGO_SECTIONS = [
               }
             ],
             "children": [],
-            "groupTag": "其他项目"
+            "groupTag": "其他项目",
+            "wechat": "救助儿童会"
           },
           {
             "name": "瑟谷学校（Sudbury Valley School）",
@@ -10317,7 +10763,7 @@ const NGO_SECTIONS = [
         "groups": []
       },
       {
-        "id": "ngo-16-2",
+        "id": "ngo-16-sub-2",
         "title": "B2. 慈善基金会",
         "intro": [
           {
@@ -10352,7 +10798,8 @@ const NGO_SECTIONS = [
               }
             ],
             "children": [],
-            "groupTag": "国内专项"
+            "groupTag": "国内专项",
+            "wechat": "心和公益基金会（有（已更名））"
           },
           {
             "name": "香港陈一心家族基金会",
@@ -10417,7 +10864,8 @@ const NGO_SECTIONS = [
               }
             ],
             "children": [],
-            "groupTag": "国内专项"
+            "groupTag": "国内专项",
+            "wechat": "华民慈善基金会"
           },
           {
             "name": "友成企业家扶贫基金会",
@@ -10440,7 +10888,8 @@ const NGO_SECTIONS = [
               }
             ],
             "children": [],
-            "groupTag": "国内专项"
+            "groupTag": "国内专项",
+            "wechat": "友成基金会 / 友成小鹰计划（有（已更名））"
           },
           {
             "name": "光华基金会",
@@ -10463,7 +10912,8 @@ const NGO_SECTIONS = [
               }
             ],
             "children": [],
-            "groupTag": "国内专项"
+            "groupTag": "国内专项",
+            "wechat": "光华网"
           },
           {
             "name": "中国青少年发展基金会",
@@ -10482,7 +10932,8 @@ const NGO_SECTIONS = [
               }
             ],
             "children": [],
-            "groupTag": "国内专项"
+            "groupTag": "国内专项",
+            "wechat": "中国青少年发展基金会（服务号）"
           },
           {
             "name": "中国少年儿童基金会",
@@ -10505,7 +10956,8 @@ const NGO_SECTIONS = [
               }
             ],
             "children": [],
-            "groupTag": "国内专项"
+            "groupTag": "国内专项",
+            "wechat": "中国儿童少年基金会 / 新家长学院"
           },
           {
             "name": "宋庆龄基金会",
@@ -10534,7 +10986,8 @@ const NGO_SECTIONS = [
               }
             ],
             "children": [],
-            "groupTag": "国内专项"
+            "groupTag": "国内专项",
+            "wechat": "宋庆龄基金会：中国宋庆龄基金会（微信服务号 / 订阅号）；北京华育助学基金会：华育助学基金会"
           },
           {
             "name": "公益360网",
@@ -10593,7 +11046,8 @@ const NGO_SECTIONS = [
               }
             ],
             "children": [],
-            "groupTag": "国内综合"
+            "groupTag": "国内综合",
+            "wechat": "南都基金会：narada_foundation；壹基金：壹基金；中国扶贫基金会：全民公益 / 加油一起成长；中国妇女发展基金会：中国妇女发展基金会 / @她创业计划"
           },
           {
             "name": "非公募基金发展论坛",
@@ -10622,7 +11076,8 @@ const NGO_SECTIONS = [
               }
             ],
             "children": [],
-            "groupTag": "相关论坛"
+            "groupTag": "相关论坛",
+            "wechat": "非公募基金发展论坛：CFF2008（中国基金会发展论坛）（有（已更名））；基金会中心网：CFC中心网"
           },
           {
             "name": "联合国儿童基金会（UNICEF）",
@@ -10661,14 +11116,15 @@ const NGO_SECTIONS = [
               }
             ],
             "children": [],
-            "groupTag": "国际"
+            "groupTag": "国际",
+            "wechat": "联合国儿童基金会（UNICEF）：unicefchina；比尔和梅琳达·盖茨基金会：盖茨基金会（gatesfoundation）/ 乐天行动派"
           },
           {
             "name": "中国教育发展基金会",
             "url": "",
             "archiveUrl": null,
             "status": "listed",
-            "isNew": true,
+            "isNew": false,
             "isStar": false,
             "rawText": "中国教育发展基金会（教育部主管公募，滋蕙计划、走教支持计划、希沃教师数字化项目）、中国下一代教育基金会（2010 成立，关工委发起）、中国残疾人福利基金会、湖南省教育基金会、湖南弘慧教育发展基金会、东润公益基金会、快手公益基金会、金龙鱼慈善公益基金会、九坤公益基金会",
             "segments": [
@@ -10678,13 +11134,14 @@ const NGO_SECTIONS = [
               }
             ],
             "children": [],
-            "groupTag": "新增（教育类基金会）"
+            "groupTag": "新增（教育类基金会）",
+            "wechat": "中国残疾人福利基金会：中国残疾人福利基金会；中国教育发展基金会：CEDF2006；中国下一代教育基金会：中国下一代教育基金会（服务号/订阅号）；中国残疾人福利基金会：cfdp1984 / 中国残疾人福利基金会；湖南省教育基金会：湖南省教育基金会（官方微信服务号）；湖南弘慧教育发展基金会：wispringofficial（弘慧教育基金会）/ wispring2008（弘慧教育发展基金会）；东润公益基金会：DongRun_Foundation；快手公益基金会：快手公益基金会；金龙鱼慈善公益基金会：金龙鱼慈善公益基金会；九坤公益基金会：北京九坤公益基金会"
           }
         ],
         "groups": []
       },
       {
-        "id": "ngo-16-3",
+        "id": "ngo-16-sub-3",
         "title": "B3. NGO 研究机构",
         "intro": [],
         "items": [
@@ -10751,7 +11208,7 @@ const NGO_SECTIONS = [
                 "type": "link",
                 "text": "清华大学 NGO 研究所",
                 "url": "http://www.ngorc.org.cn/",
-                "archiveUrl": null
+                "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.ngorc.org.cn/"
               },
               {
                 "type": "text",
@@ -10842,7 +11299,8 @@ const NGO_SECTIONS = [
                 "text": " ｜ 杨团"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "社会政策研究前沿"
           },
           {
             "name": "北师大壹基金公益研究院",
@@ -10860,17 +11318,18 @@ const NGO_SECTIONS = [
                 "archiveUrl": null
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "壹基金"
           }
         ],
         "groups": []
       },
       {
-        "id": "ngo-16-4",
+        "id": "ngo-16-sub-4",
         "title": "B4. 青年发展（另参 03）",
         "intro": [
           {
-            "text": "v1.0 注：作为\"教育NGO\"的补充，个别项目由商业组织办的公益类项目。完整青年与学生组织见 [03-青年发展与学生组织目录](./03-青年发展与学生组织目录.md)。",
+            "text": "v1.0 注：作为\"教育NGO\"的补充，个别项目由商业组织办的公益类项目。完整青年与学生组织见 [03-青年发展与学生组织目录](03-青年发展与学生组织目录.md)。",
             "segments": [
               {
                 "type": "text",
@@ -10879,7 +11338,7 @@ const NGO_SECTIONS = [
               {
                 "type": "link",
                 "text": "03-青年发展与学生组织目录",
-                "url": "./03-青年发展与学生组织目录.md",
+                "url": "03-青年发展与学生组织目录.md",
                 "archiveUrl": null
               },
               {
@@ -11080,13 +11539,14 @@ const NGO_SECTIONS = [
               }
             ],
             "children": [],
-            "groupTag": "青年发展项目"
+            "groupTag": "青年发展项目",
+            "wechat": "TEDtoChina：TEDtoChina；单向街沙龙：单向街书店（onewaystreet2013）；单读（dandureading）；单向空间OWSPACE（onewayclub）；黄油青年论坛：青年志Youthology（openyouthology001）（依托）；CAPE 全球青年实践网络：CAPEChina；AIESEC：AIESECMoC；AIESEC 全球机会平台"
           }
         ],
         "groups": []
       },
       {
-        "id": "ngo-16-5",
+        "id": "ngo-16-sub-5",
         "title": "B5. 媒体的参与",
         "intro": [],
         "items": [
@@ -11110,7 +11570,8 @@ const NGO_SECTIONS = [
                 "text": "｜红粉笔计划｜小桔灯图书馆｜爱普生·多媒体爱心课堂"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "雪佛兰·红粉笔教育计划"
           },
           {
             "name": "腾讯新乡村行动",
@@ -11178,13 +11639,14 @@ const NGO_SECTIONS = [
                 "archiveUrl": null
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "网易公开课（open163）/ 网易公开课服务号（gkk_163）"
           }
         ],
         "groups": []
       },
       {
-        "id": "ngo-16-6",
+        "id": "ngo-16-sub-6",
         "title": "B6. 聚合目录",
         "intro": [],
         "items": [
@@ -11234,7 +11696,8 @@ const NGO_SECTIONS = [
                 "text": "（七类分法原始出处）"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "21世纪教育研究院（eduyanjiuyuan）"
           },
           {
             "name": "资源",
@@ -11284,7 +11747,7 @@ const NGO_SECTIONS = [
         "groups": []
       },
       {
-        "id": "ngo-16-7",
+        "id": "ngo-16-sub-7",
         "title": "B7. 背景资料",
         "intro": [],
         "items": [
@@ -11332,7 +11795,7 @@ const NGO_SECTIONS = [
               {
                 "type": "link",
                 "text": "分类依据文件",
-                "url": "./分类依据-15类机构类型与14项教育议题.md",
+                "url": "分类依据-15类机构类型与14项教育议题.md",
                 "archiveUrl": null
               }
             ],
@@ -12448,7 +12911,8 @@ const YOUTH_SECTIONS = [
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.renren.com/profile.do?id=405221728"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "AIESECMoC；AIESEC 全球机会平台"
           },
           {
             "name": "AIESEC清华大学",
@@ -12478,7 +12942,8 @@ const YOUTH_SECTIONS = [
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.renren.com/353872101"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "aiesecthu（AIESEC清华）"
           },
           {
             "name": "AIESEC 广东外语外贸大学",
@@ -12538,7 +13003,8 @@ const YOUTH_SECTIONS = [
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.renren.com/310468563"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "AIESEC广外"
           },
           {
             "name": "AIESEC北京外 国语大学",
@@ -12578,7 +13044,8 @@ const YOUTH_SECTIONS = [
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://blog.sina.com.cn/u/1956457391"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "BFSU_AIESEC"
           },
           {
             "name": "AIESEC大 连",
@@ -12638,7 +13105,8 @@ const YOUTH_SECTIONS = [
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.renren.com/aiesecdut"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "aiesecdalian"
           },
           {
             "name": "AIESEC深 圳大学",
@@ -12688,7 +13156,8 @@ const YOUTH_SECTIONS = [
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.renren.com/394200052"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "AIESEC 深大"
           },
           {
             "name": "AIESEC上海外国语大学",
@@ -12728,7 +13197,8 @@ const YOUTH_SECTIONS = [
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.renren.com/310526749"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "AIESEC 上外"
           },
           {
             "name": "AIESEC 西南财经大学",
@@ -12778,7 +13248,8 @@ const YOUTH_SECTIONS = [
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.renren.com/257610787"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "aiesec_swufe"
           },
           {
             "name": "AIESEC复旦大学",
@@ -12818,7 +13289,8 @@ const YOUTH_SECTIONS = [
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.renren.com/fduaiesec"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "aiesec_fdu"
           },
           {
             "name": "AIESEC 宁波诺丁汉大学",
@@ -12868,7 +13340,8 @@ const YOUTH_SECTIONS = [
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.renren.com/252566069"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "AIESECUNNC（AIESEC 诺丁汉）"
           },
           {
             "name": "AIESEC南京",
@@ -12948,7 +13421,8 @@ const YOUTH_SECTIONS = [
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.renren.com/njumtech"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "aiesecnanjing"
           },
           {
             "name": "AIESEC青岛",
@@ -12988,7 +13462,8 @@ const YOUTH_SECTIONS = [
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://page.renren.com/600988534"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "aiesecqingdao"
           },
           {
             "name": "AIESEC 华中科技大学",
@@ -13038,7 +13513,8 @@ const YOUTH_SECTIONS = [
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://page.renren.com/600988734"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "AIESEC-HUST"
           },
           {
             "name": "AIESEC浙江 大学",
@@ -13088,7 +13564,8 @@ const YOUTH_SECTIONS = [
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.renren.com/356340872"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "AIESEC浙大"
           },
           {
             "name": "AIESEC郑州大学",
@@ -13128,7 +13605,8 @@ const YOUTH_SECTIONS = [
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.renren.com/350751668"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "aiesec_zzu"
           },
           {
             "name": "AIESEC吉林大学",
@@ -13168,7 +13646,8 @@ const YOUTH_SECTIONS = [
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://page.renren.com/670000132"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "aiesecjlu"
           },
           {
             "name": "AIESEC 上海交通大学",
@@ -13318,7 +13797,8 @@ const YOUTH_SECTIONS = [
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.renren.com/321208758"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "AIESEC TJU"
           },
           {
             "name": "AIESEC澳门大学",
@@ -13358,7 +13838,8 @@ const YOUTH_SECTIONS = [
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://m.facebook.com/aiesecumac?__user=100001816881656"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "AIESEC澳門大學研究生學會國際經濟學商學學生聯合會分会"
           },
           {
             "name": "AIESEC重庆",
@@ -13398,7 +13879,8 @@ const YOUTH_SECTIONS = [
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://page.renren.com/601195965"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "AIESEC_CQ"
           },
           {
             "name": "AIESEC 对外经贸大学",
@@ -13478,7 +13960,8 @@ const YOUTH_SECTIONS = [
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://page.renren.com/601171504"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "AIESEC_PKU"
           },
           {
             "name": "AIESEC 北京交通大学",
@@ -13548,7 +14031,8 @@ const YOUTH_SECTIONS = [
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.renren.com/365659571"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "北交AIESEC"
           },
           {
             "name": "AIESEC 人民大学",
@@ -13598,7 +14082,8 @@ const YOUTH_SECTIONS = [
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.renren.com/profile.do?id=335589219"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "aiesecruc"
           },
           {
             "name": "AIESEC 长沙",
@@ -13648,7 +14133,8 @@ const YOUTH_SECTIONS = [
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://weibo.com/csforum"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "AIESECchangsha"
           },
           {
             "name": "AIESEC厦门大学",
@@ -13678,7 +14164,8 @@ const YOUTH_SECTIONS = [
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.renren.com/247487878"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "AIESEC_XMU"
           },
           {
             "name": "AIESEC西安交通大学",
@@ -13718,7 +14205,8 @@ const YOUTH_SECTIONS = [
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://t.qq.com/AIESECXJTU"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "AIESEC西交"
           },
           {
             "name": "AIESEC华南理工大学",
@@ -13748,7 +14236,8 @@ const YOUTH_SECTIONS = [
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://blog.sina.com.cn/s/blog_961e4e0301012bat.html"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "AIESEC华工"
           },
           {
             "name": "AIESEC中山大学",
@@ -13788,7 +14277,8 @@ const YOUTH_SECTIONS = [
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.renren.com/aiesecsysu"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "AIESEC中山大学分会官微"
           },
           {
             "name": "AIESEC 南开大学",
@@ -13838,7 +14328,8 @@ const YOUTH_SECTIONS = [
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://t.cn/zO4LmLT"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "AIESEC NKU"
           },
           {
             "name": "另参",
@@ -14562,7 +15053,8 @@ const YOUTH_SECTIONS = [
               }
             ],
             "children": [],
-            "groupTag": "地区汇总"
+            "groupTag": "地区汇总",
+            "wechat": "TEDxBeijing"
           },
           {
             "name": "TEDxChengdu(成都）",
@@ -14583,7 +15075,8 @@ const YOUTH_SECTIONS = [
               }
             ],
             "children": [],
-            "groupTag": "地区汇总"
+            "groupTag": "地区汇总",
+            "wechat": "TEDxChengdu"
           },
           {
             "name": "TEDxCanton（广州）",
@@ -14629,7 +15122,8 @@ const YOUTH_SECTIONS = [
               }
             ],
             "children": [],
-            "groupTag": "地区汇总"
+            "groupTag": "地区汇总",
+            "wechat": "TEDxNanjing"
           },
           {
             "name": "TED演讲（香港）",
@@ -14738,7 +15232,8 @@ const YOUTH_SECTIONS = [
               }
             ],
             "children": [],
-            "groupTag": "地区汇总"
+            "groupTag": "地区汇总",
+            "wechat": "TEDxSuzhou"
           },
           {
             "name": "TEDxChongqing（重庆）",
@@ -14780,7 +15275,8 @@ const YOUTH_SECTIONS = [
               }
             ],
             "children": [],
-            "groupTag": "地区汇总"
+            "groupTag": "地区汇总",
+            "wechat": "TEDxShanghai"
           },
           {
             "name": "TEDxFactory798（北京798艺术区）",
@@ -14805,7 +15301,8 @@ const YOUTH_SECTIONS = [
               }
             ],
             "children": [],
-            "groupTag": "城市地标"
+            "groupTag": "城市地标",
+            "wechat": "TEDxFactory798"
           },
           {
             "name": "TEDxFSS（上海创智天地）",
@@ -15138,7 +15635,8 @@ const YOUTH_SECTIONS = [
               }
             ],
             "children": [],
-            "groupTag": "大学汇总"
+            "groupTag": "大学汇总",
+            "wechat": "TEDxHangzhou（TEDx杭州）"
           },
           {
             "name": "TEDxGuangzhou",
@@ -15159,7 +15657,8 @@ const YOUTH_SECTIONS = [
               }
             ],
             "children": [],
-            "groupTag": "大学汇总"
+            "groupTag": "大学汇总",
+            "wechat": "TEDxGZ → Idea Echo（idea_echo）（有（已更名/原团队结束））"
           },
           {
             "name": "TEDxRUC（人大）",
@@ -15474,7 +15973,8 @@ const YOUTH_SECTIONS = [
               }
             ],
             "children": [],
-            "groupTag": "大学汇总"
+            "groupTag": "大学汇总",
+            "wechat": "TEDxHUST"
           },
           {
             "name": "TEDxZUFE（浙财）",
@@ -15830,7 +16330,8 @@ const YOUTH_SECTIONS = [
                 "text": "（JA是全球最大的致力于青少年职业、创业和理财教育的非营利教育机构。JA中国与百余所高校合作，培养大学生的品格、创造力和领导力）"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "JA中国（JAChina）"
           },
           {
             "name": "JABCCC（JA北京高校校园大使委员会）",
@@ -16392,7 +16893,8 @@ const YOUTH_SECTIONS = [
                 "text": "（上海的创客空间Hackerspace - 非盈利：提供让大家实现梦想、寻找快乐和充实自己的交流平台！）"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "新车间（XinCheJian，具体微信号未公开）"
           },
           {
             "name": "OnionCapsule",
@@ -16436,7 +16938,8 @@ const YOUTH_SECTIONS = [
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/bjmakerspace"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "bjmakerspace / bjmaker"
           },
           {
             "name": "柴火创客空间（深圳）",
@@ -16456,7 +16959,8 @@ const YOUTH_SECTIONS = [
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/chaihuomakerspace"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "ChaiHuoMakerSpace"
           }
         ],
         "groups": []
@@ -16662,7 +17166,8 @@ const YOUTH_SECTIONS = [
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/go2eu"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "穷游网（qyer2012）；穷游锦囊（qyerguide）"
           },
           {
             "name": "WildAid（野生救援）",
@@ -16682,7 +17187,8 @@ const YOUTH_SECTIONS = [
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/1960155261"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "野生救援WildAid（wildaid）"
           },
           {
             "name": "讲座控",
@@ -16726,7 +17232,8 @@ const YOUTH_SECTIONS = [
                 "text": "（北京）"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "jiangzuokong（讲座控）"
           },
           {
             "name": "黄油青年会议",
@@ -16746,7 +17253,8 @@ const YOUTH_SECTIONS = [
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.openyouthology.com/Youth_Conference_In_People.aspx"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "青年志Youthology（openyouthology001）（依托）"
           },
           {
             "name": "TopU",
@@ -16945,7 +17453,8 @@ const YOUTH_SECTIONS = [
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.littledonkeyfarm.com/"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "小毛驴市民农园"
           },
           {
             "name": "农民合作组织推广网络",
@@ -16985,7 +17494,8 @@ const YOUTH_SECTIONS = [
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/farmersmarketbj"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "北京有机农夫市集"
           },
           {
             "name": "北京国仁绿色联盟",
@@ -17061,7 +17571,8 @@ const YOUTH_SECTIONS = [
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/1876901775"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "燕山学堂"
           },
           {
             "name": "CMC打工子弟爱心会",
@@ -17101,7 +17612,8 @@ const YOUTH_SECTIONS = [
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/ygclub"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "北京(LEAD)阳光志愿者"
           },
           {
             "name": "大未青年（Big Appetite Network）",
@@ -17195,7 +17707,8 @@ const YOUTH_SECTIONS = [
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/iamablackapple"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "黑苹果青年 / 各高校黑苹果社团号（体系）"
           },
           {
             "name": "蒲公英大学生社会实践",
@@ -17265,7 +17778,8 @@ const YOUTH_SECTIONS = [
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.onewaystreet.cn/"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "单向街书店（onewaystreet2013）；单读（dandureading）；单向空间OWSPACE（onewayclub）"
           },
           {
             "name": "奇遇花园咖啡馆",
@@ -17353,7 +17867,8 @@ const YOUTH_SECTIONS = [
                 "text": "（一个长期持续性的创意项目，旨在支持先锋艺术家，通过科技和互动媒体帮助他们展示其作品和创意灵感。Intel和Vice合作的项目）"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "创想计划（tcpvice / Tcpvice）"
           },
           {
             "name": "尤伦斯当代艺术中心",
@@ -17387,7 +17902,8 @@ const YOUTH_SECTIONS = [
                 "text": "（一座非营利的综合艺术中心，由收藏家尤伦斯夫妇出资建造，2007年11月正式开幕。艺术中心推出包括全球知名和年轻艺术家的展览，致力于打造一个通过教育、研究项目分享当代艺术体验的平台。）"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "UCCA尤伦斯当代艺术中心"
           },
           {
             "name": "NOTCH（艺术节）",
@@ -17441,7 +17957,8 @@ const YOUTH_SECTIONS = [
                 "text": "（leewiART 乐艺 数字图形(CG)艺术社区是数字图形艺术家们作品展示、沟通与成长的中文网络平台）"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "乐艺ArtPage（原 leewiART）"
           },
           {
             "name": "IAC艺术志愿者组织",
@@ -17519,7 +18036,8 @@ const YOUTH_SECTIONS = [
                 "text": "（知名设计社区网站）"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "UCDChina（名称未明确）"
           },
           {
             "name": "InfoQ",
@@ -17543,7 +18061,8 @@ const YOUTH_SECTIONS = [
                 "text": "（时刻关注企业软件开发领域的变化与创新，包括Java、.NET、SOA、敏捷、架构、运维、Ruby等领域）"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "infoqchina"
           },
           {
             "name": "HTML5研究小组",
@@ -17597,7 +18116,8 @@ const YOUTH_SECTIONS = [
                 "text": "（提供权威最新鲜的IT业界新闻，IT技术，科技专题，业界社区，技术社区，极客社区，游戏社区 ！新媒体、新技术、新商业互动交流平台！）"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "TechWeb"
           },
           {
             "name": "南都公益基金会",
@@ -17617,7 +18137,8 @@ const YOUTH_SECTIONS = [
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/naradafoundation"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "narada_foundation"
           },
           {
             "name": "社会企业家",
@@ -17637,7 +18158,8 @@ const YOUTH_SECTIONS = [
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/sfse"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "shehuiqiyejia（社会企业家）"
           },
           {
             "name": "INNOGOOD创益家",
@@ -17695,7 +18217,8 @@ const YOUTH_SECTIONS = [
                 "text": "（组织能力建设和组织评估专家）"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "倍能中心订阅号；北京倍能支持平台服务号"
           },
           {
             "name": "师大壹基金公益研究院",
@@ -17735,7 +18258,8 @@ const YOUTH_SECTIONS = [
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/imaginecup"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "微软学生汇（发布微软创新杯内容）（依托）"
           },
           {
             "name": "北京创业周末",
@@ -17779,7 +18303,8 @@ const YOUTH_SECTIONS = [
                 "text": "（创投俱乐部）"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "车库咖啡订阅号及各地方号"
           },
           {
             "name": "Tech2IPO",
@@ -17881,7 +18406,8 @@ const YOUTH_SECTIONS = [
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/chinadialogue"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "中外对话（具体微信号未公开）"
           },
           {
             "name": "大学生周刊",
@@ -17921,7 +18447,8 @@ const YOUTH_SECTIONS = [
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/univs"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "中国大学生在线"
           },
           {
             "name": "大学生励志网",
@@ -18041,7 +18568,8 @@ const YOUTH_SECTIONS = [
                 "text": "（青年远征）"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "Raleighcn / 雷励公益"
           },
           {
             "name": "休学辞职去旅行",
@@ -18061,7 +18589,8 @@ const YOUTH_SECTIONS = [
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/youth26"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "wx_youth26"
           },
           {
             "name": "我可比",
@@ -18125,7 +18654,8 @@ const YOUTH_SECTIONS = [
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/eweekchina"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "全球创业周 / 创业基金会"
           },
           {
             "name": "上海交通大学俱乐部",
@@ -18185,7 +18715,8 @@ const YOUTH_SECTIONS = [
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/yjsqzw"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "yingjiesheng / 应届生求职网"
           }
         ],
         "groups": []
@@ -18289,7 +18820,8 @@ const YOUTH_SECTIONS = [
                 "text": "（BottleDream是一个关注梦想者、社会创新、公益创新、社会化设计的网站。我们乐于传播正面能量，与大家一起勇敢地打开梦想的瓶子！）"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "BottleDream"
           },
           {
             "name": "珠三角技术沙龙",
@@ -18309,7 +18841,8 @@ const YOUTH_SECTIONS = [
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/techparty"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "techparty / TechParty"
           },
           {
             "name": "Wiser-U中国",
@@ -18367,7 +18900,8 @@ const YOUTH_SECTIONS = [
                 "text": "（中国内地首个一人一故事剧团，致力推广应用戏剧及以艺术方式参与社会服务及社会发展的公益团体。通过“一人一故事”、“论坛剧场”等形式进行服务。）"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "gzmmjt"
           },
           {
             "name": "拜客广州",
@@ -18401,7 +18935,8 @@ const YOUTH_SECTIONS = [
                 "text": "（拜客·广州是一个草根环保组织，关注自行车出行环境,也关注社区变化和城市发展。爱拜客，爱广州，与你一起，为广州加油！）"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "bikegz / 拜客绿色出行"
           },
           {
             "name": "粤拍粤掂工作室",
@@ -18567,7 +19102,8 @@ const YOUTH_SECTIONS = [
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/scauhometown"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "华农红满堂"
           },
           {
             "name": "华工烟水亭",
@@ -18753,7 +19289,8 @@ const YOUTH_SECTIONS = [
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/swufejob"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "西财就业（swufe_xcjy）/ 西财校招（swufejyzx）"
           },
           {
             "name": "职场起跑线（西南财大）",
@@ -18821,7 +19358,8 @@ const YOUTH_SECTIONS = [
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/xjtucareer"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "西安交大就业创业"
           }
         ],
         "groups": []
@@ -19025,7 +19563,8 @@ const YOUTH_SECTIONS = [
                 "text": "（激活创新思维，传播开源文化）"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "矽递科技SeeedStudio / seeedstudio"
           },
           {
             "name": "积木分享（长沙）",
@@ -19285,7 +19824,8 @@ const YOUTH_SECTIONS = [
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.businesschina.org.sg/"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "通商中国 / BusinessChinaSG"
           },
           {
             "name": "eYeka",
@@ -19441,7 +19981,8 @@ const YOUTH_SECTIONS = [
                 "archiveUrl": "https://web.archive.org/web/20190613153511/http://www.weibo.com/mittechnologyreview"
               }
             ],
-            "children": []
+            "children": [],
+            "wechat": "麻省理工科技评论 / DeepTech深科技（有（已更名））"
           },
           {
             "name": "MoneyThink",

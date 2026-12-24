@@ -23,6 +23,7 @@ function getSearchableText(item) {
     item.mediaType || '',
     item.platform || '',
     item.lang || '',
+    item.wechat || '',
     ...(item.secondaryTags || []),
     ...(item.tags || [])
   ];
@@ -136,6 +137,9 @@ function renderItemBadges(item) {
   (item.secondaryTags || []).forEach(st => {
     badges.push(`<span class="inline-block text-[10px] px-1.5 py-0.5 rounded bg-slate-100 text-slate-600 border border-slate-200 ml-1.5 align-middle">${escapeHtml(st)}</span>`);
   });
+  if (item.wechat) {
+    badges.push(`<span class="inline-block text-[10px] px-1.5 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200 ml-1.5 align-middle">💬 公众号：${escapeHtml(item.wechat)}</span>`);
+  }
   return badges.join('');
 }
 
@@ -147,7 +151,19 @@ function renderPlatformBadge(platform) {
 function isExpiredLink(url, text) {
   const u = String(url || '').toLowerCase();
   const t = String(text || '');
-  return u.includes('renren.com') || t.includes('人人');
+  return (
+    u.includes('renren.com') ||
+    u.includes('blog.sina.com.cn') ||
+    u.includes('hi.baidu.com') ||
+    u.includes('blog.sohu.com') ||
+    u.includes('blog.163.com') ||
+    u.includes('blogbus.com') ||
+    u.includes('t.qq.com') ||
+    u.includes('t.sina.com.cn') ||
+    u.includes('blog.iiris.cn') ||
+    u.includes('blog.innogood.com') ||
+    t.includes('人人')
+  );
 }
 
 function renderLinkHtml(label, url, archiveUrl) {
@@ -156,7 +172,10 @@ function renderLinkHtml(label, url, archiveUrl) {
   const isSimpleEdu = targetUrl.includes('simple-education.org');
   const finalHref = isSimpleEdu && archiveUrl ? archiveUrl : targetUrl;
   if (isExpiredLink(targetUrl, label)) {
-    return `<a href="${escapeHtml(finalHref)}" target="_blank" rel="noopener noreferrer" class="text-[var(--muted-foreground)] line-through decoration-rose-400/70 hover:text-rose-600" title="人人网已失效">${escapeHtml(label)}</a><span class="inline-block text-[10px] px-1 py-0 rounded bg-rose-50 text-rose-600 border border-rose-200 ml-1 align-middle">失效</span>`;
+    const tip = (targetUrl.toLowerCase().includes('renren.com') || label.includes('人人'))
+      ? '人人网已停运失效（保留历史线索）'
+      : '早期博客/微博平台已失效（保留历史线索）';
+    return `<a href="${escapeHtml(finalHref)}" target="_blank" rel="noopener noreferrer" class="text-[var(--muted-foreground)] line-through decoration-rose-400/70 hover:text-rose-600" title="${tip}">${escapeHtml(label)}</a><span class="inline-block text-[10px] px-1 py-0 rounded bg-rose-50 text-rose-600 border border-rose-200 ml-1 align-middle">失效</span>`;
   }
   return `<a href="${escapeHtml(finalHref)}" target="_blank" rel="noopener noreferrer" class="wiki-link">${escapeHtml(label)}</a>`;
 }
