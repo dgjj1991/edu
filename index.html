@@ -179,12 +179,23 @@
 
     <!-- 页脚 -->
     <footer class="panel mt-6 mb-2">
-      <div class="panel-body flex flex-wrap items-center justify-between gap-3 text-xs text-[var(--muted-foreground)]">
-        <div class="flex flex-wrap items-center gap-4">
-          <a href="https://yihuoren.junjie.live" class="text-[#49a5de] hover:underline font-medium">← 回到一伙人社区</a>
-          <span>灵感和部分数据来源｜未来教育家工作坊</span>
+      <div class="panel-body space-y-2.5 text-xs text-[var(--muted-foreground)]">
+        <div class="flex flex-wrap items-center gap-2 pb-2 border-b border-dashed border-[var(--border)]">
+          <span class="font-semibold text-[var(--foreground)]">🔗 友情链接：</span>
+          <a
+            href="https://resource-mapping.ginkgofoundation.org/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="px-2 py-0.5 rounded border border-[var(--border)] bg-[var(--background)] text-[#1d6fa5] hover:border-[#49a5de] hover:text-[#49a5de] no-underline"
+          >银杏基金会 · 公益人才行业支持体系图谱 ↗</a>
         </div>
-        <button onclick="window.scrollTo({top:0,behavior:'smooth'})" class="text-[#49a5de] hover:underline">↑ 回到顶部</button>
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div class="flex flex-wrap items-center gap-4">
+            <a href="https://yihuoren.junjie.live" class="text-[#49a5de] hover:underline font-medium">← 回到一伙人社区</a>
+            <span>灵感和部分数据来源｜未来教育家工作坊</span>
+          </div>
+          <button onclick="window.scrollTo({top:0,behavior:'smooth'})" class="text-[#49a5de] hover:underline cursor-pointer">↑ 回到顶部</button>
+        </div>
       </div>
     </footer>
 
