@@ -174,7 +174,6 @@ const MATERIAL_SECTIONS = [
     "library": "material",
     "title": "重要指南与研究报告索引",
     "customNum": "",
-    "isStar": false,
     "partGroup": null,
     "partGroupDesc": "",
     "intro": [
@@ -261,7 +260,6 @@ const MATERIAL_SECTIONS = [
     "library": "material",
     "title": "早期大脑与感知觉发育",
     "customNum": "1",
-    "isStar": false,
     "partGroup": "第一组：生理健康发展基础（1–4）",
     "partGroupDesc": "",
     "intro": [
@@ -904,7 +902,6 @@ const MATERIAL_SECTIONS = [
     "library": "material",
     "title": "营养与体格发展",
     "customNum": "2",
-    "isStar": false,
     "partGroup": "第一组：生理健康发展基础（1–4）",
     "partGroupDesc": "",
     "intro": [
@@ -1015,7 +1012,6 @@ const MATERIAL_SECTIONS = [
     "library": "material",
     "title": "生命教育",
     "customNum": "3",
-    "isStar": false,
     "partGroup": "第一组：生理健康发展基础（1–4）",
     "partGroupDesc": "",
     "intro": [
@@ -1474,7 +1470,6 @@ const MATERIAL_SECTIONS = [
     "library": "material",
     "title": "动手与劳动",
     "customNum": "4",
-    "isStar": false,
     "partGroup": "第一组：生理健康发展基础（1–4）",
     "partGroupDesc": "",
     "intro": [
@@ -1673,7 +1668,6 @@ const MATERIAL_SECTIONS = [
     "library": "material",
     "title": "乐学善学",
     "customNum": "5",
-    "isStar": false,
     "partGroup": "第二组：教育过程的能力塑形（5–8）",
     "partGroupDesc": "",
     "intro": [
@@ -1814,7 +1808,6 @@ const MATERIAL_SECTIONS = [
     "library": "material",
     "title": "基础课程",
     "customNum": "6",
-    "isStar": false,
     "partGroup": "第二组：教育过程的能力塑形（5–8）",
     "partGroupDesc": "",
     "intro": [
@@ -1951,7 +1944,6 @@ const MATERIAL_SECTIONS = [
     "library": "material",
     "title": "人文素养",
     "customNum": "7",
-    "isStar": false,
     "partGroup": "第二组：教育过程的能力塑形（5–8）",
     "partGroupDesc": "",
     "intro": [
@@ -2156,7 +2148,6 @@ const MATERIAL_SECTIONS = [
     "library": "material",
     "title": "语言能力",
     "customNum": "8",
-    "isStar": true,
     "partGroup": "第二组：教育过程的能力塑形（5–8）",
     "partGroupDesc": "",
     "intro": [
@@ -2391,7 +2382,6 @@ const MATERIAL_SECTIONS = [
     "library": "material",
     "title": "自我认知",
     "customNum": "9",
-    "isStar": false,
     "partGroup": "第三组：面向未来的教育（9–14）",
     "partGroupDesc": "",
     "intro": [
@@ -2540,7 +2530,6 @@ const MATERIAL_SECTIONS = [
     "library": "material",
     "title": "社会情感",
     "customNum": "10",
-    "isStar": true,
     "partGroup": "第三组：面向未来的教育（9–14）",
     "partGroupDesc": "",
     "intro": [
@@ -2839,7 +2828,6 @@ const MATERIAL_SECTIONS = [
     "library": "material",
     "title": "信息获取与认知",
     "customNum": "11",
-    "isStar": false,
     "partGroup": "第三组：面向未来的教育（9–14）",
     "partGroupDesc": "",
     "intro": [
@@ -2958,7 +2946,6 @@ const MATERIAL_SECTIONS = [
     "library": "material",
     "title": "解决问题能力",
     "customNum": "12",
-    "isStar": true,
     "partGroup": "第三组：面向未来的教育（9–14）",
     "partGroupDesc": "",
     "intro": [
@@ -3053,7 +3040,6 @@ const MATERIAL_SECTIONS = [
     "library": "material",
     "title": "爱国意识",
     "customNum": "13",
-    "isStar": false,
     "partGroup": "第三组：面向未来的教育（9–14）",
     "partGroupDesc": "",
     "intro": [
@@ -3143,7 +3129,6 @@ const MATERIAL_SECTIONS = [
     "library": "material",
     "title": "国际理解",
     "customNum": "14",
-    "isStar": false,
     "partGroup": "第三组：面向未来的教育（9–14）",
     "partGroupDesc": "",
     "intro": [
@@ -3247,7 +3232,6 @@ const MATERIAL_SECTIONS = [
     "library": "material",
     "title": "家庭与亲子陪伴",
     "customNum": "",
-    "isStar": false,
     "partGroup": "面向家长",
     "partGroupDesc": "教育在家庭：亲子关系模式、儿童心理发展参考、家庭沟通与亲子互动游戏。",
     "intro": [],
@@ -3372,7 +3356,6 @@ const MATERIAL_SECTIONS = [
     "library": "material",
     "title": "教师成长与课堂实践",
     "customNum": "",
-    "isStar": false,
     "partGroup": "面向教师",
     "partGroupDesc": "学习在学校：课堂观察、教学方法、班级管理、教师工作坊与故事/戏剧/美感赋能。",
     "intro": [],
@@ -3769,7 +3752,6 @@ const MATERIAL_SECTIONS = [
     "library": "material",
     "title": "商业与社会支持教育",
     "customNum": "",
-    "isStar": false,
     "partGroup": "面向社会",
     "partGroupDesc": "商业与社会力量支持教育：企业社会责任（CSR）、商业向善实践、教育公益合作平台与跨界社会支持网络。",
     "intro": [
@@ -3856,7 +3838,6 @@ const MATERIAL_SECTIONS = [
     "library": "material",
     "title": "教育视野与教改记录",
     "customNum": "",
-    "isStar": false,
     "partGroup": "教育视野与方法工具",
     "partGroupDesc": "独立板块：跳出具体课堂与家庭之外，提供打开教育视野的教改记录、纪录片与影单，以及营会组织与团队效率工具。",
     "intro": [
@@ -4085,7 +4066,6 @@ const MATERIAL_SECTIONS = [
     "library": "material",
     "title": "营会组织与通用工具",
     "customNum": "",
-    "isStar": false,
     "partGroup": "教育视野与方法工具",
     "partGroupDesc": "独立板块：跳出具体课堂与家庭之外，提供打开教育视野的教改记录、纪录片与影单，以及营会组织与团队效率工具。",
     "intro": [
@@ -4217,7 +4197,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "21世纪教育研究院（\"教育公平\"倡导，民办教育政策研究与谏言，杨东平创办）⚠️ 据 2026 线索：2025.4 因\"未经登记擅自以民非名义活动\"被北京市民政部门取缔，\"二十一世纪教育研究院\"名义仍以其他形态活动，法律主体待核实",
         "segments": [
           {
@@ -4240,7 +4219,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "《立场-教育对话》（电子杂志，观点与资讯）",
         "segments": [
           {
@@ -4266,7 +4244,6 @@ const NGO_SECTIONS = [
         "archiveUrl": "https://web.archive.org/web/20240616053520/http://fanyi.edu2do.com/",
         "status": "archived",
         "isNew": false,
-        "isStar": false,
         "rawText": "益学会（教育中文翻译、资讯，已挂）",
         "segments": [
           {
@@ -4288,7 +4265,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "科学松鼠会 ｜ 果壳网（另类科普、科学传播）",
         "segments": [
           {
@@ -4321,7 +4297,6 @@ const NGO_SECTIONS = [
         "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.bjep.org.cn/",
         "status": "archived",
         "isNew": false,
-        "isStar": false,
         "rawText": "达尔问自然求知社（挂）",
         "segments": [
           {
@@ -4343,7 +4318,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "中文网志年会·教育圆桌（多元对话平台）",
         "segments": [
           {
@@ -4365,7 +4339,6 @@ const NGO_SECTIONS = [
         "archiveUrl": "https://web.archive.org/web/20240616053520/http://simple-education.org/",
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "新阅读实验室（研究和倡导）",
         "segments": [
           {
@@ -4387,7 +4360,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "教育在线论坛（新教育实验）",
         "segments": [
           {
@@ -4410,7 +4382,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "中国教育三十人论坛：2014 成立，跨界教育智库，已办至第十三届（2025 主题\"人工智能与教育变革\"），指导\"炬光\"教育公益奖。 ｜ 论坛搜狐主页",
         "segments": [
           {
@@ -4433,7 +4404,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "善达网：公益媒体/传播平台，2025 发起\"炬光\"教育公益奖。 ｜ 官网",
         "segments": [
           {
@@ -4456,7 +4426,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "中国教育公益组织双年会：西部阳光 + 21世纪教育研究院发起，每两年一届；第五届 2018 杭州 → 第六届 2020 线上 → 第七届 2023 长沙 → 第八届 2026 郑州。历届议程是挖机构的金矿。",
         "segments": [
           {
@@ -4473,7 +4442,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "深圳国际公益学院、北师大中国教育创新研究院、东北师大中国农村教育发展研究院、现代教育研究院（储朝晖） ｜ 官网 ｜ 官网 ｜ 研究平台 ｜ 同名微信公众号（入口待补）",
         "segments": [
           {
@@ -4539,7 +4507,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "中国滋根乡村教育与发展促进会 ｜ 滋根基金会（爱的书库，班级阅读）",
         "segments": [
           {
@@ -4573,7 +4540,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "乡村教育促进会（OCEF）（图书室和阅读项目，综合实践课，乡村少儿文化研究）",
         "segments": [
           {
@@ -4597,7 +4563,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "海外中国教育基金会（RCEF）（图书馆，教师项目）",
         "segments": [
           {
@@ -4621,7 +4586,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "青树教育基金会（图书馆）",
         "segments": [
           {
@@ -4644,7 +4608,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "微笑图书室",
         "segments": [
           {
@@ -4664,7 +4627,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "梦想行动（图书室，海外志愿者网络）",
         "segments": [
           {
@@ -4688,7 +4650,6 @@ const NGO_SECTIONS = [
         "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.xctsg.org/",
         "status": "archived",
         "isNew": false,
-        "isStar": false,
         "rawText": "立人乡村图书馆 ｜ 李英强的立人教育札记（图书室，公民教育）",
         "segments": [
           {
@@ -4721,7 +4682,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "爱心传递慈善基金会（PLP）·蒲公英图书馆（图书馆，儿童绘本，海外志愿者网络）",
         "segments": [
           {
@@ -4745,7 +4705,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "健华图书馆（图书馆，海外捐助网络）",
         "segments": [
           {
@@ -4768,7 +4727,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "西雅图明日中华教育基金会（乡村图书馆，教师培训，校舍援建）",
         "segments": [
           {
@@ -4791,7 +4749,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "格桑花西部助学（图书室，一对一资助平台）",
         "segments": [
           {
@@ -4815,7 +4772,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "启明书社",
         "segments": [
           {
@@ -4835,7 +4791,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "真爱梦想基金会（图书室，梦想课）",
         "segments": [
           {
@@ -4859,7 +4814,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "麦田计划（图书馆，庞大的志愿者网络）",
         "segments": [
           {
@@ -4883,7 +4837,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "乐助会（乐助图书室）",
         "segments": [
           {
@@ -4907,7 +4860,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "广州小蜜蜂文化传播中心（小蜜蜂图书馆、爱心中国行计划/支教、青年成长计划）",
         "segments": [
           {
@@ -4931,7 +4883,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": true,
         "rawText": "担当者行动（班级图书角，科学盒子课程，橡果书院）",
         "segments": [
           {
@@ -4955,7 +4906,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "纯山教育基金会（乡村图书馆，大学生资助）",
         "segments": [
           {
@@ -4979,7 +4929,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "华益助弱服务中心（图书室，自主管理）",
         "segments": [
           {
@@ -5002,7 +4951,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "农家女文化发展中心（农家女书社）",
         "segments": [
           {
@@ -5025,7 +4973,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": true,
         "rawText": "北京桂馨慈善基金会（乡村图书室，乡村科学课教师培训，桂馨之桥奖学金）",
         "segments": [
           {
@@ -5049,7 +4996,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "一书一时代（支持中国和越南的图书馆项目）",
         "segments": [
           {
@@ -5072,7 +5018,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "棒棒糖儿童阅读导航",
         "segments": [
           {
@@ -5091,7 +5036,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "天下溪教育文化发展中心（公益图书采购、乡土教材开发）",
         "segments": [
           {
@@ -5114,7 +5058,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "快乐阅读咨询（建馆咨询，地方助学委员会）",
         "segments": [
           {
@@ -5137,7 +5080,6 @@ const NGO_SECTIONS = [
         "archiveUrl": "https://web.archive.org/web/20240616053520/http://1kgbook.org/",
         "status": "archived",
         "isNew": false,
-        "isStar": false,
         "rawText": "一公斤捐书网（图书管理软件，已挂起）",
         "segments": [
           {
@@ -5161,7 +5103,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": true,
         "rawText": "多背一公斤 ｜ 爱聚 ｜ 盒子工厂（乡村学校信息平台，一公斤盒子）",
         "segments": [
           {
@@ -5205,7 +5146,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "我们的自由天空（支教，图书室）",
         "segments": [
           {
@@ -5229,7 +5169,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "贵州人公益行动网络（支教，图书室，助学）",
         "segments": [
           {
@@ -5252,7 +5191,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "守望志愿团体（ToHope 奖学金，一对一资助，课外书计划）",
         "segments": [
           {
@@ -5275,7 +5213,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "壹个村小（一对一资助、图书室、支教）",
         "segments": [
           {
@@ -5299,7 +5236,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": true,
         "rawText": "满天星青少年公益发展中心：星囊阅读包、县域儿童阅读推广联盟、分级阅读课程；\"阅同行计划\"发起方；2024 取得公募资质。starscn.org ｜ 官网",
         "segments": [
           {
@@ -5323,7 +5259,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "上海多阅公益（多阅阅读桥）：书香城市、苗苗阅读、远程阅读课；服务云南等地 30 校 4.1 万儿童。 ｜ 官网",
         "segments": [
           {
@@ -5347,7 +5282,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "成都书语公益（书语小屋）：社区儿童阅读空间，居民志愿运营，好公益平台。",
         "segments": [
           {
@@ -5365,7 +5299,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "亲近母语公益（星星点灯书香校园）、远川教育阅读研究院 ｜ 机构介绍",
         "segments": [
           {
@@ -5389,7 +5322,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "浙江三门有为图书馆：社区图书馆。",
         "segments": [
           {
@@ -5407,7 +5339,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": true,
         "rawText": "是光四季诗歌（大山里的小诗人）：以现代诗歌做乡村儿童情感表达；覆盖 30 省、4000+ 教师、22 万+ 学生。 ｜ 官网",
         "segments": [
           {
@@ -5431,7 +5362,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": true,
         "rawText": "上海晨光公益基金会（美时美课）：标准化视频教案 + 课程包、\"心理+美育\"；覆盖 1076 所乡村小学。 ｜ 官网 ｜ 美时美课",
         "segments": [
           {
@@ -5465,7 +5395,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": true,
         "rawText": "田字格公益：肖诗坚创办；乡土人本教育、\"吾乡吾土\"丛书、\"1+5\"课程。 ｜ 官网",
         "segments": [
           {
@@ -5489,7 +5418,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "向荣公益基金会：\"乡土育未来\"、\"云上的诗田\"乡村诗教；2023 十大华夏公益项目。 ｜ 官网",
         "segments": [
           {
@@ -5513,7 +5441,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "简基金（乡村合唱美育）、浙江传爱公益基金会（艺术疗愈）、西安小葵花乡村儿童戏剧公益行 ｜ 官网",
         "segments": [
           {
@@ -5537,7 +5464,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "善淘 Buy42\"大问题小公民\"：慈善通识教育课程。 ｜ 微信公众号（入口待补）",
         "segments": [
           {
@@ -5554,7 +5480,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "*附：数字阅读导航*（百道网，商业公司）",
         "segments": [
           {
@@ -5601,7 +5526,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "乡村教育促进会（OCEF）（关注课程和教学方法及乡村少儿文化研究）",
         "segments": [
           {
@@ -5625,7 +5549,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "西雅图明日中华教育基金会（教师培训）",
         "segments": [
           {
@@ -5648,7 +5571,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "担当者行动（橡果书院——阅读指导师成长平台）",
         "segments": [
           {
@@ -5672,7 +5594,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": true,
         "rawText": "北京桂馨慈善基金会（乡村科学课教师培训）",
         "segments": [
           {
@@ -5696,7 +5617,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "活知识立群社（四川灾区教师培训）",
         "segments": [
           {
@@ -5719,7 +5639,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "北京泓德中育文化发展中心（西部少数民族地区教师培训）",
         "segments": [
           {
@@ -5742,7 +5661,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "崔永元公益基金（乡村教师培训）",
         "segments": [
           {
@@ -5765,7 +5683,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "为中国而教（支教，平民教育，教师发展）",
         "segments": [
           {
@@ -5789,7 +5706,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "社区参与行动服务中心（议事规则与参与式培训）",
         "segments": [
           {
@@ -5813,7 +5729,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "罗伯特议事规则（参与式培训）",
         "segments": [
           {
@@ -5837,7 +5752,6 @@ const NGO_SECTIONS = [
         "archiveUrl": "https://web.archive.org/web/20240616053520/http://simple-education.org/w/%E9%A6%96%E9%A1%B5",
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "未来教育家工作坊",
         "segments": [
           {
@@ -5856,7 +5770,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": true,
         "rawText": "青椒计划：友成企业家乡村发展基金会 + 北师大 2017 发起，一年制线上陪伴成长，重点特岗教师，已办至第十届。 ｜ 北师大项目页 ｜ 友成项目介绍",
         "segments": [
           {
@@ -5889,7 +5802,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "强师在线（高师基础教育支持乡村振兴平台）：北师大\"强师工程\"线上举措，2022 上线，40 余所高师院校共建。 ｜ 北师大介绍",
         "segments": [
           {
@@ -5912,7 +5824,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "希沃教师数字化能力提升项目：教育部教师工作司 + 中国教育发展基金会 + 视源股份；中华慈善奖。 ｜ 项目介绍",
         "segments": [
           {
@@ -5936,7 +5847,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "中国教师发展基金会（县中头雁、星星计划、未来教师 AI 素养） ｜ 官网",
         "segments": [
           {
@@ -5960,7 +5870,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": true,
         "rawText": "流浪教研（流浪花卷）：社群、非注册机构；发起人蓝晋；\"教研走在真实教学现场\"；产出教育九问、特刊《花卷》、2050 青少年导览计划、教育 AI 黑客松、城市课程地图。",
         "segments": [
           {
@@ -5978,7 +5887,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": true,
         "rawText": "九坤科学启航：中国乡村发展基金会 + 九坤公益基金会 2023 发起；科创空间 + 科学课程 + 教师赋能；惠及 9 省 11 县 100 校。",
         "segments": [
           {
@@ -5996,7 +5904,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "青少年科技素养提升计划（下一代教育基金会 × 中国平安）、雪域科教·点亮未来（西藏发展公益基金会）",
         "segments": [
           {
@@ -6014,7 +5921,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "启智未来学堂（北京快手公益基金会 2023）、乡村学堂《AI 第一课》（广发希望慈善基金 × 青基会）、\"梦想未来\"（中国儿童少年基金会 × 联想 2022）、无界方舟（港科大上海中心等）、智能星火（中关村智能科技发展促进会等）",
         "segments": [
           {
@@ -6032,7 +5938,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "趋势：均为 2022 后新项目，\"从建教室转向育师资\"，多由企业基金会 + 官方基金会主导。",
         "segments": [
           {
@@ -6049,7 +5954,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "教育大发现 ｜ 鸢尾花项目 ｜ 惟存教育（网络教研老牌）",
         "segments": [
           {
@@ -6092,7 +5996,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "桂馨\"毛毛虫阅读共同体\"、担当者\"橡果书院\"、慢学校（安猪/余志海）",
         "segments": [
           {
@@ -6130,7 +6033,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "梦想行动（图书室，海外志愿者网络）",
         "segments": [
           {
@@ -6154,7 +6056,6 @@ const NGO_SECTIONS = [
         "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.xctsg.org/",
         "status": "archived",
         "isNew": false,
-        "isStar": false,
         "rawText": "立人乡村图书馆",
         "segments": [
           {
@@ -6173,7 +6074,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "蒲公英图书馆（海外志愿者网络）",
         "segments": [
           {
@@ -6197,7 +6097,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "健华图书馆（海外捐助网络）",
         "segments": [
           {
@@ -6220,7 +6119,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "麦田计划（庞大的志愿者网络）",
         "segments": [
           {
@@ -6244,7 +6142,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "广州小蜜蜂文化传播中心（爱心中国行计划/支教）",
         "segments": [
           {
@@ -6268,7 +6165,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "纯山教育基金会（大学生资助）",
         "segments": [
           {
@@ -6292,7 +6188,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "我们的自由天空（支教）",
         "segments": [
           {
@@ -6316,7 +6211,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "北京益微青年公益发展中心（支教组织培训）",
         "segments": [
           {
@@ -6340,7 +6234,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "PEER 毅恒挚友（支教，新型教育）",
         "segments": [
           {
@@ -6364,7 +6257,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "为中国而教（支教，平民教育）",
         "segments": [
           {
@@ -6388,7 +6280,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "美丽中国（支教，转型教育赋能）",
         "segments": [
           {
@@ -6412,7 +6303,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "灯塔计划（短期支教，夏令营课程）",
         "segments": [
           {
@@ -6436,7 +6326,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "贵州人公益行动网络（支教，助学）",
         "segments": [
           {
@@ -6459,7 +6348,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "另一个美丽的世界（外教接力课，一对一助学，夏令营）",
         "segments": [
           {
@@ -6482,7 +6370,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "传递童年教育促进会（大学生支教，网络教室）",
         "segments": [
           {
@@ -6506,7 +6393,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "希望之光",
         "segments": [
           {
@@ -6526,7 +6412,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "心守家园",
         "segments": [
           {
@@ -6546,7 +6431,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "守望志愿团体（一对一资助）",
         "segments": [
           {
@@ -6569,7 +6453,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "百溪助学网（一对一资助、团体认捐，助教金）",
         "segments": [
           {
@@ -6593,7 +6476,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "华中师大·圣兵爱心社（大学生送报、义卖、废品回收和联合资助）",
         "segments": [
           {
@@ -6617,7 +6499,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "壹个村小（一对一资助，支教）",
         "segments": [
           {
@@ -6641,7 +6522,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "北京美新路公益基金会（大朋友项目）",
         "segments": [
           {
@@ -6665,7 +6545,6 @@ const NGO_SECTIONS = [
         "archiveUrl": "https://web.archive.org/web/20240616053520/http://simple-education.org/w/Supporting_Education",
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "另参大学生支教",
         "segments": [
           {
@@ -6688,7 +6567,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "中国大学生知行促进计划·云支教：2018 设\"云支教助学计划\"，覆盖 1400+ 高校。 ｜ 云支教项目",
         "segments": [
           {
@@ -6712,7 +6590,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "童年一课（北京童年一课助学发展中心）：2018 注册；双师直播素质课\"云教室\"，服务乡村儿童 10 万+、授课 13.6 万节、志愿者 1.5 万+。",
         "segments": [
           {
@@ -6730,7 +6607,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "山育未来（尚思行发起，云南红河）、吾辈青年计划（云南青年志愿者） ｜ 微信公众号（入口待补）",
         "segments": [
           {
@@ -6747,7 +6623,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "中华支教与助学信息网（CTA）",
         "segments": [
           {
@@ -6765,7 +6640,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "由我教育 WoW Education：服务式学习，2011 起。",
         "segments": [
           {
@@ -6782,7 +6656,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "有爱有未来企业志愿行动、CSR 中国教育联盟 ｜ 官网 ｜ 官网",
         "segments": [
           {
@@ -6826,7 +6699,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "北京光爱学校（流浪孤残贫困失学儿童，免费寄宿制，心理艺术文化素质教育）",
         "segments": [
           {
@@ -6849,7 +6721,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "青海吉美坚赞福利学校（为牧童和年轻僧人提供特色教育，4 年小学 + 2 年初中）",
         "segments": [
           {
@@ -6871,7 +6742,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "富平学校（家政）",
         "segments": [
           {
@@ -6894,7 +6764,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "百年职校",
         "segments": [
           {
@@ -6913,7 +6782,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "浙江省义乌工商职业技术学院（\"淘宝大学\"）| 知乎讨论",
         "segments": [
           {
@@ -6942,7 +6810,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "工人大学 ｜ 机构介绍",
         "segments": [
           {
@@ -6964,7 +6831,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "国华纪念中学（碧桂园创办，面向全国招收品学兼优的贫困学生，免费）",
         "segments": [
           {
@@ -6987,7 +6853,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "南科大 ｜ 凤凰网专题",
         "segments": [
           {
@@ -7016,7 +6881,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "archived",
         "isNew": false,
-        "isStar": false,
         "rawText": "工友之家（同心学校）、打工之友/打工子弟学校 、科蚪实务学堂（打工子弟职业教育探索，欧阳艳琴等）、千乡万才工程（职业中学，电脑课） ｜ 微信公众号（入口待补；联劝记录显示项目已结束）",
         "segments": [
           {
@@ -7033,7 +6897,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "田字格兴隆实验小学（贵州正安）：接手公办村小做教改，未来村小/乡土人本。 ｜ 学校介绍",
         "segments": [
           {
@@ -7056,7 +6919,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "南明教育晨山学校（安徽休宁）",
         "segments": [
           {
@@ -7073,7 +6935,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "金龙鱼烹饪班：金龙鱼慈善公益基金会 × 中国烹协，2016 起，职业教育，累计帮扶乡村少年 970 名。 ｜ 项目介绍",
         "segments": [
           {
@@ -7116,7 +6977,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "北京乐朗乐读教育培训中心（读写困难）",
         "segments": [
           {
@@ -7140,7 +7000,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": true,
         "rawText": "北京星星雨教育研究所（孤独症、自闭症，创办于 1993 年，田惠萍；国内首家孤独症服务机构；电影《海洋天堂》原型）",
         "segments": [
           {
@@ -7164,7 +7023,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "北京市盲人学校（建于 1874 年，北京市唯一一所盲人学校）",
         "segments": [
           {
@@ -7187,7 +7045,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "西藏盲童学校 ｜ 豆瓣小组（萨布瑞亚和保罗 1999 年创办，拉萨唯一一所盲童学校）",
         "segments": [
           {
@@ -7220,7 +7077,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "中国金钥匙视障教育研究中心（全纳教育）",
         "segments": [
           {
@@ -7243,7 +7099,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "北京培奇全纳教育（早教专家王书荃）",
         "segments": [
           {
@@ -7266,7 +7121,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "心盟孤独症儿童关爱网络：星星雨 2005 发起，2022 达 313 家机构。",
         "segments": [
           {
@@ -7283,7 +7137,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": true,
         "rawText": "融合中国 / 北京市晓更助残基金会：家长组织培育计划，支持家长组织近 350 家、政策提案 125 个。",
         "segments": [
           {
@@ -7301,7 +7154,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "融爱融乐（海淀区心智障碍者家庭支持中心）：展心计划（16–25 岁心智障碍青年融合就业）。",
         "segments": [
           {
@@ -7319,7 +7171,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": true,
         "rawText": "中国残疾人福利基金会 （另见附录 B 基金会）：助学/助听/我送盲童一本书/孤独症社区支持；国家级孤独症儿童（南方）康复基地（海口）。",
         "segments": [
           {
@@ -7337,7 +7188,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "北京光爱学校（流浪孤残贫困失学儿童）",
         "segments": [
           {
@@ -7361,7 +7211,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "丽江人子生活馆（流浪儿童，成人伴读）",
         "segments": [
           {
@@ -7384,7 +7233,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "半边天基金会（孤儿院，春晖承办）",
         "segments": [
           {
@@ -7407,7 +7255,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "太阳村（服刑人员子女教育项目）",
         "segments": [
           {
@@ -7430,7 +7277,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "瓷娃娃（脆骨病人家庭小型互助网络）",
         "segments": [
           {
@@ -7454,7 +7300,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "心智障碍者家庭资源中心网络：重庆汇爱、广州扬爱、都江堰锦康唐氏、宁波星宝、肇庆自闭症互助、厦门小蜗牛、唐山蓝凤凰、温州同星园、合肥春雨、福州心启航、上海星乐家园、大连爱纳、沈阳康纳洲、兰州德爱、长沙唐果之家、融爱融乐、惠州星望、西安满天星、郑州汇爱、杭州星觉醒。（壹基金《心智障碍者家庭支持资源手册》） ｜ 资源手册",
         "segments": [
           {
@@ -7478,7 +7323,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "大龄心智障碍者就业/托养：济南乐橄儿、银川蜗牛之家、苏州星善聚能、淮安星语全纳、太仓中德融创工场（全员心智障碍就业企业）、星星小镇（金寨，家长自筹建终身托养 + 父母养老社区）。",
         "segments": [
           {
@@ -7495,7 +7339,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "奇色花福利幼儿园（郑州）：学前融合教育同行计划，赋能河南 194 所试点园。",
         "segments": [
           {
@@ -7512,7 +7355,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "金盲杖（视障独立出行训练营）、声波残障社会服务中心（北京丰台）、武汉清晨创新社工（社区精康）",
         "segments": [
           {
@@ -7550,7 +7392,6 @@ const NGO_SECTIONS = [
         "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.xctsg.org/",
         "status": "archived",
         "isNew": false,
-        "isStar": false,
         "rawText": "立人乡村图书馆（公民教育）",
         "segments": [
           {
@@ -7572,7 +7413,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "四环游戏小组（妈妈老师，社区托幼）",
         "segments": [
           {
@@ -7594,7 +7434,6 @@ const NGO_SECTIONS = [
         "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.bjnmzz.org/",
         "status": "archived",
         "isNew": false,
-        "isStar": false,
         "rawText": "北京农民之子文化发展中心（自然教育-燕山学堂，流动儿童教育，社区教育-半塔社区学习中心）",
         "segments": [
           {
@@ -7617,7 +7456,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "活力社区（活力亲子园，活力学堂）",
         "segments": [
           {
@@ -7640,7 +7478,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "常青藤社会工作服务中心 / 常青藤可持续发展研究所（在城长生活馆、小木屋成长营、校外艺术教育）",
         "segments": [
           {
@@ -7663,7 +7500,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "上海久牵志愿者服务社（音乐艺术、人文阅读，家乡拼图、回乡之旅）",
         "segments": [
           {
@@ -7686,7 +7522,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "我学网（开复学生网，网络学习社区）",
         "segments": [
           {
@@ -7708,7 +7543,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "在家上学联盟（homeschooling）",
         "segments": [
           {
@@ -7731,7 +7565,6 @@ const NGO_SECTIONS = [
         "archiveUrl": "https://web.archive.org/web/20240616053520/http://simple-education.org/w/Waldorf_Education",
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "华德福教育网络 ｜ HiWaldorf",
         "segments": [
           {
@@ -7759,7 +7592,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "晏阳初平民教育发展中心 ｜ 爱故乡计划（平民教育与乡村建设）",
         "segments": [
           {
@@ -7791,7 +7623,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "教育大发现（网络教研、社会化学习）",
         "segments": [
           {
@@ -7813,7 +7644,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "成都武侯区新空间青少年发展中心",
         "segments": [
           {
@@ -7831,7 +7661,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "社区大学群：福建连城培田社区大学、莆田汀塘社区大学、厦门安兜社区大学、福州关源里社区大学、江西南昌大湖社区大学等",
         "segments": [
           {
@@ -7897,7 +7726,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "福前文化中心（社区文化中心）、半塔社区学习中心",
         "segments": [
           {
@@ -7920,7 +7748,6 @@ const NGO_SECTIONS = [
         "archiveUrl": "https://web.archive.org/web/20240616053520/http://simple-education.org/",
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "新阅读实验室",
         "segments": [
           {
@@ -7938,7 +7765,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "巴别梦想家实践共同体 （广西，2009 支教志愿者创立、2016 注册）：乡村留守儿童社会化学习实践共同体，好公益平台。 ｜ 南都机构介绍",
         "segments": [
           {
@@ -7962,7 +7788,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "种太阳（种太阳社会发展与创新中心）：2008 李可欣发起，乡村儿童素质教育，PBL + 乡村营地；17 年覆盖 99 城 489 校。 ｜ 南都机构介绍",
         "segments": [
           {
@@ -7986,7 +7811,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "大问题小公民（善淘 Buy42 发起，南都支持）：慈善通识教育课程，PBL + 营地课 + 公益桌游。 ｜ 微信公众号（入口待补）",
         "segments": [
           {
@@ -8003,7 +7827,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "在地自然：本地化生活化自然教育，共同学习陪伴平台。",
         "segments": [
           {
@@ -8021,7 +7844,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "农村社区学习中心（CLC）能力建设：联合国教科文组织 + 中国成人教育协会 + 国家开放大学，第五期 2026–2030。 ｜ 北师大项目入口",
         "segments": [
           {
@@ -8044,7 +7866,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "社区共学养老（杭州范式 2018 起）、成都益邻课堂",
         "segments": [
           {
@@ -8061,7 +7882,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "广州善导公益发展中心/社工中心 （2008，参与式/协作技术，累计 200+ 伙伴、20+ 议题网络）。 ｜ 官网",
         "segments": [
           {
@@ -8095,7 +7915,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "真爱梦想基金会（梦想课）",
         "segments": [
           {
@@ -8118,7 +7937,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "多背一公斤 ｜ 盒子工厂（一公斤盒子，课程盒子）",
         "segments": [
           {
@@ -8151,7 +7969,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "中国孩子合唱队",
         "segments": [
           {
@@ -8169,7 +7986,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "DFC 中国（中国孩童创意行动挑战赛）",
         "segments": [
           {
@@ -8191,7 +8007,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "花旦工作室、木棉剧团",
         "segments": [
           {
@@ -8220,7 +8035,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "北京音画梦想（艺术教育）",
         "segments": [
           {
@@ -8247,7 +8061,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "北京荷风艺术基金会（李风发起）",
         "segments": [
           {
@@ -8270,7 +8083,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "北京阳光未来艺术教育基金会（杨澜发起，\"爱的启蒙\"儿童美育）",
         "segments": [
           {
@@ -8293,7 +8105,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "天下溪教育咨询中心（乡土教材开发）",
         "segments": [
           {
@@ -8315,7 +8126,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "成都和公益（爷爷奶奶一堂课）",
         "segments": [
           {
@@ -8342,7 +8152,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "成都蝶趣文化中心 ｜ 孩子们（童谣工程，儿童专题翻译）",
         "segments": [
           {
@@ -8374,7 +8183,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "上海禾邻社（乡土艺术教育课程体系、《全民植物地图》）",
         "segments": [
           {
@@ -8401,7 +8209,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "附：台湾宜兰乡土教材",
         "segments": [
           {
@@ -8423,7 +8230,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "满天星分级阅读课程、担当者科学盒子/橡果科学课堂、是光四季诗歌、晨光美时美课、田字格\"1+5\"课程、向荣\"乡土育未来\" ｜ 官网",
         "segments": [
           {
@@ -8447,7 +8253,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "简基金（乡村合唱美育）、浙江传爱公益基金会（艺术疗愈）、西安小葵花乡村儿童戏剧 ｜ 官网",
         "segments": [
           {
@@ -8471,7 +8276,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "善淘 Buy42\"大问题小公民\"（慈善通识课程）、九坤科学启航课程、青少年科技素养提升计划",
         "segments": [
           {
@@ -8489,7 +8293,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "北京歌路营教育咨询中心（住校生睡前故事项目\"一千零一夜\"）",
         "segments": [
           {
@@ -8523,7 +8326,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "北京歌路营教育咨询中心（留守儿童/住校生，\"一千零一夜\"睡前故事）",
         "segments": [
           {
@@ -8546,7 +8348,6 @@ const NGO_SECTIONS = [
         "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.xingongmin.org.cn/",
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "新公民计划（流动儿童综合支持；园丁奖-已挂，微澜计划运行中）",
         "segments": [
           {
@@ -8569,7 +8370,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "活力社区（活力亲子园）",
         "segments": [
           {
@@ -8592,7 +8392,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "广州青草青少年成长服务中心 ｜ 官网",
         "segments": [
           {
@@ -8615,7 +8414,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "太阳村（服刑人员子女）",
         "segments": [
           {
@@ -8631,7 +8429,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "巴别梦想家实践共同体（乡村留守儿童社会化学习） ｜ 南都机构介绍",
         "segments": [
           {
@@ -8654,7 +8451,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "山育未来（云南红河教育支持） ｜ 微信公众号（入口待补）",
         "segments": [
           {
@@ -8690,7 +8486,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "四环游戏小组（妈妈老师，社区托幼）",
         "segments": [
           {
@@ -8712,7 +8507,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "北京培奇全纳教育（全纳早教）",
         "segments": [
           {
@@ -8734,7 +8528,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "奇色花福利幼儿园（学前融合教育同行计划）",
         "segments": [
           {
@@ -8750,7 +8543,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "活力社区·活力亲子园",
         "segments": [
           {
@@ -8777,7 +8569,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "E惠社（新媒体技术传播）",
         "segments": [
           {
@@ -8799,7 +8590,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "中国公益 2.0（Web2.0 技术培训）",
         "segments": [
           {
@@ -8821,7 +8611,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "ICT 专业志愿者联盟（由百度、英特尔、神州数码等联合发起）",
         "segments": [
           {
@@ -8837,7 +8626,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "震旦纪公益数据库技术中心（公益组织信息化咨询、系统开发维护）",
         "segments": [
           {
@@ -8859,7 +8647,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "千乡万才工程（电脑课）",
         "segments": [
           {
@@ -8881,7 +8668,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "西部故事（电脑课）",
         "segments": [
           {
@@ -8903,7 +8689,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "1416 教室：让影像发声",
         "segments": [
           {
@@ -8926,7 +8711,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "教育大发现 ｜ 鸢尾花项目 ｜ 惟存教育（网络教研）",
         "segments": [
           {
@@ -8968,7 +8752,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "传递童年教育促进会（网络教室）",
         "segments": [
           {
@@ -8991,7 +8774,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "强师在线、希沃教师数字化能力提升项目 ｜ 北师大介绍 ｜ 项目介绍",
         "segments": [
           {
@@ -9023,7 +8805,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "AI/数字化教育群：启智未来学堂、乡村学堂《AI 第一课》、\"梦想未来\"、无界方舟、智能星火",
         "segments": [
           {
@@ -9059,7 +8840,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "满天星\"县域儿童阅读推广联盟\"（星囊阅读包 + 分级课程）",
         "segments": [
           {
@@ -9075,7 +8855,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "上海晨光公益基金会\"美时美课\"（标准化视频教案 + 课程包，覆盖 1076 校） ｜ 官网 ｜ 美时美课",
         "segments": [
           {
@@ -9108,7 +8887,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": true,
         "rawText": "一公斤盒子（课程盒子 + 教师成长赋能 + \"区域创育者共同体\"）",
         "segments": [
           {
@@ -9125,7 +8903,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "青椒计划（一年制线上陪伴，已办十届） ｜ 北师大项目页 ｜ 友成项目介绍",
         "segments": [
           {
@@ -9157,7 +8934,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "桂馨\"县域科学教师培养体系\"（覆盖 50 县域）",
         "segments": [
           {
@@ -9173,7 +8949,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "童年一课\"云教室\"（双师直播素质课，规模化授课）",
         "segments": [
           {
@@ -9200,7 +8975,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "PEER 毅恒挚友（支教、挚友计划）",
         "segments": [
           {
@@ -9223,7 +8997,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "美丽中国（派遣型支教，转型教育赋能）",
         "segments": [
           {
@@ -9246,7 +9019,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "灯塔计划（短期支教，夏令营课程）",
         "segments": [
           {
@@ -9269,7 +9041,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "另一个美丽的世界（外教接力、夏令营）",
         "segments": [
           {
@@ -9291,7 +9062,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "ICE: Inter Cultural Education（跨文化教育工作坊，香港）",
         "segments": [
           {
@@ -9313,7 +9083,6 @@ const NGO_SECTIONS = [
         "archiveUrl": "https://web.archive.org/web/20240616053520/http://simple-education.org/w/Waldorf_Education",
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "华德福教育网络（另类教育）",
         "segments": [
           {
@@ -9335,7 +9104,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "晏阳初平民教育发展中心（平民教育）",
         "segments": [
           {
@@ -9357,7 +9125,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "DFC 中国（创意行动）",
         "segments": [
           {
@@ -9379,7 +9146,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "创客空间群（多元学习空间）：上海新单位、上海蘑菇云、杭州创客空间、Make for Kids、北京创客空间、南京创客空间、西安泥巴创客空间、深圳柴火创客空间、上海 STEM 运中心",
         "segments": [
           {
@@ -9480,7 +9246,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "附国外：Fab Foundation ｜ Fab Central ｜ PBS STEM ｜ 教学工程",
             "segments": [
               {
@@ -9534,7 +9299,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "视野中国（职前教育）",
         "segments": [
           {
@@ -9556,7 +9320,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "知行计划云支教、童年一课（互联网支教）、南明教育晨山学校（新型学校）、种太阳（PBL + 乡村营地）、中关村互联网教育创新中心 ｜ 南都机构介绍",
         "segments": [
           {
@@ -9599,7 +9362,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "成都武侯区新空间青少年发展中心",
         "segments": [
           {
@@ -9617,7 +9379,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "社区大学群（培田、汀塘、安兜、关源里、大湖等）",
         "segments": [
           {
@@ -9633,7 +9394,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "半塔社区学习中心",
         "segments": [
           {
@@ -9650,7 +9410,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "常青藤\"在城长生活馆\"（0–12 岁流动儿童社区公益空间）",
         "segments": [
           {
@@ -9667,7 +9426,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "浙江三门有为图书馆",
         "segments": [
           {
@@ -9684,7 +9442,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "农村社区学习中心（CLC）能力建设、社区共学养老、成都益邻课堂、在地自然 ｜ 北师大项目入口",
         "segments": [
           {
@@ -9707,7 +9464,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "满天星县域儿童阅读推广联盟",
         "segments": [
           {
@@ -9733,7 +9489,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": true,
         "rawText": "西部阳光农村发展基金会（教育公益组织支持平台，项目型基金会）",
         "segments": [
           {
@@ -9756,7 +9511,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "NPP 新公益伙伴 ｜ NPP 援助标准",
         "segments": [
           {
@@ -9784,7 +9538,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "ABC 美好社会咨询社（公益咨询，本报告出品方）",
         "segments": [
           {
@@ -9807,7 +9560,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "NPI 公益组织发展中心",
         "segments": [
           {
@@ -9826,7 +9578,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "北京益微青年公益发展中心（支教组织培训）",
         "segments": [
           {
@@ -9849,7 +9600,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "北京青少年社团发展促进中心",
         "segments": [
           {
@@ -9865,7 +9615,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": false,
-        "isStar": false,
         "rawText": "社区参与行动服务中心（参与式培训）",
         "segments": [
           {
@@ -9888,7 +9637,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": true,
         "rawText": "流浪教研（教师自组织）",
         "segments": [
           {
@@ -9905,7 +9653,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "广州善导公益发展中心 ｜ 官网",
         "segments": [
           {
@@ -9928,7 +9675,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "中国教育公益组织双年会（行业平台）",
         "segments": [
           {
@@ -9945,7 +9691,6 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isNew": true,
-        "isStar": false,
         "rawText": "心智障碍者家长自组织网络",
         "segments": [
           {
@@ -9988,7 +9733,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "维基百科",
             "segments": [
               {
@@ -10007,7 +9751,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "四健会（4-H Club）（1902 美国农业部发起，农村青年教育网络）",
             "segments": [
               {
@@ -10030,7 +9773,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "Big Sister Big Brother ｜ 加拿大站（大哥哥大姐姐）",
             "segments": [
               {
@@ -10063,7 +9805,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "KaBOOM!（儿童游乐场与社区建设）",
             "segments": [
               {
@@ -10086,7 +9827,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "根与芽小组（青少年社区与环境教育）",
             "segments": [
               {
@@ -10110,7 +9850,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "JAChina 国际青年成就（青少年商业与经济教育）",
             "segments": [
               {
@@ -10134,7 +9873,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "雷励计划（青少年远征项目）",
             "segments": [
               {
@@ -10158,7 +9896,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "2061 计划（科学教育）",
             "segments": [
               {
@@ -10181,7 +9918,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "开放式课程计划（国外大学公开课翻译）",
             "segments": [
               {
@@ -10204,7 +9940,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "学术地球",
             "segments": [
               {
@@ -10223,7 +9958,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "TEDtoChina（TED 中文版）",
             "segments": [
               {
@@ -10247,7 +9981,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "Teach For America（美国援教）",
             "segments": [
               {
@@ -10270,7 +10003,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "KIPP（知识就是力量项目，特许学校体系）",
             "segments": [
               {
@@ -10293,7 +10025,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "香港乐施会（世界公民教育）",
             "segments": [
               {
@@ -10317,7 +10048,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "联合国教科文组织的教育统计",
             "segments": [
               {
@@ -10336,7 +10066,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "eldis 的教育主题资源",
             "segments": [
               {
@@ -10355,7 +10084,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "Right to Education（弱势群体教育）",
             "segments": [
               {
@@ -10378,7 +10106,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "解放儿童（\"孩子帮孩子\"）",
             "segments": [
               {
@@ -10401,7 +10128,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "WISE Awards（世界教育创新峰会，卡塔尔）｜ 网易公开课专区",
             "segments": [
               {
@@ -10431,7 +10157,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "Vigyan Ashram（学生之家）（印度乡村科学教育，Fab Lab）",
             "segments": [
               {
@@ -10454,7 +10179,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "Agastya（印度乡村科学教育）",
             "segments": [
               {
@@ -10477,7 +10201,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "等待超人｜教育乌托邦",
             "segments": [
               {
@@ -10506,7 +10229,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "选择捐赠｜Khan Academy｜Classroom 2.0｜MadeHow｜把相机交给孩子",
             "segments": [
               {
@@ -10565,7 +10287,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "另立全球化知识合作社",
             "segments": [
               {
@@ -10584,7 +10305,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "阅读之家（Room to Read）（图书室，援建学校）",
             "segments": [
               {
@@ -10607,7 +10327,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "BRAC（孟加拉、阿富汗、非洲）｜ASHA（印度）｜Agastya International（印度科学教育）",
             "segments": [
               {
@@ -10650,7 +10369,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "Aflatoun Child Social & Financial Education｜Save the Children｜Global Campaign for Education｜Girls and Women｜Idasa（待查）",
             "segments": [
               {
@@ -10714,7 +10432,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "瑟谷学校（Sudbury Valley School）｜种籽学苑｜自主学习促进会（台湾另类教育、在家上学；均属中国台湾地区）",
             "segments": [
               {
@@ -10757,7 +10474,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "Bookstart｜BookTime（儿童阅读）",
             "segments": [
               {
@@ -10808,7 +10524,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "心平公益基金会（图书馆项目）",
             "segments": [
               {
@@ -10832,7 +10547,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "香港陈一心家族基金会（儿童阅读和图书馆建设）",
             "segments": [
               {
@@ -10855,7 +10569,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "康运基金会",
             "segments": [
               {
@@ -10874,7 +10587,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "华民慈善基金会（大学生就业扶助项目）",
             "segments": [
               {
@@ -10898,7 +10610,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "友成企业家扶贫基金会（友成大学）",
             "segments": [
               {
@@ -10922,7 +10633,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "光华基金会（农家书屋、书海工程）",
             "segments": [
               {
@@ -10946,7 +10656,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "中国青少年发展基金会",
             "segments": [
               {
@@ -10966,7 +10675,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "中国少年儿童基金会（春蕾计划、安康计划）",
             "segments": [
               {
@@ -10990,7 +10698,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "宋庆龄基金会｜北京华育助学基金会",
             "segments": [
               {
@@ -11020,7 +10727,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "公益360网｜南都基金会｜壹基金｜中国扶贫基金会｜中国妇女发展基金会",
             "segments": [
               {
@@ -11080,7 +10786,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "非公募基金发展论坛｜基金会中心网",
             "segments": [
               {
@@ -11110,7 +10815,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "联合国儿童基金会（UNICEF）｜福特基金会｜比尔和梅琳达·盖茨基金会",
             "segments": [
               {
@@ -11150,7 +10854,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "中国教育发展基金会（教育部主管公募，滋蕙计划、走教支持计划、希沃教师数字化项目）、中国下一代教育基金会（2010 成立，关工委发起）、中国残疾人福利基金会、湖南省教育基金会、湖南弘慧教育发展基金会、东润公益基金会、快手公益基金会、金龙鱼慈善公益基金会、九坤公益基金会",
             "segments": [
               {
@@ -11176,7 +10879,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "中国人民大学非营利组织研究所 ｜ 康晓光",
             "segments": [
               {
@@ -11198,7 +10900,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "北大公民社会研究中心 ｜ 研究团队",
             "segments": [
               {
@@ -11226,7 +10927,6 @@ const NGO_SECTIONS = [
             "archiveUrl": "https://web.archive.org/web/20240616053520/http://www.ngorc.org.cn/",
             "status": "archived",
             "isNew": false,
-            "isStar": false,
             "rawText": "清华大学 NGO 研究所（网址失效）｜ 贾西津",
             "segments": [
               {
@@ -11248,7 +10948,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "清华大学创新与社会责任研究中心 ｜ 邓国胜",
             "segments": [
               {
@@ -11270,7 +10969,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "中山大学公民社会中心 ｜ 朱健刚",
             "segments": [
               {
@@ -11292,7 +10990,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "浙大公民社会研究中心",
             "segments": [
               {
@@ -11310,7 +11007,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "社科院社会政策研究中心 ｜ 杨团",
             "segments": [
               {
@@ -11333,7 +11029,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "北师大壹基金公益研究院",
             "segments": [
               {
@@ -11380,7 +11075,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "中国青年创业国际计划（YBC）｜世界创业实验室",
             "segments": [
               {
@@ -11409,7 +11103,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "单向街沙龙、社会预科、黄油青年论坛、CAPE 全球青年实践网络、AIESEC（海外实习）、CNature（创意环保）、iJoin（公益咨询）、VJoin（公益实践）、TEDtoChina、大未青年（公益社交）、我可比（竞赛资讯）、新四年研究院、易社计划（社会企业家）、追梦网（众包筹款）、青年壮游（创意旅行）",
             "segments": [
               {
@@ -11581,7 +11274,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "21世纪报系公益网｜红粉笔计划｜小桔灯图书馆｜爱普生·多媒体爱心课堂",
             "segments": [
               {
@@ -11604,7 +11296,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "腾讯新乡村行动｜搜狐公益（含 2009\"应对变化：教育NGO的行动与思考\"专题）｜网易公开课｜新浪公益·扶贫助学｜城市画报·快乐实习生",
             "segments": [
               {
@@ -11681,7 +11372,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "中国发展简报：NGO 网址列表·教育类",
             "segments": [
               {
@@ -11703,7 +11393,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "21世纪教育研究院：教育 NGO 在线（七类分法原始出处）",
             "segments": [
               {
@@ -11730,7 +11419,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "乡村教育促进会：资源",
             "segments": [
               {
@@ -11752,7 +11440,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "互动百科：教育助学类 NGO",
             "segments": [
               {
@@ -11782,7 +11469,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "京师论坛探索全民公益教育体系（邓国胜论公益教育的四点挑战）",
             "segments": [
               {
@@ -11804,7 +11490,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "教育 NGO 在线 七类分法原始记载（梁晓燕 2009 研讨会提出，\"社会化学习\"随教育大发现社区首次被教育 NGO 领域认知）——完整出处与 15 类演化见分类依据文件",
             "segments": [
               {
@@ -11832,7 +11517,6 @@ const NGO_SECTIONS = [
             "archiveUrl": null,
             "status": "listed",
             "isNew": false,
-            "isStar": false,
             "rawText": "中国慈善，在等一条鞭子（南风窗，2011.9）｜中国公益慈善网（民政部主办）",
             "segments": [
               {
@@ -12079,7 +11763,7 @@ const NGO_INDEX = [
   {
     "name": "满天星青少年公益发展中心",
     "categories": "2、8、12、14",
-    "source": "新 ⭐"
+    "source": "新"
   },
   {
     "name": "上海多阅公益",
@@ -12109,17 +11793,17 @@ const NGO_INDEX = [
   {
     "name": "是光四季诗歌",
     "categories": "2、8",
-    "source": "新 ⭐"
+    "source": "新"
   },
   {
     "name": "上海晨光公益基金会（美时美课）",
     "categories": "2、8、12",
-    "source": "新 ⭐"
+    "source": "新"
   },
   {
     "name": "田字格公益",
     "categories": "2、5、8",
-    "source": "新 ⭐"
+    "source": "新"
   },
   {
     "name": "向荣公益基金会",
@@ -12179,7 +11863,7 @@ const NGO_INDEX = [
   {
     "name": "青椒计划",
     "categories": "3、12",
-    "source": "新 ⭐"
+    "source": "新"
   },
   {
     "name": "强师在线",
@@ -12199,7 +11883,7 @@ const NGO_INDEX = [
   {
     "name": "九坤科学启航",
     "categories": "3、8",
-    "source": "新 ⭐"
+    "source": "新"
   },
   {
     "name": "青少年科技素养提升计划",
@@ -12214,7 +11898,7 @@ const NGO_INDEX = [
   {
     "name": "流浪教研（流浪花卷）",
     "categories": "3、7、15",
-    "source": "新 ⭐"
+    "source": "新"
   },
   {
     "name": "桂馨毛毛虫阅读共同体",
@@ -12494,7 +12178,7 @@ const NGO_INDEX = [
   {
     "name": "融合中国 / 晓更助残基金会",
     "categories": "6、15",
-    "source": "新 ⭐"
+    "source": "新"
   },
   {
     "name": "融爱融乐",
@@ -12504,7 +12188,7 @@ const NGO_INDEX = [
   {
     "name": "中国残疾人福利基金会",
     "categories": "6",
-    "source": "新 ⭐"
+    "source": "新"
   },
   {
     "name": "心智障碍者家长自组织网络",
@@ -12734,7 +12418,7 @@ const NGO_INDEX = [
   {
     "name": "一公斤盒子",
     "categories": "8、12",
-    "source": "旧 ⭐"
+    "source": "旧"
   },
   {
     "name": "创客空间群（新单位、蘑菇云等）",
@@ -12754,7 +12438,7 @@ const NGO_INDEX = [
   {
     "name": "西部阳光农村发展基金会",
     "categories": "15",
-    "source": "旧 ⭐"
+    "source": "旧"
   },
   {
     "name": "NPP 新公益伙伴",
@@ -20675,7 +20359,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "https://mdsy.szftedu.cn",
         "status": "listed",
-        "isStar": true,
         "isNew": true,
         "isPending": false,
         "region": "广东省深圳市福田区香蜜湖路3010号（香蜜校区）",
@@ -20711,7 +20394,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": true,
         "isNew": false,
         "isPending": false,
         "region": "四川广元",
@@ -20742,7 +20424,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": true,
         "isNew": true,
         "isPending": false,
         "region": "陕西省西安市浐灞国际港",
@@ -20773,7 +20454,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "https://www.tianzigengo.com",
         "status": "listed",
-        "isStar": true,
         "isNew": false,
         "isPending": false,
         "region": "贵州遵义",
@@ -20829,7 +20509,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "广州",
@@ -20860,7 +20539,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "深圳",
@@ -20891,7 +20569,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "https://www.mingwanschool.org.cn",
         "status": "listed",
-        "isStar": true,
         "isNew": false,
         "isPending": false,
         "region": "深圳",
@@ -20927,7 +20604,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "深圳",
@@ -20958,7 +20634,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "广东省珠海市",
@@ -20989,7 +20664,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "https://www.szns.gov.cn",
         "status": "listed",
-        "isStar": false,
         "isNew": true,
         "isPending": false,
         "region": "广东省深圳市南山区学苑大道1000号",
@@ -21029,7 +20703,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "http://www.zsgnxx.com",
         "status": "listed",
-        "isStar": true,
         "isNew": true,
         "isPending": false,
         "region": "广东省中山市五桂山街道桂南马溪村环村西路3号",
@@ -21065,7 +20738,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "浙江宁波",
@@ -21096,7 +20768,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "https://www.yungu.org",
         "status": "listed",
-        "isStar": true,
         "isNew": false,
         "isPending": false,
         "region": "杭州",
@@ -21132,7 +20803,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "http://www.ruianva.cn/",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "浙江省瑞安市",
@@ -21168,7 +20838,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "http://www.cycollege.cn",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "衢州龙游",
@@ -21204,7 +20873,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "http://www.sunriseacademy.cn",
         "status": "listed",
-        "isStar": true,
         "isNew": true,
         "isPending": false,
         "region": "云南省丽江市古城区束河街道雪山艺术村16-3",
@@ -21240,7 +20908,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "成都",
@@ -21271,7 +20938,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "北京",
@@ -21302,7 +20968,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "http://www.camfordschool.com/",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "北京",
@@ -21338,7 +21003,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "北京",
@@ -21369,7 +21033,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "北京",
@@ -21400,7 +21063,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "北京",
@@ -21431,7 +21093,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "https://www.moonshotacademy.cn",
         "status": "listed",
-        "isStar": true,
         "isNew": false,
         "isPending": false,
         "region": "北京",
@@ -21467,7 +21128,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "北京",
@@ -21498,7 +21158,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "https://www.novusacademy.cn",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "北京市昌平区",
@@ -21534,7 +21193,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "http://www.theiaacademy.cn/",
         "status": "archived",
-        "isStar": false,
         "isNew": true,
         "isPending": false,
         "region": "北京市大兴区亦庄（建华实验亦庄校区）",
@@ -21570,7 +21228,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "https://www.nfxsy.com",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "南京",
@@ -21606,7 +21263,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "江苏南通",
@@ -21637,7 +21293,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "https://kunshan.kcis.org.cn",
         "status": "listed",
-        "isStar": true,
         "isNew": false,
         "isPending": false,
         "region": "江苏昆山",
@@ -21673,7 +21328,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "安徽滁州",
@@ -21704,7 +21358,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "https://zhenyuanschool.com/",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "开封",
@@ -21740,7 +21393,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "河南汝阳",
@@ -21771,7 +21423,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "https://forest.cstar.cc",
         "status": "listed",
-        "isStar": true,
         "isNew": true,
         "isPending": false,
         "region": "河南省郑州市中原区中原西路195号",
@@ -21811,7 +21462,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "http://www.whgjjy.com/",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "山东省潍坊市",
@@ -21847,7 +21497,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "山东青岛黄岛",
@@ -21878,7 +21527,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "http://msslxx.com",
         "status": "listed",
-        "isStar": true,
         "isNew": true,
         "isPending": false,
         "region": "山东省临沂市平邑县大洼风景区（蒙山旅游度假区）",
@@ -21914,7 +21562,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "https://www.ischoolchn.com",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "海南",
@@ -21950,7 +21597,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "海南海口",
@@ -21981,7 +21627,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "海南海口",
@@ -22012,7 +21657,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "海南省海口市",
@@ -22043,7 +21687,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "福州",
@@ -22074,7 +21717,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "福建",
@@ -22105,7 +21747,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "http://www.fjhuaxia.com",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "福建龙岩",
@@ -22141,7 +21782,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "广西桂林",
@@ -22172,7 +21812,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "江西南昌",
@@ -22203,7 +21842,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "https://www.globeschool.cn/",
         "status": "listed",
-        "isStar": true,
         "isNew": true,
         "isPending": false,
         "region": "湖北省武汉市东湖新技术开发区茅店山西路",
@@ -22239,7 +21877,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "辽宁沈阳",
@@ -22270,7 +21907,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "辽宁",
@@ -22301,7 +21937,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "http://www.beijingnewessence.com",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "重庆",
@@ -22337,7 +21972,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "https://www.tianzigengo.com",
         "status": "listed",
-        "isStar": true,
         "isNew": false,
         "isPending": false,
         "region": "贵州遵义",
@@ -22393,7 +22027,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "https://www.mingwanschool.org.cn",
         "status": "listed",
-        "isStar": true,
         "isNew": false,
         "isPending": false,
         "region": "深圳",
@@ -22429,7 +22062,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "深圳",
@@ -22460,7 +22092,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "https://www.szns.gov.cn",
         "status": "listed",
-        "isStar": false,
         "isNew": true,
         "isPending": false,
         "region": "广东省深圳市南山区学苑大道1000号",
@@ -22500,7 +22131,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "http://www.sunriseacademy.cn",
         "status": "listed",
-        "isStar": true,
         "isNew": true,
         "isPending": false,
         "region": "云南省丽江市古城区束河街道雪山艺术村16-3",
@@ -22536,7 +22166,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "https://www.sgaa.cn",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "成都",
@@ -22572,7 +22201,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "https://www.novusacademy.cn",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "北京市昌平区",
@@ -22608,7 +22236,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "https://www.daluojiepai.com",
         "status": "listed",
-        "isStar": true,
         "isNew": true,
         "isPending": false,
         "region": "北京市朝阳区安贞西里四区17号（北三环校区）",
@@ -22644,7 +22271,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "https://www.uwcchina.org",
         "status": "listed",
-        "isStar": true,
         "isNew": false,
         "isPending": false,
         "region": "常熟",
@@ -22680,7 +22306,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "https://kunshan.kcis.org.cn",
         "status": "listed",
-        "isStar": true,
         "isNew": false,
         "isPending": false,
         "region": "江苏昆山",
@@ -22716,7 +22341,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "https://www.ischoolchn.com",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "海南",
@@ -22752,7 +22376,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "https://www.globeschool.cn/",
         "status": "listed",
-        "isStar": true,
         "isNew": true,
         "isPending": false,
         "region": "湖北省武汉市东湖新技术开发区茅店山西路",
@@ -22788,7 +22411,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "河北廊坊霸州",
@@ -22839,7 +22461,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "佛山",
@@ -22870,7 +22491,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "https://cyw20031123.github.io/XueTangGuanWang/",
         "status": "listed",
-        "isStar": true,
         "isNew": false,
         "isPending": false,
         "region": "广州",
@@ -22906,7 +22526,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "广州南沙",
@@ -22937,7 +22556,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "广东省深圳市龙岗区",
@@ -22968,7 +22586,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "深圳",
@@ -22999,7 +22616,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "http://www.zsgnxx.com",
         "status": "listed",
-        "isStar": true,
         "isNew": true,
         "isPending": false,
         "region": "广东省中山市五桂山街道桂南马溪村环村西路3号",
@@ -23035,7 +22651,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": true,
         "isPending": false,
         "region": "广东省深圳市",
@@ -23066,7 +22681,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "杭州",
@@ -23097,7 +22711,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "大理",
@@ -23128,7 +22741,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "大理",
@@ -23159,7 +22771,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "https://www.sgaa.cn",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "成都",
@@ -23195,7 +22806,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "成都",
@@ -23226,7 +22836,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "成都",
@@ -23257,7 +22866,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "成都",
@@ -23288,7 +22896,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "成都",
@@ -23319,7 +22926,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "成都",
@@ -23350,7 +22956,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "成都市武侯区",
@@ -23381,7 +22986,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "https://www.moonshotacademy.cn",
         "status": "listed",
-        "isStar": true,
         "isNew": false,
         "isPending": false,
         "region": "北京",
@@ -23417,7 +23021,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "北京",
@@ -23448,7 +23051,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": true,
         "isPending": false,
         "region": "北京市昌平区",
@@ -23479,7 +23081,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": true,
         "isPending": false,
         "region": "北京市通州区",
@@ -23510,7 +23111,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "陕西省西安市",
@@ -23541,7 +23141,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "https://cyw20031123.github.io/XueTangGuanWang/",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "上海",
@@ -23577,7 +23176,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "https://www.aretecollege.cn",
         "status": "listed",
-        "isStar": true,
         "isNew": false,
         "isPending": false,
         "region": "上海",
@@ -23613,7 +23211,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "苏州",
@@ -23644,7 +23241,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "安徽省六安市",
@@ -23675,7 +23271,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "郑州",
@@ -23706,7 +23301,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "青岛",
@@ -23737,7 +23331,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": true,
         "isPending": false,
         "region": "山东省青岛市黄岛区",
@@ -23768,7 +23361,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "上海，攀枝花，线上，西南政法大学校园，国外交换",
@@ -23799,7 +23391,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "地区待补充",
@@ -23850,7 +23441,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "深圳",
@@ -23881,7 +23471,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "深圳",
@@ -23912,7 +23501,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": true,
         "isPending": false,
         "region": "广东省深圳市",
@@ -23943,7 +23531,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "浙江宁波",
@@ -23974,7 +23561,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "杭州",
@@ -24005,7 +23591,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "杭州",
@@ -24036,7 +23621,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "浙江绍兴",
@@ -24067,7 +23651,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "云南省",
@@ -24098,7 +23681,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "大理",
@@ -24129,7 +23711,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "大理",
@@ -24160,7 +23741,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "四川成都市",
@@ -24191,7 +23771,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "成都",
@@ -24222,7 +23801,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "北京",
@@ -24253,7 +23831,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": true,
         "isPending": false,
         "region": "北京市通州区",
@@ -24284,7 +23861,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "上海",
@@ -24315,7 +23891,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "南京六合",
@@ -24346,7 +23921,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "江苏省",
@@ -24377,7 +23951,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "安徽合肥",
@@ -24408,7 +23981,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "安徽宣城泾县",
@@ -24439,7 +24011,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "安徽滁州",
@@ -24470,7 +24041,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "https://forest.cstar.cc",
         "status": "listed",
-        "isStar": true,
         "isNew": true,
         "isPending": false,
         "region": "河南省郑州市中原区中原西路195号",
@@ -24510,7 +24080,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "山东青岛黄岛",
@@ -24541,7 +24110,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "青岛",
@@ -24572,7 +24140,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "http://msslxx.com",
         "status": "listed",
-        "isStar": true,
         "isNew": true,
         "isPending": false,
         "region": "山东省临沂市平邑县大洼风景区（蒙山旅游度假区）",
@@ -24608,7 +24175,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": true,
         "isPending": false,
         "region": "山东省青岛市黄岛区",
@@ -24639,7 +24205,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "海南海口",
@@ -24670,7 +24235,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "天津",
@@ -24701,7 +24265,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "广西桂林",
@@ -24732,7 +24295,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "广西省桂林市",
@@ -24763,7 +24325,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "长沙",
@@ -24794,7 +24355,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "辽宁沈阳",
@@ -24825,7 +24385,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "重庆",
@@ -24876,7 +24435,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "https://www.tai025.com",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "广东省东莞市东城区",
@@ -24912,7 +24470,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "广州南沙",
@@ -24943,7 +24500,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "浙江宁波",
@@ -24974,7 +24530,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "杭州",
@@ -25005,7 +24560,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "大理",
@@ -25036,7 +24590,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": true,
         "isNew": false,
         "isPending": false,
         "region": "昆明",
@@ -25067,7 +24620,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "四川成都市",
@@ -25098,7 +24650,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "成都",
@@ -25129,7 +24680,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "https://www.cd-psychologist.com",
         "status": "listed",
-        "isStar": true,
         "isNew": true,
         "isPending": false,
         "region": "四川省成都市",
@@ -25165,7 +24715,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "http://www.zgqsnxl.net",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "北京市昌平区",
@@ -25201,7 +24750,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "https://thanhua.com",
         "status": "listed",
-        "isStar": true,
         "isNew": true,
         "isPending": false,
         "region": "北京市大兴区盛坊路5号院6号楼3层",
@@ -25237,7 +24785,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "陕西省西安市",
@@ -25268,7 +24815,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "山东省潍坊市",
@@ -25299,7 +24845,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "天津",
@@ -25330,7 +24875,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "天津",
@@ -25361,7 +24905,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "江西南昌",
@@ -25392,7 +24935,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "https://www.mumuxing.cn",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "湖南长沙",
@@ -25428,7 +24970,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "湖北武汉市",
@@ -25459,7 +25000,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "https://yhjcollege.com",
         "status": "listed",
-        "isStar": true,
         "isNew": true,
         "isPending": false,
         "region": "重庆市长寿区长寿湖镇龙湖大道25号",
@@ -25499,7 +25039,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": true,
         "isPending": true,
         "region": "重庆市沙坪坝区",
@@ -25550,7 +25089,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "https://www.tai025.com",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "广东省东莞市东城区",
@@ -25586,7 +25124,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": true,
         "isPending": false,
         "region": "广东省中山市五桂山",
@@ -25617,7 +25154,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": true,
         "isPending": true,
         "region": "浙江省杭州市",
@@ -25648,7 +25184,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": true,
         "isPending": true,
         "region": "云南省大理",
@@ -25679,7 +25214,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "成都",
@@ -25710,7 +25244,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": true,
         "isPending": true,
         "region": "四川省成都市",
@@ -25741,7 +25274,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "北京",
@@ -25772,7 +25304,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": true,
         "isPending": true,
         "region": "北京",
@@ -25803,7 +25334,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": true,
         "isPending": true,
         "region": "北京",
@@ -25834,7 +25364,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": true,
         "isPending": true,
         "region": "江苏省苏州市昆山市",
@@ -25865,7 +25394,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": true,
         "isPending": true,
         "region": "江苏省徐州市",
@@ -25916,7 +25444,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "浙江宁波",
@@ -25947,7 +25474,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "浙江",
@@ -25978,7 +25504,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "云南昆明盘龙区双龙前卫屯217号",
@@ -26009,7 +25534,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "http://www.zgqsnxl.net",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "北京市昌平区",
@@ -26045,7 +25569,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "江苏省南京市",
@@ -26076,7 +25599,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "河南",
@@ -26107,7 +25629,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "https://mercurius.hk",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "山西运城",
@@ -26143,7 +25664,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "福建",
@@ -26174,7 +25694,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "https://www.fjmdzx.com",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "福建",
@@ -26210,7 +25729,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "http://www.fjhuaxia.com",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "福建龙岩",
@@ -26246,7 +25764,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "广西省桂林市",
@@ -26277,7 +25794,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "湖北省武汉市",
@@ -26308,7 +25824,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "辽宁",
@@ -26359,7 +25874,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "http://www.gdjnlg.com",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "广州",
@@ -26396,7 +25910,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": true,
         "isPending": true,
         "region": "广东省肇庆市端州区北岭七星街2号",
@@ -26428,7 +25941,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "杭州",
@@ -26460,7 +25972,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "https://doc.weixin.qq.com/forms/AAYAkAeWAGIAagAhwbzAHwCN4mx4CcCcf",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "浙江舟山柴山岛",
@@ -26497,7 +26008,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": true,
         "isPending": false,
         "region": "浙江省杭州市余杭区长乐林场",
@@ -26529,7 +26039,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": true,
         "isPending": true,
         "region": "浙江杭州",
@@ -26561,7 +26070,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "archived",
-        "isStar": false,
         "isNew": true,
         "isPending": false,
         "region": "云南省大理",
@@ -26593,7 +26101,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "archived",
-        "isStar": false,
         "isNew": true,
         "isPending": false,
         "region": "云南省大理",
@@ -26625,7 +26132,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": true,
         "isPending": true,
         "region": "云南省大理",
@@ -26657,7 +26163,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": true,
         "isPending": true,
         "region": "云南省大理",
@@ -26689,7 +26194,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": true,
         "isPending": true,
         "region": "云南省大理",
@@ -26721,7 +26225,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": true,
         "isPending": true,
         "region": "河南",
@@ -26753,7 +26256,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": true,
         "isPending": true,
         "region": "海南省海口市",
@@ -26785,7 +26287,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "广西省桂林市",
@@ -26817,7 +26318,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "https://www.mumuxing.cn",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "湖南长沙",
@@ -26854,7 +26354,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "湖北武汉市",
@@ -26886,7 +26385,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "湖北省武汉市",
@@ -26918,7 +26416,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": true,
         "isPending": false,
         "region": "湖北省十堰市丹江口经济开发区武当大道",
@@ -26950,7 +26447,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": true,
         "isPending": true,
         "region": "湖北省咸宁市咸安区书台街鄂高西门50米",
@@ -26982,7 +26478,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": true,
         "isPending": true,
         "region": "贵州省遵义市",
@@ -27014,7 +26509,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "广东省广州市",
@@ -27046,7 +26540,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "广州",
@@ -27078,7 +26571,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "广州",
@@ -27110,7 +26602,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "广州",
@@ -27142,7 +26633,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "广州",
@@ -27174,7 +26664,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "广州番禺",
@@ -27206,7 +26695,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "广州黄埔长洲岛",
@@ -27238,7 +26726,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "汕头",
@@ -27270,7 +26757,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "深圳龙岗",
@@ -27302,7 +26788,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "宁波",
@@ -27334,7 +26819,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "杭州",
@@ -27366,7 +26850,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "浙江金华东阳",
@@ -27398,7 +26881,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "大理",
@@ -27430,7 +26912,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "大理",
@@ -27462,7 +26943,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "大理",
@@ -27494,7 +26974,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "大理",
@@ -27526,7 +27005,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "昆明",
@@ -27558,7 +27036,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "成都",
@@ -27590,7 +27067,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "成都",
@@ -27622,7 +27098,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "北京",
@@ -27654,7 +27129,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "西安",
@@ -27686,7 +27160,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "西安",
@@ -27718,7 +27191,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "西安",
@@ -27750,7 +27222,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "西安",
@@ -27782,7 +27253,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "西安",
@@ -27814,7 +27284,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "上海",
@@ -27846,7 +27315,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "上海",
@@ -27878,7 +27346,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "上海",
@@ -27910,7 +27377,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "上海崇明岛",
@@ -27942,7 +27408,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "安徽合肥",
@@ -27974,7 +27439,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "郑州",
@@ -28006,7 +27470,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "太原",
@@ -28038,7 +27501,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "山西长治",
@@ -28070,7 +27532,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "山西长治",
@@ -28102,7 +27563,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": true,
         "region": "天津",
@@ -28134,7 +27594,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "listed",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "湖南",
@@ -28166,7 +27625,6 @@ const SCHOOL_SECTIONS = [
         "library": "schools",
         "url": "",
         "status": "archived",
-        "isStar": false,
         "isNew": false,
         "isPending": false,
         "region": "俄罗斯",
@@ -28241,7 +27699,7 @@ const SCHOOL_INDEX = [
   },
   {
     "num": "6",
-    "name": "广州实务学堂 ⭐",
+    "name": "广州实务学堂",
     "region": "广州",
     "categories": "4",
     "nature": "未填",
@@ -28337,7 +27795,7 @@ const SCHOOL_INDEX = [
   },
   {
     "num": "18",
-    "name": "明湾学校 ⭐",
+    "name": "明湾学校",
     "region": "深圳",
     "categories": "2、3",
     "nature": "未填",
@@ -28385,7 +27843,7 @@ const SCHOOL_INDEX = [
   },
   {
     "num": "24",
-    "name": "深圳明德实验学校（集团） ⭐",
+    "name": "深圳明德实验学校（集团）",
     "region": "广东省深圳市福田区香蜜湖路3010号（香蜜校区）",
     "categories": "1",
     "nature": "公立创新学校",
@@ -28393,7 +27851,7 @@ const SCHOOL_INDEX = [
   },
   {
     "num": "25",
-    "name": "中山市五桂山桂南学校 ⭐",
+    "name": "中山市五桂山桂南学校",
     "region": "广东省中山市五桂山街道桂南马溪村环村西路3号",
     "categories": "2、4",
     "nature": "民办学校",
@@ -28449,7 +27907,7 @@ const SCHOOL_INDEX = [
   },
   {
     "num": "32",
-    "name": "云谷学校（杭州云谷） ⭐",
+    "name": "云谷学校（杭州云谷）",
     "region": "杭州",
     "categories": "2",
     "nature": "未填",
@@ -28665,7 +28123,7 @@ const SCHOOL_INDEX = [
   },
   {
     "num": "59",
-    "name": "丑小鸭中学 ⭐",
+    "name": "丑小鸭中学",
     "region": "昆明",
     "categories": "6",
     "nature": "阶段性复学机构",
@@ -28681,7 +28139,7 @@ const SCHOOL_INDEX = [
   },
   {
     "num": "61",
-    "name": "丽江市古城区耀佳学校 ⭐",
+    "name": "丽江市古城区耀佳学校",
     "region": "云南省丽江市古城区束河街道雪山艺术村16-3",
     "categories": "2、3",
     "nature": "民办学校",
@@ -28737,7 +28195,7 @@ const SCHOOL_INDEX = [
   },
   {
     "num": "68",
-    "name": "广元范家小学 ⭐",
+    "name": "广元范家小学",
     "region": "四川广元",
     "categories": "1",
     "nature": "未填",
@@ -28849,7 +28307,7 @@ const SCHOOL_INDEX = [
   },
   {
     "num": "82",
-    "name": "成都市第四人民医院「破茧·启航」复学加油站 ⭐",
+    "name": "成都市第四人民医院「破茧·启航」复学加油站",
     "region": "四川省成都市",
     "categories": "6",
     "nature": "阶段性复学机构",
@@ -28905,7 +28363,7 @@ const SCHOOL_INDEX = [
   },
   {
     "num": "89",
-    "name": "探月教育 ⭐",
+    "name": "探月教育",
     "region": "北京",
     "categories": "2、4",
     "nature": "未填",
@@ -28945,7 +28403,7 @@ const SCHOOL_INDEX = [
   },
   {
     "num": "94",
-    "name": "北京达罗捷派学校（JPED） ⭐",
+    "name": "北京达罗捷派学校（JPED）",
     "region": "北京市朝阳区安贞西里四区17号（北三环校区）",
     "categories": "3",
     "nature": "国际学校",
@@ -28993,7 +28451,7 @@ const SCHOOL_INDEX = [
   },
   {
     "num": "100",
-    "name": "太和安华跨学科复学中心（北京太和安华精神专科门诊部） ⭐",
+    "name": "太和安华跨学科复学中心（北京太和安华精神专科门诊部）",
     "region": "北京市大兴区盛坊路5号院6号楼3层",
     "categories": "6",
     "nature": "阶段性复学机构",
@@ -29049,7 +28507,7 @@ const SCHOOL_INDEX = [
   },
   {
     "num": "107",
-    "name": "西安市浐灞第三小学 ⭐",
+    "name": "西安市浐灞第三小学",
     "region": "陕西省西安市浐灞国际港",
     "categories": "1",
     "nature": "公立创新学校",
@@ -29097,7 +28555,7 @@ const SCHOOL_INDEX = [
   },
   {
     "num": "113",
-    "name": "致极学院（致极书院） ⭐",
+    "name": "致极学院（致极书院）",
     "region": "上海",
     "categories": "4",
     "nature": "未填",
@@ -29145,7 +28603,7 @@ const SCHOOL_INDEX = [
   },
   {
     "num": "119",
-    "name": "UWC ⭐",
+    "name": "UWC",
     "region": "常熟",
     "categories": "3",
     "nature": "未填",
@@ -29153,7 +28611,7 @@ const SCHOOL_INDEX = [
   },
   {
     "num": "120",
-    "name": "台湾康桥 ⭐",
+    "name": "台湾康桥",
     "region": "江苏昆山",
     "categories": "2、3",
     "nature": "未填",
@@ -29273,7 +28731,7 @@ const SCHOOL_INDEX = [
   },
   {
     "num": "135",
-    "name": "郑州西斯达城市森林学校 ⭐",
+    "name": "郑州西斯达城市森林学校",
     "region": "河南省郑州市中原区中原西路195号",
     "categories": "2、5",
     "nature": "民办学校",
@@ -29321,7 +28779,7 @@ const SCHOOL_INDEX = [
   },
   {
     "num": "141",
-    "name": "蒙山森林学校 ⭐",
+    "name": "蒙山森林学校",
     "region": "山东省临沂市平邑县大洼风景区（蒙山旅游度假区）",
     "categories": "2、5",
     "nature": "民办学校",
@@ -29545,7 +29003,7 @@ const SCHOOL_INDEX = [
   },
   {
     "num": "169",
-    "name": "武汉格鲁伯实验学校 ⭐",
+    "name": "武汉格鲁伯实验学校",
     "region": "湖北省武汉市东湖新技术开发区茅店山西路",
     "categories": "2、3",
     "nature": "民办学校",
@@ -29601,7 +29059,7 @@ const SCHOOL_INDEX = [
   },
   {
     "num": "176",
-    "name": "重庆市远恒佳学校丑小鸭成长中心 ⭐",
+    "name": "重庆市远恒佳学校丑小鸭成长中心",
     "region": "重庆市长寿区长寿湖镇龙湖大道25号",
     "categories": "6",
     "nature": "阶段性复学机构",
@@ -29625,7 +29083,7 @@ const SCHOOL_INDEX = [
   },
   {
     "num": "179",
-    "name": "田字格小学 ⭐",
+    "name": "田字格小学",
     "region": "贵州遵义",
     "categories": "1、2",
     "nature": "未填",

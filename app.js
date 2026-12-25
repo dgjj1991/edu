@@ -39,9 +39,7 @@ function getSearchableText(item) {
 }
 
 function itemMatches(item) {
-  if (state.status === 'star') {
-    if (!item.isStar) return false;
-  } else if (state.status === 'new') {
+  if (state.status === 'new') {
     if (!item.isNew) return false;
   } else if (state.status !== 'ALL' && (item.status || 'listed') !== state.status) {
     return false;
@@ -108,7 +106,6 @@ function countAllRawStats(sections) {
   let total = 0;
   let activeCount = 0;
   let archivedCount = 0;
-  let starCount = 0;
   let newCount = 0;
   let subCount = 0;
 
@@ -117,7 +114,6 @@ function countAllRawStats(sections) {
       total += 1;
       if (it.status === 'active') activeCount += 1;
       if (it.status === 'archived') archivedCount += 1;
-      if (it.isStar) starCount += 1;
       if (it.isNew) newCount += 1;
     });
   };
@@ -131,7 +127,7 @@ function countAllRawStats(sections) {
     });
   });
 
-  return { sections: sections.length, subCount, total, activeCount, archivedCount, starCount, newCount };
+  return { sections: sections.length, subCount, total, activeCount, archivedCount, newCount };
 }
 
 function renderItemBadges(item) {
@@ -141,9 +137,6 @@ function renderItemBadges(item) {
   }
   if (item.lang) {
     badges.push(`<span class="inline-block text-[10px] px-1.5 py-0.5 rounded bg-indigo-50 text-indigo-700 border border-indigo-200 ml-1.5 align-middle">${escapeHtml(item.lang)}</span>`);
-  }
-  if (item.isStar) {
-    badges.push(`<span class="inline-block text-[10px] px-1.5 py-0.5 rounded bg-amber-50 text-amber-700 border border-amber-200 ml-1.5 align-middle font-medium">⭐ 重点</span>`);
   }
   if (item.isNew) {
     badges.push(`<span class="inline-block text-[10px] px-1.5 py-0.5 rounded bg-sky-50 text-sky-700 border border-sky-200 ml-1.5 align-middle">新·待核实</span>`);
@@ -332,7 +325,6 @@ function renderSchoolCard(it) {
     : `<span class="font-bold text-sm text-[var(--foreground)] ${it.status === 'archived' ? 'line-through opacity-70' : ''}">${escapeHtml(it.name)}</span>`;
 
   const statusBadges = [
-    it.isStar ? `<span class="text-[10px] px-1.5 py-0.5 rounded bg-amber-50 text-amber-700 border border-amber-200 font-medium">⭐ 重点</span>` : '',
     it.isNew ? `<span class="text-[10px] px-1.5 py-0.5 rounded bg-sky-50 text-sky-700 border border-sky-200">新补充</span>` : '',
     it.isPending ? `<span class="text-[10px] px-1.5 py-0.5 rounded bg-slate-100 text-slate-600 border border-slate-200">待核实</span>` : '',
     it.status === 'archived' ? `<span class="text-[10px] px-1.5 py-0.5 rounded bg-rose-50 text-rose-700 border border-rose-200">已停办/失效</span>` : ''
@@ -620,9 +612,6 @@ function renderContent(filtered) {
         : sec.library === 'schools'
           ? 'bg-[#fff7ed]'
           : 'bg-[#f2f8ff]';
-    const starBadge = sec.isStar
-      ? `<span class="ml-2 text-[11px] font-medium px-1.5 py-0.5 rounded bg-amber-50 text-amber-700 border border-amber-200">⭐ 重点议题</span>`
-      : '';
     const emptyHint = (!sec.items.length && !sec.subsections.length && sec.emptyNote)
       ? `<div class="text-xs text-[var(--muted-foreground)] italic py-1">${escapeHtml(sec.emptyNote)}</div>`
       : '';
@@ -630,7 +619,7 @@ function renderContent(filtered) {
     html += `
       <section id="${sec.id}" class="panel scroll-mt-28">
         <div class="panel-heading ${headingBg}">
-          <span class="text-base font-bold">${sec.num ? sec.num + '. ' : ''}${escapeHtml(sec.title)}${starBadge}</span>
+          <span class="text-base font-bold">${sec.num ? sec.num + '. ' : ''}${escapeHtml(sec.title)}</span>
           <span class="rank-badge">${sec.count} 项</span>
         </div>
         <div class="panel-body space-y-5">
@@ -818,11 +807,9 @@ function renderAll() {
       ? `${rawStats.sections} 类图谱 · ${schoolUniqueTotal} 所（跨类共 ${rawStats.total} 条次）`
       : `${rawStats.sections} 大板块${subText} · 共 ${rawStats.total} 条收录`;
 
-  const starBtn = document.querySelector('[data-status="star"]');
   const newBtn = document.querySelector('[data-status="new"]');
   const activeBtn = document.querySelector('[data-status="active"]');
   const archivedBtn = document.querySelector('[data-status="archived"]');
-  if (starBtn) starBtn.classList.toggle('hidden', rawStats.starCount === 0);
   if (newBtn) newBtn.classList.toggle('hidden', rawStats.newCount === 0);
   if (activeBtn) activeBtn.classList.toggle('hidden', rawStats.activeCount === 0);
   if (archivedBtn) archivedBtn.classList.toggle('hidden', rawStats.archivedCount === 0);
@@ -908,7 +895,7 @@ function toggleSchoolFullOnly() {
 
 function setLibrary(lib) {
   state.library = lib;
-  if ((lib === 'material' || lib === 'youth') && ['archived', 'star', 'new'].includes(state.status)) {
+  if ((lib === 'material' || lib === 'youth') && ['archived', 'new'].includes(state.status)) {
     state.status = 'ALL';
     document.querySelectorAll('.status-btn').forEach(b => {
       b.classList.toggle('chip-active', b.dataset.status === 'ALL');
@@ -1028,7 +1015,7 @@ function closeIndexModal() {
 
 function jumpToOrg(name) {
   closeIndexModal();
-  const cleanName = name.replace(/\s*⭐\s*$/, '').split(/[（(/｜]/)[0].trim();
+  const cleanName = name.split(/[（(/｜]/)[0].trim();
   const targetLib = state.indexMode === 'schools' ? 'schools' : 'ngo';
   if (state.library !== targetLib && state.library !== 'ALL') {
     setLibrary(targetLib);
