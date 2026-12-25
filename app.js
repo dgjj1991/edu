@@ -39,8 +39,10 @@ function getSearchableText(item) {
 }
 
 function itemMatches(item) {
-  if (state.status === 'new') {
-    if (!item.isNew) return false;
+  if (state.status === 'pending') {
+    if (!item.isPending) return false;
+  } else if (state.status === 'listed') {
+    if ((item.status || 'listed') !== 'listed' || item.isPending) return false;
   } else if (state.status !== 'ALL' && (item.status || 'listed') !== state.status) {
     return false;
   }
@@ -106,7 +108,7 @@ function countAllRawStats(sections) {
   let total = 0;
   let activeCount = 0;
   let archivedCount = 0;
-  let newCount = 0;
+  let pendingCount = 0;
   let subCount = 0;
 
   const inspect = list => {
@@ -114,7 +116,7 @@ function countAllRawStats(sections) {
       total += 1;
       if (it.status === 'active') activeCount += 1;
       if (it.status === 'archived') archivedCount += 1;
-      if (it.isNew) newCount += 1;
+      if (it.isPending) pendingCount += 1;
     });
   };
 
@@ -127,7 +129,7 @@ function countAllRawStats(sections) {
     });
   });
 
-  return { sections: sections.length, subCount, total, activeCount, archivedCount, newCount };
+  return { sections: sections.length, subCount, total, activeCount, archivedCount, pendingCount };
 }
 
 function renderItemBadges(item) {
@@ -138,8 +140,8 @@ function renderItemBadges(item) {
   if (item.lang) {
     badges.push(`<span class="inline-block text-[10px] px-1.5 py-0.5 rounded bg-indigo-50 text-indigo-700 border border-indigo-200 ml-1.5 align-middle">${escapeHtml(item.lang)}</span>`);
   }
-  if (item.isNew) {
-    badges.push(`<span class="inline-block text-[10px] px-1.5 py-0.5 rounded bg-sky-50 text-sky-700 border border-sky-200 ml-1.5 align-middle">新·待核实</span>`);
+  if (item.isPending) {
+    badges.push(`<span class="inline-block text-[10px] px-1.5 py-0.5 rounded bg-slate-100 text-slate-600 border border-slate-200 ml-1.5 align-middle">待核实</span>`);
   }
   if (item.status === 'active') {
     badges.push(`<span class="inline-block text-[10px] px-1.5 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200 ml-1.5 align-middle">已核实</span>`);
@@ -325,7 +327,6 @@ function renderSchoolCard(it) {
     : `<span class="font-bold text-sm text-[var(--foreground)] ${it.status === 'archived' ? 'line-through opacity-70' : ''}">${escapeHtml(it.name)}</span>`;
 
   const statusBadges = [
-    it.isNew ? `<span class="text-[10px] px-1.5 py-0.5 rounded bg-sky-50 text-sky-700 border border-sky-200">新补充</span>` : '',
     it.isPending ? `<span class="text-[10px] px-1.5 py-0.5 rounded bg-slate-100 text-slate-600 border border-slate-200">待核实</span>` : '',
     it.status === 'archived' ? `<span class="text-[10px] px-1.5 py-0.5 rounded bg-rose-50 text-rose-700 border border-rose-200">已停办/失效</span>` : ''
   ].filter(Boolean).join('');
@@ -399,7 +400,6 @@ function renderSchoolBucket(items) {
             <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-[var(--card)] border border-[var(--border)] text-xs text-[var(--foreground)]">
               <span class="${it.status === 'archived' ? 'line-through opacity-70' : ''}">${escapeHtml(it.name)}</span>
               ${it.region && it.region !== '地区待补充' ? `<span class="text-[10px] text-[var(--muted-foreground)]">(${escapeHtml(it.region)})</span>` : ''}
-              ${it.isNew ? `<span class="text-[10px] text-sky-600">新</span>` : ''}
             </span>
           `).join('')}
         </div>
@@ -807,10 +807,10 @@ function renderAll() {
       ? `${rawStats.sections} 类图谱 · ${schoolUniqueTotal} 所（跨类共 ${rawStats.total} 条次）`
       : `${rawStats.sections} 大板块${subText} · 共 ${rawStats.total} 条收录`;
 
-  const newBtn = document.querySelector('[data-status="new"]');
+  const pendingBtn = document.querySelector('[data-status="pending"]');
   const activeBtn = document.querySelector('[data-status="active"]');
   const archivedBtn = document.querySelector('[data-status="archived"]');
-  if (newBtn) newBtn.classList.toggle('hidden', rawStats.newCount === 0);
+  if (pendingBtn) pendingBtn.classList.toggle('hidden', rawStats.pendingCount === 0);
   if (activeBtn) activeBtn.classList.toggle('hidden', rawStats.activeCount === 0);
   if (archivedBtn) archivedBtn.classList.toggle('hidden', rawStats.archivedCount === 0);
 
@@ -895,7 +895,10 @@ function toggleSchoolFullOnly() {
 
 function setLibrary(lib) {
   state.library = lib;
-  if ((lib === 'material' || lib === 'youth') && ['archived', 'new'].includes(state.status)) {
+  if (
+    ((lib === 'material' || lib === 'youth') && ['archived', 'pending'].includes(state.status)) ||
+    (lib === 'ngo' && state.status === 'pending')
+  ) {
     state.status = 'ALL';
     document.querySelectorAll('.status-btn').forEach(b => {
       b.classList.toggle('chip-active', b.dataset.status === 'ALL');
