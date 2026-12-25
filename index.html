@@ -134,7 +134,8 @@
             <button onclick="setStatusFilter('archived')" data-status="archived" class="status-btn px-2.5 py-1 rounded border border-[var(--border)]">原标注已停办 / 失效</button>
           </div>
           <div class="flex flex-wrap items-center gap-2 text-[11px] text-[var(--muted-foreground)]">
-            <button onclick="openIndexModal()" id="openIndexBtn" class="hidden px-2.5 py-1 rounded border border-[#49a5de]/40 text-[#49a5de] bg-[#49a5de]/5 hover:bg-[#49a5de]/10 font-medium">📋 机构总索引</button>
+            <button onclick="openIndexModal('ngo')" id="openIndexBtn" class="hidden px-2.5 py-1 rounded border border-[#49a5de]/40 text-[#49a5de] bg-[#49a5de]/5 hover:bg-[#49a5de]/10 font-medium cursor-pointer">📋 机构总索引</button>
+            <button onclick="openIndexModal('schools')" id="openSchoolIndexBtn" class="hidden px-2.5 py-1 rounded border border-amber-400/60 text-amber-800 bg-amber-50 hover:bg-amber-100 font-medium cursor-pointer">📋 学校总索引</button>
             <span id="totalStatsBadge" class="text-[#49a5de] bg-[#49a5de]/10 px-2 py-0.5 rounded"></span>
             <span id="filterSummary"></span>
           </div>
@@ -150,26 +151,15 @@
           <button onclick="setMediaFilter('游戏')" data-media="游戏" class="media-btn px-2 py-0.5 rounded border border-[var(--border)]">游戏</button>
           <button onclick="setMediaFilter('工具')" data-media="工具" class="media-btn px-2 py-0.5 rounded border border-[var(--border)]">工具</button>
         </div>
-        <div id="schoolFilterWrapper" class="hidden pt-2 border-t border-dashed border-[var(--border)] space-y-2">
-          <div class="flex flex-wrap items-center gap-1.5">
-            <span class="text-[11px] text-[var(--muted-foreground)] mr-1">学校性质：</span>
-            <button onclick="setSchoolNatureFilter('ALL')" data-school-nature="ALL" class="school-nature-btn chip-active px-2 py-0.5 rounded border border-[var(--border)]">全部性质</button>
-            <button onclick="setSchoolNatureFilter('民办学校')" data-school-nature="民办学校" class="school-nature-btn px-2 py-0.5 rounded border border-[var(--border)]">民办学校</button>
-            <button onclick="setSchoolNatureFilter('全日制学习社区')" data-school-nature="全日制学习社区" class="school-nature-btn px-2 py-0.5 rounded border border-[var(--border)]">全日制学习社区</button>
-            <button onclick="setSchoolNatureFilter('阶段性复学机构')" data-school-nature="阶段性复学机构" class="school-nature-btn px-2 py-0.5 rounded border border-[var(--border)]">阶段性复学机构</button>
-            <button onclick="setSchoolNatureFilter('全人教育')" data-school-nature="全人教育" class="school-nature-btn px-2 py-0.5 rounded border border-[var(--border)]">全人教育</button>
-            <button onclick="setSchoolNatureFilter('心性教育+中医')" data-school-nature="心性教育+中医" class="school-nature-btn px-2 py-0.5 rounded border border-[var(--border)]">心性教育+中医</button>
-            <button onclick="setSchoolNatureFilter('国际学校')" data-school-nature="国际学校" class="school-nature-btn px-2 py-0.5 rounded border border-[var(--border)]">国际学校</button>
-            <button onclick="setSchoolNatureFilter('其他')" data-school-nature="其他" class="school-nature-btn px-2 py-0.5 rounded border border-[var(--border)]">其他</button>
-          </div>
-          <div class="flex flex-wrap items-center gap-1.5">
-            <span class="text-[11px] text-[var(--muted-foreground)] mr-1">寄宿与档案：</span>
-            <button onclick="setSchoolBoardingFilter('ALL')" data-school-boarding="ALL" class="school-boarding-btn chip-active px-2 py-0.5 rounded border border-[var(--border)]">全部寄宿</button>
-            <button onclick="setSchoolBoardingFilter('是')" data-school-boarding="是" class="school-boarding-btn px-2 py-0.5 rounded border border-[var(--border)]">可寄宿</button>
-            <button onclick="setSchoolBoardingFilter('否')" data-school-boarding="否" class="school-boarding-btn px-2 py-0.5 rounded border border-[var(--border)]">不可寄宿</button>
-            <span class="mx-1 text-[var(--border)]">|</span>
-            <button onclick="toggleSchoolFullOnly()" id="schoolFullOnlyBtn" class="px-2 py-0.5 rounded border border-[var(--border)]">仅看含详情档案</button>
-          </div>
+        <div id="schoolFilterWrapper" class="hidden pt-2 border-t border-dashed border-[var(--border)] flex flex-wrap items-center gap-1.5">
+          <span class="text-[11px] text-[var(--muted-foreground)] mr-1">寄宿与渠道：</span>
+          <button onclick="setSchoolBoardingFilter('ALL')" data-school-boarding="ALL" class="school-boarding-btn chip-active px-2 py-0.5 rounded border border-[var(--border)]">全部寄宿</button>
+          <button onclick="setSchoolBoardingFilter('是')" data-school-boarding="是" class="school-boarding-btn px-2 py-0.5 rounded border border-[var(--border)]">可寄宿</button>
+          <button onclick="setSchoolBoardingFilter('否')" data-school-boarding="否" class="school-boarding-btn px-2 py-0.5 rounded border border-[var(--border)]">不可寄宿</button>
+          <span class="mx-1 text-[var(--border)]">|</span>
+          <button onclick="toggleSchoolWebsiteOnly()" id="schoolWebsiteOnlyBtn" class="px-2 py-0.5 rounded border border-[var(--border)]">仅看有官网</button>
+          <button onclick="toggleSchoolWechatOnly()" id="schoolWechatOnlyBtn" class="px-2 py-0.5 rounded border border-[var(--border)]">仅看有公众号</button>
+          <button onclick="toggleSchoolFullOnly()" id="schoolFullOnlyBtn" class="px-2 py-0.5 rounded border border-[var(--border)]">仅看含详情档案</button>
         </div>
       </div>
     </section>
@@ -231,11 +221,11 @@
 
   </div>
 
-  <!-- 附录 C 机构总索引弹窗 -->
+  <!-- 总索引弹窗（教育 NGO / 创新学校共用） -->
   <div id="indexModal" class="hidden fixed inset-0 z-50 bg-black/50 flex items-center justify-center p-4">
     <div class="w-full max-w-3xl max-h-[85vh] flex flex-col rounded bg-[var(--card)] border border-[var(--border)] shadow-2xl overflow-hidden">
       <div class="panel-heading shrink-0">
-        <span>📋 教育 NGO 机构总索引（支持反查多类归属）</span>
+        <span id="indexModalTitle">📋 教育 NGO 机构总索引（支持反查多类归属）</span>
         <button onclick="closeIndexModal()" class="px-2 py-0.5 text-xs rounded border border-[var(--border)] bg-[var(--card)] hover:bg-[#eef7fc]">关闭 ✕</button>
       </div>
       <div class="p-3 border-b border-[var(--border)] bg-[var(--background)] shrink-0">

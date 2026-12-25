@@ -3,9 +3,11 @@ const state = {
   query: '',
   status: 'ALL',
   media: 'ALL',
-  schoolNature: 'ALL',
   schoolBoarding: 'ALL',
+  schoolHasWebsite: false,
+  schoolHasWechat: false,
   schoolFullOnly: false,
+  indexMode: 'ngo',
   introOpen: true
 };
 
@@ -48,13 +50,16 @@ function itemMatches(item) {
     return false;
   }
   if (item.library === 'schools') {
-    if (state.schoolNature !== 'ALL' && (item.nature || '') !== state.schoolNature) {
-      return false;
-    }
     if (state.schoolBoarding !== 'ALL' && (item.boarding || '') !== state.schoolBoarding) {
       return false;
     }
-    if (state.schoolFullOnly && item.isMinimal) {
+    if (state.schoolHasWebsite && !(item.links && item.links.length)) {
+      return false;
+    }
+    if (state.schoolHasWechat && !item.wechat) {
+      return false;
+    }
+    if (state.schoolFullOnly && !item.hasRichProfile) {
       return false;
     }
   }
@@ -310,70 +315,99 @@ function formatSchoolNotes(notes) {
   }).join('');
 }
 
-function renderSchoolItems(items) {
+function renderSchoolCard(it) {
+  const rows = [
+    ['入学条件', it.admission],
+    ['适合的孩子', it.suitableFor],
+    ['教育创新特色', it.features],
+    ['培养方向／出路', it.outcomes],
+    ['地址', it.address],
+    ['其他说明', it.notes],
+    ['备注', it.remark],
+    ['信息来源', it.source]
+  ].filter(([, val]) => Boolean(val));
+
+  const titleHtml = it.url
+    ? `<a href="${escapeHtml(it.url)}" target="_blank" rel="noopener noreferrer" class="wiki-link font-bold text-sm ${it.status === 'archived' ? 'line-through opacity-70' : ''}">${escapeHtml(it.name)} ↗</a>`
+    : `<span class="font-bold text-sm text-[var(--foreground)] ${it.status === 'archived' ? 'line-through opacity-70' : ''}">${escapeHtml(it.name)}</span>`;
+
+  const statusBadges = [
+    it.isStar ? `<span class="text-[10px] px-1.5 py-0.5 rounded bg-amber-50 text-amber-700 border border-amber-200 font-medium">⭐ 重点</span>` : '',
+    it.isNew ? `<span class="text-[10px] px-1.5 py-0.5 rounded bg-sky-50 text-sky-700 border border-sky-200">新补充</span>` : '',
+    it.isPending ? `<span class="text-[10px] px-1.5 py-0.5 rounded bg-slate-100 text-slate-600 border border-slate-200">待核实</span>` : '',
+    it.status === 'archived' ? `<span class="text-[10px] px-1.5 py-0.5 rounded bg-rose-50 text-rose-700 border border-rose-200">已停办/失效</span>` : ''
+  ].filter(Boolean).join('');
+
+  const linkBadges = (it.links || []).map(l =>
+    `<a href="${escapeHtml(l.url)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-[11px] px-2 py-0.5 rounded bg-[#eef7fc] text-[#1d6fa5] border border-[#49a5de]/40 hover:bg-[#49a5de]/15 no-underline">${escapeHtml(l.label)} ↗</a>`
+  ).join('');
+
+  const wechatBadge = it.wechat
+    ? `<span class="inline-flex items-center text-[11px] px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">💬 公众号：${escapeHtml(it.wechat)}</span>`
+    : '';
+
+  const noWebBadge = (!linkBadges && it.websiteNote)
+    ? `<span class="inline-flex items-center text-[10px] px-1.5 py-0.5 rounded bg-slate-50 text-slate-400 border border-slate-200">${escapeHtml(it.websiteNote)}</span>`
+    : '';
+
+  const metaChips = [
+    it.region ? `<span class="px-1.5 py-0.5 rounded bg-slate-100 text-slate-700">📍 ${escapeHtml(it.region)}</span>` : '',
+    it.grades ? `<span class="px-1.5 py-0.5 rounded bg-teal-50 text-teal-800 border border-teal-200">${escapeHtml(it.grades)}</span>` : '',
+    it.founded ? `<span class="px-1.5 py-0.5 rounded bg-stone-100 text-stone-700">创办：${escapeHtml(it.founded)}</span>` : '',
+    it.founder ? `<span class="px-1.5 py-0.5 rounded bg-stone-100 text-stone-700">创始人：${escapeHtml(it.founder)}</span>` : '',
+    it.boardingText ? `<span class="px-1.5 py-0.5 rounded bg-sky-50 text-[#1d6fa5] border border-sky-200">寄宿：${escapeHtml(it.boardingText)}</span>` : '',
+    it.fee ? `<span class="px-1.5 py-0.5 rounded bg-orange-50 text-orange-800 border border-orange-200">收费：${escapeHtml(it.fee)}</span>` : ''
+  ].filter(Boolean).join('');
+
+  return `
+    <article class="rounded border border-[var(--border)] bg-[var(--card)] p-3 space-y-2 hover:border-[#49a5de]/60 transition">
+      <div class="flex flex-wrap items-center justify-between gap-2 pb-1.5 border-b border-dashed border-[var(--border)]">
+        <div class="flex flex-wrap items-center gap-1.5">
+          ${titleHtml}
+          ${statusBadges}
+        </div>
+        <div class="flex flex-wrap items-center gap-1.5">
+          ${linkBadges}
+          ${wechatBadge}
+          ${noWebBadge}
+        </div>
+      </div>
+      ${metaChips ? `<div class="flex flex-wrap items-center gap-1.5 text-[11px]">${metaChips}</div>` : ''}
+      ${rows.length ? `
+        <dl class="space-y-1 text-xs leading-relaxed pt-0.5">
+          ${rows.map(([label, val]) => `
+            <div class="flex flex-col sm:flex-row sm:gap-2">
+              <dt class="text-[var(--muted-foreground)] shrink-0 sm:w-28 font-medium">${label}：</dt>
+              <dd class="text-[var(--foreground)] break-words">${label === '其他说明' ? formatSchoolNotes(val) : escapeHtml(val).replace(/&lt;br\s*\/?&gt;/gi, '<br>')}</dd>
+            </div>
+          `).join('')}
+        </dl>
+      ` : ''}
+    </article>
+  `;
+}
+
+function renderSchoolBucket(items) {
   const detailed = items.filter(it => !it.isMinimal);
   const minimal = items.filter(it => it.isMinimal);
   const parts = [];
 
   if (detailed.length) {
-    parts.push(`
-      <div class="grid grid-cols-1 gap-3">
-        ${detailed.map(it => {
-          const rows = [
-            ['创办时间', it.founded],
-            ['创始人', it.founder],
-            ['收费标准', it.fee],
-            ['入学条件', it.admission],
-            ['适合的孩子', it.suitableFor],
-            ['教育创新特色', it.features],
-            ['培养方向／出路', it.outcomes],
-            ['地址', it.address]
-          ].filter(([, val]) => Boolean(val));
-
-          return `
-            <article class="rounded border border-[var(--border)] bg-[var(--card)] p-3 space-y-2 hover:border-[#49a5de]/60 transition">
-              <div class="flex flex-wrap items-center justify-between gap-2 pb-1.5 border-b border-dashed border-[var(--border)]">
-                <div class="font-bold text-sm text-[var(--foreground)]">${escapeHtml(it.name)}</div>
-                <div class="flex flex-wrap items-center gap-1.5 text-[11px]">
-                  ${it.region ? `<span class="px-1.5 py-0.5 rounded bg-slate-100 text-slate-700">📍 ${escapeHtml(it.region)}</span>` : ''}
-                  ${it.nature ? `<span class="px-1.5 py-0.5 rounded bg-amber-50 text-amber-800 border border-amber-200">${escapeHtml(it.nature)}</span>` : ''}
-                  ${it.boardingText ? `<span class="px-1.5 py-0.5 rounded bg-sky-50 text-[#1d6fa5] border border-sky-200">寄宿：${escapeHtml(it.boardingText)}</span>` : ''}
-                  ${it.grades ? `<span class="px-1.5 py-0.5 rounded bg-emerald-50 text-emerald-800 border border-emerald-200">${escapeHtml(it.grades)}</span>` : ''}
-                </div>
-              </div>
-              ${rows.length ? `
-                <dl class="space-y-1 text-xs leading-relaxed">
-                  ${rows.map(([label, val]) => `
-                    <div class="flex flex-col sm:flex-row sm:gap-2">
-                      <dt class="text-[var(--muted-foreground)] shrink-0 sm:w-28 font-medium">${label}：</dt>
-                      <dd class="text-[var(--foreground)] break-words">${escapeHtml(val).replace(/&lt;br\s*\/?&gt;/gi, '<br>')}</dd>
-                    </div>
-                  `).join('')}
-                </dl>
-              ` : ''}
-              ${it.notes ? `
-                <div class="pt-1.5 border-t border-dashed border-[var(--border)] text-[11px] text-[var(--muted-foreground)] space-y-0.5 leading-relaxed">
-                  <span class="font-medium text-[var(--foreground)]">补充说明：</span>${formatSchoolNotes(it.notes)}
-                </div>
-              ` : ''}
-            </article>
-          `;
-        }).join('')}
-      </div>
-    `);
+    parts.push(`<div class="grid grid-cols-1 gap-3">${detailed.map(renderSchoolCard).join('')}</div>`);
   }
 
   if (minimal.length) {
     parts.push(`
       <div class="rounded border border-dashed border-[var(--border)] bg-[var(--background)] p-3 space-y-2">
         <div class="text-[11px] font-semibold text-[var(--muted-foreground)]">
-          待补全详情名单（仅登记校名与地区 · 共 ${minimal.length} 所）
+          待核实简录名单（仅登记校名与地区 · 共 ${minimal.length} 所）
         </div>
         <div class="flex flex-wrap gap-1.5">
           ${minimal.map(it => `
             <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-[var(--card)] border border-[var(--border)] text-xs text-[var(--foreground)]">
-              <span>${escapeHtml(it.name)}</span>
+              <span class="${it.status === 'archived' ? 'line-through opacity-70' : ''}">${escapeHtml(it.name)}</span>
               ${it.region && it.region !== '地区待补充' ? `<span class="text-[10px] text-[var(--muted-foreground)]">(${escapeHtml(it.region)})</span>` : ''}
+              ${it.isNew ? `<span class="text-[10px] text-sky-600">新</span>` : ''}
             </span>
           `).join('')}
         </div>
@@ -382,6 +416,43 @@ function renderSchoolItems(items) {
   }
 
   return parts.join('');
+}
+
+function renderSchoolItems(items) {
+  if (!items || !items.length) return '';
+  const blocks = [];
+  let currentGroup = '__INIT__';
+  let bucket = [];
+
+  const flush = () => {
+    if (!bucket.length) return;
+    if (currentGroup && currentGroup !== '__INIT__') {
+      blocks.push(`
+        <div class="pt-3 first:pt-0">
+          <div class="text-xs font-bold text-[#1d6fa5] mb-2 pb-1 border-b border-dashed border-[var(--border)] flex items-center justify-between">
+            <span>${escapeHtml(currentGroup)}</span>
+            <span class="text-[11px] font-normal text-[var(--muted-foreground)]">${bucket.length} 项</span>
+          </div>
+          <div class="space-y-3">${renderSchoolBucket(bucket)}</div>
+        </div>
+      `);
+    } else {
+      blocks.push(`<div class="space-y-3">${renderSchoolBucket(bucket)}</div>`);
+    }
+    bucket = [];
+  };
+
+  items.forEach(item => {
+    const g = item.groupTag || null;
+    if (g !== currentGroup) {
+      flush();
+      currentGroup = g;
+    }
+    bucket.push(item);
+  });
+  flush();
+
+  return blocks.join('');
 }
 
 function renderToc(filtered) {
@@ -613,14 +684,17 @@ function renderHomeView() {
   const youthStats = countAllRawStats(YOUTH_SECTIONS);
   const schoolRaw = typeof SCHOOL_SECTIONS !== 'undefined' ? SCHOOL_SECTIONS : [];
   const schoolStats = countAllRawStats(schoolRaw);
-  const totalCount = matStats.total + ngoStats.total + youthStats.total + schoolStats.total;
+  const schoolUniqueCount = typeof SCHOOL_INDEX !== 'undefined' && SCHOOL_INDEX.length
+    ? SCHOOL_INDEX.length
+    : schoolStats.total;
+  const totalCount = matStats.total + ngoStats.total + youthStats.total + schoolUniqueCount;
   const quickTags = ['绘本', '华德福', '支教', '阅读', '创客', '学习社区'];
 
   const statsMap = {
     material: `${matStats.sections} 板块 · ${matStats.total} 条收录`,
     ngo: `${ngoStats.sections} 板块 · ${ngoStats.total} 条收录`,
     youth: `${youthStats.sections} 大板块 · ${youthStats.total} 条收录`,
-    schools: `${schoolStats.sections} 省区 · ${schoolStats.total} 所学校`
+    schools: `${schoolStats.sections} 类图谱 · ${schoolUniqueCount} 所`
   };
 
   container.innerHTML = `
@@ -736,9 +810,12 @@ function renderAll() {
   const rawStats = countAllRawStats(activeSections);
 
   const subText = rawStats.subCount ? ` · ${rawStats.subCount} 个细分领域` : '';
+  const schoolUniqueTotal = typeof SCHOOL_INDEX !== 'undefined' && SCHOOL_INDEX.length
+    ? SCHOOL_INDEX.length
+    : rawStats.total;
   document.getElementById('totalStatsBadge').textContent =
     state.library === 'schools'
-      ? `${rawStats.sections} 个省份／地区 · 共 ${rawStats.total} 所`
+      ? `${rawStats.sections} 类图谱 · ${schoolUniqueTotal} 所（跨类共 ${rawStats.total} 条次）`
       : `${rawStats.sections} 大板块${subText} · 共 ${rawStats.total} 条收录`;
 
   const starBtn = document.querySelector('[data-status="star"]');
@@ -767,7 +844,14 @@ function renderAll() {
     idxBtn.textContent = `📋 机构总索引 (${NGO_INDEX.length})`;
   }
 
-  const hasSchoolFilter = state.schoolNature !== 'ALL' || state.schoolBoarding !== 'ALL' || state.schoolFullOnly;
+  const schoolIdxBtn = document.getElementById('openSchoolIndexBtn');
+  if (schoolIdxBtn && typeof SCHOOL_INDEX !== 'undefined') {
+    const showSchoolIdx = (state.library === 'ALL' || state.library === 'schools') && SCHOOL_INDEX.length > 0;
+    schoolIdxBtn.classList.toggle('hidden', !showSchoolIdx);
+    schoolIdxBtn.textContent = `📋 学校总索引 (${SCHOOL_INDEX.length})`;
+  }
+
+  const hasSchoolFilter = state.schoolBoarding !== 'ALL' || state.schoolHasWebsite || state.schoolHasWechat || state.schoolFullOnly;
   const matchedCount = activeFiltered.reduce((acc, s) => acc + s.count, 0);
   document.getElementById('filterSummary').textContent =
     (state.query || state.status !== 'ALL' || state.media !== 'ALL' || hasSchoolFilter)
@@ -787,24 +871,31 @@ function syncTabButtons() {
 }
 
 function syncSchoolFilterButtons() {
-  document.querySelectorAll('.school-nature-btn').forEach(b => {
-    b.classList.toggle('chip-active', b.dataset.schoolNature === state.schoolNature);
-  });
   document.querySelectorAll('.school-boarding-btn').forEach(b => {
     b.classList.toggle('chip-active', b.dataset.schoolBoarding === state.schoolBoarding);
   });
+  const webBtn = document.getElementById('schoolWebsiteOnlyBtn');
+  if (webBtn) webBtn.classList.toggle('chip-active', state.schoolHasWebsite);
+  const wxBtn = document.getElementById('schoolWechatOnlyBtn');
+  if (wxBtn) wxBtn.classList.toggle('chip-active', state.schoolHasWechat);
   const fullBtn = document.getElementById('schoolFullOnlyBtn');
   if (fullBtn) fullBtn.classList.toggle('chip-active', state.schoolFullOnly);
 }
 
-function setSchoolNatureFilter(nature) {
-  state.schoolNature = nature;
+function setSchoolBoardingFilter(boarding) {
+  state.schoolBoarding = boarding;
   syncSchoolFilterButtons();
   renderAll();
 }
 
-function setSchoolBoardingFilter(boarding) {
-  state.schoolBoarding = boarding;
+function toggleSchoolWebsiteOnly() {
+  state.schoolHasWebsite = !state.schoolHasWebsite;
+  syncSchoolFilterButtons();
+  renderAll();
+}
+
+function toggleSchoolWechatOnly() {
+  state.schoolHasWechat = !state.schoolHasWechat;
   syncSchoolFilterButtons();
   renderAll();
 }
@@ -817,7 +908,7 @@ function toggleSchoolFullOnly() {
 
 function setLibrary(lib) {
   state.library = lib;
-  if ((lib === 'material' || lib === 'youth' || lib === 'schools') && ['archived', 'star', 'new'].includes(state.status)) {
+  if ((lib === 'material' || lib === 'youth') && ['archived', 'star', 'new'].includes(state.status)) {
     state.status = 'ALL';
     document.querySelectorAll('.status-btn').forEach(b => {
       b.classList.toggle('chip-active', b.dataset.status === 'ALL');
@@ -830,8 +921,9 @@ function setLibrary(lib) {
     });
   }
   if (lib !== 'schools') {
-    state.schoolNature = 'ALL';
     state.schoolBoarding = 'ALL';
+    state.schoolHasWebsite = false;
+    state.schoolHasWechat = false;
     state.schoolFullOnly = false;
     syncSchoolFilterButtons();
   }
@@ -887,8 +979,9 @@ function resetFilters() {
   state.library = 'ALL';
   state.status = 'ALL';
   state.media = 'ALL';
-  state.schoolNature = 'ALL';
   state.schoolBoarding = 'ALL';
+  state.schoolHasWebsite = false;
+  state.schoolHasWechat = false;
   state.schoolFullOnly = false;
   syncSchoolFilterButtons();
   document.querySelectorAll('.lib-tab').forEach(btn => {
@@ -909,12 +1002,24 @@ function toggleMobileToc() {
   document.getElementById('mobileTocDrawer').classList.toggle('hidden');
 }
 
-function openIndexModal() {
-  document.getElementById('indexModal').classList.remove('hidden');
+function openIndexModal(mode = 'ngo') {
+  state.indexMode = mode === 'schools' ? 'schools' : 'ngo';
+  const titleEl = document.getElementById('indexModalTitle');
   const inp = document.getElementById('indexSearchInput');
-  inp.value = '';
+  if (titleEl) {
+    titleEl.textContent = state.indexMode === 'schools'
+      ? '📋 创新学校总索引（183 所 · 支持反查多类归属）'
+      : '📋 教育 NGO 机构总索引（支持反查多类归属）';
+  }
+  if (inp) {
+    inp.placeholder = state.indexMode === 'schools'
+      ? '输入校名、省市、类别号（如：云谷、深圳、4、新）...'
+      : '输入机构名或类别号（如：满天星、14、新）...';
+    inp.value = '';
+  }
+  document.getElementById('indexModal').classList.remove('hidden');
   renderIndexTable('');
-  setTimeout(() => inp.focus(), 30);
+  setTimeout(() => inp && inp.focus(), 30);
 }
 
 function closeIndexModal() {
@@ -923,16 +1028,61 @@ function closeIndexModal() {
 
 function jumpToOrg(name) {
   closeIndexModal();
-  const cleanName = name.split(/[（(/｜]/)[0].trim();
-  if (state.library !== 'ngo' && state.library !== 'ALL') {
-    setLibrary('ngo');
+  const cleanName = name.replace(/\s*⭐\s*$/, '').split(/[（(/｜]/)[0].trim();
+  const targetLib = state.indexMode === 'schools' ? 'schools' : 'ngo';
+  if (state.library !== targetLib && state.library !== 'ALL') {
+    setLibrary(targetLib);
   }
   onSearchInput(cleanName);
 }
 
 function renderIndexTable(q) {
-  if (typeof NGO_INDEX === 'undefined') return;
   const term = (q || '').trim().toLowerCase();
+
+  if (state.indexMode === 'schools') {
+    if (typeof SCHOOL_INDEX === 'undefined') return;
+    const rows = term
+      ? SCHOOL_INDEX.filter(r =>
+        `${r.name} ${r.region} ${r.categories} ${r.nature} ${r.source}`.toLowerCase().includes(term)
+      )
+      : SCHOOL_INDEX;
+
+    if (!rows.length) {
+      document.getElementById('indexTableBody').innerHTML =
+        `<div class="text-center text-[var(--muted-foreground)] py-8">未找到匹配的学校索引</div>`;
+      return;
+    }
+
+    document.getElementById('indexTableBody').innerHTML = `
+      <table class="w-full border-collapse text-left">
+        <thead>
+          <tr class="border-b border-[var(--border)] text-[var(--muted-foreground)]">
+            <th class="py-1.5 pr-2 font-semibold w-10">#</th>
+            <th class="py-1.5 pr-3 font-semibold">学校名称（点击检索）</th>
+            <th class="py-1.5 px-2 font-semibold">地区</th>
+            <th class="py-1.5 px-2 font-semibold w-20">9 类归属</th>
+            <th class="py-1.5 pl-2 font-semibold">源表性质 / 来源</th>
+          </tr>
+        </thead>
+        <tbody>
+          ${rows.map(r => `
+            <tr class="border-b border-dashed border-[#eef1f5] hover:bg-[var(--background)]">
+              <td class="py-1.5 pr-2 text-[var(--muted-foreground)]">${escapeHtml(r.num)}</td>
+              <td class="py-1.5 pr-3">
+                <button onclick="jumpToOrg('${escapeHtml(r.name).replace(/'/g, "\\'")}')" class="text-left text-[#1d6fa5] hover:text-[#49a5de] hover:underline font-medium cursor-pointer">${escapeHtml(r.name)}</button>
+              </td>
+              <td class="py-1.5 px-2 text-[var(--muted-foreground)]">${escapeHtml(r.region)}</td>
+              <td class="py-1.5 px-2 text-[var(--foreground)] font-medium">${escapeHtml(r.categories)}</td>
+              <td class="py-1.5 pl-2 text-[var(--muted-foreground)]">${escapeHtml(r.nature)} · ${escapeHtml(r.source)}</td>
+            </tr>
+          `).join('')}
+        </tbody>
+      </table>
+    `;
+    return;
+  }
+
+  if (typeof NGO_INDEX === 'undefined') return;
   const rows = term
     ? NGO_INDEX.filter(r =>
       `${r.name} ${r.categories} ${r.source}`.toLowerCase().includes(term)
