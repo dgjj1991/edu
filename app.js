@@ -1,8 +1,11 @@
 const state = {
-  library: 'HOME', // 'HOME' | 'material' | 'ngo' | 'youth' | 'ALL'
+  library: 'HOME', // 'HOME' | 'material' | 'ngo' | 'youth' | 'schools' | 'ALL'
   query: '',
   status: 'ALL',
   media: 'ALL',
+  schoolNature: 'ALL',
+  schoolBoarding: 'ALL',
+  schoolFullOnly: false,
   introOpen: true
 };
 
@@ -43,6 +46,17 @@ function itemMatches(item) {
   }
   if (state.media !== 'ALL' && item.mediaType !== state.media) {
     return false;
+  }
+  if (item.library === 'schools') {
+    if (state.schoolNature !== 'ALL' && (item.nature || '') !== state.schoolNature) {
+      return false;
+    }
+    if (state.schoolBoarding !== 'ALL' && (item.boarding || '') !== state.schoolBoarding) {
+      return false;
+    }
+    if (state.schoolFullOnly && item.isMinimal) {
+      return false;
+    }
   }
   if (state.query) {
     return getSearchableText(item).includes(state.query);
@@ -276,6 +290,100 @@ function renderIntroBlocks(intros) {
   `;
 }
 
+function formatSchoolNotes(notes) {
+  if (!notes) return '';
+  return notes.split(/<br\s*\/?>/i).map(line => {
+    const mdLinks = [];
+    let safe = escapeHtml(line.trim());
+    safe = safe.replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g, (_, label, url) => {
+      const token = `__MDLINK_${mdLinks.length}__`;
+      mdLinks.push(`<a href="${url}" target="_blank" rel="noopener noreferrer" class="wiki-link">${label} ↗</a>`);
+      return token;
+    });
+    safe = safe.replace(/(https?:\/\/[A-Za-z0-9\-._~:/?#[\]@!$&'*+,;=%]+)/g, url =>
+      `<a href="${url}" target="_blank" rel="noopener noreferrer" class="wiki-link">${url} ↗</a>`
+    );
+    mdLinks.forEach((aHtml, idx) => {
+      safe = safe.replace(`__MDLINK_${idx}__`, aHtml);
+    });
+    return `<div>${safe}</div>`;
+  }).join('');
+}
+
+function renderSchoolItems(items) {
+  const detailed = items.filter(it => !it.isMinimal);
+  const minimal = items.filter(it => it.isMinimal);
+  const parts = [];
+
+  if (detailed.length) {
+    parts.push(`
+      <div class="grid grid-cols-1 gap-3">
+        ${detailed.map(it => {
+          const rows = [
+            ['创办时间', it.founded],
+            ['创始人', it.founder],
+            ['收费标准', it.fee],
+            ['入学条件', it.admission],
+            ['适合的孩子', it.suitableFor],
+            ['教育创新特色', it.features],
+            ['培养方向／出路', it.outcomes],
+            ['地址', it.address]
+          ].filter(([, val]) => Boolean(val));
+
+          return `
+            <article class="rounded border border-[var(--border)] bg-[var(--card)] p-3 space-y-2 hover:border-[#49a5de]/60 transition">
+              <div class="flex flex-wrap items-center justify-between gap-2 pb-1.5 border-b border-dashed border-[var(--border)]">
+                <div class="font-bold text-sm text-[var(--foreground)]">${escapeHtml(it.name)}</div>
+                <div class="flex flex-wrap items-center gap-1.5 text-[11px]">
+                  ${it.region ? `<span class="px-1.5 py-0.5 rounded bg-slate-100 text-slate-700">📍 ${escapeHtml(it.region)}</span>` : ''}
+                  ${it.nature ? `<span class="px-1.5 py-0.5 rounded bg-amber-50 text-amber-800 border border-amber-200">${escapeHtml(it.nature)}</span>` : ''}
+                  ${it.boardingText ? `<span class="px-1.5 py-0.5 rounded bg-sky-50 text-[#1d6fa5] border border-sky-200">寄宿：${escapeHtml(it.boardingText)}</span>` : ''}
+                  ${it.grades ? `<span class="px-1.5 py-0.5 rounded bg-emerald-50 text-emerald-800 border border-emerald-200">${escapeHtml(it.grades)}</span>` : ''}
+                </div>
+              </div>
+              ${rows.length ? `
+                <dl class="space-y-1 text-xs leading-relaxed">
+                  ${rows.map(([label, val]) => `
+                    <div class="flex flex-col sm:flex-row sm:gap-2">
+                      <dt class="text-[var(--muted-foreground)] shrink-0 sm:w-28 font-medium">${label}：</dt>
+                      <dd class="text-[var(--foreground)] break-words">${escapeHtml(val).replace(/&lt;br\s*\/?&gt;/gi, '<br>')}</dd>
+                    </div>
+                  `).join('')}
+                </dl>
+              ` : ''}
+              ${it.notes ? `
+                <div class="pt-1.5 border-t border-dashed border-[var(--border)] text-[11px] text-[var(--muted-foreground)] space-y-0.5 leading-relaxed">
+                  <span class="font-medium text-[var(--foreground)]">补充说明：</span>${formatSchoolNotes(it.notes)}
+                </div>
+              ` : ''}
+            </article>
+          `;
+        }).join('')}
+      </div>
+    `);
+  }
+
+  if (minimal.length) {
+    parts.push(`
+      <div class="rounded border border-dashed border-[var(--border)] bg-[var(--background)] p-3 space-y-2">
+        <div class="text-[11px] font-semibold text-[var(--muted-foreground)]">
+          待补全详情名单（仅登记校名与地区 · 共 ${minimal.length} 所）
+        </div>
+        <div class="flex flex-wrap gap-1.5">
+          ${minimal.map(it => `
+            <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-[var(--card)] border border-[var(--border)] text-xs text-[var(--foreground)]">
+              <span>${escapeHtml(it.name)}</span>
+              ${it.region && it.region !== '地区待补充' ? `<span class="text-[10px] text-[var(--muted-foreground)]">(${escapeHtml(it.region)})</span>` : ''}
+            </span>
+          `).join('')}
+        </div>
+      </div>
+    `);
+  }
+
+  return parts.join('');
+}
+
 function renderToc(filtered) {
   const buildLinks = (isMobile) => {
     if (!filtered.length) {
@@ -296,7 +404,9 @@ function renderToc(filtered) {
           ? '📚 教育素材与课程库'
           : sec.library === 'ngo'
             ? '🏛️ 教育 NGO 机构目录'
-            : '🧑‍🎓 青年组织目录';
+            : sec.library === 'youth'
+              ? '🧑‍🎓 青年组织目录'
+              : '🏫 创新学校目录';
         html += `<div class="text-[11px] font-bold text-[#49a5de] pt-2 pb-1 mt-1 border-t first:border-t-0 first:pt-0 border-[var(--border)]">${groupLabel}</div>`;
       }
       if (sec.library === 'material' && !shownStudentBanner && sec.partGroup && sec.partGroup.startsWith('第一组')) {
@@ -381,7 +491,9 @@ function renderContent(filtered) {
         ? '📚 一、教育素材与课程库（面向学生 · 家长 · 教师 · 社会 & 教育视野与方法工具）'
         : sec.library === 'ngo'
           ? '🏛️ 二、教育 NGO 与公益项目目录'
-          : '🧑‍🎓 三、青年发展与学生组织目录';
+          : sec.library === 'youth'
+            ? '🧑‍🎓 三、青年发展与学生组织目录'
+            : '🏫 四、创新学校目录';
       html += `
         <div class="px-3.5 py-2 rounded bg-[#49a5de]/10 border border-[#49a5de]/30 text-xs font-bold text-[#1d6fa5]">
           ${bannerTitle}
@@ -434,7 +546,9 @@ function renderContent(filtered) {
                 : 'bg-[#f2fff9]')
       : sec.library === 'youth'
         ? 'bg-[#faf5ff]'
-        : 'bg-[#f2f8ff]';
+        : sec.library === 'schools'
+          ? 'bg-[#fff7ed]'
+          : 'bg-[#f2f8ff]';
     const starBadge = sec.isStar
       ? `<span class="ml-2 text-[11px] font-medium px-1.5 py-0.5 rounded bg-amber-50 text-amber-700 border border-amber-200">⭐ 重点议题</span>`
       : '';
@@ -451,7 +565,7 @@ function renderContent(filtered) {
         <div class="panel-body space-y-5">
           ${renderIntroBlocks(sec.intro)}
           ${emptyHint}
-          ${renderGroupedItems(sec.items)}
+          ${sec.library === 'schools' ? renderSchoolItems(sec.items) : renderGroupedItems(sec.items)}
           ${sec.subsections.map(sub => `
             <div id="${sub.id}" class="scroll-mt-28 pt-2 border-t border-[var(--border)] first:border-t-0 first:pt-0">
               <h2 class="text-sm font-bold text-[var(--foreground)] mb-2 flex items-center justify-between gap-2 pb-1.5 border-b border-[var(--border)]">
@@ -497,13 +611,16 @@ function renderHomeView() {
   const matStats = countAllRawStats(MATERIAL_SECTIONS);
   const ngoStats = countAllRawStats(NGO_SECTIONS);
   const youthStats = countAllRawStats(YOUTH_SECTIONS);
-  const totalCount = matStats.total + ngoStats.total + youthStats.total;
-  const quickTags = ['绘本', '华德福', '支教', '阅读', '创客', 'UNESCO'];
+  const schoolRaw = typeof SCHOOL_SECTIONS !== 'undefined' ? SCHOOL_SECTIONS : [];
+  const schoolStats = countAllRawStats(schoolRaw);
+  const totalCount = matStats.total + ngoStats.total + youthStats.total + schoolStats.total;
+  const quickTags = ['绘本', '华德福', '支教', '阅读', '创客', '学习社区'];
 
   const statsMap = {
     material: `${matStats.sections} 板块 · ${matStats.total} 条收录`,
     ngo: `${ngoStats.sections} 板块 · ${ngoStats.total} 条收录`,
-    youth: `${youthStats.sections} 大板块 · ${youthStats.total} 条收录`
+    youth: `${youthStats.sections} 大板块 · ${youthStats.total} 条收录`,
+    schools: `${schoolStats.sections} 省区 · ${schoolStats.total} 所学校`
   };
 
   container.innerHTML = `
@@ -526,7 +643,7 @@ function renderHomeView() {
       </div>
     </section>
 
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 items-stretch">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 items-stretch">
       ${HOME_DATA.cards.map(card => `
         <section class="panel flex flex-col justify-between transition hover:shadow-md">
           <div>
@@ -554,6 +671,7 @@ function renderHomeView() {
 }
 
 function renderAll() {
+  const schoolRaw = typeof SCHOOL_SECTIONS !== 'undefined' ? SCHOOL_SECTIONS : [];
   const filteredMat = filterLibrarySections(MATERIAL_SECTIONS, 1);
   const filteredNgo = filterLibrarySections(
     NGO_SECTIONS,
@@ -563,16 +681,23 @@ function renderAll() {
     YOUTH_SECTIONS,
     state.library === 'ALL' ? MATERIAL_SECTIONS.length + NGO_SECTIONS.length + 1 : 1
   );
+  const filteredSchools = filterLibrarySections(
+    schoolRaw,
+    state.library === 'ALL' ? MATERIAL_SECTIONS.length + NGO_SECTIONS.length + YOUTH_SECTIONS.length + 1 : 1
+  );
 
   const matHits = filteredMat.reduce((acc, s) => acc + s.count, 0);
   const ngoHits = filteredNgo.reduce((acc, s) => acc + s.count, 0);
   const youthHits = filteredYouth.reduce((acc, s) => acc + s.count, 0);
-  const allHits = matHits + ngoHits + youthHits;
+  const schoolHits = filteredSchools.reduce((acc, s) => acc + s.count, 0);
+  const allHits = matHits + ngoHits + youthHits + schoolHits;
 
   document.getElementById('tabCountAll').textContent = `(${allHits})`;
   document.getElementById('tabCountMat').textContent = `(${matHits})`;
   document.getElementById('tabCountNgo').textContent = `(${ngoHits})`;
   document.getElementById('tabCountYouth').textContent = `(${youthHits})`;
+  const tabSchoolsEl = document.getElementById('tabCountSchools');
+  if (tabSchoolsEl) tabSchoolsEl.textContent = `(${schoolHits})`;
 
   const isHome = state.library === 'HOME';
   const homeEl = document.getElementById('homeView');
@@ -595,7 +720,8 @@ function renderAll() {
   if (state.library === 'material') activeFiltered = filteredMat;
   else if (state.library === 'ngo') activeFiltered = filteredNgo;
   else if (state.library === 'youth') activeFiltered = filteredYouth;
-  else activeFiltered = [...filteredMat, ...filteredNgo, ...filteredYouth];
+  else if (state.library === 'schools') activeFiltered = filteredSchools;
+  else activeFiltered = [...filteredMat, ...filteredNgo, ...filteredYouth, ...filteredSchools];
 
   const activeSections =
     state.library === 'material'
@@ -604,12 +730,16 @@ function renderAll() {
         ? NGO_SECTIONS
         : state.library === 'youth'
           ? YOUTH_SECTIONS
-          : [...MATERIAL_SECTIONS, ...NGO_SECTIONS, ...YOUTH_SECTIONS];
+          : state.library === 'schools'
+            ? schoolRaw
+            : [...MATERIAL_SECTIONS, ...NGO_SECTIONS, ...YOUTH_SECTIONS, ...schoolRaw];
   const rawStats = countAllRawStats(activeSections);
 
   const subText = rawStats.subCount ? ` · ${rawStats.subCount} 个细分领域` : '';
   document.getElementById('totalStatsBadge').textContent =
-    `${rawStats.sections} 大板块${subText} · 共 ${rawStats.total} 条收录`;
+    state.library === 'schools'
+      ? `${rawStats.sections} 个省份／地区 · 共 ${rawStats.total} 所`
+      : `${rawStats.sections} 大板块${subText} · 共 ${rawStats.total} 条收录`;
 
   const starBtn = document.querySelector('[data-status="star"]');
   const newBtn = document.querySelector('[data-status="new"]');
@@ -622,7 +752,12 @@ function renderAll() {
 
   const mediaWrap = document.getElementById('mediaFilterWrapper');
   if (mediaWrap) {
-    mediaWrap.classList.toggle('hidden', state.library === 'ngo' || state.library === 'youth');
+    mediaWrap.classList.toggle('hidden', ['ngo', 'youth', 'schools'].includes(state.library));
+  }
+
+  const schoolWrap = document.getElementById('schoolFilterWrapper');
+  if (schoolWrap) {
+    schoolWrap.classList.toggle('hidden', state.library !== 'schools');
   }
 
   const idxBtn = document.getElementById('openIndexBtn');
@@ -632,9 +767,10 @@ function renderAll() {
     idxBtn.textContent = `📋 机构总索引 (${NGO_INDEX.length})`;
   }
 
+  const hasSchoolFilter = state.schoolNature !== 'ALL' || state.schoolBoarding !== 'ALL' || state.schoolFullOnly;
   const matchedCount = activeFiltered.reduce((acc, s) => acc + s.count, 0);
   document.getElementById('filterSummary').textContent =
-    (state.query || state.status !== 'ALL' || state.media !== 'ALL')
+    (state.query || state.status !== 'ALL' || state.media !== 'ALL' || hasSchoolFilter)
       ? `当前筛选匹配 ${matchedCount} 条`
       : `显示全部 ${rawStats.total} 条`;
 
@@ -650,19 +786,54 @@ function syncTabButtons() {
   });
 }
 
+function syncSchoolFilterButtons() {
+  document.querySelectorAll('.school-nature-btn').forEach(b => {
+    b.classList.toggle('chip-active', b.dataset.schoolNature === state.schoolNature);
+  });
+  document.querySelectorAll('.school-boarding-btn').forEach(b => {
+    b.classList.toggle('chip-active', b.dataset.schoolBoarding === state.schoolBoarding);
+  });
+  const fullBtn = document.getElementById('schoolFullOnlyBtn');
+  if (fullBtn) fullBtn.classList.toggle('chip-active', state.schoolFullOnly);
+}
+
+function setSchoolNatureFilter(nature) {
+  state.schoolNature = nature;
+  syncSchoolFilterButtons();
+  renderAll();
+}
+
+function setSchoolBoardingFilter(boarding) {
+  state.schoolBoarding = boarding;
+  syncSchoolFilterButtons();
+  renderAll();
+}
+
+function toggleSchoolFullOnly() {
+  state.schoolFullOnly = !state.schoolFullOnly;
+  syncSchoolFilterButtons();
+  renderAll();
+}
+
 function setLibrary(lib) {
   state.library = lib;
-  if ((lib === 'material' || lib === 'youth') && ['archived', 'star', 'new'].includes(state.status)) {
+  if ((lib === 'material' || lib === 'youth' || lib === 'schools') && ['archived', 'star', 'new'].includes(state.status)) {
     state.status = 'ALL';
     document.querySelectorAll('.status-btn').forEach(b => {
       b.classList.toggle('chip-active', b.dataset.status === 'ALL');
     });
   }
-  if ((lib === 'ngo' || lib === 'youth') && state.media !== 'ALL') {
+  if (['ngo', 'youth', 'schools'].includes(lib) && state.media !== 'ALL') {
     state.media = 'ALL';
     document.querySelectorAll('.media-btn').forEach(b => {
       b.classList.toggle('chip-active', b.dataset.media === 'ALL');
     });
+  }
+  if (lib !== 'schools') {
+    state.schoolNature = 'ALL';
+    state.schoolBoarding = 'ALL';
+    state.schoolFullOnly = false;
+    syncSchoolFilterButtons();
   }
   syncTabButtons();
   renderAll();
@@ -716,6 +887,10 @@ function resetFilters() {
   state.library = 'ALL';
   state.status = 'ALL';
   state.media = 'ALL';
+  state.schoolNature = 'ALL';
+  state.schoolBoarding = 'ALL';
+  state.schoolFullOnly = false;
+  syncSchoolFilterButtons();
   document.querySelectorAll('.lib-tab').forEach(btn => {
     const isActive = btn.dataset.lib === 'ALL';
     btn.classList.toggle('active', isActive);
@@ -853,7 +1028,7 @@ function initFromQueryParams() {
   const params = new URLSearchParams(window.location.search);
   const lib = params.get('lib');
   const q = params.get('q');
-  if (lib && ['HOME', 'material', 'ngo', 'youth', 'ALL'].includes(lib)) {
+  if (lib && ['HOME', 'material', 'ngo', 'youth', 'schools', 'ALL'].includes(lib)) {
     state.library = lib;
     syncTabButtons();
   }

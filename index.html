@@ -62,6 +62,9 @@
       <button onclick="setLibrary('youth')" data-lib="youth" class="lib-tab py-2.5 whitespace-nowrap text-[var(--muted-foreground)] hover:text-[#49a5de] cursor-pointer">
         🧑‍🎓 青年组织目录 <span id="tabCountYouth" class="text-[11px] font-normal opacity-80"></span>
       </button>
+      <button onclick="setLibrary('schools')" data-lib="schools" class="lib-tab py-2.5 whitespace-nowrap text-[var(--muted-foreground)] hover:text-[#49a5de] cursor-pointer">
+        🏫 创新学校目录 <span id="tabCountSchools" class="text-[11px] font-normal opacity-80"></span>
+      </button>
       <button onclick="setLibrary('ALL')" data-lib="ALL" class="lib-tab py-2.5 whitespace-nowrap text-[var(--muted-foreground)] hover:text-[#49a5de] cursor-pointer">
         🌐 全部资源合集 <span id="tabCountAll" class="text-[11px] font-normal opacity-80"></span>
       </button>
@@ -146,6 +149,27 @@
           <button onclick="setMediaFilter('工作坊')" data-media="工作坊" class="media-btn px-2 py-0.5 rounded border border-[var(--border)]">工作坊</button>
           <button onclick="setMediaFilter('游戏')" data-media="游戏" class="media-btn px-2 py-0.5 rounded border border-[var(--border)]">游戏</button>
           <button onclick="setMediaFilter('工具')" data-media="工具" class="media-btn px-2 py-0.5 rounded border border-[var(--border)]">工具</button>
+        </div>
+        <div id="schoolFilterWrapper" class="hidden pt-2 border-t border-dashed border-[var(--border)] space-y-2">
+          <div class="flex flex-wrap items-center gap-1.5">
+            <span class="text-[11px] text-[var(--muted-foreground)] mr-1">学校性质：</span>
+            <button onclick="setSchoolNatureFilter('ALL')" data-school-nature="ALL" class="school-nature-btn chip-active px-2 py-0.5 rounded border border-[var(--border)]">全部性质</button>
+            <button onclick="setSchoolNatureFilter('民办学校')" data-school-nature="民办学校" class="school-nature-btn px-2 py-0.5 rounded border border-[var(--border)]">民办学校</button>
+            <button onclick="setSchoolNatureFilter('全日制学习社区')" data-school-nature="全日制学习社区" class="school-nature-btn px-2 py-0.5 rounded border border-[var(--border)]">全日制学习社区</button>
+            <button onclick="setSchoolNatureFilter('阶段性复学机构')" data-school-nature="阶段性复学机构" class="school-nature-btn px-2 py-0.5 rounded border border-[var(--border)]">阶段性复学机构</button>
+            <button onclick="setSchoolNatureFilter('全人教育')" data-school-nature="全人教育" class="school-nature-btn px-2 py-0.5 rounded border border-[var(--border)]">全人教育</button>
+            <button onclick="setSchoolNatureFilter('心性教育+中医')" data-school-nature="心性教育+中医" class="school-nature-btn px-2 py-0.5 rounded border border-[var(--border)]">心性教育+中医</button>
+            <button onclick="setSchoolNatureFilter('国际学校')" data-school-nature="国际学校" class="school-nature-btn px-2 py-0.5 rounded border border-[var(--border)]">国际学校</button>
+            <button onclick="setSchoolNatureFilter('其他')" data-school-nature="其他" class="school-nature-btn px-2 py-0.5 rounded border border-[var(--border)]">其他</button>
+          </div>
+          <div class="flex flex-wrap items-center gap-1.5">
+            <span class="text-[11px] text-[var(--muted-foreground)] mr-1">寄宿与档案：</span>
+            <button onclick="setSchoolBoardingFilter('ALL')" data-school-boarding="ALL" class="school-boarding-btn chip-active px-2 py-0.5 rounded border border-[var(--border)]">全部寄宿</button>
+            <button onclick="setSchoolBoardingFilter('是')" data-school-boarding="是" class="school-boarding-btn px-2 py-0.5 rounded border border-[var(--border)]">可寄宿</button>
+            <button onclick="setSchoolBoardingFilter('否')" data-school-boarding="否" class="school-boarding-btn px-2 py-0.5 rounded border border-[var(--border)]">不可寄宿</button>
+            <span class="mx-1 text-[var(--border)]">|</span>
+            <button onclick="toggleSchoolFullOnly()" id="schoolFullOnlyBtn" class="px-2 py-0.5 rounded border border-[var(--border)]">仅看含详情档案</button>
+          </div>
         </div>
       </div>
     </section>
