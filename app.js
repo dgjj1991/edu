@@ -53,7 +53,7 @@ function itemMatches(item) {
     if (state.schoolBoarding !== 'ALL' && (item.boarding || '') !== state.schoolBoarding) {
       return false;
     }
-    if (state.schoolHasWebsite && !(item.links && item.links.length)) {
+    if (state.schoolHasWebsite && !item.hasOfficialSite) {
       return false;
     }
     if (state.schoolHasWechat && !item.wechat) {
@@ -106,7 +106,6 @@ function filterLibrarySections(rawSections, prefixStart = 1) {
 
 function countAllRawStats(sections) {
   let total = 0;
-  let activeCount = 0;
   let archivedCount = 0;
   let pendingCount = 0;
   let subCount = 0;
@@ -114,7 +113,6 @@ function countAllRawStats(sections) {
   const inspect = list => {
     (list || []).forEach(it => {
       total += 1;
-      if (it.status === 'active') activeCount += 1;
       if (it.status === 'archived') archivedCount += 1;
       if (it.isPending) pendingCount += 1;
     });
@@ -129,7 +127,7 @@ function countAllRawStats(sections) {
     });
   });
 
-  return { sections: sections.length, subCount, total, activeCount, archivedCount, pendingCount };
+  return { sections: sections.length, subCount, total, archivedCount, pendingCount };
 }
 
 function renderItemBadges(item) {
@@ -143,9 +141,7 @@ function renderItemBadges(item) {
   if (item.isPending) {
     badges.push(`<span class="inline-block text-[10px] px-1.5 py-0.5 rounded bg-slate-100 text-slate-600 border border-slate-200 ml-1.5 align-middle">待核实</span>`);
   }
-  if (item.status === 'active') {
-    badges.push(`<span class="inline-block text-[10px] px-1.5 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200 ml-1.5 align-middle">已核实</span>`);
-  } else if (item.status === 'archived') {
+  if (item.status === 'archived') {
     badges.push(`<span class="inline-block text-[10px] px-1.5 py-0.5 rounded bg-rose-50 text-rose-700 border border-rose-200 ml-1.5 align-middle">已停办/失效</span>`);
   }
   (item.secondaryTags || []).forEach(st => {
@@ -339,8 +335,8 @@ function renderSchoolCard(it) {
     ? `<span class="inline-flex items-center text-[11px] px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">💬 公众号：${escapeHtml(it.wechat)}</span>`
     : '';
 
-  const noWebBadge = (!linkBadges && it.websiteNote)
-    ? `<span class="inline-flex items-center text-[10px] px-1.5 py-0.5 rounded bg-slate-50 text-slate-400 border border-slate-200">${escapeHtml(it.websiteNote)}</span>`
+  const noWebBadge = (!linkBadges && !wechatBadge && it.websiteNote)
+    ? `<span class="inline-flex items-center text-[10px] px-1.5 py-0.5 rounded bg-slate-50 text-slate-400 border border-slate-200">暂无官网与公众号</span>`
     : '';
 
   const metaChips = [
@@ -808,10 +804,8 @@ function renderAll() {
       : `${rawStats.sections} 大板块${subText} · 共 ${rawStats.total} 条收录`;
 
   const pendingBtn = document.querySelector('[data-status="pending"]');
-  const activeBtn = document.querySelector('[data-status="active"]');
   const archivedBtn = document.querySelector('[data-status="archived"]');
   if (pendingBtn) pendingBtn.classList.toggle('hidden', rawStats.pendingCount === 0);
-  if (activeBtn) activeBtn.classList.toggle('hidden', rawStats.activeCount === 0);
   if (archivedBtn) archivedBtn.classList.toggle('hidden', rawStats.archivedCount === 0);
 
   const mediaWrap = document.getElementById('mediaFilterWrapper');
@@ -895,10 +889,7 @@ function toggleSchoolFullOnly() {
 
 function setLibrary(lib) {
   state.library = lib;
-  if (
-    ((lib === 'material' || lib === 'youth') && ['archived', 'pending'].includes(state.status)) ||
-    (lib === 'ngo' && state.status === 'pending')
-  ) {
+  if ((lib === 'material' || lib === 'youth') && ['archived', 'pending'].includes(state.status)) {
     state.status = 'ALL';
     document.querySelectorAll('.status-btn').forEach(b => {
       b.classList.toggle('chip-active', b.dataset.status === 'ALL');
