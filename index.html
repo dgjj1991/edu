@@ -65,6 +65,9 @@
       <button onclick="setLibrary('schools')" data-lib="schools" class="lib-tab py-2.5 whitespace-nowrap text-[var(--muted-foreground)] hover:text-[#49a5de] cursor-pointer">
         🏫 创新学校目录 <span id="tabCountSchools" class="text-[11px] font-normal opacity-80"></span>
       </button>
+      <button onclick="setLibrary('spaces')" data-lib="spaces" class="lib-tab py-2.5 whitespace-nowrap text-[var(--muted-foreground)] hover:text-[#49a5de] cursor-pointer">
+        🏙️ 城市公共文化空间 <span id="tabCountSpaces" class="text-[11px] font-normal opacity-80"></span>
+      </button>
       <button onclick="setLibrary('ALL')" data-lib="ALL" class="lib-tab py-2.5 whitespace-nowrap text-[var(--muted-foreground)] hover:text-[#49a5de] cursor-pointer">
         🌐 全部资源合集 <span id="tabCountAll" class="text-[11px] font-normal opacity-80"></span>
       </button>
@@ -158,6 +161,28 @@
           <button onclick="toggleSchoolWebsiteOnly()" id="schoolWebsiteOnlyBtn" class="px-2 py-0.5 rounded border border-[var(--border)]">仅看有官网</button>
           <button onclick="toggleSchoolWechatOnly()" id="schoolWechatOnlyBtn" class="px-2 py-0.5 rounded border border-[var(--border)]">仅看有公众号</button>
           <button onclick="toggleSchoolFullOnly()" id="schoolFullOnlyBtn" class="px-2 py-0.5 rounded border border-[var(--border)]">仅看含详情档案</button>
+        </div>
+        <div id="spaceFilterWrapper" class="hidden pt-2 border-t border-dashed border-[var(--border)] space-y-2">
+          <div class="flex flex-wrap items-center gap-1.5">
+            <span class="text-[11px] text-[var(--muted-foreground)] mr-1">空间标签：</span>
+            <button onclick="setSpaceTagFilter('ALL')" data-space-tag="ALL" class="space-tag-btn chip-active px-2 py-0.5 rounded border border-[var(--border)]">全部空间</button>
+            <button onclick="setSpaceTagFilter('书店')" data-space-tag="书店" class="space-tag-btn px-2 py-0.5 rounded border border-[var(--border)]">书店</button>
+            <button onclick="setSpaceTagFilter('沙龙')" data-space-tag="沙龙" class="space-tag-btn px-2 py-0.5 rounded border border-[var(--border)]">沙龙</button>
+            <button onclick="setSpaceTagFilter('艺术空间')" data-space-tag="艺术空间" class="space-tag-btn px-2 py-0.5 rounded border border-[var(--border)]">艺术空间</button>
+            <button onclick="setSpaceTagFilter('共创空间')" data-space-tag="共创空间" class="space-tag-btn px-2 py-0.5 rounded border border-[var(--border)]">共创空间</button>
+            <button onclick="setSpaceTagFilter('数字游民')" data-space-tag="数字游民" class="space-tag-btn px-2 py-0.5 rounded border border-[var(--border)]">数字游民</button>
+            <button onclick="setSpaceTagFilter('复合空间')" data-space-tag="复合空间" class="space-tag-btn px-2 py-0.5 rounded border border-[var(--border)]">复合空间</button>
+            <button onclick="setSpaceTagFilter('城市客厅')" data-space-tag="城市客厅" class="space-tag-btn px-2 py-0.5 rounded border border-[var(--border)]">城市客厅</button>
+            <button onclick="setSpaceTagFilter('社区营造')" data-space-tag="社区营造" class="space-tag-btn px-2 py-0.5 rounded border border-[var(--border)]">社区营造</button>
+            <button onclick="setSpaceTagFilter('乡野')" data-space-tag="乡野" class="space-tag-btn px-2 py-0.5 rounded border border-[var(--border)]">乡野</button>
+            <button onclick="setSpaceTagFilter('剧场')" data-space-tag="剧场" class="space-tag-btn px-2 py-0.5 rounded border border-[var(--border)]">剧场</button>
+            <button onclick="setSpaceTagFilter('音乐空间')" data-space-tag="音乐空间" class="space-tag-btn px-2 py-0.5 rounded border border-[var(--border)]">音乐空间</button>
+            <button onclick="setSpaceTagFilter('女性空间')" data-space-tag="女性空间" class="space-tag-btn px-2 py-0.5 rounded border border-[var(--border)]">女性空间</button>
+          </div>
+          <div class="flex flex-wrap items-center gap-1.5">
+            <span class="text-[11px] text-[var(--muted-foreground)] mr-1">开放方式：</span>
+            <button onclick="toggleSpaceFreeEntryOnly()" id="spaceFreeEntryBtn" class="px-2 py-0.5 rounded border border-[var(--border)]">仅看可自由进入</button>
+          </div>
         </div>
       </div>
     </section>
