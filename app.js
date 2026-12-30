@@ -809,12 +809,12 @@ function formatInlineArchiveLinks(text) {
   let html = escapeHtml(text);
   html = html.replace(/\*\*([^*]+)\*\*/g, '<strong class="font-semibold text-[var(--foreground)]">$1</strong>');
   html = html.replace(
-    'http://simple-education.org/',
-    '<a href="https://web.archive.org/web/20240616054251/http://simple-education.org/" target="_blank" rel="noopener noreferrer" class="wiki-link">http://simple-education.org/</a>'
+    /(?:https?:\/\/)?simple-education\.org\/?/g,
+    match => `<a href="https://web.archive.org/web/20240616054251/http://simple-education.org/" target="_blank" rel="noopener noreferrer" class="wiki-link">${match}</a>`
   );
   html = html.replace(
-    'http://edungo.org/ngo',
-    '<a href="https://web.archive.org/web/20240616053520/http://edungo.org/ngo" target="_blank" rel="noopener noreferrer" class="wiki-link">http://edungo.org/ngo</a>'
+    /(?:https?:\/\/)?edungo\.org\/ngo/g,
+    match => `<a href="https://web.archive.org/web/20240616053520/http://edungo.org/ngo" target="_blank" rel="noopener noreferrer" class="wiki-link">${match}</a>`
   );
   return html;
 }
@@ -1349,9 +1349,10 @@ function renderIntroEssay() {
     }
 
     const parts = [];
+    const listIdx = secIntro.listAfterIndex !== undefined ? secIntro.listAfterIndex : 0;
     (secIntro.paragraphs || []).forEach((p, idx) => {
       parts.push(`<p>${formatInlineArchiveLinks(p)}</p>`);
-      if (idx === 0 && secIntro.list && secIntro.list.length) {
+      if (idx === listIdx && secIntro.list && secIntro.list.length) {
         parts.push(`
           <ol class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-4 gap-y-1 pl-5 list-decimal text-xs bg-[var(--background)] border border-[var(--border)] rounded p-2.5">
             ${secIntro.list.map(c => `<li>${escapeHtml(c)}</li>`).join('')}
