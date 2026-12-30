@@ -212,26 +212,43 @@
     <!-- 页脚 -->
     <footer class="panel mt-6 mb-2">
       <div class="panel-body space-y-2.5 text-xs text-[var(--muted-foreground)]">
-        <div class="flex flex-wrap items-center gap-2 pb-2 border-b border-dashed border-[var(--border)]">
-          <span class="font-semibold text-[var(--foreground)]">🔗 友情链接：</span>
+        <div id="friendLinksBar" class="flex flex-wrap items-center gap-2 pb-2 border-b border-dashed border-[var(--border)]">
+          <span id="friendLinksLabel" class="font-semibold text-[var(--foreground)]">🔗 友情链接：</span>
           <a
+            data-friend-scope="edu"
             href="https://resource-mapping.ginkgofoundation.org/"
             target="_blank"
             rel="noopener noreferrer"
             class="px-2 py-0.5 rounded border border-[var(--border)] bg-[var(--background)] text-[#1d6fa5] hover:border-[#49a5de] hover:text-[#49a5de] no-underline"
           >银杏基金会 · 公益人才行业支持体系图谱 ↗</a>
           <a
+            data-friend-scope="edu"
             href="https://www.sanzhi.org.cn/?p=1696"
             target="_blank"
             rel="noopener noreferrer"
             class="px-2 py-0.5 rounded border border-[var(--border)] bg-[var(--background)] text-[#1d6fa5] hover:border-[#49a5de] hover:text-[#49a5de] no-underline"
           >北京三知 · 中国100家流动儿童教育NGO ↗</a>
           <a
+            data-friend-scope="edu"
             href="https://www.edutopia.org/"
             target="_blank"
             rel="noopener noreferrer"
             class="px-2 py-0.5 rounded border border-[var(--border)] bg-[var(--background)] text-[#1d6fa5] hover:border-[#49a5de] hover:text-[#49a5de] no-underline"
           >Edutopia · 教育乌托邦 ↗</a>
+          <a
+            data-friend-scope="spaces"
+            href="https://cmi.community/?lang=zh"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="hidden px-2 py-0.5 rounded border border-[var(--border)] bg-[var(--background)] text-[#1d6fa5] hover:border-[#49a5de] hover:text-[#49a5de] no-underline"
+          >CMI Community · 清迈华人数字游民社区 ↗</a>
+          <a
+            data-friend-scope="spaces"
+            href="https://706er.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="hidden px-2 py-0.5 rounded border border-[var(--border)] bg-[var(--background)] text-[#1d6fa5] hover:border-[#49a5de] hover:text-[#49a5de] no-underline"
+          >706 青年空间 ↗</a>
         </div>
         <div class="flex flex-wrap items-center justify-between gap-3">
           <div class="flex flex-wrap items-center gap-4">
