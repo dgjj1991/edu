@@ -1,3 +1,35 @@
+const LIB_TO_PATH = {
+  HOME: '/',
+  material: '/courses',
+  ngo: '/ngo',
+  youth: '/youth',
+  schools: '/schools',
+  spaces: '/spaces',
+  ALL: '/all'
+};
+
+const PATH_TO_LIB = {
+  '/': 'HOME',
+  '/courses': 'material',
+  '/material': 'material',
+  '/materials': 'material',
+  '/ngo': 'ngo',
+  '/youth': 'youth',
+  '/schools': 'schools',
+  '/spaces': 'spaces',
+  '/all': 'ALL'
+};
+
+const LIB_TITLES = {
+  HOME: '一伙人教育资源库｜教育素材 · NGO · 青年 · 创新学校 · 公共空间',
+  material: '教育素材与课程库｜一伙人教育资源库',
+  ngo: '教育 NGO 机构目录｜一伙人教育资源库',
+  youth: '青年发展与学生组织目录｜一伙人教育资源库',
+  schools: '创新学校目录｜一伙人教育资源库',
+  spaces: '城市公共文化空间名录｜一伙人教育资源库',
+  ALL: '全部资源合集｜一伙人教育资源库'
+};
+
 const state = {
   library: 'HOME', // 'HOME' | 'material' | 'ngo' | 'youth' | 'schools' | 'spaces' | 'ALL'
   query: '',
@@ -1055,7 +1087,23 @@ function toggleSpaceFreeEntryOnly() {
   renderAll();
 }
 
-function setLibrary(lib) {
+function syncBrowserUrl(replace = false) {
+  document.title = LIB_TITLES[state.library] || LIB_TITLES.HOME;
+  if (window.location.protocol === 'file:' || !window.history || !window.history.pushState) return;
+  const basePath = LIB_TO_PATH[state.library] || '/';
+  const rawQuery = (document.getElementById('searchInput')?.value || state.query || '').trim();
+  const nextUrl = rawQuery ? `${basePath}?q=${encodeURIComponent(rawQuery)}` : basePath;
+  const currentUrl = window.location.pathname + window.location.search;
+  if (currentUrl === nextUrl) return;
+  if (replace) {
+    window.history.replaceState({ library: state.library, query: rawQuery }, '', nextUrl);
+  } else {
+    window.history.pushState({ library: state.library, query: rawQuery }, '', nextUrl);
+  }
+}
+
+function setLibrary(lib, options = {}) {
+  const { pushUrl = true, scrollTop = true } = options;
   state.library = lib;
   if ((lib === 'material' || lib === 'youth' || lib === 'spaces') && ['archived', 'pending'].includes(state.status)) {
     state.status = 'ALL';
@@ -1082,14 +1130,16 @@ function setLibrary(lib) {
     syncSpaceFilterButtons();
   }
   syncTabButtons();
+  if (pushUrl) syncBrowserUrl(false);
+  else document.title = LIB_TITLES[state.library] || LIB_TITLES.HOME;
   renderAll();
-  window.scrollTo({ top: 0, behavior: 'smooth' });
+  if (scrollTop) window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
 function quickSearch(term) {
   state.library = 'ALL';
   syncTabButtons();
-  onSearchInput(term);
+  onSearchInput(term, { replaceUrl: false });
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
@@ -1101,7 +1151,8 @@ function setMediaFilter(media) {
   renderAll();
 }
 
-function onSearchInput(val) {
+function onSearchInput(val, options = {}) {
+  const { syncUrl = true, replaceUrl = true } = options;
   state.query = val.trim().toLowerCase();
   if (state.query && state.library === 'HOME') {
     state.library = 'ALL';
@@ -1114,6 +1165,7 @@ function onSearchInput(val) {
 
   document.getElementById('clearSearchBtn').classList.toggle('hidden', !val);
   document.getElementById('mobileClearSearchBtn').classList.toggle('hidden', !val);
+  if (syncUrl) syncBrowserUrl(replaceUrl);
   renderAll();
 }
 
@@ -1152,7 +1204,7 @@ function resetFilters() {
   document.querySelectorAll('.media-btn').forEach(b => {
     b.classList.toggle('chip-active', b.dataset.media === 'ALL');
   });
-  clearSearch();
+  onSearchInput('', { syncUrl: true, replaceUrl: false });
 }
 
 function toggleMobileToc() {
@@ -1331,20 +1383,34 @@ function initMeta() {
   }
 }
 
-function initFromQueryParams() {
+function resolveLibraryFromLocation() {
   const params = new URLSearchParams(window.location.search);
-  const lib = params.get('lib');
-  const q = params.get('q');
-  if (lib && ['HOME', 'material', 'ngo', 'youth', 'schools', 'spaces', 'ALL'].includes(lib)) {
-    state.library = lib;
-    syncTabButtons();
+  const libParam = params.get('lib');
+  if (libParam && ['HOME', 'material', 'ngo', 'youth', 'schools', 'spaces', 'ALL'].includes(libParam)) {
+    return { lib: libParam, q: params.get('q') || '' };
   }
+  const normPath = window.location.pathname.replace(/\/index\.html$/, '').replace(/\/+$/, '') || '/';
+  const pathLib = PATH_TO_LIB[normPath] || 'HOME';
+  return { lib: pathLib, q: params.get('q') || '' };
+}
+
+function initFromQueryParams() {
+  const { lib, q } = resolveLibraryFromLocation();
+  state.library = lib;
+  syncTabButtons();
   if (q) {
-    onSearchInput(q);
+    onSearchInput(q, { syncUrl: true, replaceUrl: true });
     return true;
   }
+  syncBrowserUrl(true);
   return false;
 }
+
+window.addEventListener('popstate', () => {
+  const { lib, q } = resolveLibraryFromLocation();
+  setLibrary(lib, { pushUrl: false, scrollTop: false });
+  onSearchInput(q, { syncUrl: false });
+});
 
 initMeta();
 if (!initFromQueryParams()) {

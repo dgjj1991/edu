@@ -14639,7 +14639,7 @@ const YOUTH_SECTIONS = [
               {
                 "type": "link",
                 "text": "02-教育NGO机构目录 · 创客空间和STEM教育",
-                "url": "?lib=ngo&q=创客空间",
+                "url": "/ngo?q=创客空间",
                 "archiveUrl": null
               }
             ]

@@ -3,8 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>一伙人教育资源库｜教育素材课程与公益项目目录</title>
-  <link rel="stylesheet" href="./styles.css" />
+  <title>一伙人教育资源库｜教育素材 · NGO · 青年 · 创新学校 · 公共空间</title>
+  <meta name="description" content="整理并保存面向学生、家长、教师与社会的教育素材课程，以及教育 NGO、青年组织、创新学校与城市公共文化空间目录。" />
+  <link rel="stylesheet" href="/styles.css" />
 </head>
 <body class="bg-[var(--background)] text-[var(--foreground)] antialiased min-h-screen">
 
@@ -12,12 +13,12 @@
   <header class="weilan-navbar sticky top-0 z-40 shadow-sm">
     <div class="max-w-7xl mx-auto px-4 h-14 flex items-center justify-between gap-3">
       <div class="flex items-center gap-3 min-w-0">
-        <a href="javascript:void(0)" onclick="setLibrary('HOME');window.scrollTo({top:0,behavior:'smooth'})" class="flex items-center gap-2 font-bold text-base md:text-lg tracking-wide text-white no-underline shrink-0">
+        <a href="/" onclick="event.preventDefault();setLibrary('HOME');window.scrollTo({top:0,behavior:'smooth'})" class="flex items-center gap-2 font-bold text-base md:text-lg tracking-wide text-white no-underline shrink-0">
           <span class="w-8 h-8 rounded bg-white text-[#49a5de] flex items-center justify-center font-extrabold text-sm">库</span>
           <span class="truncate">一伙人教育资源库</span>
         </a>
         <span class="hidden lg:inline-block text-xs text-white/85 border-l border-white/30 pl-3 truncate">
-          教育素材与课程 · 教育 NGO 与青年发展目录
+          教育素材 · NGO · 青年 · 创新学校 · 公共空间
         </span>
       </div>
 
@@ -264,7 +265,7 @@
     </div>
   </div>
 
-  <script src="./data.js"></script>
-  <script src="./app.js"></script>
+  <script src="/data.js"></script>
+  <script src="/app.js"></script>
 </body>
 </html>
