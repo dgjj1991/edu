@@ -21,11 +21,11 @@ const PATH_TO_LIB = {
 };
 
 const LIB_TITLES = {
-  HOME: '一伙人教育资源库｜教育素材 · NGO · 青年 · 创新学校 · 公共空间',
+  HOME: '一伙人教育资源库｜教育素材 · NGO · 青年 · 寻找教育的更多可能 · 公共空间',
   material: '教育素材与课程库｜一伙人教育资源库',
   ngo: '教育 NGO 机构目录｜一伙人教育资源库',
   youth: '青年发展与学生组织目录｜一伙人教育资源库',
-  schools: '创新学校目录｜一伙人教育资源库',
+  schools: '寻找教育的更多可能｜一伙人教育资源库',
   spaces: '城市公共文化空间名录｜一伙人教育资源库',
   ALL: '全部资源合集｜一伙人教育资源库'
 };
@@ -618,7 +618,7 @@ function renderToc(filtered) {
             : sec.library === 'youth'
               ? '🧑‍🎓 青年组织目录'
               : sec.library === 'schools'
-                ? '🏫 创新学校目录'
+                ? '🏫 寻找教育的更多可能'
                 : '🏙️ 城市公共文化空间';
         html += `<div class="text-[11px] font-bold text-[#49a5de] pt-2 pb-1 mt-1 border-t first:border-t-0 first:pt-0 border-[var(--border)]">${groupLabel}</div>`;
       }
@@ -707,7 +707,7 @@ function renderContent(filtered) {
           : sec.library === 'youth'
             ? '🧑‍🎓 三、青年发展与学生组织目录'
             : sec.library === 'schools'
-              ? '🏫 四、创新学校目录'
+              ? '🏫 四、寻找教育的更多可能'
               : '🏙️ 五、城市公共文化空间名录';
       html += `
         <div class="px-3.5 py-2 rounded bg-[#49a5de]/10 border border-[#49a5de]/30 text-xs font-bold text-[#1d6fa5]">
@@ -1218,7 +1218,7 @@ function openIndexModal(mode = 'ngo') {
   const inp = document.getElementById('indexSearchInput');
   if (titleEl) {
     titleEl.textContent = state.indexMode === 'schools'
-      ? '📋 创新学校总索引（183 所 · 支持反查多类归属）'
+      ? '📋 寻找教育的更多可能总索引（183 所 · 支持反查多类归属）'
       : '📋 教育 NGO 机构总索引（支持反查多类归属）';
   }
   if (inp) {
