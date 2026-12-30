@@ -807,6 +807,7 @@ function renderContent(filtered) {
 
 function formatInlineArchiveLinks(text) {
   let html = escapeHtml(text);
+  html = html.replace(/\*\*([^*]+)\*\*/g, '<strong class="font-semibold text-[var(--foreground)]">$1</strong>');
   html = html.replace(
     'http://simple-education.org/',
     '<a href="https://web.archive.org/web/20240616054251/http://simple-education.org/" target="_blank" rel="noopener noreferrer" class="wiki-link">http://simple-education.org/</a>'
