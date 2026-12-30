@@ -1,21 +1,25 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>一伙人教育资源库｜教育素材 · NGO · 青年 · 寻找教育的更多可能 · 公共空间</title>
+  <title>一伙人｜教育素材 · NGO · 青年 · 寻找教育的更多可能 · 公共空间</title>
   <meta name="description" content="整理并保存面向学生、家长、教师与社会的教育素材课程，以及教育 NGO、青年组织、寻找教育的更多可能与城市公共文化空间目录。" />
   <link rel="stylesheet" href="/styles.css" />
 </head>
+
 <body class="bg-[var(--background)] text-[var(--foreground)] antialiased min-h-screen">
 
   <!-- 顶部主导航 -->
   <header class="weilan-navbar sticky top-0 z-40 shadow-sm">
     <div class="max-w-7xl mx-auto px-4 h-14 flex items-center justify-between gap-3">
       <div class="flex items-center gap-3 min-w-0">
-        <a href="/" onclick="event.preventDefault();setLibrary('HOME');window.scrollTo({top:0,behavior:'smooth'})" class="flex items-center gap-2 font-bold text-base md:text-lg tracking-wide text-white no-underline shrink-0">
-          <span class="w-8 h-8 rounded bg-white text-[#49a5de] flex items-center justify-center font-extrabold text-sm">库</span>
-          <span class="truncate">一伙人教育资源库</span>
+        <a href="/" onclick="event.preventDefault();setLibrary('HOME');window.scrollTo({top:0,behavior:'smooth'})"
+          class="flex items-center gap-2 font-bold text-base md:text-lg tracking-wide text-white no-underline shrink-0">
+          <span
+            class="w-8 h-8 rounded bg-white text-[#49a5de] flex items-center justify-center font-extrabold text-sm">一</span>
+          <span class="truncate">一伙人</span>
         </a>
         <span class="hidden lg:inline-block text-xs text-white/85 border-l border-white/30 pl-3 truncate">
           教育素材 · NGO · 青年 · 寻找教育的更多可能 · 公共空间
@@ -24,26 +28,15 @@
 
       <div class="flex items-center gap-2.5 shrink-0">
         <div class="relative hidden sm:block w-56 md:w-64">
-          <input
-            id="searchInput"
-            type="text"
-            placeholder="搜绘本、课程、NGO、关键词..."
-            oninput="onSearchInput(this.value)"
-            class="w-full pl-3 pr-7 py-1.5 text-xs rounded bg-white/95 text-slate-800 placeholder-slate-400 focus:outline-none"
-          />
-          <button
-            id="clearSearchBtn"
-            onclick="clearSearch()"
-            class="hidden absolute right-2 top-1.5 text-xs text-slate-400 hover:text-slate-600"
-            title="清除搜索"
-          >✕</button>
+          <input id="searchInput" type="text" placeholder="搜绘本、课程、NGO、关键词..." oninput="onSearchInput(this.value)"
+            class="w-full pl-3 pr-7 py-1.5 text-xs rounded bg-white/95 text-slate-800 placeholder-slate-400 focus:outline-none" />
+          <button id="clearSearchBtn" onclick="clearSearch()"
+            class="hidden absolute right-2 top-1.5 text-xs text-slate-400 hover:text-slate-600" title="清除搜索">✕</button>
         </div>
 
-        <a
-          id="backHomeLink"
-          href="https://yihuoren.junjie.live"
-          class="text-xs px-3 py-1.5 rounded bg-white text-[#49a5de] font-semibold hover:bg-white/90 no-underline shrink-0"
-        >← 返回一伙人社区</a>
+        <a id="backHomeLink" href="https://yihuoren.junjie.live"
+          class="text-xs px-3 py-1.5 rounded bg-white text-[#49a5de] font-semibold hover:bg-white/90 no-underline shrink-0">←
+          返回一伙人社区</a>
       </div>
     </div>
   </header>
@@ -51,25 +44,32 @@
   <!-- 二级库切换导航 -->
   <nav class="weilan-appnav sticky top-14 z-30">
     <div class="max-w-7xl mx-auto px-4 flex items-center gap-5 overflow-x-auto text-sm">
-      <button onclick="setLibrary('HOME')" data-lib="HOME" class="lib-tab active py-2.5 whitespace-nowrap cursor-pointer">
+      <button onclick="setLibrary('HOME')" data-lib="HOME"
+        class="lib-tab active py-2.5 whitespace-nowrap cursor-pointer">
         🏠 首页
       </button>
-      <button onclick="setLibrary('material')" data-lib="material" class="lib-tab py-2.5 whitespace-nowrap text-[var(--muted-foreground)] hover:text-[#49a5de] cursor-pointer">
+      <button onclick="setLibrary('material')" data-lib="material"
+        class="lib-tab py-2.5 whitespace-nowrap text-[var(--muted-foreground)] hover:text-[#49a5de] cursor-pointer">
         📚 教育素材与课程库 <span id="tabCountMat" class="text-[11px] font-normal opacity-80"></span>
       </button>
-      <button onclick="setLibrary('ngo')" data-lib="ngo" class="lib-tab py-2.5 whitespace-nowrap text-[var(--muted-foreground)] hover:text-[#49a5de] cursor-pointer">
+      <button onclick="setLibrary('ngo')" data-lib="ngo"
+        class="lib-tab py-2.5 whitespace-nowrap text-[var(--muted-foreground)] hover:text-[#49a5de] cursor-pointer">
         🏛️ 教育 NGO 机构目录 <span id="tabCountNgo" class="text-[11px] font-normal opacity-80"></span>
       </button>
-      <button onclick="setLibrary('youth')" data-lib="youth" class="lib-tab py-2.5 whitespace-nowrap text-[var(--muted-foreground)] hover:text-[#49a5de] cursor-pointer">
+      <button onclick="setLibrary('youth')" data-lib="youth"
+        class="lib-tab py-2.5 whitespace-nowrap text-[var(--muted-foreground)] hover:text-[#49a5de] cursor-pointer">
         🧑‍🎓 青年组织目录 <span id="tabCountYouth" class="text-[11px] font-normal opacity-80"></span>
       </button>
-      <button onclick="setLibrary('schools')" data-lib="schools" class="lib-tab py-2.5 whitespace-nowrap text-[var(--muted-foreground)] hover:text-[#49a5de] cursor-pointer">
+      <button onclick="setLibrary('schools')" data-lib="schools"
+        class="lib-tab py-2.5 whitespace-nowrap text-[var(--muted-foreground)] hover:text-[#49a5de] cursor-pointer">
         🏫 寻找教育的更多可能 <span id="tabCountSchools" class="text-[11px] font-normal opacity-80"></span>
       </button>
-      <button onclick="setLibrary('spaces')" data-lib="spaces" class="lib-tab py-2.5 whitespace-nowrap text-[var(--muted-foreground)] hover:text-[#49a5de] cursor-pointer">
+      <button onclick="setLibrary('spaces')" data-lib="spaces"
+        class="lib-tab py-2.5 whitespace-nowrap text-[var(--muted-foreground)] hover:text-[#49a5de] cursor-pointer">
         🏙️ 城市公共文化空间 <span id="tabCountSpaces" class="text-[11px] font-normal opacity-80"></span>
       </button>
-      <button onclick="setLibrary('ALL')" data-lib="ALL" class="lib-tab py-2.5 whitespace-nowrap text-[var(--muted-foreground)] hover:text-[#49a5de] cursor-pointer">
+      <button onclick="setLibrary('ALL')" data-lib="ALL"
+        class="lib-tab py-2.5 whitespace-nowrap text-[var(--muted-foreground)] hover:text-[#49a5de] cursor-pointer">
         🌐 全部资源合集 <span id="tabCountAll" class="text-[11px] font-normal opacity-80"></span>
       </button>
     </div>
@@ -78,28 +78,19 @@
   <!-- 移动端搜索与目录快捷条 -->
   <div class="bg-[var(--card)] border-b border-[var(--border)] px-4 py-2.5 flex items-center gap-2 lg:hidden">
     <div class="relative flex-1">
-      <input
-        id="mobileSearchInput"
-        type="text"
-        placeholder="搜绘本、课程、NGO、关键词..."
-        oninput="onSearchInput(this.value)"
-        class="w-full pl-3 pr-7 py-1.5 text-xs rounded border border-[var(--border)] bg-[var(--background)] focus:outline-none focus:border-[#49a5de]"
-      />
-      <button
-        id="mobileClearSearchBtn"
-        onclick="clearSearch()"
-        class="hidden absolute right-2 top-1.5 text-xs text-slate-400"
-      >✕</button>
+      <input id="mobileSearchInput" type="text" placeholder="搜绘本、课程、NGO、关键词..." oninput="onSearchInput(this.value)"
+        class="w-full pl-3 pr-7 py-1.5 text-xs rounded border border-[var(--border)] bg-[var(--background)] focus:outline-none focus:border-[#49a5de]" />
+      <button id="mobileClearSearchBtn" onclick="clearSearch()"
+        class="hidden absolute right-2 top-1.5 text-xs text-slate-400">✕</button>
     </div>
-    <button
-      id="mobileTocBtn"
-      onclick="toggleMobileToc()"
-      class="hidden px-2.5 py-1.5 text-xs rounded border border-[#49a5de] text-[#49a5de] bg-[#49a5de]/5 font-medium shrink-0"
-    >📑 目录导航</button>
+    <button id="mobileTocBtn" onclick="toggleMobileToc()"
+      class="hidden px-2.5 py-1.5 text-xs rounded border border-[#49a5de] text-[#49a5de] bg-[#49a5de]/5 font-medium shrink-0">📑
+      目录导航</button>
   </div>
 
   <!-- 移动端折叠目录抽屉 -->
-  <div id="mobileTocDrawer" class="hidden lg:hidden bg-[var(--card)] border-b border-[var(--border)] px-4 py-3 max-h-80 overflow-y-auto">
+  <div id="mobileTocDrawer"
+    class="hidden lg:hidden bg-[var(--card)] border-b border-[var(--border)] px-4 py-3 max-h-80 overflow-y-auto">
     <div class="flex items-center justify-between mb-2 text-xs font-bold">
       <span>目录索引</span>
       <button onclick="toggleMobileToc()" class="text-[var(--muted-foreground)]">收起 ✕</button>
@@ -116,141 +107,168 @@
     <!-- 分板块与全库目录视图 -->
     <div id="directoryView" class="hidden">
 
-    <!-- 分板块导语 -->
-    <section id="sec-intro" class="panel mb-4">
-      <div id="introHeadingBar" class="panel-heading bg-[#f2f8ff]">
-        <span id="introHeadingTitle">📖 导语</span>
-        <button onclick="toggleIntro()" id="introToggleBtn" class="text-xs font-normal text-[var(--muted-foreground)] hover:text-[#49a5de] cursor-pointer">收起</button>
+      <!-- 分板块导语 -->
+      <section id="sec-intro" class="panel mb-4">
+        <div id="introHeadingBar" class="panel-heading bg-[#f2f8ff]">
+          <span id="introHeadingTitle">📖 导语</span>
+          <button onclick="toggleIntro()" id="introToggleBtn"
+            class="text-xs font-normal text-[var(--muted-foreground)] hover:text-[#49a5de] cursor-pointer">收起</button>
+        </div>
+        <div id="introBody"
+          class="panel-body space-y-2 text-xs md:text-[13px] leading-relaxed text-[var(--foreground)]"></div>
+      </section>
+
+      <!-- 顶部筛选与统计栏 -->
+      <section class="panel mb-4">
+        <div class="panel-body space-y-2.5 text-xs">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="flex flex-wrap items-center gap-1.5" id="statusFilterBar">
+              <button onclick="setStatusFilter('ALL')" data-status="ALL"
+                class="status-btn chip-active px-2.5 py-1 rounded border border-[var(--border)]">全部条目</button>
+              <button onclick="setStatusFilter('listed')" data-status="listed"
+                class="status-btn px-2.5 py-1 rounded border border-[var(--border)]">正常收录</button>
+              <button onclick="setStatusFilter('pending')" data-status="pending"
+                class="status-btn hidden px-2.5 py-1 rounded border border-[var(--border)]">待核实</button>
+              <button onclick="setStatusFilter('archived')" data-status="archived"
+                class="status-btn px-2.5 py-1 rounded border border-[var(--border)]">原标注已停办 / 失效</button>
+            </div>
+            <div class="flex flex-wrap items-center gap-2 text-[11px] text-[var(--muted-foreground)]">
+              <button onclick="openIndexModal('ngo')" id="openIndexBtn"
+                class="hidden px-2.5 py-1 rounded border border-[#49a5de]/40 text-[#49a5de] bg-[#49a5de]/5 hover:bg-[#49a5de]/10 font-medium cursor-pointer">📋
+                机构总索引</button>
+              <button onclick="openIndexModal('schools')" id="openSchoolIndexBtn"
+                class="hidden px-2.5 py-1 rounded border border-amber-400/60 text-amber-800 bg-amber-50 hover:bg-amber-100 font-medium cursor-pointer">📋
+                学校总索引</button>
+              <span id="totalStatsBadge" class="text-[#49a5de] bg-[#49a5de]/10 px-2 py-0.5 rounded"></span>
+              <span id="filterSummary"></span>
+            </div>
+          </div>
+          <div id="mediaFilterWrapper"
+            class="pt-2 border-t border-dashed border-[var(--border)] flex flex-wrap items-center gap-1.5">
+            <span class="text-[11px] text-[var(--muted-foreground)] mr-1">媒介筛选：</span>
+            <button onclick="setMediaFilter('ALL')" data-media="ALL"
+              class="media-btn chip-active px-2 py-0.5 rounded border border-[var(--border)]">全部媒介</button>
+            <button onclick="setMediaFilter('课程')" data-media="课程"
+              class="media-btn px-2 py-0.5 rounded border border-[var(--border)]">课程</button>
+            <button onclick="setMediaFilter('绘本')" data-media="绘本"
+              class="media-btn px-2 py-0.5 rounded border border-[var(--border)]">绘本</button>
+            <button onclick="setMediaFilter('视频')" data-media="视频"
+              class="media-btn px-2 py-0.5 rounded border border-[var(--border)]">视频</button>
+            <button onclick="setMediaFilter('文章')" data-media="文章"
+              class="media-btn px-2 py-0.5 rounded border border-[var(--border)]">文章</button>
+            <button onclick="setMediaFilter('工作坊')" data-media="工作坊"
+              class="media-btn px-2 py-0.5 rounded border border-[var(--border)]">工作坊</button>
+            <button onclick="setMediaFilter('游戏')" data-media="游戏"
+              class="media-btn px-2 py-0.5 rounded border border-[var(--border)]">游戏</button>
+            <button onclick="setMediaFilter('工具')" data-media="工具"
+              class="media-btn px-2 py-0.5 rounded border border-[var(--border)]">工具</button>
+          </div>
+          <div id="schoolFilterWrapper"
+            class="hidden pt-2 border-t border-dashed border-[var(--border)] flex flex-wrap items-center gap-1.5">
+            <span class="text-[11px] text-[var(--muted-foreground)] mr-1">寄宿与渠道：</span>
+            <button onclick="setSchoolBoardingFilter('ALL')" data-school-boarding="ALL"
+              class="school-boarding-btn chip-active px-2 py-0.5 rounded border border-[var(--border)]">全部寄宿</button>
+            <button onclick="setSchoolBoardingFilter('是')" data-school-boarding="是"
+              class="school-boarding-btn px-2 py-0.5 rounded border border-[var(--border)]">可寄宿</button>
+            <button onclick="setSchoolBoardingFilter('否')" data-school-boarding="否"
+              class="school-boarding-btn px-2 py-0.5 rounded border border-[var(--border)]">不可寄宿</button>
+            <span class="mx-1 text-[var(--border)]">|</span>
+            <button onclick="toggleSchoolWebsiteOnly()" id="schoolWebsiteOnlyBtn"
+              class="px-2 py-0.5 rounded border border-[var(--border)]">仅看有官网</button>
+            <button onclick="toggleSchoolWechatOnly()" id="schoolWechatOnlyBtn"
+              class="px-2 py-0.5 rounded border border-[var(--border)]">仅看有公众号</button>
+            <button onclick="toggleSchoolFullOnly()" id="schoolFullOnlyBtn"
+              class="px-2 py-0.5 rounded border border-[var(--border)]">仅看含详情档案</button>
+          </div>
+          <div id="spaceFilterWrapper" class="hidden pt-2 border-t border-dashed border-[var(--border)] space-y-2">
+            <div class="flex flex-wrap items-center gap-1.5">
+              <span class="text-[11px] text-[var(--muted-foreground)] mr-1">空间标签：</span>
+              <button onclick="setSpaceTagFilter('ALL')" data-space-tag="ALL"
+                class="space-tag-btn chip-active px-2 py-0.5 rounded border border-[var(--border)]">全部空间</button>
+              <button onclick="setSpaceTagFilter('书店')" data-space-tag="书店"
+                class="space-tag-btn px-2 py-0.5 rounded border border-[var(--border)]">书店</button>
+              <button onclick="setSpaceTagFilter('沙龙')" data-space-tag="沙龙"
+                class="space-tag-btn px-2 py-0.5 rounded border border-[var(--border)]">沙龙</button>
+              <button onclick="setSpaceTagFilter('艺术空间')" data-space-tag="艺术空间"
+                class="space-tag-btn px-2 py-0.5 rounded border border-[var(--border)]">艺术空间</button>
+              <button onclick="setSpaceTagFilter('共创空间')" data-space-tag="共创空间"
+                class="space-tag-btn px-2 py-0.5 rounded border border-[var(--border)]">共创空间</button>
+              <button onclick="setSpaceTagFilter('数字游民')" data-space-tag="数字游民"
+                class="space-tag-btn px-2 py-0.5 rounded border border-[var(--border)]">数字游民</button>
+              <button onclick="setSpaceTagFilter('复合空间')" data-space-tag="复合空间"
+                class="space-tag-btn px-2 py-0.5 rounded border border-[var(--border)]">复合空间</button>
+              <button onclick="setSpaceTagFilter('城市客厅')" data-space-tag="城市客厅"
+                class="space-tag-btn px-2 py-0.5 rounded border border-[var(--border)]">城市客厅</button>
+              <button onclick="setSpaceTagFilter('社区营造')" data-space-tag="社区营造"
+                class="space-tag-btn px-2 py-0.5 rounded border border-[var(--border)]">社区营造</button>
+              <button onclick="setSpaceTagFilter('乡野')" data-space-tag="乡野"
+                class="space-tag-btn px-2 py-0.5 rounded border border-[var(--border)]">乡野</button>
+              <button onclick="setSpaceTagFilter('剧场')" data-space-tag="剧场"
+                class="space-tag-btn px-2 py-0.5 rounded border border-[var(--border)]">剧场</button>
+              <button onclick="setSpaceTagFilter('音乐空间')" data-space-tag="音乐空间"
+                class="space-tag-btn px-2 py-0.5 rounded border border-[var(--border)]">音乐空间</button>
+              <button onclick="setSpaceTagFilter('女性空间')" data-space-tag="女性空间"
+                class="space-tag-btn px-2 py-0.5 rounded border border-[var(--border)]">女性空间</button>
+            </div>
+            <div class="flex flex-wrap items-center gap-1.5">
+              <span class="text-[11px] text-[var(--muted-foreground)] mr-1">开放方式：</span>
+              <button onclick="toggleSpaceFreeEntryOnly()" id="spaceFreeEntryBtn"
+                class="px-2 py-0.5 rounded border border-[var(--border)]">仅看可自由进入</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 双栏主体：左目录树 + 右高密度条目列表 -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+
+        <!-- 左侧吸顶目录树 -->
+        <aside class="hidden lg:block lg:col-span-3 sticky top-28">
+          <div class="panel mb-0">
+            <div class="panel-heading">
+              <span>📑 分类目录（TOC）</span>
+              <span class="text-[11px] font-normal text-[var(--muted-foreground)]">点击跳转</span>
+            </div>
+            <nav id="desktopTocList" class="p-3 max-h-[calc(100vh-160px)] overflow-y-auto space-y-1 text-xs"></nav>
+          </div>
+        </aside>
+
+        <!-- 右侧正文目录 -->
+        <main id="directoryContent" class="lg:col-span-9 space-y-5 min-w-0"></main>
+
       </div>
-      <div id="introBody" class="panel-body space-y-2 text-xs md:text-[13px] leading-relaxed text-[var(--foreground)]"></div>
-    </section>
-
-    <!-- 顶部筛选与统计栏 -->
-    <section class="panel mb-4">
-      <div class="panel-body space-y-2.5 text-xs">
-        <div class="flex flex-wrap items-center justify-between gap-2">
-          <div class="flex flex-wrap items-center gap-1.5" id="statusFilterBar">
-            <button onclick="setStatusFilter('ALL')" data-status="ALL" class="status-btn chip-active px-2.5 py-1 rounded border border-[var(--border)]">全部条目</button>
-            <button onclick="setStatusFilter('listed')" data-status="listed" class="status-btn px-2.5 py-1 rounded border border-[var(--border)]">正常收录</button>
-            <button onclick="setStatusFilter('pending')" data-status="pending" class="status-btn hidden px-2.5 py-1 rounded border border-[var(--border)]">待核实</button>
-            <button onclick="setStatusFilter('archived')" data-status="archived" class="status-btn px-2.5 py-1 rounded border border-[var(--border)]">原标注已停办 / 失效</button>
-          </div>
-          <div class="flex flex-wrap items-center gap-2 text-[11px] text-[var(--muted-foreground)]">
-            <button onclick="openIndexModal('ngo')" id="openIndexBtn" class="hidden px-2.5 py-1 rounded border border-[#49a5de]/40 text-[#49a5de] bg-[#49a5de]/5 hover:bg-[#49a5de]/10 font-medium cursor-pointer">📋 机构总索引</button>
-            <button onclick="openIndexModal('schools')" id="openSchoolIndexBtn" class="hidden px-2.5 py-1 rounded border border-amber-400/60 text-amber-800 bg-amber-50 hover:bg-amber-100 font-medium cursor-pointer">📋 学校总索引</button>
-            <span id="totalStatsBadge" class="text-[#49a5de] bg-[#49a5de]/10 px-2 py-0.5 rounded"></span>
-            <span id="filterSummary"></span>
-          </div>
-        </div>
-        <div id="mediaFilterWrapper" class="pt-2 border-t border-dashed border-[var(--border)] flex flex-wrap items-center gap-1.5">
-          <span class="text-[11px] text-[var(--muted-foreground)] mr-1">媒介筛选：</span>
-          <button onclick="setMediaFilter('ALL')" data-media="ALL" class="media-btn chip-active px-2 py-0.5 rounded border border-[var(--border)]">全部媒介</button>
-          <button onclick="setMediaFilter('课程')" data-media="课程" class="media-btn px-2 py-0.5 rounded border border-[var(--border)]">课程</button>
-          <button onclick="setMediaFilter('绘本')" data-media="绘本" class="media-btn px-2 py-0.5 rounded border border-[var(--border)]">绘本</button>
-          <button onclick="setMediaFilter('视频')" data-media="视频" class="media-btn px-2 py-0.5 rounded border border-[var(--border)]">视频</button>
-          <button onclick="setMediaFilter('文章')" data-media="文章" class="media-btn px-2 py-0.5 rounded border border-[var(--border)]">文章</button>
-          <button onclick="setMediaFilter('工作坊')" data-media="工作坊" class="media-btn px-2 py-0.5 rounded border border-[var(--border)]">工作坊</button>
-          <button onclick="setMediaFilter('游戏')" data-media="游戏" class="media-btn px-2 py-0.5 rounded border border-[var(--border)]">游戏</button>
-          <button onclick="setMediaFilter('工具')" data-media="工具" class="media-btn px-2 py-0.5 rounded border border-[var(--border)]">工具</button>
-        </div>
-        <div id="schoolFilterWrapper" class="hidden pt-2 border-t border-dashed border-[var(--border)] flex flex-wrap items-center gap-1.5">
-          <span class="text-[11px] text-[var(--muted-foreground)] mr-1">寄宿与渠道：</span>
-          <button onclick="setSchoolBoardingFilter('ALL')" data-school-boarding="ALL" class="school-boarding-btn chip-active px-2 py-0.5 rounded border border-[var(--border)]">全部寄宿</button>
-          <button onclick="setSchoolBoardingFilter('是')" data-school-boarding="是" class="school-boarding-btn px-2 py-0.5 rounded border border-[var(--border)]">可寄宿</button>
-          <button onclick="setSchoolBoardingFilter('否')" data-school-boarding="否" class="school-boarding-btn px-2 py-0.5 rounded border border-[var(--border)]">不可寄宿</button>
-          <span class="mx-1 text-[var(--border)]">|</span>
-          <button onclick="toggleSchoolWebsiteOnly()" id="schoolWebsiteOnlyBtn" class="px-2 py-0.5 rounded border border-[var(--border)]">仅看有官网</button>
-          <button onclick="toggleSchoolWechatOnly()" id="schoolWechatOnlyBtn" class="px-2 py-0.5 rounded border border-[var(--border)]">仅看有公众号</button>
-          <button onclick="toggleSchoolFullOnly()" id="schoolFullOnlyBtn" class="px-2 py-0.5 rounded border border-[var(--border)]">仅看含详情档案</button>
-        </div>
-        <div id="spaceFilterWrapper" class="hidden pt-2 border-t border-dashed border-[var(--border)] space-y-2">
-          <div class="flex flex-wrap items-center gap-1.5">
-            <span class="text-[11px] text-[var(--muted-foreground)] mr-1">空间标签：</span>
-            <button onclick="setSpaceTagFilter('ALL')" data-space-tag="ALL" class="space-tag-btn chip-active px-2 py-0.5 rounded border border-[var(--border)]">全部空间</button>
-            <button onclick="setSpaceTagFilter('书店')" data-space-tag="书店" class="space-tag-btn px-2 py-0.5 rounded border border-[var(--border)]">书店</button>
-            <button onclick="setSpaceTagFilter('沙龙')" data-space-tag="沙龙" class="space-tag-btn px-2 py-0.5 rounded border border-[var(--border)]">沙龙</button>
-            <button onclick="setSpaceTagFilter('艺术空间')" data-space-tag="艺术空间" class="space-tag-btn px-2 py-0.5 rounded border border-[var(--border)]">艺术空间</button>
-            <button onclick="setSpaceTagFilter('共创空间')" data-space-tag="共创空间" class="space-tag-btn px-2 py-0.5 rounded border border-[var(--border)]">共创空间</button>
-            <button onclick="setSpaceTagFilter('数字游民')" data-space-tag="数字游民" class="space-tag-btn px-2 py-0.5 rounded border border-[var(--border)]">数字游民</button>
-            <button onclick="setSpaceTagFilter('复合空间')" data-space-tag="复合空间" class="space-tag-btn px-2 py-0.5 rounded border border-[var(--border)]">复合空间</button>
-            <button onclick="setSpaceTagFilter('城市客厅')" data-space-tag="城市客厅" class="space-tag-btn px-2 py-0.5 rounded border border-[var(--border)]">城市客厅</button>
-            <button onclick="setSpaceTagFilter('社区营造')" data-space-tag="社区营造" class="space-tag-btn px-2 py-0.5 rounded border border-[var(--border)]">社区营造</button>
-            <button onclick="setSpaceTagFilter('乡野')" data-space-tag="乡野" class="space-tag-btn px-2 py-0.5 rounded border border-[var(--border)]">乡野</button>
-            <button onclick="setSpaceTagFilter('剧场')" data-space-tag="剧场" class="space-tag-btn px-2 py-0.5 rounded border border-[var(--border)]">剧场</button>
-            <button onclick="setSpaceTagFilter('音乐空间')" data-space-tag="音乐空间" class="space-tag-btn px-2 py-0.5 rounded border border-[var(--border)]">音乐空间</button>
-            <button onclick="setSpaceTagFilter('女性空间')" data-space-tag="女性空间" class="space-tag-btn px-2 py-0.5 rounded border border-[var(--border)]">女性空间</button>
-          </div>
-          <div class="flex flex-wrap items-center gap-1.5">
-            <span class="text-[11px] text-[var(--muted-foreground)] mr-1">开放方式：</span>
-            <button onclick="toggleSpaceFreeEntryOnly()" id="spaceFreeEntryBtn" class="px-2 py-0.5 rounded border border-[var(--border)]">仅看可自由进入</button>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 双栏主体：左目录树 + 右高密度条目列表 -->
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
-
-      <!-- 左侧吸顶目录树 -->
-      <aside class="hidden lg:block lg:col-span-3 sticky top-28">
-        <div class="panel mb-0">
-          <div class="panel-heading">
-            <span>📑 分类目录（TOC）</span>
-            <span class="text-[11px] font-normal text-[var(--muted-foreground)]">点击跳转</span>
-          </div>
-          <nav id="desktopTocList" class="p-3 max-h-[calc(100vh-160px)] overflow-y-auto space-y-1 text-xs"></nav>
-        </div>
-      </aside>
-
-      <!-- 右侧正文目录 -->
-      <main id="directoryContent" class="lg:col-span-9 space-y-5 min-w-0"></main>
-
-    </div>
 
     </div><!-- /#directoryView -->
 
     <!-- 页脚 -->
     <footer class="panel mt-6 mb-2">
       <div class="panel-body space-y-2.5 text-xs text-[var(--muted-foreground)]">
-        <div id="friendLinksBar" class="flex flex-wrap items-center gap-2 pb-2 border-b border-dashed border-[var(--border)]">
+        <div id="friendLinksBar"
+          class="flex flex-wrap items-center gap-2 pb-2 border-b border-dashed border-[var(--border)]">
           <span class="font-semibold text-[var(--foreground)]">🔗 友情链接：</span>
-          <a
-            href="https://resource-mapping.ginkgofoundation.org/"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="px-2 py-0.5 rounded border border-[var(--border)] bg-[var(--background)] text-[#1d6fa5] hover:border-[#49a5de] hover:text-[#49a5de] no-underline"
-          >银杏基金会 · 公益人才行业支持体系图谱 ↗</a>
-          <a
-            href="https://www.sanzhi.org.cn/?p=1696"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="px-2 py-0.5 rounded border border-[var(--border)] bg-[var(--background)] text-[#1d6fa5] hover:border-[#49a5de] hover:text-[#49a5de] no-underline"
-          >北京三知 · 中国100家流动儿童教育NGO ↗</a>
-          <a
-            href="https://www.edutopia.org/"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="px-2 py-0.5 rounded border border-[var(--border)] bg-[var(--background)] text-[#1d6fa5] hover:border-[#49a5de] hover:text-[#49a5de] no-underline"
-          >Edutopia · 教育乌托邦 ↗</a>
-          <a
-            href="https://cmi.community/?lang=zh"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="px-2 py-0.5 rounded border border-[var(--border)] bg-[var(--background)] text-[#1d6fa5] hover:border-[#49a5de] hover:text-[#49a5de] no-underline"
-          >CMI Community · 清迈华人数字游民社区 ↗</a>
-          <a
-            href="https://706er.com/"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="px-2 py-0.5 rounded border border-[var(--border)] bg-[var(--background)] text-[#1d6fa5] hover:border-[#49a5de] hover:text-[#49a5de] no-underline"
-          >706 青年空间 ↗</a>
+          <a href="https://resource-mapping.ginkgofoundation.org/" target="_blank" rel="noopener noreferrer"
+            class="px-2 py-0.5 rounded border border-[var(--border)] bg-[var(--background)] text-[#1d6fa5] hover:border-[#49a5de] hover:text-[#49a5de] no-underline">银杏基金会
+            · 公益人才行业支持体系图谱 ↗</a>
+          <a href="https://www.sanzhi.org.cn/?p=1696" target="_blank" rel="noopener noreferrer"
+            class="px-2 py-0.5 rounded border border-[var(--border)] bg-[var(--background)] text-[#1d6fa5] hover:border-[#49a5de] hover:text-[#49a5de] no-underline">北京三知
+            · 中国100家流动儿童教育NGO ↗</a>
+          <a href="https://www.edutopia.org/" target="_blank" rel="noopener noreferrer"
+            class="px-2 py-0.5 rounded border border-[var(--border)] bg-[var(--background)] text-[#1d6fa5] hover:border-[#49a5de] hover:text-[#49a5de] no-underline">Edutopia
+            · 教育乌托邦 ↗</a>
+          <a href="https://cmi.community/?lang=zh" target="_blank" rel="noopener noreferrer"
+            class="px-2 py-0.5 rounded border border-[var(--border)] bg-[var(--background)] text-[#1d6fa5] hover:border-[#49a5de] hover:text-[#49a5de] no-underline">CMI
+            Community · 清迈华人数字游民社区 ↗</a>
+          <a href="https://706er.com/" target="_blank" rel="noopener noreferrer"
+            class="px-2 py-0.5 rounded border border-[var(--border)] bg-[var(--background)] text-[#1d6fa5] hover:border-[#49a5de] hover:text-[#49a5de] no-underline">706
+            青年空间 ↗</a>
         </div>
         <div class="flex flex-wrap items-center justify-between gap-3">
           <div class="flex flex-wrap items-center gap-4">
             <a href="https://yihuoren.junjie.live" class="text-[#49a5de] hover:underline font-medium">← 回到一伙人社区</a>
             <span>灵感和部分数据来源｜未来教育家工作坊</span>
           </div>
-          <button onclick="window.scrollTo({top:0,behavior:'smooth'})" class="text-[#49a5de] hover:underline cursor-pointer">↑ 回到顶部</button>
+          <button onclick="window.scrollTo({top:0,behavior:'smooth'})"
+            class="text-[#49a5de] hover:underline cursor-pointer">↑ 回到顶部</button>
         </div>
       </div>
     </footer>
@@ -259,19 +277,18 @@
 
   <!-- 总索引弹窗（教育 NGO / 创新学校共用） -->
   <div id="indexModal" class="hidden fixed inset-0 z-50 bg-black/50 flex items-center justify-center p-4">
-    <div class="w-full max-w-3xl max-h-[85vh] flex flex-col rounded bg-[var(--card)] border border-[var(--border)] shadow-2xl overflow-hidden">
+    <div
+      class="w-full max-w-3xl max-h-[85vh] flex flex-col rounded bg-[var(--card)] border border-[var(--border)] shadow-2xl overflow-hidden">
       <div class="panel-heading shrink-0">
         <span id="indexModalTitle">📋 教育 NGO 机构总索引（支持反查多类归属）</span>
-        <button onclick="closeIndexModal()" class="px-2 py-0.5 text-xs rounded border border-[var(--border)] bg-[var(--card)] hover:bg-[#eef7fc]">关闭 ✕</button>
+        <button onclick="closeIndexModal()"
+          class="px-2 py-0.5 text-xs rounded border border-[var(--border)] bg-[var(--card)] hover:bg-[#eef7fc]">关闭
+          ✕</button>
       </div>
       <div class="p-3 border-b border-[var(--border)] bg-[var(--background)] shrink-0">
-        <input
-          id="indexSearchInput"
-          type="text"
-          placeholder="输入机构名或类别号（如：满天星、14、新）..."
+        <input id="indexSearchInput" type="text" placeholder="输入机构名或类别号（如：满天星、14、新）..."
           oninput="renderIndexTable(this.value)"
-          class="w-full px-3 py-1.5 text-xs rounded border border-[var(--border)] bg-[var(--card)] focus:outline-none focus:border-[#49a5de]"
-        />
+          class="w-full px-3 py-1.5 text-xs rounded border border-[var(--border)] bg-[var(--card)] focus:outline-none focus:border-[#49a5de]" />
       </div>
       <div id="indexTableBody" class="p-4 overflow-y-auto flex-1 text-xs"></div>
     </div>
@@ -280,4 +297,5 @@
   <script src="/data.js"></script>
   <script src="/app.js"></script>
 </body>
+
 </html>
