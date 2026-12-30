@@ -938,12 +938,10 @@ function renderAll() {
   if (isHome) {
     const mobDrawer = document.getElementById('mobileTocDrawer');
     if (mobDrawer) mobDrawer.classList.add('hidden');
-    syncFriendLinks();
     renderHomeView();
     return;
   }
 
-  syncFriendLinks();
   renderIntroEssay();
 
   let activeFiltered = [];
@@ -1023,21 +1021,6 @@ function renderAll() {
 
   renderToc(activeFiltered);
   renderContent(activeFiltered);
-}
-
-function syncFriendLinks() {
-  const showEdu = state.library !== 'spaces';
-  const showSpaces = state.library === 'spaces' || state.library === 'ALL';
-  document.querySelectorAll('[data-friend-scope="edu"]').forEach(el => {
-    el.classList.toggle('hidden', !showEdu);
-  });
-  document.querySelectorAll('[data-friend-scope="spaces"]').forEach(el => {
-    el.classList.toggle('hidden', !showSpaces);
-  });
-  const labelEl = document.getElementById('friendLinksLabel');
-  if (labelEl) {
-    labelEl.textContent = state.library === 'spaces' ? '🔗 公共空间友情链接：' : '🔗 友情链接：';
-  }
 }
 
 function syncTabButtons() {
