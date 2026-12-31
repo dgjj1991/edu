@@ -8,6 +8,22 @@
   <meta name="description" content="关于一伙人网站缘起、第三教育工作室传承与开放资料维护说明。" />
   <link rel="icon" type="image/png" href="/favicon.png" />
   <link rel="apple-touch-icon" href="/favicon.png" />
+  <!-- SEO_META_START -->
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://edu.junjie.live/about" />
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:site_name" content="一伙人" />
+  <meta property="og:title" content="关于本站｜一伙人" />
+  <meta property="og:description" content="关于一伙人网站缘起、第三教育工作室传承与开放资料维护说明。" />
+  <meta property="og:url" content="https://edu.junjie.live/about" />
+  <meta property="og:image" content="https://edu.junjie.live/logo.png" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="关于本站｜一伙人" />
+  <meta name="twitter:description" content="关于一伙人网站缘起、第三教育工作室传承与开放资料维护说明。" />
+  <meta name="twitter:image" content="https://edu.junjie.live/logo.png" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "AboutPage", "name": "关于本站｜一伙人", "url": "https://edu.junjie.live/about", "description": "关于一伙人网站缘起、第三教育工作室传承与开放资料维护说明。", "inLanguage": "zh-CN"}</script>
+  <!-- SEO_META_END -->
   <link rel="stylesheet" href="/styles.css" />
 </head>
 
@@ -46,38 +62,38 @@
   <!-- 二级库切换导航 -->
   <nav class="weilan-appnav sticky top-14 z-30">
     <div class="max-w-7xl mx-auto px-4 flex items-center gap-5 overflow-x-auto text-sm">
-      <button onclick="setLibrary('HOME')" data-lib="HOME"
-        class="lib-tab active py-2.5 whitespace-nowrap cursor-pointer">
+      <a href="/" onclick="event.preventDefault();setLibrary('HOME')" data-lib="HOME"
+        class="lib-tab py-2.5 whitespace-nowrap no-underline cursor-pointer text-[var(--muted-foreground)] hover:text-[#49a5de]">
         🏠 首页
-      </button>
-      <button onclick="setLibrary('material')" data-lib="material"
-        class="lib-tab py-2.5 whitespace-nowrap text-[var(--muted-foreground)] hover:text-[#49a5de] cursor-pointer">
+      </a>
+      <a href="/courses" onclick="event.preventDefault();setLibrary('material')" data-lib="material"
+        class="lib-tab py-2.5 whitespace-nowrap no-underline cursor-pointer text-[var(--muted-foreground)] hover:text-[#49a5de]">
         📚 教育素材与课程库 <span id="tabCountMat" class="text-[11px] font-normal opacity-80"></span>
-      </button>
-      <button onclick="setLibrary('ngo')" data-lib="ngo"
-        class="lib-tab py-2.5 whitespace-nowrap text-[var(--muted-foreground)] hover:text-[#49a5de] cursor-pointer">
+      </a>
+      <a href="/ngo" onclick="event.preventDefault();setLibrary('ngo')" data-lib="ngo"
+        class="lib-tab py-2.5 whitespace-nowrap no-underline cursor-pointer text-[var(--muted-foreground)] hover:text-[#49a5de]">
         🏛️ 教育 NGO 机构目录 <span id="tabCountNgo" class="text-[11px] font-normal opacity-80"></span>
-      </button>
-      <button onclick="setLibrary('youth')" data-lib="youth"
-        class="lib-tab py-2.5 whitespace-nowrap text-[var(--muted-foreground)] hover:text-[#49a5de] cursor-pointer">
+      </a>
+      <a href="/youth" onclick="event.preventDefault();setLibrary('youth')" data-lib="youth"
+        class="lib-tab py-2.5 whitespace-nowrap no-underline cursor-pointer text-[var(--muted-foreground)] hover:text-[#49a5de]">
         🧑‍🎓 青年组织目录 <span id="tabCountYouth" class="text-[11px] font-normal opacity-80"></span>
-      </button>
-      <button onclick="setLibrary('schools')" data-lib="schools"
-        class="lib-tab py-2.5 whitespace-nowrap text-[var(--muted-foreground)] hover:text-[#49a5de] cursor-pointer">
+      </a>
+      <a href="/schools" onclick="event.preventDefault();setLibrary('schools')" data-lib="schools"
+        class="lib-tab py-2.5 whitespace-nowrap no-underline cursor-pointer text-[var(--muted-foreground)] hover:text-[#49a5de]">
         🏫 寻找教育的更多可能 <span id="tabCountSchools" class="text-[11px] font-normal opacity-80"></span>
-      </button>
-      <button onclick="setLibrary('spaces')" data-lib="spaces"
-        class="lib-tab py-2.5 whitespace-nowrap text-[var(--muted-foreground)] hover:text-[#49a5de] cursor-pointer">
+      </a>
+      <a href="/spaces" onclick="event.preventDefault();setLibrary('spaces')" data-lib="spaces"
+        class="lib-tab py-2.5 whitespace-nowrap no-underline cursor-pointer text-[var(--muted-foreground)] hover:text-[#49a5de]">
         🏙️ 城市公共文化空间 <span id="tabCountSpaces" class="text-[11px] font-normal opacity-80"></span>
-      </button>
-      <button onclick="setLibrary('ALL')" data-lib="ALL"
-        class="lib-tab py-2.5 whitespace-nowrap text-[var(--muted-foreground)] hover:text-[#49a5de] cursor-pointer">
+      </a>
+      <a href="/all" onclick="event.preventDefault();setLibrary('ALL')" data-lib="ALL"
+        class="lib-tab py-2.5 whitespace-nowrap no-underline cursor-pointer text-[var(--muted-foreground)] hover:text-[#49a5de]">
         🌐 全部资源合集 <span id="tabCountAll" class="text-[11px] font-normal opacity-80"></span>
-      </button>
-      <button onclick="setLibrary('ABOUT')" data-lib="ABOUT"
-        class="lib-tab py-2.5 whitespace-nowrap text-[var(--muted-foreground)] hover:text-[#49a5de] cursor-pointer">
+      </a>
+      <a href="/about" onclick="event.preventDefault();setLibrary('ABOUT')" data-lib="ABOUT"
+        class="lib-tab active py-2.5 whitespace-nowrap no-underline cursor-pointer">
         📖 关于本站
-      </button>
+      </a>
     </div>
   </nav>
 
@@ -108,10 +124,10 @@
   <div class="max-w-7xl mx-auto px-4 py-5">
 
     <!-- 首页概览 -->
-    <div id="homeView" class="space-y-5"></div>
+    <div id="homeView" class="hidden space-y-5"><!-- STATIC_HOME_START --><!-- STATIC_HOME_END --></div>
 
     <!-- 关于本站 -->
-    <div id="aboutView" class="hidden max-w-4xl mx-auto"></div>
+    <div id="aboutView" class="max-w-4xl mx-auto"><!-- STATIC_ABOUT_START --><article class="panel"><div class="panel-heading bg-[#f2f8ff]"><h1 class="text-sm font-bold m-0">📖 关于本站</h1><a href="/" class="text-xs font-normal text-[#49a5de] hover:underline no-underline">← 返回首页</a></div><div class="panel-body space-y-3.5 text-xs md:text-sm leading-relaxed text-[var(--foreground)]"><p>我曾经关注到一个项目：一个长期处于草根状态的教育工作室（曾用名「新阅读实验室」），主要从事开放教育和青年发展的研究与倡导。</p><p>这是一个在 Web 2.0 时代我非常喜欢逛的网站：</p><p><a href="https://web.archive.org/web/20240616054251/http://simple-education.org/" target="_blank" rel="noopener noreferrer" class="wiki-link">第三教育工作室（已挂）</a></p><p>在「关于我们」里面，它这样介绍自己：</p><blockquote class="border-l-4 border-[#49a5de]/50 bg-[#f2f8ff]/60 px-4 py-3 rounded-r space-y-2.5 text-xs md:text-[13px] leading-relaxed text-[var(--foreground)]/90"><p>一方面，侧重于从信息技术和学习科学的角度看未来教育的可能性，又反过来从未来教育的视角看当前的教育问题和机遇，也包括从未来教育的视角看当前的网络及社会。另一方面，侧重于从青年的视角来看教育及社会的改变，因为青年是面向未来的，青年发展即教育及社会的发展问题，所以我们关注的两个主要话题是开放教育和青年发展。</p><p>稍微展开一点来介绍的话，是几乎吞噬整个社会的问题而非仅仅是爱好，把我们吸引到了教育上：一方面是信息革命尤其是 Web2.0 让我们感受到了未来教育的召唤；另一方面是现实中各种所谓的问题和说法满天飞，而什么是真实的问题，怎么准确地描述问题，包括面对问题时有什么基本的分析方法等等，却似乎毫无头绪。因此，我们也被教育吞噬了。只能跟随自己的直觉，蹒跚前行。希望多一点宽容和理解，也希望路的尽头能看到彩虹。</p><p><strong class="font-semibold text-[var(--foreground)]">2000 年左右以来，我们遇到的主要问题有：</strong></p><ul class="list-disc pl-5 space-y-1.5"><li>扎根农村，就能解决农村的问题吗？</li><li>怎么理解「教育和社会脱节」的问题？</li><li>什么是「基本的学术训练」？</li><li>为什么中小学电脑课形同虚设？</li><li>有了网络，乡村图书馆建设还有什么价值？</li><li>怎么理解当前的大学生支教和社会实践？</li><li>怎么理解当前的开放教育运动？</li><li>我们这代青年向往什么样的生活方式和生活空间？</li><li>青年如何落地，或如何参与教育和社会的改良？</li></ul></blockquote><p>这些网站见证了 UGC 用户创造内容时代的辉煌。它们基于 WordPress 创建，后期大多没有续费服务器，导致网站下线。</p><p>我曾经在网络上大力地搜索、保存那个论坛、博客、网站留下的内容，这些资料零散地落在我的资料夹里。在 AI 时代，我用最新的技术，尝试去做那些感觉是旧时代的事情。</p><hr class="border-t border-dashed border-[var(--border)] my-4" /><p>在我看来，无论技术如何发展，关于人的讨论、那些成长的话题，我觉得依然是不变的。即使 AI 带来了新的变化，但我觉得有一些追寻本质的东西依然是不变的。有时候甚至会感慨，类似 GitHub 那种社区，反而经历各种技术迭代，反而一直保留着。</p><p>这个网站也是基于 GitHub 建立的，为了方便国内用户访问，又托管于 <a href="https://www.cloudflare.com/products/pages/" target="_blank" rel="noopener noreferrer" class="wiki-link">Cloudflare Pages</a>。</p><p>这样做的好处就是我几乎可以用极低的成本来保证这个网站的存续。你可以通过这个域名永久访问这些信息：<a href="https://edu.dgjj1991.workers.dev/" target="_blank" rel="noopener noreferrer" class="wiki-link">https://edu.dgjj1991.workers.dev/</a></p><hr class="border-t border-dashed border-[var(--border)] my-4" /><p>我受益于早期的民间教育公益组织立人乡村图书馆，后来来到城市成都。这些年我用桌游、运动和游学来养活自己，但是一直在关注教育和青年大学生成长。除了 AI 带来的新的教育变化，我觉得教育在讨论的事情、在尝试推动的事情，其实很多只是在成长，但是主体依然没有改变。因为我是受益人，所以也想传递那些让我受益的事情。</p><p>我还是会看到很多家长在一直寻找教育资源，这些信息依然是有用的。我也观察到现在的年轻人依然会迷茫和无力，但同时充满探索和好奇。我也期待当年那些让我受益的项目也可以给到你支持。</p><p>我也发现很多机构和项目从 2008 年左右开始，运营到现在。</p><p>然而，在移动互联网的时代背景下，各种信息锁在各自的 APP 里面，信息传播变得不容易，也不利于检索。这也是我今天依然想要做这个事情的原因。</p><hr class="border-t border-dashed border-[var(--border)] my-4" /><p>我想要让大家看到教育的演变过程，所以很多失效的链接我并没有删除，只是标注失效。如果你愿意，还是可以按图索骥搜索到那些内容。</p><p>网站有很多不足，你可以通过底部邮箱反馈给我，我会按照大家的反馈优先更新。</p><p>愿我们每个普通人都可以过好每一天，拥有幸福又精彩的人生体验。</p><hr class="border-t border-dashed border-[var(--border)] my-4" /><p>如果你也想参与这个资料库的维护，可以通过电子邮件和我联系：</p><p><a href="mailto:junjie@junjie.live" target="_blank" rel="noopener noreferrer" class="wiki-link">junjie@junjie.live</a></p></div></article><!-- STATIC_ABOUT_END --></div>
 
     <!-- 分板块与全库目录视图 -->
     <div id="directoryView" class="hidden">
@@ -119,12 +135,12 @@
       <!-- 分板块导语 -->
       <section id="sec-intro" class="panel mb-4">
         <div id="introHeadingBar" class="panel-heading bg-[#f2f8ff]">
-          <span id="introHeadingTitle">📖 导语</span>
+          <h1 id="introHeadingTitle" class="text-sm font-bold m-0">📖 导语</h1>
           <button onclick="toggleIntro()" id="introToggleBtn"
             class="text-xs font-normal text-[var(--muted-foreground)] hover:text-[#49a5de] cursor-pointer">收起</button>
         </div>
         <div id="introBody"
-          class="panel-body space-y-2 text-xs md:text-[13px] leading-relaxed text-[var(--foreground)]"></div>
+          class="panel-body space-y-2 text-xs md:text-[13px] leading-relaxed text-[var(--foreground)]"><!-- STATIC_INTRO_START --><!-- STATIC_INTRO_END --></div>
       </section>
 
       <!-- 顶部筛选与统计栏 -->
@@ -243,7 +259,7 @@
         </aside>
 
         <!-- 右侧正文目录 -->
-        <main id="directoryContent" class="lg:col-span-9 space-y-5 min-w-0"></main>
+        <main id="directoryContent" class="lg:col-span-9 space-y-5 min-w-0"><!-- STATIC_DIR_START --><!-- STATIC_DIR_END --></main>
 
       </div>
 

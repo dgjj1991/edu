@@ -776,7 +776,7 @@ function renderContent(filtered) {
     html += `
       <section id="${sec.id}" class="panel scroll-mt-28">
         <div class="panel-heading ${headingBg}">
-          <span class="text-base font-bold">${sec.num ? sec.num + '. ' : ''}${escapeHtml(sec.title)}</span>
+          <h2 class="text-base font-bold m-0">${sec.num ? sec.num + '. ' : ''}${escapeHtml(sec.title)}</h2>
           <span class="rank-badge">${sec.count} 项</span>
         </div>
         <div class="panel-body space-y-5">
@@ -785,10 +785,10 @@ function renderContent(filtered) {
           ${sec.library === 'schools' ? renderSchoolItems(sec.items) : sec.library === 'spaces' ? renderSpaceItems(sec.items) : renderGroupedItems(sec.items)}
           ${sec.subsections.map(sub => `
             <div id="${sub.id}" class="scroll-mt-28 pt-2 border-t border-[var(--border)] first:border-t-0 first:pt-0">
-              <h2 class="text-sm font-bold text-[var(--foreground)] mb-2 flex items-center justify-between gap-2 pb-1.5 border-b border-[var(--border)]">
+              <h3 class="text-sm font-bold text-[var(--foreground)] mb-2 flex items-center justify-between gap-2 pb-1.5 border-b border-[var(--border)]">
                 <span>${sub.num} ${escapeHtml(sub.title)}</span>
                 <span class="text-[11px] font-normal text-[var(--muted-foreground)]">${sub.count} 项</span>
-              </h2>
+              </h3>
               ${renderIntroBlocks(sub.intro)}
               ${renderGroupedItems(sub.items)}
               ${sub.groups.map(g => `
@@ -850,15 +850,15 @@ function renderHomeView() {
   container.innerHTML = `
     <section class="panel">
       <div class="panel-heading bg-[#f2f8ff]">
-        <span>🌊 ${escapeHtml(HOME_DATA.title)}</span>
+        <h1 class="text-sm font-bold m-0">🌊 ${escapeHtml(HOME_DATA.title)}</h1>
         <span class="rank-badge">共收录 ${totalCount} 条</span>
       </div>
       <div class="panel-body space-y-3 text-xs md:text-[13px] leading-relaxed text-[var(--foreground)]">
         ${HOME_DATA.paragraphs.map(p => `<p>${formatInlineArchiveLinks(p)}</p>`).join('')}
         <div class="pt-2 border-t border-dashed border-[var(--border)] flex flex-wrap items-center justify-between gap-2.5">
-          <button onclick="setLibrary('ALL')" class="px-3 py-1.5 rounded bg-[#49a5de] text-white text-xs font-semibold hover:bg-[#3a94cc] cursor-pointer">
+          <a href="/all" onclick="event.preventDefault();setLibrary('ALL')" class="px-3 py-1.5 rounded bg-[#49a5de] text-white text-xs font-semibold hover:bg-[#3a94cc] no-underline cursor-pointer">
             🌐 浏览全部 ${totalCount} 条资源
-          </button>
+          </a>
           <div class="flex flex-wrap items-center gap-1.5 text-[11px] text-[var(--muted-foreground)]">
             <span>热门直达检索：</span>
             ${quickTags.map(t => `<button onclick="quickSearch('${t}')" class="px-2 py-0.5 rounded border border-[var(--border)] bg-[var(--background)] hover:border-[#49a5de] hover:text-[#49a5de] cursor-pointer">${t}</button>`).join('')}
@@ -872,7 +872,7 @@ function renderHomeView() {
         <section class="panel flex flex-col justify-between transition hover:shadow-md">
           <div>
             <div class="panel-heading" style="background-color: ${card.accentBg}; border-bottom-color: ${card.borderColor};">
-              <span class="font-bold text-sm">${card.icon} ${escapeHtml(card.title)}</span>
+              <h2 class="font-bold text-sm m-0">${card.icon} ${escapeHtml(card.title)}</h2>
               <span class="text-[11px] font-medium px-2 py-0.5 rounded bg-white/90 border border-[var(--border)] text-[var(--foreground)] shrink-0">${statsMap[card.library] || ''}</span>
             </div>
             <div class="panel-body space-y-2.5 text-xs leading-relaxed">
@@ -884,9 +884,9 @@ function renderHomeView() {
             </div>
           </div>
           <div class="px-4 py-2.5 border-t border-[var(--border)] bg-[var(--background)] flex items-center justify-end">
-            <button onclick="setLibrary('${card.library}')" class="text-xs font-semibold text-[#1d6fa5] hover:text-[#49a5de] hover:underline cursor-pointer">
+            <a href="${LIB_TO_PATH[card.library] || '/'}" onclick="event.preventDefault();setLibrary('${card.library}')" class="text-xs font-semibold text-[#1d6fa5] hover:text-[#49a5de] hover:underline no-underline cursor-pointer">
               ${escapeHtml(card.cta)}
-            </button>
+            </a>
           </div>
         </section>
       `).join('')}
@@ -917,15 +917,15 @@ function renderAboutView() {
   container.innerHTML = `
     <article class="panel">
       <div class="panel-heading bg-[#f2f8ff]">
-        <span>📖 ${escapeHtml(ABOUT_DATA.title || '关于本站')}</span>
-        <button onclick="setLibrary('HOME')" class="text-xs font-normal text-[#49a5de] hover:underline cursor-pointer">← 返回首页</button>
+        <h1 class="text-sm font-bold m-0">📖 ${escapeHtml(ABOUT_DATA.title || '关于本站')}</h1>
+        <a href="/" onclick="event.preventDefault();setLibrary('HOME')" class="text-xs font-normal text-[#49a5de] hover:underline no-underline cursor-pointer">← 返回首页</a>
       </div>
       <div class="panel-body space-y-3.5 text-xs md:text-sm leading-relaxed text-[var(--foreground)]">
         ${(ABOUT_DATA.blocks || []).map(renderBlock).join('')}
         <div class="pt-3 border-t border-dashed border-[var(--border)] flex flex-wrap items-center justify-between gap-2 text-xs">
-          <button onclick="setLibrary('ALL')" class="px-3 py-1.5 rounded bg-[#49a5de] text-white font-semibold hover:bg-[#3a94cc] cursor-pointer">
+          <a href="/all" onclick="event.preventDefault();setLibrary('ALL')" class="px-3 py-1.5 rounded bg-[#49a5de] text-white font-semibold hover:bg-[#3a94cc] no-underline cursor-pointer">
             🌐 浏览全部目录资源
-          </button>
+          </a>
           <a href="mailto:junjie@junjie.live" class="text-[#1d6fa5] hover:text-[#49a5de] hover:underline font-medium">
             ✉️ junjie@junjie.live
           </a>
