@@ -74,6 +74,10 @@
         class="lib-tab py-2.5 whitespace-nowrap text-[var(--muted-foreground)] hover:text-[#49a5de] cursor-pointer">
         🌐 全部资源合集 <span id="tabCountAll" class="text-[11px] font-normal opacity-80"></span>
       </button>
+      <button onclick="setLibrary('ABOUT')" data-lib="ABOUT"
+        class="lib-tab py-2.5 whitespace-nowrap text-[var(--muted-foreground)] hover:text-[#49a5de] cursor-pointer">
+        📖 关于本站
+      </button>
     </div>
   </nav>
 
@@ -105,6 +109,9 @@
 
     <!-- 首页概览 -->
     <div id="homeView" class="space-y-5"></div>
+
+    <!-- 关于本站 -->
+    <div id="aboutView" class="hidden max-w-4xl mx-auto"></div>
 
     <!-- 分板块与全库目录视图 -->
     <div id="directoryView" class="hidden">
@@ -267,6 +274,8 @@
         <div class="flex flex-wrap items-center justify-between gap-3">
           <div class="flex flex-wrap items-center gap-4">
             <a href="https://yihuoren.junjie.live" class="text-[#49a5de] hover:underline font-medium">← 回到一伙人社区</a>
+            <a href="/about" onclick="event.preventDefault();setLibrary('ABOUT');window.scrollTo({top:0,behavior:'smooth'})" class="text-[#49a5de] hover:underline font-medium">📖 关于本站</a>
+            <span>反馈联系：<a href="mailto:junjie@junjie.live" class="text-[#49a5de] hover:underline">junjie@junjie.live</a></span>
             <span>灵感和部分数据来源｜未来教育家工作坊</span>
           </div>
           <button onclick="window.scrollTo({top:0,behavior:'smooth'})"

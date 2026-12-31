@@ -5,7 +5,8 @@ const LIB_TO_PATH = {
   youth: '/youth',
   schools: '/schools',
   spaces: '/spaces',
-  ALL: '/all'
+  ALL: '/all',
+  ABOUT: '/about'
 };
 
 const PATH_TO_LIB = {
@@ -17,7 +18,8 @@ const PATH_TO_LIB = {
   '/youth': 'youth',
   '/schools': 'schools',
   '/spaces': 'spaces',
-  '/all': 'ALL'
+  '/all': 'ALL',
+  '/about': 'ABOUT'
 };
 
 const LIB_TITLES = {
@@ -27,7 +29,8 @@ const LIB_TITLES = {
   youth: '青年发展与学生组织目录｜一伙人',
   schools: '寻找教育的更多可能｜一伙人',
   spaces: '城市公共文化空间名录｜一伙人',
-  ALL: '全部资源合集｜一伙人'
+  ALL: '全部资源合集｜一伙人',
+  ABOUT: '关于本站｜一伙人'
 };
 
 const state = {
@@ -891,6 +894,47 @@ function renderHomeView() {
   `;
 }
 
+function renderAboutView() {
+  const container = document.getElementById('aboutView');
+  if (!container || typeof ABOUT_DATA === 'undefined') return;
+
+  const renderBlock = b => {
+    if (b.type === 'hr') {
+      return `<hr class="border-t border-dashed border-[var(--border)] my-4" />`;
+    }
+    if (b.type === 'blockquote') {
+      const inner = (b.blocks || []).map(ib => {
+        if (ib.type === 'list') {
+          return `<ul class="list-disc pl-5 space-y-1.5">${(ib.items || []).map(segs => `<li>${renderSegments(segs)}</li>`).join('')}</ul>`;
+        }
+        return `<p>${renderSegments(ib.segments)}</p>`;
+      }).join('');
+      return `<blockquote class="border-l-4 border-[#49a5de]/50 bg-[#f2f8ff]/60 px-4 py-3 rounded-r space-y-2.5 text-xs md:text-[13px] leading-relaxed text-[var(--foreground)]/90">${inner}</blockquote>`;
+    }
+    return `<p>${renderSegments(b.segments)}</p>`;
+  };
+
+  container.innerHTML = `
+    <article class="panel">
+      <div class="panel-heading bg-[#f2f8ff]">
+        <span>📖 ${escapeHtml(ABOUT_DATA.title || '关于本站')}</span>
+        <button onclick="setLibrary('HOME')" class="text-xs font-normal text-[#49a5de] hover:underline cursor-pointer">← 返回首页</button>
+      </div>
+      <div class="panel-body space-y-3.5 text-xs md:text-sm leading-relaxed text-[var(--foreground)]">
+        ${(ABOUT_DATA.blocks || []).map(renderBlock).join('')}
+        <div class="pt-3 border-t border-dashed border-[var(--border)] flex flex-wrap items-center justify-between gap-2 text-xs">
+          <button onclick="setLibrary('ALL')" class="px-3 py-1.5 rounded bg-[#49a5de] text-white font-semibold hover:bg-[#3a94cc] cursor-pointer">
+            🌐 浏览全部目录资源
+          </button>
+          <a href="mailto:junjie@junjie.live" class="text-[#1d6fa5] hover:text-[#49a5de] hover:underline font-medium">
+            ✉️ junjie@junjie.live
+          </a>
+        </div>
+      </div>
+    </article>
+  `;
+}
+
 function renderAll() {
   const schoolRaw = typeof SCHOOL_SECTIONS !== 'undefined' ? SCHOOL_SECTIONS : [];
   const spaceRaw = typeof SPACE_SECTIONS !== 'undefined' ? SPACE_SECTIONS : [];
@@ -929,17 +973,27 @@ function renderAll() {
   if (tabSpacesEl) tabSpacesEl.textContent = `(${spaceHits})`;
 
   const isHome = state.library === 'HOME';
+  const isAbout = state.library === 'ABOUT';
   const homeEl = document.getElementById('homeView');
+  const aboutEl = document.getElementById('aboutView');
   const dirEl = document.getElementById('directoryView');
   const mobTocBtn = document.getElementById('mobileTocBtn');
   if (homeEl) homeEl.classList.toggle('hidden', !isHome);
-  if (dirEl) dirEl.classList.toggle('hidden', isHome);
-  if (mobTocBtn) mobTocBtn.classList.toggle('hidden', isHome);
+  if (aboutEl) aboutEl.classList.toggle('hidden', !isAbout);
+  if (dirEl) dirEl.classList.toggle('hidden', isHome || isAbout);
+  if (mobTocBtn) mobTocBtn.classList.toggle('hidden', isHome || isAbout);
 
   if (isHome) {
     const mobDrawer = document.getElementById('mobileTocDrawer');
     if (mobDrawer) mobDrawer.classList.add('hidden');
     renderHomeView();
+    return;
+  }
+
+  if (isAbout) {
+    const mobDrawer = document.getElementById('mobileTocDrawer');
+    if (mobDrawer) mobDrawer.classList.add('hidden');
+    renderAboutView();
     return;
   }
 
@@ -1155,7 +1209,7 @@ function setMediaFilter(media) {
 function onSearchInput(val, options = {}) {
   const { syncUrl = true, replaceUrl = true } = options;
   state.query = val.trim().toLowerCase();
-  if (state.query && state.library === 'HOME') {
+  if (state.query && (state.library === 'HOME' || state.library === 'ABOUT')) {
     state.library = 'ALL';
     syncTabButtons();
   }
@@ -1388,7 +1442,7 @@ function initMeta() {
 function resolveLibraryFromLocation() {
   const params = new URLSearchParams(window.location.search);
   const libParam = params.get('lib');
-  if (libParam && ['HOME', 'material', 'ngo', 'youth', 'schools', 'spaces', 'ALL'].includes(libParam)) {
+  if (libParam && ['HOME', 'material', 'ngo', 'youth', 'schools', 'spaces', 'ALL', 'ABOUT'].includes(libParam)) {
     return { lib: libParam, q: params.get('q') || '' };
   }
   const normPath = window.location.pathname.replace(/\/index\.html$/, '').replace(/\/+$/, '') || '/';

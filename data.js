@@ -7,6 +7,7 @@
  * 4. YOUTH_SECTIONS：青年发展与学生组织目录（03-青年发展与学生组织目录-v2.1.md）
  * 5. SCHOOL_SECTIONS & SCHOOL_INDEX：创新学校目录 v2.0（05-创新学校目录-v2.0.md，已脱敏手机号）
  * 6. SPACE_SECTIONS：城市公共文化空间名录（城市公共文化空间名录.md，已脱敏手机号）
+ * 7. ABOUT_DATA：关于本站（00-关于这件事情.md）
  */
 
 const RESOURCE_META = {
@@ -209,6 +210,297 @@ const SECTION_INTROS = {
     ],
     "list": []
   }
+};
+
+const ABOUT_DATA = {
+  "title": "关于本站",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "segments": [
+        {
+          "type": "text",
+          "text": "我曾经关注到一个项目：一个长期处于草根状态的教育工作室（曾用名「新阅读实验室」），主要从事开放教育和青年发展的研究与倡导。"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "segments": [
+        {
+          "type": "text",
+          "text": "这是一个在 Web 2.0 时代我非常喜欢逛的网站："
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "segments": [
+        {
+          "type": "link",
+          "text": "第三教育工作室（已挂）",
+          "url": "http://simple-education.org/",
+          "archiveUrl": "https://web.archive.org/web/20240616054251/http://simple-education.org/"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "segments": [
+        {
+          "type": "text",
+          "text": "在「关于我们」里面，它这样介绍自己："
+        }
+      ]
+    },
+    {
+      "type": "blockquote",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "segments": [
+            {
+              "type": "text",
+              "text": "一方面，侧重于从信息技术和学习科学的角度看未来教育的可能性，又反过来从未来教育的视角看当前的教育问题和机遇，也包括从未来教育的视角看当前的网络及社会。另一方面，侧重于从青年的视角来看教育及社会的改变，因为青年是面向未来的，青年发展即教育及社会的发展问题，所以我们关注的两个主要话题是开放教育和青年发展。"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "segments": [
+            {
+              "type": "text",
+              "text": "稍微展开一点来介绍的话，是几乎吞噬整个社会的问题而非仅仅是爱好，把我们吸引到了教育上：一方面是信息革命尤其是 Web2.0 让我们感受到了未来教育的召唤；另一方面是现实中各种所谓的问题和说法满天飞，而什么是真实的问题，怎么准确地描述问题，包括面对问题时有什么基本的分析方法等等，却似乎毫无头绪。因此，我们也被教育吞噬了。只能跟随自己的直觉，蹒跚前行。希望多一点宽容和理解，也希望路的尽头能看到彩虹。"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "segments": [
+            {
+              "type": "bold",
+              "text": "2000 年左右以来，我们遇到的主要问题有："
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            [
+              {
+                "type": "text",
+                "text": "扎根农村，就能解决农村的问题吗？"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "怎么理解「教育和社会脱节」的问题？"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "什么是「基本的学术训练」？"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "为什么中小学电脑课形同虚设？"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "有了网络，乡村图书馆建设还有什么价值？"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "怎么理解当前的大学生支教和社会实践？"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "怎么理解当前的开放教育运动？"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "我们这代青年向往什么样的生活方式和生活空间？"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "青年如何落地，或如何参与教育和社会的改良？"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "segments": [
+        {
+          "type": "text",
+          "text": "这些网站见证了 UGC 用户创造内容时代的辉煌。它们基于 WordPress 创建，后期大多没有续费服务器，导致网站下线。"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "segments": [
+        {
+          "type": "text",
+          "text": "我曾经在网络上大力地搜索、保存那个论坛、博客、网站留下的内容，这些资料零散地落在我的资料夹里。在 AI 时代，我用最新的技术，尝试去做那些感觉是旧时代的事情。"
+        }
+      ]
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "paragraph",
+      "segments": [
+        {
+          "type": "text",
+          "text": "在我看来，无论技术如何发展，关于人的讨论、那些成长的话题，我觉得依然是不变的。即使 AI 带来了新的变化，但我觉得有一些追寻本质的东西依然是不变的。有时候甚至会感慨，类似 GitHub 那种社区，反而经历各种技术迭代，反而一直保留着。"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "segments": [
+        {
+          "type": "text",
+          "text": "这个网站也是基于 GitHub 建立的，为了方便国内用户访问，又托管于 "
+        },
+        {
+          "type": "link",
+          "text": "Cloudflare Pages",
+          "url": "https://www.cloudflare.com/products/pages/",
+          "archiveUrl": null
+        },
+        {
+          "type": "text",
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "segments": [
+        {
+          "type": "text",
+          "text": "这样做的好处就是我几乎可以用极低的成本来保证这个网站的存续。你可以通过这个域名永久访问这些信息："
+        },
+        {
+          "type": "link",
+          "text": "https://edu.dgjj1991.workers.dev/",
+          "url": "https://edu.dgjj1991.workers.dev/",
+          "archiveUrl": null
+        }
+      ]
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "paragraph",
+      "segments": [
+        {
+          "type": "text",
+          "text": "我受益于早期的民间教育公益组织立人乡村图书馆，后来来到城市成都。这些年我用桌游、运动和游学来养活自己，但是一直在关注教育和青年大学生成长。除了 AI 带来的新的教育变化，我觉得教育在讨论的事情、在尝试推动的事情，其实很多只是在成长，但是主体依然没有改变。因为我是受益人，所以也想传递那些让我受益的事情。"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "segments": [
+        {
+          "type": "text",
+          "text": "我还是会看到很多家长在一直寻找教育资源，这些信息依然是有用的。我也观察到现在的年轻人依然会迷茫和无力，但同时充满探索和好奇。我也期待当年那些让我受益的项目也可以给到你支持。"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "segments": [
+        {
+          "type": "text",
+          "text": "我也发现很多机构和项目从 2008 年左右开始，运营到现在。"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "segments": [
+        {
+          "type": "text",
+          "text": "然而，在移动互联网的时代背景下，各种信息锁在各自的 APP 里面，信息传播变得不容易，也不利于检索。这也是我今天依然想要做这个事情的原因。"
+        }
+      ]
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "paragraph",
+      "segments": [
+        {
+          "type": "text",
+          "text": "我想要让大家看到教育的演变过程，所以很多失效的链接我并没有删除，只是标注失效。如果你愿意，还是可以按图索骥搜索到那些内容。"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "segments": [
+        {
+          "type": "text",
+          "text": "网站有很多不足，你可以通过底部邮箱反馈给我，我会按照大家的反馈优先更新。"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "segments": [
+        {
+          "type": "text",
+          "text": "愿我们每个普通人都可以过好每一天，拥有幸福又精彩的人生体验。"
+        }
+      ]
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "paragraph",
+      "segments": [
+        {
+          "type": "text",
+          "text": "如果你也想参与这个资料库的维护，可以通过电子邮件和我联系："
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "segments": [
+        {
+          "type": "link",
+          "text": "junjie@junjie.live",
+          "url": "mailto:junjie@junjie.live",
+          "archiveUrl": null
+        }
+      ]
+    }
+  ]
 };
 
 const MATERIAL_SECTIONS = [
