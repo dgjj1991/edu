@@ -55,7 +55,7 @@ const HOME_DATA = {
       "library": "material",
       "icon": "📚",
       "title": "教育素材与课程库",
-      "badge": "v2.0/v2.1 · 学生 · 家长 · 教师 · 社会 + 视野工具",
+      "badge": "学生 · 家长 · 教师 · 社会 + 视野工具",
       "accentBg": "#f2fff9",
       "borderColor": "#a7f3d0",
       "summary": "围绕「面向学生（孩子需要什么？）、面向家长（家庭如何支持教育？）、面向教师（如何开展教育？）、面向社会（社会如何参与教育？）」四个主要视角组织课程与素材，并单设「教育视野与方法工具」独立板块。",
@@ -70,14 +70,14 @@ const HOME_DATA = {
       "library": "ngo",
       "icon": "🏛️",
       "title": "教育 NGO 机构目录",
-      "badge": "v2.1 · 15 类图谱 + 公众号",
+      "badge": "15 类图谱 + 官网与公众号",
       "accentBg": "#f2f8ff",
       "borderColor": "#bae6fd",
-      "summary": "沿用 2009 年梁晓燕老师首倡七类、经 2013/2017 年教育公益双年会补充至 15 类的分类图谱，汇总国内教育公益组织、阅读推广、支教助学、全纳特教与研究支持机构，并标注核查到的官网与公众号。",
+      "summary": "沿用 2009 年梁晓燕老师首倡七类、经 2013/2017 年教育公益双年会补充至 15 类的分类图谱，汇总国内教育公益组织、阅读推广、支教助学、全纳特教与研究支持机构，并标注官网与公众号信息。",
       "tags": [
         "15 类图谱式归类",
         "机构总索引反查",
-        "附公众号与快照"
+        "官网与公众号"
       ],
       "cta": "进入教育 NGO 目录 →"
     },
@@ -85,14 +85,14 @@ const HOME_DATA = {
       "library": "youth",
       "icon": "🧑‍🎓",
       "title": "青年发展与学生组织目录",
-      "badge": "v2.1 · 2 大板块 + 公众号",
+      "badge": "2 大板块 + 官网与公众号",
       "accentBg": "#faf5ff",
       "borderColor": "#e9d5ff",
-      "summary": "为了让青年与在校学生找到更多实践和成长通道，调研汇总国内外青年论坛、国际交流项目、创客空间、开源技术社区以及高校和地方青年自组织，并补充核查后的公众号入口。",
+      "summary": "为了让青年与在校学生找到更多实践和成长通道，梳理汇总国内外青年论坛、国际交流项目、创客空间、开源技术社区以及高校和地方青年自组织，并补充公开公众号入口。",
       "tags": [
         "国际青年项目",
         "创客与开源社区",
-        "附公众号与快照"
+        "官网与公众号"
       ],
       "cta": "进入青年组织目录 →"
     },
@@ -100,14 +100,14 @@ const HOME_DATA = {
       "library": "schools",
       "icon": "🏫",
       "title": "寻找教育的更多可能",
-      "badge": "v2.0 · 9 类图谱 · 183 所 + 官网/公众号核查",
+      "badge": "9 类图谱 · 183 所学校与学习社区",
       "accentBg": "#fff7ed",
       "borderColor": "#fed7aa",
-      "summary": "教育不只有一种形态，学校也不只有一种样子。按 9 大类别图谱式梳理国内外 183 所不同教育理念与办学实践的学校及学习社区，并附全量官网与公众号核查。",
+      "summary": "教育不只有一种形态，学校也不只有一种样子。按 9 大类别图谱式梳理国内外 183 所不同教育理念与办学实践的学校及学习社区，并汇总公开官网与公众号入口。",
       "tags": [
         "9 类图谱式归类",
         "学校总索引反查",
-        "官网 + 公众号核查"
+        "官网与公众号"
       ],
       "cta": "进入寻找教育的更多可能 →"
     },
@@ -134,13 +134,13 @@ const SECTION_INTROS = {
     "heading": "📖 全库导语｜五大板块联合检索",
     "headingBg": "bg-[#f2f8ff]",
     "paragraphs": [
-      "当前正在浏览一伙人整理的五大板块：01 教育素材与课程库（面向学生/家长/教师/社会 + 教育视野与方法工具）、02 教育 NGO 机构目录（15 类图谱）、03 青年发展与学生组织目录、寻找教育的更多可能 v2.0（9 类图谱 · 183 所）、城市公共文化空间名录（37 城 · 91 处）。",
+      "当前正在浏览一伙人整理的五大板块：教育素材与课程库（面向学生/家长/教师/社会 + 教育视野与方法工具）、教育 NGO 机构目录（15 类图谱）、青年发展与学生组织目录、寻找教育的更多可能（9 类图谱 · 183 所）、城市公共文化空间名录（37 城 · 91 处）。",
       "你可以使用上方筛选条件按状态、媒介、学校或空间标签快速过滤，或直接在搜索框输入关键词（如“绘本”“华德福”“支教”“书店”“数字游民”）跨全库联动检索。"
     ],
     "list": []
   },
   "material": {
-    "heading": "📖 导语｜教育素材与课程库（v2.0 / v2.1）",
+    "heading": "📖 导语｜教育素材与课程库",
     "headingBg": "bg-[#f2fff9]",
     "paragraphs": [
       "本库围绕教育中的四个主要视角组织资源：",
@@ -161,7 +161,7 @@ const SECTION_INTROS = {
     "list": []
   },
   "ngo": {
-    "heading": "📖 导语｜教育 NGO 机构目录（v2.1）",
+    "heading": "📖 导语｜教育 NGO 机构目录",
     "headingBg": "bg-[#f2f8ff]",
     "paragraphs": [
       "教育公益领域一直有许多值得关注的组织和实践。从乡村儿童阅读、教师专业发展，到特殊教育、科学教育、社区学习，再到教育倡导与政策研究，不同的机构以各自的方式参与着教育生态的建设。",
@@ -174,18 +174,18 @@ const SECTION_INTROS = {
     "list": []
   },
   "youth": {
-    "heading": "📖 导语｜青年发展与学生组织目录（v2.1）",
+    "heading": "📖 导语｜青年发展与学生组织目录",
     "headingBg": "bg-[#faf5ff]",
     "paragraphs": [
       "青年成长不只发生在学校和课堂里。参与社会议题、加入兴趣社群、组织公共活动、尝试创新项目，都是认识社会、发展能力和建立社会连接的方式。",
       "本目录系统梳理了国内外面向青年提供发展支持的机构、项目与社群，希望为高中生、大学生及其他青年提供更多了解和参与社会的入口。同时，也希望通过这些组织的实践，呈现青年如何围绕共同兴趣、公共议题和社会理想建立连接、开展行动，以及不同组织模式对青年成长的启发。",
       "**主要收录范围**包括青年议题论坛、国际青年交流与领导力项目、大学生社团、创客空间、开源软硬件社区，以及各地青年自组织和社会创新团体。以儿童基础教育公益为核心服务方向的机构，另归入「教育 NGO 机构目录」。",
-      "**v2.1 更新说明：** 本次补充了目录中 280 条记录的微信公众号核查结果，在确认有公开证据的条目后标注公众号名称或微信号。对于已经停运或无法访问的早期互联网平台链接，则保留删除线标记，作为青年组织早期网络活动的历史线索。"
+      "本目录补充了 280 条记录的微信公众号公开信息，在确认有公开证据的条目后标注公众号名称或微信号。对于已经停运或无法访问的早期互联网平台链接，则保留删除线标记，作为青年组织早期网络活动的历史线索。"
     ],
     "list": []
   },
   "schools": {
-    "heading": "📖 导语｜寻找教育的更多可能（v2.0 · 9 类图谱）",
+    "heading": "📖 导语｜寻找教育的更多可能（9 类图谱）",
     "headingBg": "bg-[#fff7ed]",
     "paragraphs": [
       "教育不只有一种形态，学校也不只有一种样子。",
@@ -194,7 +194,7 @@ const SECTION_INTROS = {
       "我们持续收集学校的办学介绍、教育特色、官方网站及公开信息，为家长、教育工作者和关注教育的人提供一个发现学校、了解不同教育模式的参考入口。",
       "这不是一份学校排名，也不意味着目录中的学校都经过了实地考察或办学质量认证。我们希望做的是尽可能全面地记录和呈现这些教育实践，同时保留必要的信息核查提示，让每个人都能在此基础上进一步了解、比较和判断。",
       "**让不同的教育实践被看见，让教育拥有更多被认识和讨论的可能。**",
-      "（收录统计与核查说明：共收录 183 所／跨 9 类 226 条次，已完成全量官网与 112 条公众号公开核查；点击右上方「📋 学校总索引 (183)」可反查全部归属。个人手机号已作脱敏隐藏；本站未对办学资质、收费及干预效果作背书，请家长务必实地核验。）"
+      "（共收录 183 所／跨 9 类 226 条次，点击右上方「📋 学校总索引 (183)」可反查全部归属；本站未对办学资质、收费及干预效果作背书，请家长务必实地核验。）"
     ],
     "list": []
   },
@@ -206,7 +206,7 @@ const SECTION_INTROS = {
       "这份名录关注那些承载公共文化生活的城市空间，包括独立书店、社区文化空间、艺术空间、青年共创空间、数字游民社区等。它们可能藏在街巷、居民楼、旧厂房，也可能生长在乡村社区。不同的空间有着不同的文化气质和运营方式，但都在以自己的方式创造人与人相遇、交流和共同参与的机会。",
       "我们希望通过这份名录，发现和记录这些正在发生的公共文化实践，也邀请更多人重新走进公共生活，重新认识自己生活的地方，尝试一种更开放、更有连接感的生活方式。",
       "**重返公共生活，活在附近。**",
-      "（收录范围与使用提示：当前汇总全国 37 城 91 处活跃空间，支持按标签或「仅看可自由进入」过滤；具体开放时段与消费规则请出行前参考资料来源二次确认。）"
+      "（当前汇总全国 37 城 91 处活跃空间，支持按标签或「仅看可自由进入」过滤；具体开放时段与消费规则请出行前结合资料来源二次确认。）"
     ],
     "list": []
   }
@@ -504,8 +504,8 @@ const ABOUT_DATA = {
 };
 
 const ARCHIVE_DATA = {
-  "schools_cases": "<article class=\"panel overflow-hidden\">\n  <div class=\"panel-heading bg-[#f2f8ff]\">\n    <div>\n      <h1 class=\"text-base md:text-lg font-bold m-0 text-[var(--foreground)]\">Education Cases</h1>\n      <div class=\"text-[11px] font-normal text-[var(--muted-foreground)] mt-0.5\">出自新阅读实验室（1:1 复原 · 2016-11-18 修订）</div>\n    </div>\n    <a href=\"/schools\" onclick=\"event.preventDefault();setLibrary('schools')\" class=\"text-xs font-normal text-[#49a5de] hover:underline no-underline shrink-0\">← 返回 9 类学校图谱</a>\n  </div>\n  <div class=\"panel-body space-y-4 text-xs md:text-[13px] leading-relaxed text-[var(--foreground)]\">\n    <div class=\"flex flex-wrap items-center justify-between gap-2 pb-2 border-b border-[var(--border)]\">\n      <div><strong>教育案例集锦</strong> ｜ 返回：<a href=\"/schools/workshop\" onclick=\"event.preventDefault();setLibrary('schools_workshop')\" class=\"wiki-link\">工作室首页</a></div>\n      <span class=\"text-[11px] text-[var(--muted-foreground)]\">有效原网页直接跳转，已失效链接仅保留原文案与提示</span>\n    </div>\n\n    <!-- MediaWiki 风格目录框 -->\n    <div class=\"inline-block min-w-[260px] max-w-full rounded border border-[var(--border)] bg-[var(--background)] p-3 text-xs\">\n      <div class=\"flex items-center justify-between gap-3 font-bold mb-1.5\">\n        <span>目录</span>\n        <span class=\"font-normal text-[11px]\">[<a href=\"javascript:void(0)\" id=\"wikiTocToggle\" onclick=\"toggleWikiToc()\" class=\"wiki-link\">隐藏</a>]</span>\n      </div>\n      <ul id=\"wikiTocList\" class=\"space-y-1 pl-1\">\n        <li><a href=\"#ec-sec-1\" class=\"wiki-link\">1 美国的案例</a></li>\n        <li><a href=\"#ec-sec-2\" class=\"wiki-link\">2 其他国家的案例</a></li>\n        <li><a href=\"#ec-sec-3\" class=\"wiki-link\">3 中国的案例</a></li>\n        <li>\n          <a href=\"#ec-sec-4\" class=\"wiki-link\">4 待进一步观察和分析案例</a>\n          <ul class=\"pl-4 mt-1 space-y-0.5\">\n            <li><a href=\"#ec-sec-4-1\" class=\"wiki-link\">4.1 早期一些案例</a></li>\n            <li><a href=\"#ec-sec-4-2\" class=\"wiki-link\">4.2 近期案例</a></li>\n          </ul>\n        </li>\n      </ul>\n    </div>\n\n    <section id=\"ec-sec-1\" class=\"scroll-mt-28 space-y-2\">\n      <h2 class=\"text-base font-bold pb-1 border-b border-[var(--border)]\">美国的案例</h2>\n      <ol class=\"list-decimal pl-5 space-y-1.5\">\n        <li>Max Ventilla：AltSchool ｜ 一财网报道；</li>\n        <li><a href=\"http://4-h.org/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">4-H俱乐部</a>（台湾译作“四健会”，乡村青少年俱乐部）；</li>\n        <li>可汗学院（中小学课外和课堂辅导）；</li>\n        <li><a href=\"http://www.project2061.org/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">2061计划</a>（科学教育）；</li>\n        <li><a href=\"http://kaboom.org/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">KaBOOM!</a>（儿童游乐场建设计划）；</li>\n        <li><a href=\"http://www.donorschoose.org/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">选择捐赠</a>（P2P捐赠）；</li>\n        <li><a href=\"http://ted.com/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">TED</a>（精英演讲大会）；</li>\n        <li><a href=\"http://edutopia.org/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">教育乌托邦</a>；</li>\n        <li><a href=\"http://ja.org/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">JA青年成就</a>（青少年商业与经济教育）；</li>\n        <li>TopCoder（顶级程序员大奖赛）；</li>\n        <li><a href=\"http://wikipedia.org/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">维基百科</a>；</li>\n        <li>delicious（社会化书签，<span class=\"text-rose-600 font-medium\">已挂</span>，但精神永存）；</li>\n      </ol>\n      <div class=\"text-[var(--muted-foreground)] text-xs\">&gt;&gt;</div>\n    </section>\n\n    <section id=\"ec-sec-2\" class=\"scroll-mt-28 space-y-2 pt-2\">\n      <h2 class=\"text-base font-bold pb-1 border-b border-[var(--border)]\">其他国家的案例</h2>\n      <ol class=\"list-decimal pl-5 space-y-1.5\">\n        <li>印度喀拉拉邦的 民众科学运动（人人都是科学家）；</li>\n        <li>印度的 Vigyan Ashram（学生之家，科学教育）；</li>\n        <li>瑞典的百年 学习圈（成人教育）；</li>\n        <li>法国的 Wiser-U（科学2.0）；</li>\n        <li>英国的<a href=\"http://www.janegoodall.org/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">珍妮·古道尔</a>和根与芽（青少年环境教育）；</li>\n        <li>孟加拉的[格莱珉银行]；</li>\n        <li>卡塔尔的[WISE]（世界教育创新大奖）；</li>\n      </ol>\n      <div class=\"text-[var(--muted-foreground)] text-xs\">&gt;&gt;</div>\n    </section>\n\n    <section id=\"ec-sec-3\" class=\"scroll-mt-28 space-y-2 pt-2\">\n      <h2 class=\"text-base font-bold pb-1 border-b border-[var(--border)]\">中国的案例</h2>\n      <ul class=\"list-disc pl-5 space-y-1 font-medium\">\n        <li>具有专业作为的社会问题研究与实践：</li>\n      </ul>\n      <ol class=\"list-decimal pl-5 space-y-1.5\">\n        <li>晏阳初（四大教育）、梁漱溟（乡村建设理论）、卢作孚（农村现代化）等的 乡村建设运动（以平民教育，促乡村建设） ｜ 另附：彭南生的“半工业化”、黄宗智的“新农业”（中国农业的隐性革命）；</li>\n        <li>谢英俊（台）：<a href=\"http://blog.sina.com.cn/rastudio\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">乡村建筑工作室</a>（对现代建筑教育的反思与实践）；</li>\n        <li>王松良：福建农林大学海峡学院（从生态学来反观和再造现代农业科学）；</li>\n        <li>张燕：四环游戏小组（幼儿教育理论和实践的反思与探索）；</li>\n        <li>程雪琴：安吉游戏模式（幼儿教育理论和探索）；</li>\n        <li>贺雪峰、吴毅等：<a href=\"http://snzg.cn/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">三农中国</a>（基于三农问题相关阅读和研究的专业学习和发展社区）；</li>\n        <li>蚂蚁：好看簿（<span class=\"text-rose-600 font-medium\">已挂</span>，基于图片故事博客的社会化学习探索，信息技术和社会化学习的基本认知与探索）；</li>\n        <li>杨勃（阿北）：<a href=\"http://douban.com/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">豆瓣</a>（传统书院文化的现代传承）；</li>\n      </ol>\n    </section>\n\n    <section id=\"ec-sec-4\" class=\"scroll-mt-28 space-y-4 pt-2\">\n      <h2 class=\"text-base font-bold pb-1 border-b border-[var(--border)]\">待进一步观察和分析案例</h2>\n\n      <div id=\"ec-sec-4-1\" class=\"scroll-mt-28 space-y-2\">\n        <h3 class=\"text-sm font-bold text-[#1d6fa5]\">早期一些案例</h3>\n        <ol class=\"list-decimal pl-5 space-y-1.5\">\n          <li>温世仁（台）：千乡万才工程 ｜ 西出阳关——《西部开发，十年可成》序言；（“网络开发西部”和“以校领乡”）</li>\n          <li>温泰铭（台）：<a href=\"http://www.westchinastory.com/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">西部故事</a>；</li>\n          <li>高希均（台）：<a href=\"http://www.gkids.com.tw/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">小天下</a> ｜ “小天下”诞生——以少儿优良读物为“大格局”催生（线上童书馆）；</li>\n          <li>朱学恒（台）：开放课程计划；</li>\n          <li>陈光兴等（台湾）：《台湾社会科学季刊》 ｜ 南风窗：<a href=\"http://news.sina.com.cn/c/cul/2008-10-17/111116473501.shtml\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">台社，异议思想二十年</a>；</li>\n          <li>张丽娟等：青番茄（网上实体图书馆，<span class=\"text-rose-600 font-medium\">已挂</span>）；</li>\n          <li>袁天鹏的 罗伯特议事规则；</li>\n          <li>小陶子：儿童阅读导航；</li>\n          <li>陈接峰：芜湖电视台生活频道（农村教育栏目和农村信息化的传统资源再利用）；</li>\n          <li>戴志康/陈亮：Discuz（广大中小型社区和网站的社区软件提供商）；</li>\n          <li>曹国伟：<a href=\"http://weibo.com/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">微博</a> + <a href=\"http://blog.sina.com.cn/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">新浪博客</a>（广大中国人的微博和博客平台）；</li>\n          <li>周鸿伟：<a href=\"http://360.cn/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">360安全卫士</a>（信息安全教育）；</li>\n          <li>鲨鱼公园（儿童大学-3~12岁儿童科学学习专业教育机构，家庭在线课程，全国学习中心，社会实践营）；</li>\n          <li>21世纪教育研究院：地方教育制度创新奖（如顺德教育的综合改革经验）；</li>\n          <li>安猪：[一公斤盒子]（基于开放平台理念的儿童课程设计）；</li>\n          <li>徐广佳：[微学英语]（微信公众号：westudyenglish，基于小组学习的自学英语探索）；</li>\n          <li>张良：[泉源学校]（高中的数字化学习）；</li>\n          <li>赵周：拆书帮（参熊孩子关于 拆书帮便签读书法 的介绍，赵周关于 拆书帮学习社群 的介绍，另附赵周的“<a href=\"http://finance.sina.com.cn/roll/20130906/231916691703.shtml\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">让致用的归给致用，兴趣的归给兴趣</a>”）；</li>\n        </ol>\n      </div>\n\n      <div id=\"ec-sec-4-2\" class=\"scroll-mt-28 space-y-3\">\n        <h3 class=\"text-sm font-bold text-[#1d6fa5]\">近期案例</h3>\n\n        <ul class=\"list-disc pl-5 font-medium\"><li>近期热点：</li></ul>\n        <ol class=\"list-decimal pl-5 space-y-1\">\n          <li>李白：百看早教；</li>\n          <li>一诺的：一土学校；</li>\n          <li>盒子鱼（英语教育）；</li>\n          <li>好未来（学而思）；</li>\n          <li>沪江网；</li>\n          <li>北京十一学校（校长李希贵）；</li>\n          <li>杜郎口中学（校长崔其升）；</li>\n        </ol>\n\n        <ul class=\"list-disc pl-5 font-medium pt-1\"><li>歌路营活动上碰到的乡村教育改革案例：</li></ul>\n        <ol class=\"list-decimal pl-5 space-y-1\">\n          <li>浙江缙云长坑小学（有ppt）；</li>\n          <li>内蒙古赤峰市统部小学（有ppt）；</li>\n        </ol>\n\n        <ul class=\"list-disc pl-5 font-medium pt-1\"><li>21世纪教育研究院介绍的学校：</li></ul>\n        <ol class=\"list-decimal pl-5 space-y-1\">\n          <li>安徽省休宁县德胜-鲁班木工学校；</li>\n          <li>山西省芮城县风陵渡中学；</li>\n          <li>山西省祁县峪口乡段家窑小学；</li>\n          <li>贵州省长顺县长寨镇冗雷中心学校；</li>\n          <li>湖北省襄阳市襄城区卧龙镇新集中学；</li>\n        </ol>\n\n        <ul class=\"list-disc pl-5 font-medium pt-1\"><li>第四届中国乡村文明发展论坛上的乡村教育改革案例：</li></ul>\n        <ol class=\"list-decimal pl-5 space-y-1.5\">\n          <li>伏羲学校：传统文化血脉的活化传承；\n            <ul class=\"list-disc pl-5 mt-1 space-y-1 text-[var(--foreground)]/90\">\n              <li>官网 ｜ 全国伏羲班信息一览表 ｜ 吴鸿清新浪博客；</li>\n              <li>吴鸿清：伏羲教育的昨天今天与明天；</li>\n              <li>全国伏羲学校和伏羲班教学指南（试行）（几个关键词：家校一体；教人伦，顺人性，华育英才；德智体美劳；大学习；经典为本；经师与人师；老师心中要有国家和民族；痛快地玩，专心地学，玩中学；价值管理引导体系，班币；做减法，大道至简）；</li>\n            </ul>\n          </li>\n          <li><a href=\"http://baike.baidu.com/item/%E9%A3%8E%E9%99%B5%E6%B8%A1%E4%B8%AD%E5%AD%A6\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">山西风陵渡中学</a>（校长安宏斌）：为农民服务的乡村中学（办学理念：关爱生命、注重实践、自主成长、多元发展；校训：求真知、做真人；校风：团结、奉献、实干、争先；教风：求严、求实、求新）；\n            <ul class=\"list-disc pl-5 mt-1 space-y-1 text-[var(--foreground)]/90\">\n              <li>美丽乡村教育公益评选介绍（2013年9月）；</li>\n            </ul>\n          </li>\n          <li>甘肃宕昌县：“外引内活”的乡村教育改革之路（跨越式教学，西部阳光农村教育基金会，何克抗）；\n            <ul class=\"list-disc pl-5 mt-1 space-y-1 text-[var(--foreground)]/90\">\n              <li>教学结构转变带来的教育品质跃升——甘肃省宕昌县探索实施“跨越式”教学纪实（中国教育报，2016年4月）；</li>\n              <li>用教育筑牢基石 让知识改变命运——宕昌县大力实施教育精准扶贫的实践和探索（甘肃日报，2016年7月）；</li>\n            </ul>\n          </li>\n          <li>四川阿坝州：让羌族文化扎根的乡土教育（乡土教育，天下溪教育资讯中心，王小平）；</li>\n          <li>内蒙古吉祥三宝：乌日娜的鄂温克族民族文化传承梦；</li>\n          <li>青海吉美坚赞民族职业学校：面向未来的根性教育；</li>\n          <li>四川阆中县：立足乡土的乡村幸福教育；\n            <ul class=\"list-disc pl-5 mt-1 space-y-1 text-[var(--foreground)]/90\">\n              <li>四川省阆中市探索“朴素而幸福”的乡村教育实践——教育的“乡愁”在这里安放（中国教育报，2016年1月）；</li>\n              <li>四川阆中教育部门对学校热衷于“搞创建”说不（中国教育报，2013年5月）；</li>\n            </ul>\n          </li>\n          <li>河北南陈村小学：让学生爱故乡的乡村教育；</li>\n          <li>浙江义乌何斯路村：创新教育载体，重振乡村教育；</li>\n          <li>华夏启蒙教育项目：回归乡村的“三亲”教育实验；</li>\n        </ol>\n      </div>\n      <div class=\"text-[var(--muted-foreground)] text-xs\">&gt;&gt;</div>\n    </section>\n\n    <div class=\"pt-3 border-t border-[var(--border)] text-[11px] text-[var(--muted-foreground)] flex flex-wrap items-center justify-between gap-2\">\n      <span>1个分类：开放教育 ｜ 此页面最后修订于 2016年11月18日 (星期五) 05:08（浏览过 11,983 次）</span>\n      <span>原址：simple-education.org/w/Education_Cases</span>\n    </div>\n  </div>\n</article>",
-  "schools_workshop": "<article class=\"panel overflow-hidden\">\n  <div class=\"panel-heading bg-[#f2f8ff]\">\n    <div>\n      <h1 class=\"text-base md:text-lg font-bold m-0 text-[var(--foreground)]\">未来教育家工作坊</h1>\n      <div class=\"text-[11px] font-normal text-[var(--muted-foreground)] mt-0.5\">出自新阅读实验室 / 第三教育工作室首页（1:1 复原 · 2016-03-17 修订）</div>\n    </div>\n    <a href=\"/schools\" onclick=\"event.preventDefault();setLibrary('schools')\" class=\"text-xs font-normal text-[#49a5de] hover:underline no-underline shrink-0\">← 返回 9 类学校图谱</a>\n  </div>\n\n  <div class=\"panel-body space-y-4 text-xs md:text-[13px] leading-relaxed text-[var(--foreground)]\">\n    <!-- 顶部原网页副导航条 -->\n    <div class=\"flex flex-wrap items-center justify-between gap-2 pb-2 border-b border-[var(--border)] text-xs\">\n      <div class=\"text-[var(--foreground)]\">问题列表 <b>·</b> 项目列表 <b>·</b> 资源列表 <b>·</b> 关于工作坊</div>\n      <div class=\"text-[var(--foreground)]\"><a href=\"https://www.mediawiki.org/wiki/Help:Formatting/zh\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">Wiki编辑指南</a> <b>·</b> 联系我们 <b>·</b> <a href=\"/schools/education-cases\" onclick=\"event.preventDefault();setLibrary('schools_cases')\" class=\"wiki-link\">查看 Education Cases（69 条）</a></div>\n    </div>\n\n    <!-- 主体左绿右蓝双栏（1:1 原版色系复原） -->\n    <div class=\"grid grid-cols-1 lg:grid-cols-12 gap-4 items-stretch\">\n      <!-- 左栏：薄荷绿 #f2fff9 -->\n      <div class=\"lg:col-span-6 rounded border p-4 space-y-4\" style=\"background-color: #f2fff9; border-color: #cef2e0;\">\n        <div>\n          <h2 class=\"text-sm font-bold pb-1 mb-2 border-b\" style=\"border-color: #cedff2;\">种子问题</h2>\n          <ol class=\"list-decimal pl-5 space-y-1\">\n            <li>如何帮院校设计开放教育系统？</li>\n            <li>从Hello World开始学英语？</li>\n            <li>如何认识体育课的价值？</li>\n            <li>如何组织农村的信息服务小组？</li>\n          </ol>\n          <div class=\"text-right text-xs text-[var(--muted-foreground)] mt-1\">加入您的问题</div>\n        </div>\n\n        <div>\n          <h2 class=\"text-sm font-bold pb-1 mb-2 border-b\" style=\"border-color: #cedff2;\">种子项目</h2>\n          <ol class=\"list-decimal pl-5 space-y-1\">\n            <li><a href=\"/ngo\" onclick=\"event.preventDefault();setLibrary('ngo')\" class=\"wiki-link\">教育NGO列表</a>；</li>\n            <li>种子图书馆计划；</li>\n            <li>大学生支教手册；</li>\n            <li>NGO网络工具包；</li>\n          </ol>\n          <div class=\"text-right text-xs text-[var(--muted-foreground)] mt-1\">参与或发起项目</div>\n        </div>\n\n        <div>\n          <h2 class=\"text-sm font-bold pb-1 mb-2 border-b\" style=\"border-color: #cedff2;\">种子资源</h2>\n          <p class=\"mb-1.5\">袁天鹏译《罗伯特议事规则》（<a href=\"http://book.douban.com/subject/2382433/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">豆瓣简介</a>）：</p>\n          <ul class=\"list-disc pl-5 space-y-1\">\n            <li>民主从学会开会起步（新闻报道）；</li>\n            <li>从哪里着手学习《罗伯特议事规则》？（简明教程）</li>\n            <li>每个人都能“控制”会议的进程!；（简明教程）</li>\n            <li>萝卜白菜规则在南塘-上篇 ｜ 下篇（乡村实践）；</li>\n            <li>王石的沉默——一个遵循“罗伯特法则”开会的协会 ｜ 访谈：与王石面对面，与袁天鹏面对面（NGO实践）；</li>\n            <li>更多：袁天鹏博客 ｜ <a href=\"http://www.douban.com/group/40031/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">豆瓣议事规则讨论组</a> ｜ 议事规则中文网；</li>\n          </ul>\n          <div class=\"text-right text-xs text-[var(--muted-foreground)] mt-1\">加入新资源</div>\n        </div>\n      </div>\n\n      <!-- 右栏：浅蓝 #f2f8ff -->\n      <div class=\"lg:col-span-6 rounded border p-4 space-y-4\" style=\"background-color: #f2f8ff; border-color: #cedff2;\">\n        <div>\n          <h2 class=\"text-sm font-bold pb-1 mb-2 border-b\" style=\"border-color: #cedff2;\">关于工作坊</h2>\n          <ul class=\"list-disc pl-5 space-y-2\">\n            <li>工作坊是第三教育工作室的“知识库”和“练兵场”。</li>\n            <li>换句话说，如果说工作室是主要讨论信息社会的阅读、学习和开放教育问题，那么工作坊就是深入探讨信息社会办学、办教育的问题，并组织开展相关的实验。</li>\n            <li>【辨析：校长职业化vs人人都是教育家】新时期教育发展的要点不是校长的职业化，而是让人人都有可能成为教育家，能够跳出学生、家长和教师的视角，具有校长或教育家的认识和思维。</li>\n          </ul>\n        </div>\n\n        <div>\n          <h2 class=\"text-sm font-bold pb-1 mb-2 border-b\" style=\"border-color: #cedff2;\">公告栏</h2>\n          <ul class=\"list-disc pl-5 space-y-1\">\n            <li>工作坊处于筹备期…</li>\n            <li>欢迎参与我们的讨论——NGO如何用新媒体来筹资？</li>\n            <li>其他事务请联系：<a href=\"mailto:xiansf@qq.com\" class=\"wiki-link\">小石</a></li>\n          </ul>\n          <div class=\"text-right text-xs text-[var(--muted-foreground)] mt-1\">浏览往期公告</div>\n        </div>\n\n        <div>\n          <h2 class=\"text-sm font-bold pb-1 mb-2 border-b\" style=\"border-color: #cedff2;\">相关研究</h2>\n          <ul class=\"list-disc pl-5 space-y-1\">\n            <li>第三教育工作室 ｜ 新阅读运动 ｜ 给青年的书单；</li>\n            <li>教育评论 ｜ 开放教育 ｜ 社区建设 ｜ 电子商务；</li>\n            <li><a href=\"/ngo\" onclick=\"event.preventDefault();setLibrary('ngo')\" class=\"wiki-link\">教育NGO列表</a> ｜ 种子图书馆 ｜ 中小学开放教育实验；</li>\n            <li>教育技术 ｜ 计算机和网络入门 ｜ 电脑爱好者小组；</li>\n            <li>青年发展 ｜ 学生组织 ｜ 家庭教育 ｜ 学校社会工作；</li>\n            <li>大学教育 ｜ 基础教育 ｜ 学前教育 ｜ 教育网址列表；</li>\n            <li>乡村建设 ｜ 农村信息化 ｜ 小MBA ｜ 流动儿童教育计划；</li>\n          </ul>\n        </div>\n      </div>\n    </div>\n\n    <!-- 通栏：浅紫 #faf5ff 特别推荐 -->\n    <div class=\"rounded border p-4 space-y-3\" style=\"background-color: #faf5ff; border-color: #ddcef2;\">\n      <h2 class=\"text-sm font-bold pb-1 border-b\" style=\"border-color: #ddcef2;\">特别推荐</h2>\n      <div>\n        <div class=\"font-medium mb-1\">教改讨论与实践：</div>\n        <ul class=\"list-disc pl-5 space-y-1\">\n          <li>04年王宏甲先生的基础教育改革报告文学：<a href=\"http://book.douban.com/subject/1083609/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">《中国新教育风暴》</a> ｜ 05年30集电视报告文学:《新教育风暴》；</li>\n          <li>05年甘阳、朱苏力等学者的大学通识教育大讨论：<a href=\"http://book.douban.com/subject/1899750/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">《中国大学的人文教育》</a> ｜ 中国文化论坛通识教育栏目；</li>\n          <li>04年以来张燕老师及四环游戏小组的非正规学前教育实践：<a href=\"http://book.douban.com/subject/3393475/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">《四环游戏小组的故事》</a> ｜ 四环游戏小组博客；</li>\n          <li>公益组织教育实践：新阅读实验室的<a href=\"/ngo\" onclick=\"event.preventDefault();setLibrary('ngo')\" class=\"wiki-link\">教育NGO列表</a> ｜ 21世纪教育研究院的教育NGO在线；</li>\n        </ul>\n      </div>\n      <div>\n        <div class=\"font-medium mb-1\">学习技术与工具：</div>\n        <ul class=\"list-disc pl-5 space-y-1\">\n          <li>网志/博客：为什么你应该写blog？（by OurDearAmy） ｜ 论博客平台的选择（by 月光博客）</li>\n          <li>电子邮箱：用“换场”的方式对Gmail进行解读？ ｜ 注册<a href=\"http://gmail.com/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">Gmail</a>；</li>\n          <li>网络书签：<a href=\"http://sociallearnlab.org/xiuli/?p=182\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">“社会化书签”7件事</a> ｜ 注册delicious；</li>\n          <li>儿童编程：毛爱萍老师的Scrath儿童编程课 ｜ 下载<a href=\"http://scratch.mit.edu/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">Scratch</a>；</li>\n          <li>新媒体教学：Edutopia（教育乌托邦）的“新媒体教学10大技巧” ｜ 访问<a href=\"http://edutopia.org/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">Edutopia</a>；</li>\n        </ul>\n      </div>\n    </div>\n\n    <!-- 底部：友情链接 9x5 表格（有效原网址直跳，失效网址已去链） -->\n    <div class=\"space-y-2\">\n      <div class=\"flex flex-wrap items-center justify-between gap-2 pb-1 border-b border-[var(--border)]\">\n        <span class=\"font-bold\">友情链接</span>\n        <span class=\"text-[11px] text-[var(--muted-foreground)]\">有效站点点击直接进入原网页；已失效/无响应站点已去除链接</span>\n      </div>\n      <div class=\"grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-x-4 gap-y-2 text-xs\">\n        <div><a href=\"http://edutopia.org/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">教育乌托邦</a>（美）</div>\n        <div><a href=\"http://www.project2061.org/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">2061计划</a>（En）</div>\n        <div><a href=\"http://www.madehow.com/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">产品是怎么造出来的</a>（英）</div>\n        <div>等待超人（美）</div>\n        <div><a href=\"http://www.donorschoose.org/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">选择捐赠</a>（美）</div>\n\n        <div>Wiser-U（法）</div>\n        <div><a href=\"http://www.classroom20.com/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">Classroom 2.0</a>（美）</div>\n        <div><a href=\"http://www.vigyanashram.com/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">学生之家</a>（印度）</div>\n        <div>根与芽</div>\n        <div><a href=\"http://ja.org/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">青年成就</a></div>\n\n        <div><a href=\"http://tedtochina.com/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">TEDtoChina</a></div>\n        <div>益学会（挂）</div>\n        <div>中文网志年会（挂）</div>\n        <div>开放课程计划</div>\n        <div>我学网</div>\n\n        <div>教育大发现</div>\n        <div>鸢尾花项目</div>\n        <div>中国教育技术网</div>\n        <div>EduTech（美）</div>\n        <div>新媒体咖啡</div>\n\n        <div>农民之子</div>\n        <div><a href=\"http://www.westchinastory.com/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">西部故事</a></div>\n        <div>四环游戏小组</div>\n        <div>光爱学校</div>\n        <div>罗伯特议事规则</div>\n\n        <div>多背一公斤</div>\n        <div>立人乡村图书馆（挂）</div>\n        <div>儿童阅读导航</div>\n        <div>科学教育网</div>\n        <div>社区参与行动</div>\n\n        <div>陈格雷：营销2.0</div>\n        <div>魏武挥：<a href=\"http://weiwuhui.com/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">新媒体研究</a></div>\n        <div>Keven：数图研究笔记</div>\n        <div>谢英俊：<a href=\"http://blog.sina.com.cn/rastudio\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">乡村建筑工作室</a></div>\n        <div><a href=\"/ngo\" onclick=\"event.preventDefault();setLibrary('ngo')\" class=\"wiki-link font-semibold\">→ 加入教育NGO列表</a></div>\n\n        <div>许知远：<a href=\"http://www.ftchinese.com/column/007000007\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">中国纪事</a></div>\n        <div>欧宁：碧山计划</div>\n        <div>薛兆丰：<a href=\"http://xuezhaofeng.com/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">法律经济学</a></div>\n        <div>崔之元：实验主义治理</div>\n        <div>→ 加入其他<b>学术资源</b></div>\n\n        <div>黄宗智：乡村研究</div>\n        <div>邓正来：正来学堂</div>\n        <div>蔡子芳：商业哲学评论</div>\n        <div>灰狐开放百科</div>\n        <div>中国发展简报</div>\n      </div>\n    </div>\n\n    <div class=\"pt-3 border-t border-[var(--border)] text-[11px] text-[var(--muted-foreground)] flex flex-wrap items-center justify-between gap-2\">\n      <span>此页面最后修订于 2016年3月17日 (星期四) 08:37（此页面已被浏览过 3,018,625 次）</span>\n      <span>原址：simple-education.org/w/未来教育家工作坊</span>\n    </div>\n  </div>\n</article>"
+  "schools_cases": "<article class=\"panel overflow-hidden\">\n  <div class=\"panel-heading bg-[#f2f8ff]\">\n    <h1 class=\"text-base md:text-lg font-bold m-0 text-[var(--foreground)]\">教育案例集锦（Education Cases）</h1>\n    <a href=\"/schools\" onclick=\"event.preventDefault();setLibrary('schools')\" class=\"text-xs font-normal text-[#49a5de] hover:underline no-underline shrink-0\">← 返回 9 类学校图谱</a>\n  </div>\n  <div class=\"panel-body space-y-5 text-xs md:text-[13px] leading-relaxed text-[var(--foreground)]\">\n    <!-- 目录 -->\n    <div class=\"inline-block min-w-[260px] max-w-full rounded border border-[var(--border)] bg-[var(--background)] p-3 text-xs\">\n      <div class=\"flex items-center justify-between gap-3 font-bold mb-1.5\">\n        <span>目录</span>\n        <span class=\"font-normal text-[11px]\">[<a href=\"javascript:void(0)\" id=\"wikiTocToggle\" onclick=\"toggleWikiToc()\" class=\"wiki-link\">隐藏</a>]</span>\n      </div>\n      <ul id=\"wikiTocList\" class=\"space-y-1 pl-1\">\n        <li><a href=\"#ec-sec-1\" class=\"wiki-link\">1 美国的案例</a></li>\n        <li><a href=\"#ec-sec-2\" class=\"wiki-link\">2 其他国家的案例</a></li>\n        <li><a href=\"#ec-sec-3\" class=\"wiki-link\">3 中国的案例</a></li>\n        <li>\n          <a href=\"#ec-sec-4\" class=\"wiki-link\">4 观察与分析案例</a>\n          <ul class=\"pl-4 mt-1 space-y-0.5\">\n            <li><a href=\"#ec-sec-4-1\" class=\"wiki-link\">4.1 早期一些案例</a></li>\n            <li><a href=\"#ec-sec-4-2\" class=\"wiki-link\">4.2 近期案例</a></li>\n          </ul>\n        </li>\n      </ul>\n    </div>\n\n    <section id=\"ec-sec-1\" class=\"scroll-mt-28 space-y-2\">\n      <h2 class=\"text-base font-bold pb-1 border-b border-[var(--border)]\">美国的案例</h2>\n      <ol class=\"list-decimal pl-5 space-y-1.5\">\n        <li>Max Ventilla：AltSchool ｜ 一财网报道；</li>\n        <li><a href=\"http://4-h.org/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">4-H俱乐部</a>（台湾译作“四健会”，乡村青少年俱乐部）；</li>\n        <li>可汗学院（中小学课外和课堂辅导）；</li>\n        <li><a href=\"http://www.project2061.org/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">2061计划</a>（科学教育）；</li>\n        <li><a href=\"http://kaboom.org/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">KaBOOM!</a>（儿童游乐场建设计划）；</li>\n        <li><a href=\"http://www.donorschoose.org/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">选择捐赠</a>（P2P捐赠）；</li>\n        <li><a href=\"http://ted.com/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">TED</a>（精英演讲大会）；</li>\n        <li><a href=\"http://edutopia.org/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">教育乌托邦</a>；</li>\n        <li><a href=\"http://ja.org/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">JA青年成就</a>（青少年商业与经济教育）；</li>\n        <li>TopCoder（顶级程序员大奖赛）；</li>\n        <li><a href=\"http://wikipedia.org/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">维基百科</a>；</li>\n        <li>delicious（社会化书签，<span class=\"text-rose-600 font-medium\">已挂</span>，但精神永存）；</li>\n      </ol>\n    </section>\n\n    <section id=\"ec-sec-2\" class=\"scroll-mt-28 space-y-2 pt-2\">\n      <h2 class=\"text-base font-bold pb-1 border-b border-[var(--border)]\">其他国家的案例</h2>\n      <ol class=\"list-decimal pl-5 space-y-1.5\">\n        <li>印度喀拉拉邦的 民众科学运动（人人都是科学家）；</li>\n        <li>印度的 Vigyan Ashram（学生之家，科学教育）；</li>\n        <li>瑞典的百年 学习圈（成人教育）；</li>\n        <li>法国的 Wiser-U（科学2.0）；</li>\n        <li>英国的<a href=\"http://www.janegoodall.org/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">珍妮·古道尔</a>和根与芽（青少年环境教育）；</li>\n        <li>孟加拉的[格莱珉银行]；</li>\n        <li>卡塔尔的[WISE]（世界教育创新大奖）；</li>\n      </ol>\n    </section>\n\n    <section id=\"ec-sec-3\" class=\"scroll-mt-28 space-y-2 pt-2\">\n      <h2 class=\"text-base font-bold pb-1 border-b border-[var(--border)]\">中国的案例</h2>\n      <ul class=\"list-disc pl-5 space-y-1 font-medium\">\n        <li>具有专业作为的社会问题研究与实践：</li>\n      </ul>\n      <ol class=\"list-decimal pl-5 space-y-1.5\">\n        <li>晏阳初（四大教育）、梁漱溟（乡村建设理论）、卢作孚（农村现代化）等的 乡村建设运动（以平民教育，促乡村建设） ｜ 另附：彭南生的“半工业化”、黄宗智的“新农业”（中国农业的隐性革命）；</li>\n        <li>谢英俊（台）：<a href=\"http://blog.sina.com.cn/rastudio\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">乡村建筑工作室</a>（对现代建筑教育的反思与实践）；</li>\n        <li>王松良：福建农林大学海峡学院（从生态学来反观和再造现代农业科学）；</li>\n        <li>张燕：四环游戏小组（幼儿教育理论和实践的反思与探索）；</li>\n        <li>程雪琴：安吉游戏模式（幼儿教育理论和探索）；</li>\n        <li>贺雪峰、吴毅等：<a href=\"http://snzg.cn/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">三农中国</a>（基于三农问题相关阅读和研究的专业学习和发展社区）；</li>\n        <li>蚂蚁：好看簿（<span class=\"text-rose-600 font-medium\">已挂</span>，基于图片故事博客的社会化学习探索，信息技术和社会化学习的基本认知与探索）；</li>\n        <li>杨勃（阿北）：<a href=\"http://douban.com/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">豆瓣</a>（传统书院文化的现代传承）；</li>\n      </ol>\n    </section>\n\n    <section id=\"ec-sec-4\" class=\"scroll-mt-28 space-y-4 pt-2\">\n      <h2 class=\"text-base font-bold pb-1 border-b border-[var(--border)]\">观察与分析案例</h2>\n\n      <div id=\"ec-sec-4-1\" class=\"scroll-mt-28 space-y-2\">\n        <h3 class=\"text-sm font-bold text-[#1d6fa5]\">早期一些案例</h3>\n        <ol class=\"list-decimal pl-5 space-y-1.5\">\n          <li>温世仁（台）：千乡万才工程 ｜ 西出阳关——《西部开发，十年可成》序言；（“网络开发西部”和“以校领乡”）</li>\n          <li>温泰铭（台）：<a href=\"http://www.westchinastory.com/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">西部故事</a>；</li>\n          <li>高希均（台）：<a href=\"http://www.gkids.com.tw/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">小天下</a> ｜ “小天下”诞生——以少儿优良读物为“大格局”催生（线上童书馆）；</li>\n          <li>朱学恒（台）：开放课程计划；</li>\n          <li>陈光兴等（台湾）：《台湾社会科学季刊》 ｜ 南风窗：<a href=\"http://news.sina.com.cn/c/cul/2008-10-17/111116473501.shtml\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">台社，异议思想二十年</a>；</li>\n          <li>张丽娟等：青番茄（网上实体图书馆，<span class=\"text-rose-600 font-medium\">已挂</span>）；</li>\n          <li>袁天鹏的 罗伯特议事规则；</li>\n          <li>小陶子：儿童阅读导航；</li>\n          <li>陈接峰：芜湖电视台生活频道（农村教育栏目和农村信息化的传统资源再利用）；</li>\n          <li>戴志康/陈亮：Discuz（广大中小型社区和网站的社区软件提供商）；</li>\n          <li>曹国伟：<a href=\"http://weibo.com/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">微博</a> + <a href=\"http://blog.sina.com.cn/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">新浪博客</a>（广大中国人的微博和博客平台）；</li>\n          <li>周鸿伟：<a href=\"http://360.cn/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">360安全卫士</a>（信息安全教育）；</li>\n          <li>鲨鱼公园（儿童大学-3~12岁儿童科学学习专业教育机构，家庭在线课程，全国学习中心，社会实践营）；</li>\n          <li>21世纪教育研究院：地方教育制度创新奖（如顺德教育的综合改革经验）；</li>\n          <li>安猪：[一公斤盒子]（基于开放平台理念的儿童课程设计）；</li>\n          <li>徐广佳：[微学英语]（微信公众号：westudyenglish，基于小组学习的自学英语探索）；</li>\n          <li>张良：[泉源学校]（高中的数字化学习）；</li>\n          <li>赵周：拆书帮（参熊孩子关于 拆书帮便签读书法 的介绍，赵周关于 拆书帮学习社群 的介绍，另附赵周的“<a href=\"http://finance.sina.com.cn/roll/20130906/231916691703.shtml\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">让致用的归给致用，兴趣的归给兴趣</a>”）；</li>\n        </ol>\n      </div>\n\n      <div id=\"ec-sec-4-2\" class=\"scroll-mt-28 space-y-3\">\n        <h3 class=\"text-sm font-bold text-[#1d6fa5]\">近期案例</h3>\n\n        <ul class=\"list-disc pl-5 font-medium\"><li>近期热点：</li></ul>\n        <ol class=\"list-decimal pl-5 space-y-1\">\n          <li>李白：百看早教；</li>\n          <li>一诺的：一土学校；</li>\n          <li>盒子鱼（英语教育）；</li>\n          <li>好未来（学而思）；</li>\n          <li>沪江网；</li>\n          <li>北京十一学校（校长李希贵）；</li>\n          <li>杜郎口中学（校长崔其升）；</li>\n        </ol>\n\n        <ul class=\"list-disc pl-5 font-medium pt-1\"><li>歌路营活动上碰到的乡村教育改革案例：</li></ul>\n        <ol class=\"list-decimal pl-5 space-y-1\">\n          <li>浙江缙云长坑小学；</li>\n          <li>内蒙古赤峰市统部小学；</li>\n        </ol>\n\n        <ul class=\"list-disc pl-5 font-medium pt-1\"><li>21世纪教育研究院介绍的学校：</li></ul>\n        <ol class=\"list-decimal pl-5 space-y-1\">\n          <li>安徽省休宁县德胜-鲁班木工学校；</li>\n          <li>山西省芮城县风陵渡中学；</li>\n          <li>山西省祁县峪口乡段家窑小学；</li>\n          <li>贵州省长顺县长寨镇冗雷中心学校；</li>\n          <li>湖北省襄阳市襄城区卧龙镇新集中学；</li>\n        </ol>\n\n        <ul class=\"list-disc pl-5 font-medium pt-1\"><li>第四届中国乡村文明发展论坛上的乡村教育改革案例：</li></ul>\n        <ol class=\"list-decimal pl-5 space-y-1.5\">\n          <li>伏羲学校：传统文化血脉的活化传承；\n            <ul class=\"list-disc pl-5 mt-1 space-y-1 text-[var(--foreground)]/90\">\n              <li>官网 ｜ 全国伏羲班信息一览表 ｜ 吴鸿清新浪博客；</li>\n              <li>吴鸿清：伏羲教育的昨天今天与明天；</li>\n              <li>全国伏羲学校和伏羲班教学指南（试行）（几个关键词：家校一体；教人伦，顺人性，华育英才；德智体美劳；大学习；经典为本；经师与人师；老师心中要有国家和民族；痛快地玩，专心地学，玩中学；价值管理引导体系，班币；做减法，大道至简）；</li>\n            </ul>\n          </li>\n          <li><a href=\"http://baike.baidu.com/item/%E9%A3%8E%E9%99%B5%E6%B8%A1%E4%B8%AD%E5%AD%A6\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">山西风陵渡中学</a>（校长安宏斌）：为农民服务的乡村中学（办学理念：关爱生命、注重实践、自主成长、多元发展；校训：求真知、做真人；校风：团结、奉献、实干、争先；教风：求严、求实、求新）；\n            <ul class=\"list-disc pl-5 mt-1 space-y-1 text-[var(--foreground)]/90\">\n              <li>美丽乡村教育公益评选介绍（2013年9月）；</li>\n            </ul>\n          </li>\n          <li>甘肃宕昌县：“外引内活”的乡村教育改革之路（跨越式教学，西部阳光农村教育基金会，何克抗）；\n            <ul class=\"list-disc pl-5 mt-1 space-y-1 text-[var(--foreground)]/90\">\n              <li>教学结构转变带来的教育品质跃升——甘肃省宕昌县探索实施“跨越式”教学纪实（中国教育报，2016年4月）；</li>\n              <li>用教育筑牢基石 让知识改变命运——宕昌县大力实施教育精准扶贫的实践和探索（甘肃日报，2016年7月）；</li>\n            </ul>\n          </li>\n          <li>四川阿坝州：让羌族文化扎根的乡土教育（乡土教育，天下溪教育资讯中心，王小平）；</li>\n          <li>内蒙古吉祥三宝：乌日娜的鄂温克族民族文化传承梦；</li>\n          <li>青海吉美坚赞民族职业学校：面向未来的根性教育；</li>\n          <li>四川阆中县：立足乡土的乡村幸福教育；\n            <ul class=\"list-disc pl-5 mt-1 space-y-1 text-[var(--foreground)]/90\">\n              <li>四川省阆中市探索“朴素而幸福”的乡村教育实践——教育的“乡愁”在这里安放（中国教育报，2016年1月）；</li>\n              <li>四川阆中教育部门对学校热衷于“搞创建”说不（中国教育报，2013年5月）；</li>\n            </ul>\n          </li>\n          <li>河北南陈村小学：让学生爱故乡的乡村教育；</li>\n          <li>浙江义乌何斯路村：创新教育载体，重振乡村教育；</li>\n          <li>华夏启蒙教育项目：回归乡村的“三亲”教育实验；</li>\n        </ol>\n      </div>\n    </section>\n  </div>\n</article>",
+  "topic_migrant": "<article class=\"panel overflow-hidden\">\n  <div class=\"panel-heading bg-[#f2f8ff]\">\n    <h1 class=\"text-base md:text-lg font-bold m-0 text-[var(--foreground)]\">流动儿童教育计划（Migrant Children Education Plan）</h1>\n    <a href=\"/\" onclick=\"event.preventDefault();setLibrary('HOME')\" class=\"text-xs font-normal text-[#49a5de] hover:underline no-underline shrink-0\">← 返回首页</a>\n  </div>\n  <div class=\"panel-body space-y-5 text-xs md:text-[13px] leading-relaxed text-[var(--foreground)]\">\n    <!-- 目录 -->\n    <div class=\"inline-block min-w-[260px] max-w-full rounded border border-[var(--border)] bg-[var(--background)] p-3 text-xs\">\n      <div class=\"flex items-center justify-between gap-3 font-bold mb-1.5\">\n        <span>目录</span>\n        <span class=\"font-normal text-[11px]\">[<a href=\"javascript:void(0)\" id=\"wikiTocToggle\" onclick=\"toggleWikiToc()\" class=\"wiki-link\">隐藏</a>]</span>\n      </div>\n      <ul id=\"wikiTocList\" class=\"space-y-1 pl-1\">\n        <li>\n          <a href=\"#mc-sec-1\" class=\"wiki-link\">1 流动儿童研究</a>\n          <ul class=\"pl-4 mt-1 space-y-0.5\">\n            <li><a href=\"#mc-sec-1-1\" class=\"wiki-link\">1.1 相关图书</a></li>\n            <li><a href=\"#mc-sec-1-2\" class=\"wiki-link\">1.2 相关文章</a></li>\n            <li><a href=\"#mc-sec-1-3\" class=\"wiki-link\">1.3 相关学者和媒体人</a></li>\n          </ul>\n        </li>\n        <li><a href=\"#mc-sec-2\" class=\"wiki-link\">2 推荐项目</a></li>\n        <li>\n          <a href=\"#mc-sec-3\" class=\"wiki-link\">3 政策、机构与研究资料</a>\n          <ul class=\"pl-4 mt-1 space-y-0.5\">\n            <li><a href=\"#mc-sec-3-1\" class=\"wiki-link\">3.1 政策法规（中央政府的相关政策法规）</a></li>\n            <li><a href=\"#mc-sec-3-2\" class=\"wiki-link\">3.2 管理机构</a></li>\n            <li><a href=\"#mc-sec-3-3\" class=\"wiki-link\">3.3 研究机构</a></li>\n            <li><a href=\"#mc-sec-3-4\" class=\"wiki-link\">3.4 资助机构</a></li>\n            <li><a href=\"#mc-sec-3-5\" class=\"wiki-link\">3.5 学术研究</a></li>\n            <li><a href=\"#mc-sec-3-6\" class=\"wiki-link\">3.6 媒体报道</a></li>\n            <li><a href=\"#mc-sec-3-7\" class=\"wiki-link\">3.7 相关NGO</a></li>\n          </ul>\n        </li>\n      </ul>\n    </div>\n\n    <section id=\"mc-sec-1\" class=\"scroll-mt-28 space-y-4\">\n      <h2 class=\"text-base font-bold pb-1 border-b border-[var(--border)]\">流动儿童研究</h2>\n\n      <div id=\"mc-sec-1-1\" class=\"scroll-mt-28 space-y-1.5\">\n        <h3 class=\"text-sm font-bold text-[#1d6fa5]\">相关图书</h3>\n        <ul class=\"list-disc pl-5 space-y-1\">\n          <li><a href=\"https://www.douban.com/doulist/39764962/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">流动儿童教育专题</a>（豆列）；</li>\n        </ul>\n      </div>\n\n      <div id=\"mc-sec-1-2\" class=\"scroll-mt-28 space-y-1.5\">\n        <h3 class=\"text-sm font-bold text-[#1d6fa5]\">相关文章</h3>\n        <ul class=\"list-disc pl-5 space-y-2\">\n          <li>程福财：能动的童年：关于流浪儿童生存策略的研究（《青年研究》2010年第5期）——摘要：儿童通常被社会主流文化认定是依赖性的未成年人，但得不到成人社会充分照顾的流浪儿童却不得不独立生存。本文依据对４９名流浪儿童的民族志调查所得的数据，描述分析了流浪儿童的生存策略。研究发现，流浪儿童能够机智地发现、利用可及的谋生机会，有意识地通过非正式经济活动、低风险的越轨活动、社会关系网络去积极谋生。在城市街头，流浪儿童常以一种能动的社会行动者的面貌存在，展现了令人瞩目的生存性智慧与个体能动性。</li>\n          <li>刘於清：留守儿童情感生活的现状及对策探讨——以英豪学校为例（原载《徐特立研究——长沙师范专科学校学报》2009年第6期）；</li>\n          <li>马鹏鹏、陈兰兰：\n            <ul class=\"list-disc pl-5 mt-1 space-y-1 text-[var(--foreground)]/90\">\n              <li>对社区青少年空间及青少年工作的认知和评价——青山区进城务工子女发展状况调查报告之一；</li>\n              <li>青山区进城务工子女发展性需求状况——青山区进城务工子女发展状况调查报告之二；</li>\n              <li>进城务工子女的城市适应及融入状况调查——青山区进城务工子女发展状况调查报告之五；</li>\n            </ul>\n          </li>\n          <li>石长慧：我是谁？：流动少年的多元身份认同；</li>\n          <li>李晓凤、蔡瑾：问题流浪儿童的生存状况与机构救助研究；</li>\n        </ul>\n      </div>\n\n      <div id=\"mc-sec-1-3\" class=\"scroll-mt-28 space-y-1.5\">\n        <h3 class=\"text-sm font-bold text-[#1d6fa5]\">相关学者和媒体人</h3>\n        <ol class=\"list-decimal pl-5 space-y-1.5\">\n          <li>袁振国（华师大教育学部教授，前中央教科所所长）：<a href=\"https://book.douban.com/subject/24380694/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">《农民工子女教育问题研究》</a>（2013年）；</li>\n          <li>曹保印（新京报编辑，媒体评论人）：<a href=\"https://book.douban.com/subject/1886078/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">《草根儿：中国首部农民工子女生命备忘录小说》</a> ｜ <a href=\"https://book.douban.com/reading/10183245/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">多位学者的书评</a>（2006年）；</li>\n        </ol>\n      </div>\n    </section>\n\n    <section id=\"mc-sec-2\" class=\"scroll-mt-28 space-y-2 pt-2\">\n      <h2 class=\"text-base font-bold pb-1 border-b border-[var(--border)]\">推荐项目</h2>\n      <ul class=\"list-disc pl-5 space-y-1.5\">\n        <li>这个不怕拆迁！——放学后的集装箱（by 打工子弟爱心会CMC）｜ CMC的项目；</li>\n        <li>中小学职前教育！——<a href=\"http://blog.sina.com.cn/s/blog_54c61efa0102drnn.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">百姓讲堂</a>（by <a href=\"http://weibo.com/1422270202?source=blog\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">李镇西</a>）；</li>\n        <li>快乐小陶子的儿童阅读导航和流动儿童图书馆；</li>\n        <li>立人乡村图书馆·第一分馆专职义工·王一夏谈阅读课总结和操作思路（见cnlibrary邮件组）；</li>\n      </ul>\n    </section>\n\n    <section id=\"mc-sec-3\" class=\"scroll-mt-28 space-y-4 pt-2\">\n      <h2 class=\"text-base font-bold pb-1 border-b border-[var(--border)]\">政策、机构与研究资料</h2>\n\n      <div class=\"rounded border border-[var(--border)] bg-[var(--background)] p-3 space-y-2 text-xs\">\n        <div class=\"font-bold\">编者按：</div>\n        <p>1、“流动儿童”有时也被称为流动人口子女、农民工子女、打工子弟等。</p>\n        <p class=\"pl-4 text-[var(--foreground)]/90\">——“流动儿童”在国际上经常被翻译为“Migrant Children”，但国内许多人也把它更为形象地翻译为“Floating children”。</p>\n        <p>2、我们深知，“流动儿童”在迫使我们思考，如何来提供简单、开放、灵活的教育。</p>\n        <p class=\"pl-4 text-[var(--foreground)]/90\">——我们理解，许多人已经指出的，“流动儿童”往往意味着进不了城、也回不了乡，处境非常被动这种现实，但同时我们也意识到，“流动儿童”本身也给传统教育提出了许多现实的问题，在实践中也不断地摸索着“未来教育”的各种可能性，或者说，现实将让“流动儿童”更加坚定地追求更为“自由的教育”。</p>\n        <p>3、围绕这一领域，本专题主要从以下三个维度系统汇集相关资料：</p>\n        <div class=\"pl-4 space-y-1 text-[var(--foreground)]/90\">\n          <p>（1）与“流动儿童”相关的政策法规、管理机构、研究机构、资助机构与实践机构；</p>\n          <p>（2）相关核心议题（基本问题与重点、难点、热点），以及对代表性项目与实践的系统梳理；</p>\n          <p>（3）推动行业资讯、研究参考、专业服务与资助渠道连接，助力流动儿童教育支持生态建设。</p>\n        </div>\n      </div>\n\n      <div id=\"mc-sec-3-1\" class=\"scroll-mt-28 space-y-1\">\n        <h3 class=\"text-sm font-bold text-[#1d6fa5]\">政策法规</h3>\n        <div class=\"text-xs text-[var(--muted-foreground)] pl-1\">中央政府的相关政策法规</div>\n      </div>\n\n      <div id=\"mc-sec-3-2\" class=\"scroll-mt-28 space-y-1.5\">\n        <h3 class=\"text-sm font-bold text-[#1d6fa5]\">管理机构</h3>\n        <ul class=\"list-disc pl-5 space-y-1\">\n          <li><a href=\"http://www.moe.gov.cn/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">教育部</a>；</li>\n          <li>北京教委；</li>\n        </ul>\n      </div>\n\n      <div id=\"mc-sec-3-3\" class=\"scroll-mt-28 space-y-1.5\">\n        <h3 class=\"text-sm font-bold text-[#1d6fa5]\">研究机构</h3>\n        <ul class=\"list-disc pl-5 space-y-1\">\n          <li>四环游戏小组（学前教育，by北师大流动儿童教育研究中心）</li>\n          <li>北京农民之子文化发展中心（打工子弟教师项目，新公民园丁奖）；</li>\n          <li>[上海星海之家]（中流砥柱奖，参“烛光通讯2011.12”）；</li>\n          <li>中国教育科学研究院·农民工子女专题研究（2012年）；</li>\n        </ul>\n      </div>\n\n      <div id=\"mc-sec-3-4\" class=\"scroll-mt-28 space-y-1.5\">\n        <h3 class=\"text-sm font-bold text-[#1d6fa5]\">资助机构</h3>\n        <ul class=\"list-disc pl-5 space-y-1\">\n          <li><a href=\"https://www.naradafoundation.org/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">南都公益基金会</a> ｜ 新公民计划公益项目申请指南（2011年6月版）；</li>\n        </ul>\n      </div>\n\n      <div id=\"mc-sec-3-5\" class=\"scroll-mt-28 space-y-1.5\">\n        <h3 class=\"text-sm font-bold text-[#1d6fa5]\">学术研究</h3>\n        <div class=\"text-xs text-[var(--muted-foreground)]\">相关报道：</div>\n        <ul class=\"list-disc pl-5 space-y-1.5\">\n          <li>吕绍青/张守礼：<a href=\"https://www.lib.cuhk.edu.hk/en/libraries/ul/usc/?id=1049/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">流动儿童教育——逐渐进入视野的研究课题</a>（战略与管理，2001年第4期）；</li>\n          <li>陆建非（上师大党委书记、上师大陶行知研究中心主任）：上海师范大学发布《上海民工子女教育蓝皮书》（中国教育新闻网，2013年）；</li>\n          <li>上海市教科院：义务教育阶段农民工随迁子女和留守儿童基本状况：专题统计分析报告（2010年）；</li>\n          <li>吴瑞君（华师大人口所教授）：农民工子女教育问题及解决思路（教育发展研究，2009年）；</li>\n          <li>汤春林（上海市教科院）：农民工子女就读城市公办学校的文化冲突与融合研究（教育发展研究，2009年）；</li>\n          <li>罗义：农民工子女教育问题初探（人民网，2005年）；</li>\n          <li>韩俊（国务院发展研究中心副主任）：<a href=\"http://baby.sina.com.cn/news/2011-11-23/145451582.shtml\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">流动儿童（农民工随迁子女）的教育问题</a>（新浪网，2011年）；</li>\n          <li>农民工子女困局：家教缺失让孩子融入城市难（中青报，2015年）；</li>\n          <li>车辉：聚焦7千万农民工子女教育现状（工人日报，2009年）；</li>\n          <li>田慧生、吴霓主编：[《农民工子女教育问题研究》]（2010年）；</li>\n          <li>王藜芳（中国劳动关系学院讲师）：调研报告：北京市流动儿童义务教育的发展与现状（2015年7月7日）；</li>\n          <li>宋映泉（北大教育财政所）；</li>\n        </ul>\n      </div>\n\n      <div id=\"mc-sec-3-6\" class=\"scroll-mt-28 space-y-1.5\">\n        <h3 class=\"text-sm font-bold text-[#1d6fa5]\">媒体报道</h3>\n        <ul class=\"list-disc pl-5 space-y-1.5\">\n          <li>光明日报记者靳晓燕：流动儿童教育面临新挑战（光明日报，2017年4月1日）；</li>\n          <li>中青在线记者慈鑫：圆流动儿童的体育梦，北京市第四届打工子弟学校篮球赛顺利举办（由冠军基金主办，中青在线，2017年5月21日）；</li>\n          <li>北京日报记者汪丹：北京流动儿童将免费接种一类疫苗（2016年10月29日）；</li>\n          <li>中新网记者李鑫磊：<a href=\"https://www.chinanews.com.cn/gn/2015/06-23/7360854.shtml\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">报告建议北京降低流动儿童入学门槛取消“五证”</a>（北京市社科院，2015年6月23日，《北京社会治理发展报告2014－2015》）；</li>\n        </ul>\n      </div>\n\n      <div id=\"mc-sec-3-7\" class=\"scroll-mt-28 space-y-1.5\">\n        <h3 class=\"text-sm font-bold text-[#1d6fa5]\">相关NGO</h3>\n        <ul class=\"list-disc pl-5 space-y-1.5\">\n          <li><a href=\"http://www.xingongmin.org.cn/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">新公民之友</a>；</li>\n          <li>北京农民之子文化发展中心；</li>\n          <li>北京打工之友；</li>\n          <li>北京红枫妇女心理咨询服务中心 ｜ 农民工家教3个十分钟 ｜ 红枫启动北京流动儿童成长教育计划（成立“北京流动儿童关爱联盟”，2013年1月17日）；</li>\n          <li>立德社工；</li>\n          <li><a href=\"http://www.mulanhuakai.org.cn/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">北京木兰花开文化发展中心</a>；</li>\n          <li><a href=\"http://www.growinghome.org.cn/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wiki-link\">北京歌路营教育咨询中心</a> ｜ 新浪博客（打工子弟城市学习与探索项目，已转向寄宿生项目）；</li>\n        </ul>\n      </div>\n    </section>\n  </div>\n</article>"
 };
 
 const MATERIAL_SECTIONS = [
@@ -4537,7 +4537,7 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isPending": false,
-        "rawText": "21世纪教育研究院（\"教育公平\"倡导，民办教育政策研究与谏言，杨东平创办）⚠️ 据 2026 线索：2025.4 因\"未经登记擅自以民非名义活动\"被北京市民政部门取缔，\"二十一世纪教育研究院\"名义仍以其他形态活动，法律主体待核实",
+        "rawText": "21世纪教育研究院（\"教育公平\"倡导，民办教育政策研究与谏言，杨东平创办；注：2025年4月因登记事项问题被北京市民政部门取缔，目前法律主体状态待核实）",
         "segments": [
           {
             "type": "link",
@@ -4547,7 +4547,7 @@ const NGO_SECTIONS = [
           },
           {
             "type": "text",
-            "text": "（\"教育公平\"倡导，民办教育政策研究与谏言，杨东平创办）⚠️ 据 2026 线索：2025.4 因\"未经登记擅自以民非名义活动\"被北京市民政部门取缔，\"二十一世纪教育研究院\"名义仍以其他形态活动，法律主体待核实"
+            "text": "（\"教育公平\"倡导，民办教育政策研究与谏言，杨东平创办；注：2025年4月因登记事项问题被北京市民政部门取缔，目前法律主体状态待核实）"
           }
         ],
         "children": [],
@@ -4766,11 +4766,11 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isPending": false,
-        "rawText": "中国教育公益组织双年会：西部阳光 + 21世纪教育研究院发起，每两年一届；第五届 2018 杭州 → 第六届 2020 线上 → 第七届 2023 长沙 → 第八届 2026 郑州。历届议程是挖机构的金矿。",
+        "rawText": "中国教育公益组织双年会：西部阳光 + 21世纪教育研究院发起，每两年一届；第五届 2018 杭州 → 第六届 2020 线上 → 第七届 2023 长沙 → 第八届 2026 郑州。历届议程汇聚各类教育实践机构。",
         "segments": [
           {
             "type": "text",
-            "text": "中国教育公益组织双年会：西部阳光 + 21世纪教育研究院发起，每两年一届；第五届 2018 杭州 → 第六届 2020 线上 → 第七届 2023 长沙 → 第八届 2026 郑州。历届议程是挖机构的金矿。"
+            "text": "中国教育公益组织双年会：西部阳光 + 21世纪教育研究院发起，每两年一届；第五届 2018 杭州 → 第六届 2020 线上 → 第七届 2023 长沙 → 第八届 2026 郑州。历届议程汇聚各类教育实践机构。"
           }
         ],
         "children": [],
@@ -4782,7 +4782,7 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isPending": false,
-        "rawText": "深圳国际公益学院、北师大中国教育创新研究院、东北师大中国农村教育发展研究院、现代教育研究院（储朝晖） ｜ 官网 ｜ 官网 ｜ 研究平台 ｜ 同名微信公众号（入口待补）",
+        "rawText": "深圳国际公益学院、北师大中国教育创新研究院、东北师大中国农村教育发展研究院、现代教育研究院（储朝晖） ｜ 官网 ｜ 官网 ｜ 研究平台",
         "segments": [
           {
             "type": "text",
@@ -4813,10 +4813,6 @@ const NGO_SECTIONS = [
             "text": "研究平台",
             "url": "https://edu.nenu.edu.cn/xkxs/yjpt.htm",
             "archiveUrl": null
-          },
-          {
-            "type": "text",
-            "text": " ｜ 同名微信公众号（入口待补）"
           }
         ],
         "children": []
@@ -5804,11 +5800,11 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isPending": true,
-        "rawText": "善淘 Buy42\"大问题小公民\"：慈善通识教育课程。 ｜ 微信公众号（入口待补）",
+        "rawText": "善淘 Buy42\"大问题小公民\"：慈善通识教育课程。",
         "segments": [
           {
             "type": "text",
-            "text": "善淘 Buy42\"大问题小公民\"：慈善通识教育课程。 ｜ 微信公众号（入口待补）"
+            "text": "善淘 Buy42\"大问题小公民\"：慈善通识教育课程。"
           }
         ],
         "children": [],
@@ -6947,11 +6943,11 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isPending": true,
-        "rawText": "山育未来（尚思行发起，云南红河）、吾辈青年计划（云南青年志愿者） ｜ 微信公众号（入口待补）",
+        "rawText": "山育未来（尚思行发起，云南红河）、吾辈青年计划（云南青年志愿者）",
         "segments": [
           {
             "type": "text",
-            "text": "山育未来（尚思行发起，云南红河）、吾辈青年计划（云南青年志愿者） ｜ 微信公众号（入口待补）"
+            "text": "山育未来（尚思行发起，云南红河）、吾辈青年计划（云南青年志愿者）"
           }
         ],
         "children": [],
@@ -7096,7 +7092,7 @@ const NGO_SECTIONS = [
           }
         ],
         "children": [],
-        "wechat": "北京富平学校（具体微信号待核实）"
+        "wechat": "北京富平学校"
       },
       {
         "name": "百年职校",
@@ -7221,11 +7217,11 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "archived",
         "isPending": false,
-        "rawText": "工友之家（同心学校）、打工之友/打工子弟学校 、科蚪实务学堂（打工子弟职业教育探索，欧阳艳琴等）、千乡万才工程（职业中学，电脑课） ｜ 微信公众号（入口待补；联劝记录显示项目已结束）",
+        "rawText": "工友之家（同心学校）、打工之友/打工子弟学校 、科蚪实务学堂（打工子弟职业教育探索，欧阳艳琴等）、千乡万才工程（职业中学，电脑课）（注：联劝记录显示部分项目已结束）",
         "segments": [
           {
             "type": "text",
-            "text": "工友之家（同心学校）、打工之友/打工子弟学校 、科蚪实务学堂（打工子弟职业教育探索，欧阳艳琴等）、千乡万才工程（职业中学，电脑课） ｜ 微信公众号（入口待补；联劝记录显示项目已结束）"
+            "text": "工友之家（同心学校）、打工之友/打工子弟学校 、科蚪实务学堂（打工子弟职业教育探索，欧阳艳琴等）、千乡万才工程（职业中学，电脑课）（注：联劝记录显示部分项目已结束）"
           }
         ],
         "children": [],
@@ -8151,11 +8147,11 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isPending": true,
-        "rawText": "大问题小公民（善淘 Buy42 发起，南都支持）：慈善通识教育课程，PBL + 营地课 + 公益桌游。 ｜ 微信公众号（入口待补）",
+        "rawText": "大问题小公民（善淘 Buy42 发起，南都支持）：慈善通识教育课程，PBL + 营地课 + 公益桌游。",
         "segments": [
           {
             "type": "text",
-            "text": "大问题小公民（善淘 Buy42 发起，南都支持）：慈善通识教育课程，PBL + 营地课 + 公益桌游。 ｜ 微信公众号（入口待补）"
+            "text": "大问题小公民（善淘 Buy42 发起，南都支持）：慈善通识教育课程，PBL + 营地课 + 公益桌游。"
           }
         ],
         "children": [],
@@ -8791,11 +8787,11 @@ const NGO_SECTIONS = [
         "archiveUrl": null,
         "status": "listed",
         "isPending": true,
-        "rawText": "山育未来（云南红河教育支持） ｜ 微信公众号（入口待补）",
+        "rawText": "山育未来（云南红河教育支持）",
         "segments": [
           {
             "type": "text",
-            "text": "山育未来（云南红河教育支持） ｜ 微信公众号（入口待补）"
+            "text": "山育未来（云南红河教育支持）"
           }
         ],
         "children": []
@@ -10848,11 +10844,11 @@ const NGO_SECTIONS = [
         "title": "B2. 慈善基金会",
         "intro": [
           {
-            "text": "v1.0 注：部分\"项目型基金会\"（滋根、桂馨、真爱梦想等）因项目占比重，已在 15 类机构中列出，此处不重复。",
+            "text": "注：部分\"项目型基金会\"（滋根、桂馨、真爱梦想等）因项目占比重，已在 15 类机构中列出，此处不重复。",
             "segments": [
               {
                 "type": "text",
-                "text": "v1.0 注：部分\"项目型基金会\"（滋根、桂馨、真爱梦想等）因项目占比重，已在 15 类机构中列出，此处不重复。"
+                "text": "注：部分\"项目型基金会\"（滋根、桂馨、真爱梦想等）因项目占比重，已在 15 类机构中列出，此处不重复。"
               }
             ]
           }
@@ -11389,21 +11385,11 @@ const NGO_SECTIONS = [
         "title": "B4. 青年发展（另参 03）",
         "intro": [
           {
-            "text": "v1.0 注：作为\"教育NGO\"的补充，个别项目由商业组织办的公益类项目。完整青年与学生组织见 [03-青年发展与学生组织目录](03-青年发展与学生组织目录.md)。",
+            "text": "注：作为教育公益目录的补充，个别项目由社会或商业组织发起。完整青年与学生组织见「青年发展与学生组织目录」。",
             "segments": [
               {
                 "type": "text",
-                "text": "v1.0 注：作为\"教育NGO\"的补充，个别项目由商业组织办的公益类项目。完整青年与学生组织见 "
-              },
-              {
-                "type": "link",
-                "text": "03-青年发展与学生组织目录",
-                "url": "03-青年发展与学生组织目录.md",
-                "archiveUrl": null
-              },
-              {
-                "type": "text",
-                "text": "。"
+                "text": "注：作为教育公益目录的补充，个别项目由社会或商业组织发起。完整青年与学生组织见「青年发展与学生组织目录」。"
               }
             ]
           }
@@ -11893,27 +11879,27 @@ const NGO_INDEX = [
   {
     "name": "21世纪教育研究院",
     "categories": "1",
-    "source": "旧（2025 状态待核实）"
+    "source": "待核实"
   },
   {
     "name": "中国教育三十人论坛",
     "categories": "1",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "善达网",
     "categories": "1",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "中国教育公益组织双年会",
     "categories": "1、15",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "立场-教育对话",
     "categories": "1",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "益学会",
@@ -11923,7 +11909,7 @@ const NGO_INDEX = [
   {
     "name": "科学松鼠会 / 果壳",
     "categories": "1",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "达尔问自然求知社",
@@ -11933,47 +11919,47 @@ const NGO_INDEX = [
   {
     "name": "中文网志年会·教育圆桌",
     "categories": "1",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "新阅读实验室",
     "categories": "1、7",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "教育在线论坛（新教育实验）",
     "categories": "1",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "中国滋根 / 滋根基金会",
     "categories": "2",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "乡村教育促进会 OCEF",
     "categories": "2、3",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "海外中国教育基金会 RCEF",
     "categories": "2",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "青树教育基金会",
     "categories": "2",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "微笑图书室",
     "categories": "2",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "梦想行动",
     "categories": "2、4",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "立人乡村图书馆",
@@ -11983,92 +11969,92 @@ const NGO_INDEX = [
   {
     "name": "蒲公英图书馆 PLP",
     "categories": "2、4",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "健华图书馆",
     "categories": "2、4",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "西雅图明日中华教育基金会",
     "categories": "2、3",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "格桑花西部助学",
     "categories": "2、4",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "启明书社",
     "categories": "2",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "真爱梦想基金会",
     "categories": "2、8",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "麦田计划",
     "categories": "2、4",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "乐助会",
     "categories": "2",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "广州小蜜蜂",
     "categories": "2、4",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "担当者行动",
     "categories": "2、3、8",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "纯山教育基金会",
     "categories": "2、4",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "华益助弱服务中心",
     "categories": "2",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "农家女文化发展中心",
     "categories": "2",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "北京桂馨慈善基金会",
     "categories": "2、3、8",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "一书一时代",
     "categories": "2",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "棒棒糖儿童阅读导航",
     "categories": "2",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "天下溪教育文化发展中心",
     "categories": "2、8",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "快乐阅读咨询",
     "categories": "2",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "一公斤捐书网",
@@ -12078,357 +12064,357 @@ const NGO_INDEX = [
   {
     "name": "多背一公斤 / 爱聚 / 盒子工厂",
     "categories": "2、8",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "我们的自由天空",
     "categories": "2、4",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "贵州人公益行动网络",
     "categories": "2、4",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "守望志愿团体",
     "categories": "2、4",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "壹个村小",
     "categories": "2、4",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "满天星青少年公益发展中心",
     "categories": "2、8、12、14",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "上海多阅公益",
     "categories": "2",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "成都书语公益",
     "categories": "2、7",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "亲近母语公益",
     "categories": "2",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "远川教育阅读研究院",
     "categories": "2",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "浙江三门有为图书馆",
     "categories": "2、14",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "是光四季诗歌",
     "categories": "2、8",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "上海晨光公益基金会（美时美课）",
     "categories": "2、8、12",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "田字格公益",
     "categories": "2、5、8",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "向荣公益基金会",
     "categories": "2、8",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "简基金",
     "categories": "2、8",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "浙江传爱公益基金会",
     "categories": "2、8",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "西安小葵花乡村儿童戏剧",
     "categories": "2、8",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "善淘 Buy42 大问题小公民",
     "categories": "2、8、7",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "活知识立群社",
     "categories": "3",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "北京泓德中育",
     "categories": "3",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "崔永元公益基金",
     "categories": "3",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "社区参与行动服务中心",
     "categories": "3、15",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "罗伯特议事规则",
     "categories": "3",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "未来教育家工作坊",
     "categories": "3",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "青椒计划",
     "categories": "3、12",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "强师在线",
     "categories": "3、11",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "希沃教师数字化能力提升项目",
     "categories": "3、11",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "中国教师发展基金会",
     "categories": "3",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "九坤科学启航",
     "categories": "3、8",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "青少年科技素养提升计划",
     "categories": "3、8",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "雪域科教·点亮未来",
     "categories": "3",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "流浪教研（流浪花卷）",
     "categories": "3、7、15",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "桂馨毛毛虫阅读共同体",
     "categories": "3",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "教育大发现",
     "categories": "3、7、11",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "鸢尾花项目",
     "categories": "3、11",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "惟存教育",
     "categories": "3、11",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "慢学校（安猪）",
     "categories": "3、7",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "启智未来学堂（快手公益）",
     "categories": "3、11",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "乡村学堂《AI第一课》",
     "categories": "3、11",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "梦想未来（儿基会×联想）",
     "categories": "3、11",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "无界方舟",
     "categories": "3、11",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "智能星火",
     "categories": "3、11",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "北京益微青年",
     "categories": "4、15",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "PEER 毅恒挚友",
     "categories": "4、13",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "为中国而教",
     "categories": "4、3",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "美丽中国",
     "categories": "4、13、3",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "灯塔计划",
     "categories": "4、13",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "另一个美丽的世界",
     "categories": "4、13",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "传递童年教育促进会",
     "categories": "4、11",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "希望之光",
     "categories": "4",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "心守家园",
     "categories": "4",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "百溪助学网",
     "categories": "4",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "华中师大·圣兵爱心社",
     "categories": "4",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "北京美新路公益基金会",
     "categories": "4",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "知行促进计划·云支教",
     "categories": "4、13",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "童年一课",
     "categories": "4、12、13",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "山育未来",
     "categories": "4、9",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "吾辈青年计划",
     "categories": "4",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "中华支教与助学信息网 CTA",
     "categories": "4",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "由我教育 WoW",
     "categories": "4、7",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "有爱有未来企业志愿行动",
     "categories": "4",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "CSR 中国教育联盟",
     "categories": "4",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "北京光爱学校",
     "categories": "5、6",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "青海吉美坚赞福利学校",
     "categories": "5",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "富平学校",
     "categories": "5",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "百年职校",
     "categories": "5",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "义乌工商职业技术学院",
     "categories": "5",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "工人大学",
     "categories": "5",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "国华纪念中学",
     "categories": "5",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "南科大",
     "categories": "5",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "打工之友 / 打工子弟学校",
@@ -12438,132 +12424,132 @@ const NGO_INDEX = [
   {
     "name": "科蚪实务学堂",
     "categories": "5",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "千乡万才工程",
     "categories": "5、11",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "田字格兴隆实验小学",
     "categories": "5",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "南明教育晨山学校",
     "categories": "5、13",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "金龙鱼烹饪班",
     "categories": "5",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "北京乐朗乐读",
     "categories": "6",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "北京星星雨教育研究所",
     "categories": "6",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "北京市盲人学校",
     "categories": "6",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "西藏盲童学校",
     "categories": "6",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "中国金钥匙视障教育研究中心",
     "categories": "6",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "北京培奇全纳教育",
     "categories": "6、10",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "丽江人子生活馆",
     "categories": "6",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "半边天基金会",
     "categories": "6",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "太阳村",
     "categories": "6、9",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "瓷娃娃",
     "categories": "6",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "心盟孤独症网络",
     "categories": "6",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "融合中国 / 晓更助残基金会",
     "categories": "6、15",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "融爱融乐",
     "categories": "6、15",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "中国残疾人福利基金会",
     "categories": "6",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "心智障碍者家长自组织网络",
     "categories": "6、15",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "大龄心智障碍者就业/托养机构",
     "categories": "6",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "奇色花福利幼儿园",
     "categories": "6、10",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "金盲杖",
     "categories": "6",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "声波残障社会服务中心",
     "categories": "6",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "武汉清晨创新社工",
     "categories": "6",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "四环游戏小组",
     "categories": "7、10",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "北京农民之子文化发展中心",
@@ -12573,232 +12559,232 @@ const NGO_INDEX = [
   {
     "name": "活力社区",
     "categories": "7、9、10",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "常青藤 / 在城长生活馆",
     "categories": "7、14",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "上海久牵志愿者服务社",
     "categories": "7",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "我学网",
     "categories": "7",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "在家上学联盟",
     "categories": "7",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "华德福教育网络",
     "categories": "7、13",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "晏阳初平民教育发展中心",
     "categories": "7、13",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "成都武侯新空间青少年发展中心",
     "categories": "7、14",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "社区大学群（培田等）",
     "categories": "7、14",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "福前文化中心",
     "categories": "7",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "半塔社区学习中心",
     "categories": "7、14",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "巴别梦想家实践共同体",
     "categories": "7、9",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "种太阳",
     "categories": "7、13",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "在地自然",
     "categories": "7、14",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "农村社区学习中心 CLC",
     "categories": "7、14",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "社区共学养老",
     "categories": "7、14",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "成都益邻课堂",
     "categories": "7、14",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "广州善导公益发展中心",
     "categories": "7、15",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "中国孩子合唱队",
     "categories": "8",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "DFC 中国",
     "categories": "8、13",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "花旦工作室",
     "categories": "8",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "木棉剧团",
     "categories": "8",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "音画梦想",
     "categories": "8",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "北京荷风艺术基金会",
     "categories": "8",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "北京阳光未来艺术教育基金会",
     "categories": "8",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "成都和公益（爷爷奶奶一堂课）",
     "categories": "8",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "成都蝶趣文化中心",
     "categories": "8",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "上海禾邻社",
     "categories": "8",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "北京歌路营教育咨询中心",
     "categories": "8、9",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "新公民计划",
     "categories": "9",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "广州青草青少年成长服务中心",
     "categories": "9",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "E惠社",
     "categories": "11",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "中国公益2.0",
     "categories": "11",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "ICT 专业志愿者联盟",
     "categories": "11",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "震旦纪公益数据库技术中心",
     "categories": "11",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "西部故事",
     "categories": "11",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "1416 教室",
     "categories": "11",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "一公斤盒子",
     "categories": "8、12",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "创客空间群（新单位、蘑菇云等）",
     "categories": "13",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "视野中国",
     "categories": "13",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "中关村互联网教育创新中心",
     "categories": "13",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "name": "西部阳光农村发展基金会",
     "categories": "15",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "NPP 新公益伙伴",
     "categories": "15",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "ABC 美好社会咨询社",
     "categories": "15",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "NPI 公益组织发展中心",
     "categories": "15",
-    "source": "原目录"
+    "source": "正常收录"
   },
   {
     "name": "北京青少年社团发展促进中心",
     "categories": "15",
-    "source": "原目录"
+    "source": "正常收录"
   }
 ];
 
@@ -16765,7 +16751,7 @@ const YOUTH_SECTIONS = [
               }
             ],
             "children": [],
-            "wechat": "706青年空间（微信号待核实）（2012.02 由 12 位清华、北大等高校青年筹资租下北京海淀区五道口华清嘉园 15 号楼 706 室创办，国内第一家青年空间，半营利半公益自组织；2020.03 北京本部清退后转向分布式自组织，至 2025 年发展出约 40 个节点；2025.11.01 北京节点在沉寂 7 年后重启，首个据点为通州 706，2026 年已有 2 个城市据点、每周 1–3 场活动、9 个社群群聊与约 4000 名成员；2026 年 706 上海青年空间亦在延安西路 1358 号迎龙大厦重启，扩至约 1000㎡，含咖啡、图书馆、办公、活动与住宿；成都、广州、大理等在地社群持续活跃）`[2026-12-25 补录，依据微信公众号文章更新]`"
+            "wechat": "706青年空间（2012.02 由 12 位清华、北大等高校青年筹资租下北京海淀区五道口华清嘉园 15 号楼 706 室创办，国内第一家青年空间，半营利半公益自组织；2020.03 北京本部清退后转向分布式自组织，至 2025 年发展出约 40 个节点；2025.11.01 北京节点在沉寂 7 年后重启，首个据点为通州 706，2026 年已有 2 个城市据点、每周 1–3 场活动、9 个社群群聊与约 4000 名成员；2026 年 706 上海青年空间亦在延安西路 1358 号迎龙大厦重启，扩至约 1000㎡，含咖啡、图书馆、办公、活动与住宿；成都、广州、大理等在地社群持续活跃）"
           }
         ],
         "groups": []
@@ -21421,12 +21407,12 @@ const SCHOOL_SECTIONS = [
         "features": "头心手的同步发展，研究儿童身心发展并设置支持的课程，兼顾公立学校教学目标，从做中学，感受中学到思考中学。",
         "outcomes": "",
         "address": "",
-        "notes": "源表注明有同名公众号（好知乐之）",
+        "notes": "同名公众号「好知乐之」",
         "source": "",
         "remark": "",
         "hasRichProfile": true,
         "isMinimal": false,
-        "rawText": "好知乐之 民办学校 北京 2011年 好知乐之 头心手的同步发展，研究儿童身心发展并设置支持的课程，兼顾公立学校教学目标，从做中学，感受中学到思考中学。 源表注明有同名公众号（好知乐之）",
+        "rawText": "好知乐之 民办学校 北京 2011年 好知乐之 头心手的同步发展，研究儿童身心发展并设置支持的课程，兼顾公立学校教学目标，从做中学，感受中学到思考中学。 同名公众号「好知乐之」",
         "children": []
       },
       {
@@ -23734,7 +23720,7 @@ const SCHOOL_SECTIONS = [
         "status": "listed",
         "isPending": true,
         "hasOfficialSite": false,
-        "region": "地区待补充",
+        "region": "地区待核实",
         "grades": "",
         "founded": "",
         "founder": "",
@@ -23754,7 +23740,7 @@ const SCHOOL_SECTIONS = [
         "remark": "",
         "hasRichProfile": false,
         "isMinimal": true,
-        "rawText": "溪源共学村 全日制学习社区 地区待补充",
+        "rawText": "溪源共学村 全日制学习社区 地区待核实",
         "children": []
       }
     ],
@@ -24159,12 +24145,12 @@ const SCHOOL_SECTIONS = [
         "features": "头心手的同步发展，研究儿童身心发展并设置支持的课程，兼顾公立学校教学目标，从做中学，感受中学到思考中学。",
         "outcomes": "",
         "address": "",
-        "notes": "源表注明有同名公众号（好知乐之）",
+        "notes": "同名公众号「好知乐之」",
         "source": "",
         "remark": "",
         "hasRichProfile": true,
         "isMinimal": false,
-        "rawText": "好知乐之 全人教育 北京 2011年 好知乐之 头心手的同步发展，研究儿童身心发展并设置支持的课程，兼顾公立学校教学目标，从做中学，感受中学到思考中学。 源表注明有同名公众号（好知乐之）",
+        "rawText": "好知乐之 全人教育 北京 2011年 好知乐之 头心手的同步发展，研究儿童身心发展并设置支持的课程，兼顾公立学校教学目标，从做中学，感受中学到思考中学。 同名公众号「好知乐之」",
         "children": []
       },
       {
@@ -25714,7 +25700,7 @@ const SCHOOL_SECTIONS = [
         "boarding": "",
         "boardingText": "",
         "fee": "",
-        "wechat": "启栎成长（与第109条栎树教育同一公众号）",
+        "wechat": "启栎成长（与栎树教育共用）",
         "websiteNote": "官网未查到",
         "links": [],
         "admission": "",
@@ -25727,7 +25713,7 @@ const SCHOOL_SECTIONS = [
         "remark": "仅见「雨林探访100所创新学校」名单，具体字段待核实",
         "hasRichProfile": false,
         "isMinimal": false,
-        "rawText": "苏州昆山启栎社区 疗愈型社区 江苏省苏州市昆山市 启栎成长（与第109条栎树教育同一公众号） 雨林探访名单公开报道 仅见「雨林探访100所创新学校」名单，具体字段待核实",
+        "rawText": "苏州昆山启栎社区 疗愈型社区 江苏省苏州市昆山市 启栎成长（与栎树教育共用） 雨林探访名单公开报道 仅见「雨林探访100所创新学校」名单，具体字段待核实",
         "children": []
       },
       {
@@ -26131,7 +26117,7 @@ const SCHOOL_SECTIONS = [
         "children": []
       },
       {
-        "name": "🌟武当归朴草堂",
+        "name": "武当归朴草堂",
         "library": "schools",
         "url": "",
         "status": "listed",
@@ -26157,7 +26143,7 @@ const SCHOOL_SECTIONS = [
         "remark": "",
         "hasRichProfile": true,
         "isMinimal": false,
-        "rawText": "🌟武当归朴草堂 心性教育与传统文化 湖北省武汉市 初中（13-15岁）、高中（16-18岁）、18-22岁、小学（6-12岁） 2019年1月 蔡理文道长 是（10岁以上） 6800/月（按月收费） 公众号／头条／简书：武当归朴草堂 武汉市江夏区武当村 面试孩子+家长 厌学/休学的孩子、ADHD孩子、中重度抑郁的孩子、体质弱、需要身心同修的孩子、高敏感孩子 创始人武道医同修四十余年，师徒式言传身教。课程以“武立身、道养心、医调身、事练人”为纲：武术升发阳气、开筋骨定心神；道医调养精气神，扶正祛邪，做到“正气存内，邪不可干”；再配道家经典诵读、规律作息、农事与其他劳作，在事上用功，身心同调。 培养分三路：一是传承，深耕武医文化；二是升学，回归学校或出国深造；三是就业，凭强健体魄与稳定心性直接步入社会工作，稳健立身。",
+        "rawText": "武当归朴草堂 心性教育与传统文化 湖北省武汉市 初中（13-15岁）、高中（16-18岁）、18-22岁、小学（6-12岁） 2019年1月 蔡理文道长 是（10岁以上） 6800/月（按月收费） 公众号／头条／简书：武当归朴草堂 武汉市江夏区武当村 面试孩子+家长 厌学/休学的孩子、ADHD孩子、中重度抑郁的孩子、体质弱、需要身心同修的孩子、高敏感孩子 创始人武道医同修四十余年，师徒式言传身教。课程以“武立身、道养心、医调身、事练人”为纲：武术升发阳气、开筋骨定心神；道医调养精气神，扶正祛邪，做到“正气存内，邪不可干”；再配道家经典诵读、规律作息、农事与其他劳作，在事上用功，身心同调。 培养分三路：一是传承，深耕武医文化；二是升学，回归学校或出国深造；三是就业，凭强健体魄与稳定心性直接步入社会工作，稳健立身。",
         "children": []
       },
       {
@@ -26200,11 +26186,11 @@ const SCHOOL_SECTIONS = [
     "customNum": "9",
     "intro": [
       {
-        "text": "包含森林幼儿园、自然营地、职业／法律规划项目，以及源表未填写学校性质的条目（待补充核实）。",
+        "text": "包含森林幼儿园、自然营地、职业／法律规划项目，以及分类信息尚待完善的学校与学习社区（待核实）。",
         "segments": [
           {
             "type": "text",
-            "text": "包含森林幼儿园、自然营地、职业／法律规划项目，以及源表未填写学校性质的条目（待补充核实）。"
+            "text": "包含森林幼儿园、自然营地、职业／法律规划项目，以及分类信息尚待完善的学校与学习社区（待核实）。"
           }
         ]
       }
@@ -26722,7 +26708,7 @@ const SCHOOL_SECTIONS = [
         "groupTag": "其他形态（森林幼儿园／自然营地／技工中职／专项工坊等）"
       },
       {
-        "name": "🌟武当归朴草堂",
+        "name": "武当归朴草堂",
         "library": "schools",
         "url": "",
         "status": "listed",
@@ -26748,7 +26734,7 @@ const SCHOOL_SECTIONS = [
         "remark": "",
         "hasRichProfile": true,
         "isMinimal": false,
-        "rawText": "🌟武当归朴草堂 其他与待分类 其他形态（森林幼儿园／自然营地／技工中职／专项工坊等） 湖北省武汉市 初中（13-15岁）、高中（16-18岁）、18-22岁、小学（6-12岁） 2019年1月 蔡理文道长 是（10岁以上） 6800/月（按月收费） 公众号／头条／简书：武当归朴草堂 武汉市江夏区武当村 面试孩子+家长 厌学/休学的孩子、ADHD孩子、中重度抑郁的孩子、体质弱、需要身心同修的孩子、高敏感孩子 创始人武道医同修四十余年，师徒式言传身教。课程以“武立身、道养心、医调身、事练人”为纲：武术升发阳气、开筋骨定心神；道医调养精气神，扶正祛邪，做到“正气存内，邪不可干”；再配道家经典诵读、规律作息、农事与其他劳作，在事上用功，身心同调。 培养分三路：一是传承，深耕武医文化；二是升学，回归学校或出国深造；三是就业，凭强健体魄与稳定心性直接步入社会工作，稳健立身。",
+        "rawText": "武当归朴草堂 其他与待分类 其他形态（森林幼儿园／自然营地／技工中职／专项工坊等） 湖北省武汉市 初中（13-15岁）、高中（16-18岁）、18-22岁、小学（6-12岁） 2019年1月 蔡理文道长 是（10岁以上） 6800/月（按月收费） 公众号／头条／简书：武当归朴草堂 武汉市江夏区武当村 面试孩子+家长 厌学/休学的孩子、ADHD孩子、中重度抑郁的孩子、体质弱、需要身心同修的孩子、高敏感孩子 创始人武道医同修四十余年，师徒式言传身教。课程以“武立身、道养心、医调身、事练人”为纲：武术升发阳气、开筋骨定心神；道医调养精气神，扶正祛邪，做到“正气存内，邪不可干”；再配道家经典诵读、规律作息、农事与其他劳作，在事上用功，身心同调。 培养分三路：一是传承，深耕武医文化；二是升学，回归学校或出国深造；三是就业，凭强健体魄与稳定心性直接步入社会工作，稳健立身。",
         "children": [],
         "groupTag": "其他形态（森林幼儿园／自然营地／技工中职／专项工坊等）"
       },
@@ -26872,9 +26858,9 @@ const SCHOOL_SECTIONS = [
         "remark": "",
         "hasRichProfile": true,
         "isMinimal": false,
-        "rawText": "天蕴教育 其他与待分类 源表未填学校性质（类型待补，按地区排列） 广东省广州市 天蕴紫泥园（早期「天蕴国际教育」，另有「天蕴桂城园」） 想要有自我探索空间的孩子、反抗或不适应应试教育的孩子、热爱动手实践、自然探索的孩子 符合孩子的身心发展，平衡孩子的学习和生活，有理论知识也有动手操作能力。让孩子热爱学习，探索学习，主动学习，生发孩子学习的兴趣，培训孩子的创造力，想象力，以及和他人合作共处的能力，综合解决问题的能力",
+        "rawText": "天蕴教育 其他与待分类 其他待分类学校（按地区排列） 广东省广州市 天蕴紫泥园（早期「天蕴国际教育」，另有「天蕴桂城园」） 想要有自我探索空间的孩子、反抗或不适应应试教育的孩子、热爱动手实践、自然探索的孩子 符合孩子的身心发展，平衡孩子的学习和生活，有理论知识也有动手操作能力。让孩子热爱学习，探索学习，主动学习，生发孩子学习的兴趣，培训孩子的创造力，想象力，以及和他人合作共处的能力，综合解决问题的能力",
         "children": [],
-        "groupTag": "源表未填学校性质（类型待补，按地区排列）"
+        "groupTag": "其他待分类学校（按地区排列）"
       },
       {
         "name": "山外",
@@ -26903,9 +26889,9 @@ const SCHOOL_SECTIONS = [
         "remark": "",
         "hasRichProfile": false,
         "isMinimal": true,
-        "rawText": "山外 其他与待分类 源表未填学校性质（类型待补，按地区排列） 广州",
+        "rawText": "山外 其他与待分类 其他待分类学校（按地区排列） 广州",
         "children": [],
-        "groupTag": "源表未填学校性质（类型待补，按地区排列）"
+        "groupTag": "其他待分类学校（按地区排列）"
       },
       {
         "name": "广州崇原书屋",
@@ -26934,9 +26920,9 @@ const SCHOOL_SECTIONS = [
         "remark": "",
         "hasRichProfile": false,
         "isMinimal": true,
-        "rawText": "广州崇原书屋 其他与待分类 源表未填学校性质（类型待补，按地区排列） 广州",
+        "rawText": "广州崇原书屋 其他与待分类 其他待分类学校（按地区排列） 广州",
         "children": [],
-        "groupTag": "源表未填学校性质（类型待补，按地区排列）"
+        "groupTag": "其他待分类学校（按地区排列）"
       },
       {
         "name": "心源教育",
@@ -26965,9 +26951,9 @@ const SCHOOL_SECTIONS = [
         "remark": "",
         "hasRichProfile": false,
         "isMinimal": false,
-        "rawText": "心源教育 其他与待分类 源表未填学校性质（类型待补，按地区排列） 广州 广州心源教育（xinyuanjiaoyu）",
+        "rawText": "心源教育 其他与待分类 其他待分类学校（按地区排列） 广州 广州心源教育（xinyuanjiaoyu）",
         "children": [],
-        "groupTag": "源表未填学校性质（类型待补，按地区排列）"
+        "groupTag": "其他待分类学校（按地区排列）"
       },
       {
         "name": "药品食品高新技术学校",
@@ -26996,9 +26982,9 @@ const SCHOOL_SECTIONS = [
         "remark": "",
         "hasRichProfile": false,
         "isMinimal": true,
-        "rawText": "药品食品高新技术学校 其他与待分类 源表未填学校性质（类型待补，按地区排列） 广州",
+        "rawText": "药品食品高新技术学校 其他与待分类 其他待分类学校（按地区排列） 广州",
         "children": [],
-        "groupTag": "源表未填学校性质（类型待补，按地区排列）"
+        "groupTag": "其他待分类学校（按地区排列）"
       },
       {
         "name": "佑一",
@@ -27027,9 +27013,9 @@ const SCHOOL_SECTIONS = [
         "remark": "",
         "hasRichProfile": false,
         "isMinimal": true,
-        "rawText": "佑一 其他与待分类 源表未填学校性质（类型待补，按地区排列） 广州番禺",
+        "rawText": "佑一 其他与待分类 其他待分类学校（按地区排列） 广州番禺",
         "children": [],
-        "groupTag": "源表未填学校性质（类型待补，按地区排列）"
+        "groupTag": "其他待分类学校（按地区排列）"
       },
       {
         "name": "海容教育（海容）",
@@ -27058,9 +27044,9 @@ const SCHOOL_SECTIONS = [
         "remark": "",
         "hasRichProfile": false,
         "isMinimal": false,
-        "rawText": "海容教育（海容） 其他与待分类 源表未填学校性质（类型待补，按地区排列） 广州黄埔长洲岛 广州海容学校",
+        "rawText": "海容教育（海容） 其他与待分类 其他待分类学校（按地区排列） 广州黄埔长洲岛 广州海容学校",
         "children": [],
-        "groupTag": "源表未填学校性质（类型待补，按地区排列）"
+        "groupTag": "其他待分类学校（按地区排列）"
       },
       {
         "name": "华行现代私塾",
@@ -27089,9 +27075,9 @@ const SCHOOL_SECTIONS = [
         "remark": "",
         "hasRichProfile": false,
         "isMinimal": true,
-        "rawText": "华行现代私塾 其他与待分类 源表未填学校性质（类型待补，按地区排列） 汕头",
+        "rawText": "华行现代私塾 其他与待分类 其他待分类学校（按地区排列） 汕头",
         "children": [],
-        "groupTag": "源表未填学校性质（类型待补，按地区排列）"
+        "groupTag": "其他待分类学校（按地区排列）"
       },
       {
         "name": "小微创新学校",
@@ -27120,9 +27106,9 @@ const SCHOOL_SECTIONS = [
         "remark": "",
         "hasRichProfile": false,
         "isMinimal": true,
-        "rawText": "小微创新学校 其他与待分类 源表未填学校性质（类型待补，按地区排列） 深圳龙岗",
+        "rawText": "小微创新学校 其他与待分类 其他待分类学校（按地区排列） 深圳龙岗",
         "children": [],
-        "groupTag": "源表未填学校性质（类型待补，按地区排列）"
+        "groupTag": "其他待分类学校（按地区排列）"
       },
       {
         "name": "浙江宁波蜗牛行者",
@@ -27151,9 +27137,9 @@ const SCHOOL_SECTIONS = [
         "remark": "",
         "hasRichProfile": false,
         "isMinimal": false,
-        "rawText": "浙江宁波蜗牛行者 其他与待分类 源表未填学校性质（类型待补，按地区排列） 宁波 宁波蜗牛行者（另有「宁波蜗行教育」）",
+        "rawText": "浙江宁波蜗牛行者 其他与待分类 其他待分类学校（按地区排列） 宁波 宁波蜗牛行者（另有「宁波蜗行教育」）",
         "children": [],
-        "groupTag": "源表未填学校性质（类型待补，按地区排列）"
+        "groupTag": "其他待分类学校（按地区排列）"
       },
       {
         "name": "浙江杭州绿汀小屋",
@@ -27182,9 +27168,9 @@ const SCHOOL_SECTIONS = [
         "remark": "",
         "hasRichProfile": false,
         "isMinimal": true,
-        "rawText": "浙江杭州绿汀小屋 其他与待分类 源表未填学校性质（类型待补，按地区排列） 杭州",
+        "rawText": "浙江杭州绿汀小屋 其他与待分类 其他待分类学校（按地区排列） 杭州",
         "children": [],
-        "groupTag": "源表未填学校性质（类型待补，按地区排列）"
+        "groupTag": "其他待分类学校（按地区排列）"
       },
       {
         "name": "传麒教育",
@@ -27213,9 +27199,9 @@ const SCHOOL_SECTIONS = [
         "remark": "",
         "hasRichProfile": false,
         "isMinimal": false,
-        "rawText": "传麒教育 其他与待分类 源表未填学校性质（类型待补，按地区排列） 浙江金华东阳 传麒教育（传麒学校）",
+        "rawText": "传麒教育 其他与待分类 其他待分类学校（按地区排列） 浙江金华东阳 传麒教育（传麒学校）",
         "children": [],
-        "groupTag": "源表未填学校性质（类型待补，按地区排列）"
+        "groupTag": "其他待分类学校（按地区排列）"
       },
       {
         "name": "云朵",
@@ -27244,9 +27230,9 @@ const SCHOOL_SECTIONS = [
         "remark": "",
         "hasRichProfile": false,
         "isMinimal": false,
-        "rawText": "云朵 其他与待分类 源表未填学校性质（类型待补，按地区排列） 大理 大理云朵",
+        "rawText": "云朵 其他与待分类 其他待分类学校（按地区排列） 大理 大理云朵",
         "children": [],
-        "groupTag": "源表未填学校性质（类型待补，按地区排列）"
+        "groupTag": "其他待分类学校（按地区排列）"
       },
       {
         "name": "加贝村",
@@ -27275,9 +27261,9 @@ const SCHOOL_SECTIONS = [
         "remark": "",
         "hasRichProfile": false,
         "isMinimal": true,
-        "rawText": "加贝村 其他与待分类 源表未填学校性质（类型待补，按地区排列） 大理",
+        "rawText": "加贝村 其他与待分类 其他待分类学校（按地区排列） 大理",
         "children": [],
-        "groupTag": "源表未填学校性质（类型待补，按地区排列）"
+        "groupTag": "其他待分类学校（按地区排列）"
       },
       {
         "name": "大理蔬菜社区",
@@ -27306,9 +27292,9 @@ const SCHOOL_SECTIONS = [
         "remark": "",
         "hasRichProfile": false,
         "isMinimal": false,
-        "rawText": "大理蔬菜社区 其他与待分类 源表未填学校性质（类型待补，按地区排列） 大理 大理蔬菜教育（damuwu521，历史号）",
+        "rawText": "大理蔬菜社区 其他与待分类 其他待分类学校（按地区排列） 大理 大理蔬菜教育（damuwu521，历史号）",
         "children": [],
-        "groupTag": "源表未填学校性质（类型待补，按地区排列）"
+        "groupTag": "其他待分类学校（按地区排列）"
       },
       {
         "name": "溪谷",
@@ -27337,9 +27323,9 @@ const SCHOOL_SECTIONS = [
         "remark": "",
         "hasRichProfile": false,
         "isMinimal": false,
-        "rawText": "溪谷 其他与待分类 源表未填学校性质（类型待补，按地区排列） 大理 溪谷社区（溪谷学堂）",
+        "rawText": "溪谷 其他与待分类 其他待分类学校（按地区排列） 大理 溪谷社区（溪谷学堂）",
         "children": [],
-        "groupTag": "源表未填学校性质（类型待补，按地区排列）"
+        "groupTag": "其他待分类学校（按地区排列）"
       },
       {
         "name": "炎黄学校",
@@ -27368,9 +27354,9 @@ const SCHOOL_SECTIONS = [
         "remark": "",
         "hasRichProfile": false,
         "isMinimal": true,
-        "rawText": "炎黄学校 其他与待分类 源表未填学校性质（类型待补，按地区排列） 昆明",
+        "rawText": "炎黄学校 其他与待分类 其他待分类学校（按地区排列） 昆明",
         "children": [],
-        "groupTag": "源表未填学校性质（类型待补，按地区排列）"
+        "groupTag": "其他待分类学校（按地区排列）"
       },
       {
         "name": "明亮那方",
@@ -27399,9 +27385,9 @@ const SCHOOL_SECTIONS = [
         "remark": "",
         "hasRichProfile": false,
         "isMinimal": false,
-        "rawText": "明亮那方 其他与待分类 源表未填学校性质（类型待补，按地区排列） 成都 明亮那方青少年职业发展",
+        "rawText": "明亮那方 其他与待分类 其他待分类学校（按地区排列） 成都 明亮那方青少年职业发展",
         "children": [],
-        "groupTag": "源表未填学校性质（类型待补，按地区排列）"
+        "groupTag": "其他待分类学校（按地区排列）"
       },
       {
         "name": "玄鸟书屋",
@@ -27430,9 +27416,9 @@ const SCHOOL_SECTIONS = [
         "remark": "",
         "hasRichProfile": false,
         "isMinimal": false,
-        "rawText": "玄鸟书屋 其他与待分类 源表未填学校性质（类型待补，按地区排列） 成都 玄鸟书屋",
+        "rawText": "玄鸟书屋 其他与待分类 其他待分类学校（按地区排列） 成都 玄鸟书屋",
         "children": [],
-        "groupTag": "源表未填学校性质（类型待补，按地区排列）"
+        "groupTag": "其他待分类学校（按地区排列）"
       },
       {
         "name": "周末学校",
@@ -27461,9 +27447,9 @@ const SCHOOL_SECTIONS = [
         "remark": "",
         "hasRichProfile": false,
         "isMinimal": true,
-        "rawText": "周末学校 其他与待分类 源表未填学校性质（类型待补，按地区排列） 北京",
+        "rawText": "周末学校 其他与待分类 其他待分类学校（按地区排列） 北京",
         "children": [],
-        "groupTag": "源表未填学校性质（类型待补，按地区排列）"
+        "groupTag": "其他待分类学校（按地区排列）"
       },
       {
         "name": "乐学嗨玩",
@@ -27492,9 +27478,9 @@ const SCHOOL_SECTIONS = [
         "remark": "",
         "hasRichProfile": false,
         "isMinimal": true,
-        "rawText": "乐学嗨玩 其他与待分类 源表未填学校性质（类型待补，按地区排列） 西安",
+        "rawText": "乐学嗨玩 其他与待分类 其他待分类学校（按地区排列） 西安",
         "children": [],
-        "groupTag": "源表未填学校性质（类型待补，按地区排列）"
+        "groupTag": "其他待分类学校（按地区排列）"
       },
       {
         "name": "子峪学校（子裕）",
@@ -27523,9 +27509,9 @@ const SCHOOL_SECTIONS = [
         "remark": "",
         "hasRichProfile": false,
         "isMinimal": false,
-        "rawText": "子峪学校（子裕） 其他与待分类 源表未填学校性质（类型待补，按地区排列） 西安 西安子峪学校",
+        "rawText": "子峪学校（子裕） 其他与待分类 其他待分类学校（按地区排列） 西安 西安子峪学校",
         "children": [],
-        "groupTag": "源表未填学校性质（类型待补，按地区排列）"
+        "groupTag": "其他待分类学校（按地区排列）"
       },
       {
         "name": "岭德",
@@ -27554,9 +27540,9 @@ const SCHOOL_SECTIONS = [
         "remark": "",
         "hasRichProfile": false,
         "isMinimal": false,
-        "rawText": "岭德 其他与待分类 源表未填学校性质（类型待补，按地区排列） 西安 岭德华德福（xafcd2011）",
+        "rawText": "岭德 其他与待分类 其他待分类学校（按地区排列） 西安 岭德华德福（xafcd2011）",
         "children": [],
-        "groupTag": "源表未填学校性质（类型待补，按地区排列）"
+        "groupTag": "其他待分类学校（按地区排列）"
       },
       {
         "name": "红杉树",
@@ -27585,9 +27571,9 @@ const SCHOOL_SECTIONS = [
         "remark": "",
         "hasRichProfile": false,
         "isMinimal": true,
-        "rawText": "红杉树 其他与待分类 源表未填学校性质（类型待补，按地区排列） 西安",
+        "rawText": "红杉树 其他与待分类 其他待分类学校（按地区排列） 西安",
         "children": [],
-        "groupTag": "源表未填学校性质（类型待补，按地区排列）"
+        "groupTag": "其他待分类学校（按地区排列）"
       },
       {
         "name": "西安不知学院（不知青少年学习社区）",
@@ -27616,9 +27602,9 @@ const SCHOOL_SECTIONS = [
         "remark": "",
         "hasRichProfile": false,
         "isMinimal": true,
-        "rawText": "西安不知学院（不知青少年学习社区） 其他与待分类 源表未填学校性质（类型待补，按地区排列） 西安",
+        "rawText": "西安不知学院（不知青少年学习社区） 其他与待分类 其他待分类学校（按地区排列） 西安",
         "children": [],
-        "groupTag": "源表未填学校性质（类型待补，按地区排列）"
+        "groupTag": "其他待分类学校（按地区排列）"
       },
       {
         "name": "栎树教育",
@@ -27647,9 +27633,9 @@ const SCHOOL_SECTIONS = [
         "remark": "",
         "hasRichProfile": false,
         "isMinimal": false,
-        "rawText": "栎树教育 其他与待分类 源表未填学校性质（类型待补，按地区排列） 上海 启栎成长（启栎社区／栎树学院同一体系）",
+        "rawText": "栎树教育 其他与待分类 其他待分类学校（按地区排列） 上海 启栎成长（启栎社区／栎树学院同一体系）",
         "children": [],
-        "groupTag": "源表未填学校性质（类型待补，按地区排列）"
+        "groupTag": "其他待分类学校（按地区排列）"
       },
       {
         "name": "福园小院",
@@ -27678,9 +27664,9 @@ const SCHOOL_SECTIONS = [
         "remark": "",
         "hasRichProfile": false,
         "isMinimal": true,
-        "rawText": "福园小院 其他与待分类 源表未填学校性质（类型待补，按地区排列） 上海",
+        "rawText": "福园小院 其他与待分类 其他待分类学校（按地区排列） 上海",
         "children": [],
-        "groupTag": "源表未填学校性质（类型待补，按地区排列）"
+        "groupTag": "其他待分类学校（按地区排列）"
       },
       {
         "name": "绿种子",
@@ -27709,9 +27695,9 @@ const SCHOOL_SECTIONS = [
         "remark": "",
         "hasRichProfile": false,
         "isMinimal": true,
-        "rawText": "绿种子 其他与待分类 源表未填学校性质（类型待补，按地区排列） 上海",
+        "rawText": "绿种子 其他与待分类 其他待分类学校（按地区排列） 上海",
         "children": [],
-        "groupTag": "源表未填学校性质（类型待补，按地区排列）"
+        "groupTag": "其他待分类学校（按地区排列）"
       },
       {
         "name": "福田小院",
@@ -27740,9 +27726,9 @@ const SCHOOL_SECTIONS = [
         "remark": "",
         "hasRichProfile": false,
         "isMinimal": true,
-        "rawText": "福田小院 其他与待分类 源表未填学校性质（类型待补，按地区排列） 上海崇明岛",
+        "rawText": "福田小院 其他与待分类 其他待分类学校（按地区排列） 上海崇明岛",
         "children": [],
-        "groupTag": "源表未填学校性质（类型待补，按地区排列）"
+        "groupTag": "其他待分类学校（按地区排列）"
       },
       {
         "name": "大树丁",
@@ -27771,9 +27757,9 @@ const SCHOOL_SECTIONS = [
         "remark": "",
         "hasRichProfile": false,
         "isMinimal": false,
-        "rawText": "大树丁 其他与待分类 源表未填学校性质（类型待补，按地区排列） 安徽合肥 大树丁自然成长基地",
+        "rawText": "大树丁 其他与待分类 其他待分类学校（按地区排列） 安徽合肥 大树丁自然成长基地",
         "children": [],
-        "groupTag": "源表未填学校性质（类型待补，按地区排列）"
+        "groupTag": "其他待分类学校（按地区排列）"
       },
       {
         "name": "芥子学校",
@@ -27802,9 +27788,9 @@ const SCHOOL_SECTIONS = [
         "remark": "",
         "hasRichProfile": false,
         "isMinimal": false,
-        "rawText": "芥子学校 其他与待分类 源表未填学校性质（类型待补，按地区排列） 郑州 郑州芥子学园（芥子学园）",
+        "rawText": "芥子学校 其他与待分类 其他待分类学校（按地区排列） 郑州 郑州芥子学园（芥子学园）",
         "children": [],
-        "groupTag": "源表未填学校性质（类型待补，按地区排列）"
+        "groupTag": "其他待分类学校（按地区排列）"
       },
       {
         "name": "斯特勤农耕基地",
@@ -27833,9 +27819,9 @@ const SCHOOL_SECTIONS = [
         "remark": "",
         "hasRichProfile": false,
         "isMinimal": false,
-        "rawText": "斯特勤农耕基地 其他与待分类 源表未填学校性质（类型待补，按地区排列） 太原 斯特勤农耕实践基地",
+        "rawText": "斯特勤农耕基地 其他与待分类 其他待分类学校（按地区排列） 太原 斯特勤农耕实践基地",
         "children": [],
-        "groupTag": "源表未填学校性质（类型待补，按地区排列）"
+        "groupTag": "其他待分类学校（按地区排列）"
       },
       {
         "name": "三亲教育",
@@ -27864,9 +27850,9 @@ const SCHOOL_SECTIONS = [
         "remark": "",
         "hasRichProfile": false,
         "isMinimal": false,
-        "rawText": "三亲教育 其他与待分类 源表未填学校性质（类型待补，按地区排列） 山西长治 三亲教育（南山书院）",
+        "rawText": "三亲教育 其他与待分类 其他待分类学校（按地区排列） 山西长治 三亲教育（南山书院）",
         "children": [],
-        "groupTag": "源表未填学校性质（类型待补，按地区排列）"
+        "groupTag": "其他待分类学校（按地区排列）"
       },
       {
         "name": "闻喜教育",
@@ -27895,9 +27881,9 @@ const SCHOOL_SECTIONS = [
         "remark": "",
         "hasRichProfile": false,
         "isMinimal": true,
-        "rawText": "闻喜教育 其他与待分类 源表未填学校性质（类型待补，按地区排列） 山西长治",
+        "rawText": "闻喜教育 其他与待分类 其他待分类学校（按地区排列） 山西长治",
         "children": [],
-        "groupTag": "源表未填学校性质（类型待补，按地区排列）"
+        "groupTag": "其他待分类学校（按地区排列）"
       },
       {
         "name": "正心华育学校",
@@ -27926,9 +27912,9 @@ const SCHOOL_SECTIONS = [
         "remark": "",
         "hasRichProfile": false,
         "isMinimal": false,
-        "rawText": "正心华育学校 其他与待分类 源表未填学校性质（类型待补，按地区排列） 天津 正心华育学校",
+        "rawText": "正心华育学校 其他与待分类 其他待分类学校（按地区排列） 天津 正心华育学校",
         "children": [],
-        "groupTag": "源表未填学校性质（类型待补，按地区排列）"
+        "groupTag": "其他待分类学校（按地区排列）"
       },
       {
         "name": "资江书院",
@@ -27957,9 +27943,9 @@ const SCHOOL_SECTIONS = [
         "remark": "",
         "hasRichProfile": false,
         "isMinimal": true,
-        "rawText": "资江书院 其他与待分类 源表未填学校性质（类型待补，按地区排列） 湖南 初中（13-15岁）",
+        "rawText": "资江书院 其他与待分类 其他待分类学校（按地区排列） 湖南 初中（13-15岁）",
         "children": [],
-        "groupTag": "源表未填学校性质（类型待补，按地区排列）"
+        "groupTag": "其他待分类学校（按地区排列）"
       },
       {
         "name": "谢琴宁学校",
@@ -27988,9 +27974,9 @@ const SCHOOL_SECTIONS = [
         "remark": "",
         "hasRichProfile": false,
         "isMinimal": false,
-        "rawText": "谢琴宁学校 其他与待分类 源表未填学校性质（类型待补，按地区排列） 俄罗斯 原官网已失效",
+        "rawText": "谢琴宁学校 其他与待分类 其他待分类学校（按地区排列） 俄罗斯 原官网已失效",
         "children": [],
-        "groupTag": "源表未填学校性质（类型待补，按地区排列）"
+        "groupTag": "其他待分类学校（按地区排列）"
       }
     ],
     "subsections": []
@@ -28004,7 +27990,7 @@ const SCHOOL_INDEX = [
     "region": "广东省东莞市东城区",
     "categories": "6、7",
     "nature": "阶段性复学机构",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "2",
@@ -28012,7 +27998,7 @@ const SCHOOL_INDEX = [
     "region": "佛山",
     "categories": "4",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "3",
@@ -28020,7 +28006,7 @@ const SCHOOL_INDEX = [
     "region": "广东省广州市",
     "categories": "9",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "4",
@@ -28028,7 +28014,7 @@ const SCHOOL_INDEX = [
     "region": "广州",
     "categories": "2",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "5",
@@ -28036,7 +28022,7 @@ const SCHOOL_INDEX = [
     "region": "广州",
     "categories": "9",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "6",
@@ -28044,7 +28030,7 @@ const SCHOOL_INDEX = [
     "region": "广州",
     "categories": "4",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "7",
@@ -28052,7 +28038,7 @@ const SCHOOL_INDEX = [
     "region": "广州",
     "categories": "9",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "8",
@@ -28060,7 +28046,7 @@ const SCHOOL_INDEX = [
     "region": "广州",
     "categories": "9",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "9",
@@ -28068,7 +28054,7 @@ const SCHOOL_INDEX = [
     "region": "广州",
     "categories": "9",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "10",
@@ -28076,7 +28062,7 @@ const SCHOOL_INDEX = [
     "region": "广州",
     "categories": "9",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "11",
@@ -28084,7 +28070,7 @@ const SCHOOL_INDEX = [
     "region": "广州南沙",
     "categories": "4、6",
     "nature": "全日制学习社区",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "12",
@@ -28092,7 +28078,7 @@ const SCHOOL_INDEX = [
     "region": "广州番禺",
     "categories": "9",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "13",
@@ -28100,7 +28086,7 @@ const SCHOOL_INDEX = [
     "region": "广州黄埔长洲岛",
     "categories": "9",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "14",
@@ -28108,7 +28094,7 @@ const SCHOOL_INDEX = [
     "region": "汕头",
     "categories": "9",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "15",
@@ -28116,7 +28102,7 @@ const SCHOOL_INDEX = [
     "region": "广东省深圳市龙岗区",
     "categories": "4",
     "nature": "全日制学习社区",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "16",
@@ -28124,7 +28110,7 @@ const SCHOOL_INDEX = [
     "region": "深圳",
     "categories": "2、5",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "17",
@@ -28132,7 +28118,7 @@ const SCHOOL_INDEX = [
     "region": "深圳",
     "categories": "4",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "18",
@@ -28140,7 +28126,7 @@ const SCHOOL_INDEX = [
     "region": "深圳",
     "categories": "2、3",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "19",
@@ -28148,7 +28134,7 @@ const SCHOOL_INDEX = [
     "region": "深圳",
     "categories": "3、5",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "20",
@@ -28156,7 +28142,7 @@ const SCHOOL_INDEX = [
     "region": "深圳",
     "categories": "2",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "21",
@@ -28164,7 +28150,7 @@ const SCHOOL_INDEX = [
     "region": "深圳龙岗",
     "categories": "9",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "22",
@@ -28172,7 +28158,7 @@ const SCHOOL_INDEX = [
     "region": "广东省珠海市",
     "categories": "2",
     "nature": "民办学校",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "23",
@@ -28180,7 +28166,7 @@ const SCHOOL_INDEX = [
     "region": "广东省深圳市南山区学苑大道1000号",
     "categories": "2、3",
     "nature": "民办学校",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "num": "24",
@@ -28188,7 +28174,7 @@ const SCHOOL_INDEX = [
     "region": "广东省深圳市福田区香蜜湖路3010号（香蜜校区）",
     "categories": "1",
     "nature": "公立创新学校",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "num": "25",
@@ -28196,7 +28182,7 @@ const SCHOOL_INDEX = [
     "region": "广东省中山市五桂山街道桂南马溪村环村西路3号",
     "categories": "2、4",
     "nature": "民办学校",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "num": "26",
@@ -28204,7 +28190,7 @@ const SCHOOL_INDEX = [
     "region": "广东省中山市五桂山",
     "categories": "7",
     "nature": "疗愈型社区",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "num": "27",
@@ -28212,7 +28198,7 @@ const SCHOOL_INDEX = [
     "region": "广东省深圳市",
     "categories": "4、5",
     "nature": "全日制学习社区",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "num": "28",
@@ -28220,7 +28206,7 @@ const SCHOOL_INDEX = [
     "region": "广东省肇庆市端州区北岭七星街2号",
     "categories": "9",
     "nature": "其他",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "num": "29",
@@ -28228,7 +28214,7 @@ const SCHOOL_INDEX = [
     "region": "宁波",
     "categories": "9",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "30",
@@ -28236,7 +28222,7 @@ const SCHOOL_INDEX = [
     "region": "浙江宁波",
     "categories": "2、8",
     "nature": "民办学校",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "31",
@@ -28244,7 +28230,7 @@ const SCHOOL_INDEX = [
     "region": "浙江宁波",
     "categories": "6、5",
     "nature": "阶段性复学机构",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "32",
@@ -28252,7 +28238,7 @@ const SCHOOL_INDEX = [
     "region": "杭州",
     "categories": "2",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "33",
@@ -28260,7 +28246,7 @@ const SCHOOL_INDEX = [
     "region": "杭州",
     "categories": "4",
     "nature": "全日制学习社区",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "34",
@@ -28268,7 +28254,7 @@ const SCHOOL_INDEX = [
     "region": "杭州",
     "categories": "5",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "35",
@@ -28276,7 +28262,7 @@ const SCHOOL_INDEX = [
     "region": "杭州",
     "categories": "5",
     "nature": "全人教育",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "36",
@@ -28284,7 +28270,7 @@ const SCHOOL_INDEX = [
     "region": "杭州",
     "categories": "6",
     "nature": "阶段性复学机构",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "37",
@@ -28292,7 +28278,7 @@ const SCHOOL_INDEX = [
     "region": "杭州",
     "categories": "9",
     "nature": "其他",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "38",
@@ -28300,7 +28286,7 @@ const SCHOOL_INDEX = [
     "region": "杭州",
     "categories": "9",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "39",
@@ -28308,7 +28294,7 @@ const SCHOOL_INDEX = [
     "region": "浙江舟山柴山岛",
     "categories": "9",
     "nature": "其他",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "40",
@@ -28316,7 +28302,7 @@ const SCHOOL_INDEX = [
     "region": "浙江",
     "categories": "8",
     "nature": "心性教育+中医",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "41",
@@ -28324,7 +28310,7 @@ const SCHOOL_INDEX = [
     "region": "浙江省瑞安市",
     "categories": "2",
     "nature": "民办学校",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "42",
@@ -28332,7 +28318,7 @@ const SCHOOL_INDEX = [
     "region": "浙江绍兴",
     "categories": "5",
     "nature": "全人教育",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "43",
@@ -28340,7 +28326,7 @@ const SCHOOL_INDEX = [
     "region": "衢州龙游",
     "categories": "2",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "44",
@@ -28348,7 +28334,7 @@ const SCHOOL_INDEX = [
     "region": "浙江金华东阳",
     "categories": "9",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "45",
@@ -28356,7 +28342,7 @@ const SCHOOL_INDEX = [
     "region": "浙江省杭州市余杭区长乐林场",
     "categories": "9",
     "nature": "其他",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "num": "46",
@@ -28364,7 +28350,7 @@ const SCHOOL_INDEX = [
     "region": "浙江杭州",
     "categories": "9",
     "nature": "其他",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "num": "47",
@@ -28372,7 +28358,7 @@ const SCHOOL_INDEX = [
     "region": "浙江省杭州市",
     "categories": "7",
     "nature": "疗愈型社区",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "num": "48",
@@ -28380,7 +28366,7 @@ const SCHOOL_INDEX = [
     "region": "云南省",
     "categories": "5",
     "nature": "全人教育",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "49",
@@ -28388,7 +28374,7 @@ const SCHOOL_INDEX = [
     "region": "大理",
     "categories": "4",
     "nature": "全日制学习社区",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "50",
@@ -28396,7 +28382,7 @@ const SCHOOL_INDEX = [
     "region": "大理",
     "categories": "9",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "51",
@@ -28404,7 +28390,7 @@ const SCHOOL_INDEX = [
     "region": "大理",
     "categories": "9",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "52",
@@ -28412,7 +28398,7 @@ const SCHOOL_INDEX = [
     "region": "大理",
     "categories": "5",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "53",
@@ -28420,7 +28406,7 @@ const SCHOOL_INDEX = [
     "region": "大理",
     "categories": "9",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "54",
@@ -28428,7 +28414,7 @@ const SCHOOL_INDEX = [
     "region": "大理",
     "categories": "9",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "55",
@@ -28436,7 +28422,7 @@ const SCHOOL_INDEX = [
     "region": "大理",
     "categories": "5",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "56",
@@ -28444,7 +28430,7 @@ const SCHOOL_INDEX = [
     "region": "大理",
     "categories": "6",
     "nature": "阶段性复学机构",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "57",
@@ -28452,7 +28438,7 @@ const SCHOOL_INDEX = [
     "region": "大理",
     "categories": "4",
     "nature": "全日制学习社区",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "58",
@@ -28460,7 +28446,7 @@ const SCHOOL_INDEX = [
     "region": "云南昆明盘龙区双龙前卫屯217号",
     "categories": "8",
     "nature": "心性教育+中医",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "59",
@@ -28468,7 +28454,7 @@ const SCHOOL_INDEX = [
     "region": "昆明",
     "categories": "6",
     "nature": "阶段性复学机构",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "60",
@@ -28476,7 +28462,7 @@ const SCHOOL_INDEX = [
     "region": "昆明",
     "categories": "9",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "61",
@@ -28484,7 +28470,7 @@ const SCHOOL_INDEX = [
     "region": "云南省丽江市古城区束河街道雪山艺术村16-3",
     "categories": "2、3",
     "nature": "民办学校",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "num": "62",
@@ -28492,7 +28478,7 @@ const SCHOOL_INDEX = [
     "region": "云南省大理",
     "categories": "9",
     "nature": "其他",
-    "source": "公开补充"
+    "source": "已停办/失效"
   },
   {
     "num": "63",
@@ -28500,7 +28486,7 @@ const SCHOOL_INDEX = [
     "region": "云南省大理",
     "categories": "9",
     "nature": "其他",
-    "source": "公开补充"
+    "source": "已停办/失效"
   },
   {
     "num": "64",
@@ -28508,7 +28494,7 @@ const SCHOOL_INDEX = [
     "region": "云南省大理",
     "categories": "9",
     "nature": "其他",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "num": "65",
@@ -28516,7 +28502,7 @@ const SCHOOL_INDEX = [
     "region": "云南省大理",
     "categories": "9",
     "nature": "其他",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "num": "66",
@@ -28524,7 +28510,7 @@ const SCHOOL_INDEX = [
     "region": "云南省大理",
     "categories": "9",
     "nature": "其他",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "num": "67",
@@ -28532,7 +28518,7 @@ const SCHOOL_INDEX = [
     "region": "云南省大理",
     "categories": "7",
     "nature": "疗愈型社区",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "num": "68",
@@ -28540,7 +28526,7 @@ const SCHOOL_INDEX = [
     "region": "四川广元",
     "categories": "1",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "69",
@@ -28548,7 +28534,7 @@ const SCHOOL_INDEX = [
     "region": "四川成都市",
     "categories": "5、6",
     "nature": "全人教育",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "70",
@@ -28556,7 +28542,7 @@ const SCHOOL_INDEX = [
     "region": "成都",
     "categories": "3、4",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "71",
@@ -28564,7 +28550,7 @@ const SCHOOL_INDEX = [
     "region": "成都",
     "categories": "4",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "72",
@@ -28572,7 +28558,7 @@ const SCHOOL_INDEX = [
     "region": "成都",
     "categories": "2、5",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "73",
@@ -28580,7 +28566,7 @@ const SCHOOL_INDEX = [
     "region": "成都",
     "categories": "4",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "74",
@@ -28588,7 +28574,7 @@ const SCHOOL_INDEX = [
     "region": "成都",
     "categories": "4",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "75",
@@ -28596,7 +28582,7 @@ const SCHOOL_INDEX = [
     "region": "成都",
     "categories": "6、7",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "76",
@@ -28604,7 +28590,7 @@ const SCHOOL_INDEX = [
     "region": "成都",
     "categories": "4",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "77",
@@ -28612,7 +28598,7 @@ const SCHOOL_INDEX = [
     "region": "成都",
     "categories": "9",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "78",
@@ -28620,7 +28606,7 @@ const SCHOOL_INDEX = [
     "region": "成都",
     "categories": "9",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "79",
@@ -28628,7 +28614,7 @@ const SCHOOL_INDEX = [
     "region": "成都",
     "categories": "4",
     "nature": "全日制学习社区",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "80",
@@ -28636,7 +28622,7 @@ const SCHOOL_INDEX = [
     "region": "成都市武侯区",
     "categories": "4",
     "nature": "全日制学习社区",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "81",
@@ -28644,7 +28630,7 @@ const SCHOOL_INDEX = [
     "region": "四川省成都市",
     "categories": "7",
     "nature": "疗愈型社区",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "num": "82",
@@ -28652,7 +28638,7 @@ const SCHOOL_INDEX = [
     "region": "四川省成都市",
     "categories": "6",
     "nature": "阶段性复学机构",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "num": "83",
@@ -28660,7 +28646,7 @@ const SCHOOL_INDEX = [
     "region": "北京",
     "categories": "2",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "84",
@@ -28668,7 +28654,7 @@ const SCHOOL_INDEX = [
     "region": "北京",
     "categories": "2",
     "nature": "民办学校",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "85",
@@ -28676,7 +28662,7 @@ const SCHOOL_INDEX = [
     "region": "北京",
     "categories": "2",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "86",
@@ -28684,7 +28670,7 @@ const SCHOOL_INDEX = [
     "region": "北京",
     "categories": "2",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "87",
@@ -28692,7 +28678,7 @@ const SCHOOL_INDEX = [
     "region": "北京",
     "categories": "9",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "88",
@@ -28700,7 +28686,7 @@ const SCHOOL_INDEX = [
     "region": "北京",
     "categories": "2、5",
     "nature": "民办学校",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "89",
@@ -28708,7 +28694,7 @@ const SCHOOL_INDEX = [
     "region": "北京",
     "categories": "2、4",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "90",
@@ -28716,7 +28702,7 @@ const SCHOOL_INDEX = [
     "region": "北京",
     "categories": "2",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "91",
@@ -28724,7 +28710,7 @@ const SCHOOL_INDEX = [
     "region": "北京",
     "categories": "4、7",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "92",
@@ -28732,7 +28718,7 @@ const SCHOOL_INDEX = [
     "region": "北京市昌平区",
     "categories": "8、6",
     "nature": "心性教育+中医",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "93",
@@ -28740,7 +28726,7 @@ const SCHOOL_INDEX = [
     "region": "北京市昌平区",
     "categories": "2、3",
     "nature": "民办学校",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "94",
@@ -28748,7 +28734,7 @@ const SCHOOL_INDEX = [
     "region": "北京市朝阳区安贞西里四区17号（北三环校区）",
     "categories": "3",
     "nature": "国际学校",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "num": "95",
@@ -28756,7 +28742,7 @@ const SCHOOL_INDEX = [
     "region": "北京市大兴区亦庄（建华实验亦庄校区）",
     "categories": "2",
     "nature": "民办学校",
-    "source": "公开补充"
+    "source": "已停办/失效"
   },
   {
     "num": "96",
@@ -28764,7 +28750,7 @@ const SCHOOL_INDEX = [
     "region": "北京市昌平区",
     "categories": "4",
     "nature": "全日制学习社区",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "num": "97",
@@ -28772,7 +28758,7 @@ const SCHOOL_INDEX = [
     "region": "北京市通州区",
     "categories": "4、5",
     "nature": "全日制学习社区",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "num": "98",
@@ -28780,7 +28766,7 @@ const SCHOOL_INDEX = [
     "region": "北京",
     "categories": "7",
     "nature": "疗愈型社区",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "num": "99",
@@ -28788,7 +28774,7 @@ const SCHOOL_INDEX = [
     "region": "北京",
     "categories": "7",
     "nature": "疗愈型社区",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "num": "100",
@@ -28796,7 +28782,7 @@ const SCHOOL_INDEX = [
     "region": "北京市大兴区盛坊路5号院6号楼3层",
     "categories": "6",
     "nature": "阶段性复学机构",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "num": "101",
@@ -28804,7 +28790,7 @@ const SCHOOL_INDEX = [
     "region": "西安",
     "categories": "9",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "102",
@@ -28812,7 +28798,7 @@ const SCHOOL_INDEX = [
     "region": "西安",
     "categories": "9",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "103",
@@ -28820,7 +28806,7 @@ const SCHOOL_INDEX = [
     "region": "西安",
     "categories": "9",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "104",
@@ -28828,7 +28814,7 @@ const SCHOOL_INDEX = [
     "region": "西安",
     "categories": "9",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "105",
@@ -28836,7 +28822,7 @@ const SCHOOL_INDEX = [
     "region": "西安",
     "categories": "9",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "106",
@@ -28844,7 +28830,7 @@ const SCHOOL_INDEX = [
     "region": "陕西省西安市",
     "categories": "4、6",
     "nature": "全日制学习社区",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "107",
@@ -28852,7 +28838,7 @@ const SCHOOL_INDEX = [
     "region": "陕西省西安市浐灞国际港",
     "categories": "1",
     "nature": "公立创新学校",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "num": "108",
@@ -28860,7 +28846,7 @@ const SCHOOL_INDEX = [
     "region": "上海",
     "categories": "4",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "109",
@@ -28868,7 +28854,7 @@ const SCHOOL_INDEX = [
     "region": "上海",
     "categories": "9",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "110",
@@ -28876,7 +28862,7 @@ const SCHOOL_INDEX = [
     "region": "上海",
     "categories": "9",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "111",
@@ -28884,7 +28870,7 @@ const SCHOOL_INDEX = [
     "region": "上海",
     "categories": "9",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "112",
@@ -28892,7 +28878,7 @@ const SCHOOL_INDEX = [
     "region": "上海",
     "categories": "5",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "113",
@@ -28900,7 +28886,7 @@ const SCHOOL_INDEX = [
     "region": "上海",
     "categories": "4",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "114",
@@ -28908,7 +28894,7 @@ const SCHOOL_INDEX = [
     "region": "上海崇明岛",
     "categories": "9",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "115",
@@ -28916,7 +28902,7 @@ const SCHOOL_INDEX = [
     "region": "南京",
     "categories": "2",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "116",
@@ -28924,7 +28910,7 @@ const SCHOOL_INDEX = [
     "region": "南京六合",
     "categories": "5",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "117",
@@ -28932,7 +28918,7 @@ const SCHOOL_INDEX = [
     "region": "江苏省南京市",
     "categories": "8",
     "nature": "心性教育+中医",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "118",
@@ -28940,7 +28926,7 @@ const SCHOOL_INDEX = [
     "region": "江苏南通",
     "categories": "2",
     "nature": "民办学校",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "119",
@@ -28948,7 +28934,7 @@ const SCHOOL_INDEX = [
     "region": "常熟",
     "categories": "3",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "120",
@@ -28956,7 +28942,7 @@ const SCHOOL_INDEX = [
     "region": "江苏昆山",
     "categories": "2、3",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "121",
@@ -28964,7 +28950,7 @@ const SCHOOL_INDEX = [
     "region": "江苏省",
     "categories": "5",
     "nature": "全人教育",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "122",
@@ -28972,7 +28958,7 @@ const SCHOOL_INDEX = [
     "region": "苏州",
     "categories": "4",
     "nature": "全日制学习社区",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "123",
@@ -28980,7 +28966,7 @@ const SCHOOL_INDEX = [
     "region": "江苏省苏州市昆山市",
     "categories": "7",
     "nature": "疗愈型社区",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "num": "124",
@@ -28988,7 +28974,7 @@ const SCHOOL_INDEX = [
     "region": "江苏省徐州市",
     "categories": "7",
     "nature": "疗愈型社区",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "num": "125",
@@ -28996,7 +28982,7 @@ const SCHOOL_INDEX = [
     "region": "安徽省六安市",
     "categories": "4",
     "nature": "全日制学习社区",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "126",
@@ -29004,7 +28990,7 @@ const SCHOOL_INDEX = [
     "region": "安徽合肥",
     "categories": "9",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "127",
@@ -29012,7 +28998,7 @@ const SCHOOL_INDEX = [
     "region": "安徽合肥",
     "categories": "5",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "128",
@@ -29020,7 +29006,7 @@ const SCHOOL_INDEX = [
     "region": "安徽宣城泾县",
     "categories": "5",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "129",
@@ -29028,7 +29014,7 @@ const SCHOOL_INDEX = [
     "region": "安徽滁州",
     "categories": "2、5",
     "nature": "民办学校",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "130",
@@ -29036,7 +29022,7 @@ const SCHOOL_INDEX = [
     "region": "开封",
     "categories": "2",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "131",
@@ -29044,7 +29030,7 @@ const SCHOOL_INDEX = [
     "region": "河南汝阳",
     "categories": "2",
     "nature": "民办学校",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "132",
@@ -29052,7 +29038,7 @@ const SCHOOL_INDEX = [
     "region": "河南",
     "categories": "8",
     "nature": "心性教育+中医",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "133",
@@ -29060,7 +29046,7 @@ const SCHOOL_INDEX = [
     "region": "郑州",
     "categories": "4",
     "nature": "全日制学习社区",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "134",
@@ -29068,7 +29054,7 @@ const SCHOOL_INDEX = [
     "region": "郑州",
     "categories": "9",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "135",
@@ -29076,7 +29062,7 @@ const SCHOOL_INDEX = [
     "region": "河南省郑州市中原区中原西路195号",
     "categories": "2、5",
     "nature": "民办学校",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "num": "136",
@@ -29084,7 +29070,7 @@ const SCHOOL_INDEX = [
     "region": "河南",
     "categories": "9",
     "nature": "其他",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "num": "137",
@@ -29092,7 +29078,7 @@ const SCHOOL_INDEX = [
     "region": "山东省潍坊市",
     "categories": "2",
     "nature": "民办学校",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "138",
@@ -29100,7 +29086,7 @@ const SCHOOL_INDEX = [
     "region": "山东省潍坊市",
     "categories": "6",
     "nature": "阶段性复学机构",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "139",
@@ -29108,7 +29094,7 @@ const SCHOOL_INDEX = [
     "region": "山东青岛黄岛",
     "categories": "2、5",
     "nature": "民办学校",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "140",
@@ -29116,7 +29102,7 @@ const SCHOOL_INDEX = [
     "region": "青岛",
     "categories": "4、5",
     "nature": "全日制学习社区",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "141",
@@ -29124,7 +29110,7 @@ const SCHOOL_INDEX = [
     "region": "山东省临沂市平邑县大洼风景区（蒙山旅游度假区）",
     "categories": "2、5",
     "nature": "民办学校",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "num": "142",
@@ -29132,7 +29118,7 @@ const SCHOOL_INDEX = [
     "region": "山东省青岛市黄岛区",
     "categories": "4、5",
     "nature": "全日制学习社区",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "num": "143",
@@ -29140,7 +29126,7 @@ const SCHOOL_INDEX = [
     "region": "太原",
     "categories": "9",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "144",
@@ -29148,7 +29134,7 @@ const SCHOOL_INDEX = [
     "region": "山西运城",
     "categories": "8",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "145",
@@ -29156,7 +29142,7 @@ const SCHOOL_INDEX = [
     "region": "山西长治",
     "categories": "9",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "146",
@@ -29164,7 +29150,7 @@ const SCHOOL_INDEX = [
     "region": "山西长治",
     "categories": "9",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "147",
@@ -29172,7 +29158,7 @@ const SCHOOL_INDEX = [
     "region": "海南",
     "categories": "2、3",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "148",
@@ -29180,7 +29166,7 @@ const SCHOOL_INDEX = [
     "region": "海南海口",
     "categories": "2",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "149",
@@ -29188,7 +29174,7 @@ const SCHOOL_INDEX = [
     "region": "海南海口",
     "categories": "2、5",
     "nature": "民办学校",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "150",
@@ -29196,7 +29182,7 @@ const SCHOOL_INDEX = [
     "region": "海南省海口市",
     "categories": "2",
     "nature": "民办学校",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "151",
@@ -29204,7 +29190,7 @@ const SCHOOL_INDEX = [
     "region": "海南省海口市",
     "categories": "9",
     "nature": "其他",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "num": "152",
@@ -29212,7 +29198,7 @@ const SCHOOL_INDEX = [
     "region": "福州",
     "categories": "2",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "153",
@@ -29220,7 +29206,7 @@ const SCHOOL_INDEX = [
     "region": "福建",
     "categories": "2、8",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "154",
@@ -29228,7 +29214,7 @@ const SCHOOL_INDEX = [
     "region": "福建",
     "categories": "8",
     "nature": "心性教育+中医",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "155",
@@ -29236,7 +29222,7 @@ const SCHOOL_INDEX = [
     "region": "福建龙岩",
     "categories": "2、8",
     "nature": "民办学校",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "156",
@@ -29244,7 +29230,7 @@ const SCHOOL_INDEX = [
     "region": "天津",
     "categories": "6、5",
     "nature": "阶段性复学机构",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "157",
@@ -29252,7 +29238,7 @@ const SCHOOL_INDEX = [
     "region": "天津",
     "categories": "9",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "158",
@@ -29260,7 +29246,7 @@ const SCHOOL_INDEX = [
     "region": "天津",
     "categories": "6",
     "nature": "阶段性复学机构",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "159",
@@ -29268,7 +29254,7 @@ const SCHOOL_INDEX = [
     "region": "广西桂林",
     "categories": "2、5",
     "nature": "民办学校",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "160",
@@ -29276,7 +29262,7 @@ const SCHOOL_INDEX = [
     "region": "广西省桂林市",
     "categories": "5、8",
     "nature": "全人教育",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "161",
@@ -29284,7 +29270,7 @@ const SCHOOL_INDEX = [
     "region": "广西省桂林市",
     "categories": "9",
     "nature": "其他",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "162",
@@ -29292,7 +29278,7 @@ const SCHOOL_INDEX = [
     "region": "江西南昌",
     "categories": "2",
     "nature": "民办学校",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "163",
@@ -29300,7 +29286,7 @@ const SCHOOL_INDEX = [
     "region": "江西南昌",
     "categories": "6",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "164",
@@ -29308,7 +29294,7 @@ const SCHOOL_INDEX = [
     "region": "湖南",
     "categories": "9",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "165",
@@ -29316,7 +29302,7 @@ const SCHOOL_INDEX = [
     "region": "湖南长沙",
     "categories": "9、6",
     "nature": "其他",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "166",
@@ -29324,7 +29310,7 @@ const SCHOOL_INDEX = [
     "region": "长沙",
     "categories": "5",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "167",
@@ -29332,15 +29318,15 @@ const SCHOOL_INDEX = [
     "region": "湖北武汉市",
     "categories": "9、6",
     "nature": "其他",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "168",
-    "name": "🌟武当归朴草堂",
+    "name": "武当归朴草堂",
     "region": "湖北省武汉市",
     "categories": "9、8",
     "nature": "其他",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "169",
@@ -29348,7 +29334,7 @@ const SCHOOL_INDEX = [
     "region": "湖北省武汉市东湖新技术开发区茅店山西路",
     "categories": "2、3",
     "nature": "民办学校",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "num": "170",
@@ -29356,7 +29342,7 @@ const SCHOOL_INDEX = [
     "region": "湖北省十堰市丹江口经济开发区武当大道",
     "categories": "9",
     "nature": "其他",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "num": "171",
@@ -29364,7 +29350,7 @@ const SCHOOL_INDEX = [
     "region": "湖北省咸宁市咸安区书台街鄂高西门50米",
     "categories": "9",
     "nature": "其他",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "num": "172",
@@ -29372,7 +29358,7 @@ const SCHOOL_INDEX = [
     "region": "辽宁沈阳",
     "categories": "2、5",
     "nature": "民办学校",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "173",
@@ -29380,7 +29366,7 @@ const SCHOOL_INDEX = [
     "region": "辽宁",
     "categories": "2、8",
     "nature": "民办学校",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "174",
@@ -29388,7 +29374,7 @@ const SCHOOL_INDEX = [
     "region": "重庆",
     "categories": "5",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "175",
@@ -29396,7 +29382,7 @@ const SCHOOL_INDEX = [
     "region": "重庆",
     "categories": "2",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "176",
@@ -29404,7 +29390,7 @@ const SCHOOL_INDEX = [
     "region": "重庆市长寿区长寿湖镇龙湖大道25号",
     "categories": "6",
     "nature": "阶段性复学机构",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "num": "177",
@@ -29412,7 +29398,7 @@ const SCHOOL_INDEX = [
     "region": "重庆市沙坪坝区",
     "categories": "6",
     "nature": "阶段性复学机构",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "num": "178",
@@ -29420,7 +29406,7 @@ const SCHOOL_INDEX = [
     "region": "河北廊坊霸州",
     "categories": "3",
     "nature": "国际学校",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "179",
@@ -29428,7 +29414,7 @@ const SCHOOL_INDEX = [
     "region": "贵州遵义",
     "categories": "1、2",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "180",
@@ -29436,7 +29422,7 @@ const SCHOOL_INDEX = [
     "region": "贵州省遵义市",
     "categories": "9",
     "nature": "其他",
-    "source": "公开补充"
+    "source": "正常收录"
   },
   {
     "num": "181",
@@ -29444,7 +29430,7 @@ const SCHOOL_INDEX = [
     "region": "俄罗斯",
     "categories": "9",
     "nature": "未填",
-    "source": "源表（停办/失效）"
+    "source": "已停办/失效"
   },
   {
     "num": "182",
@@ -29452,15 +29438,15 @@ const SCHOOL_INDEX = [
     "region": "上海，攀枝花，线上，西南政法大学校园，国外交换",
     "categories": "4",
     "nature": "全日制学习社区",
-    "source": "收集表"
+    "source": "正常收录"
   },
   {
     "num": "183",
     "name": "溪源共学村",
-    "region": "地区待补充",
+    "region": "地区待核实",
     "categories": "4",
     "nature": "未填",
-    "source": "收集表"
+    "source": "正常收录"
   }
 ];
 
@@ -29530,7 +29516,7 @@ const SPACE_SECTIONS = [
         "library": "spaces",
         "status": "listed",
         "city": "成都",
-        "address": "成华区万年场地铁站B口附近（具体门牌待补）",
+        "address": "成华区万年场地铁站B口附近",
         "intro": "聚焦 AI 时代学习方式与创造力的线下复合空间，设图书区与 AI 硬件体验区",
         "activities": "提出「OLL」按需任务式即时学习法与10个虚拟学园，配备20多款 AI 硬件体验；围绕 AI 主题举办分享会与跨界对谈",
         "frequency": "不定期（持续举办）",
@@ -29549,7 +29535,7 @@ const SPACE_SECTIONS = [
         ],
         "sources": "搜狐新闻（sohu.com）",
         "verifiedDate": "2026-12-30（公开报道检索核实）",
-        "rawText": "在惊奇 AI探索空间 成都 成华区万年场地铁站B口附近（具体门牌待补） 聚焦 AI 时代学习方式与创造力的线下复合空间，设图书区与 AI 硬件体验区 提出「OLL」按需任务式即时学习法与10个虚拟学园，配备20多款 AI 硬件体验；围绕 AI 主题举办分享会与跨界对谈 不定期（持续举办） 公众开放 待核实（具体开放时间及活动报名规则待核实） 待核实 薛野（西西弗前联合创始人）团队 营业中 复合空间 AI 共学 沙龙 硬件体验 搜狐新闻（sohu.com）",
+        "rawText": "在惊奇 AI探索空间 成都 成华区万年场地铁站B口附近 聚焦 AI 时代学习方式与创造力的线下复合空间，设图书区与 AI 硬件体验区 提出「OLL」按需任务式即时学习法与10个虚拟学园，配备20多款 AI 硬件体验；围绕 AI 主题举办分享会与跨界对谈 不定期（持续举办） 公众开放 待核实（具体开放时间及活动报名规则待核实） 待核实 薛野（西西弗前联合创始人）团队 营业中 复合空间 AI 共学 沙龙 硬件体验 搜狐新闻（sohu.com）",
         "children": []
       },
       {
@@ -29779,7 +29765,7 @@ const SPACE_SECTIONS = [
         "status": "listed",
         "city": "成都",
         "address": "青羊区玉沙路111号（另有城西店：青羊区清江中路1号2-1-23）",
-        "intro": "主理人刘大风创立的独立书店（纠错：原误标小通巷），以诗歌、小说与人文书籍为主",
+        "intro": "主理人刘大风创立的独立书店，以诗歌、小说与人文书籍为主",
         "activities": "举办诗会、文学与文化交流活动，提供复合阅读社交空间",
         "frequency": "不定期",
         "audience": "公众开放",
@@ -29797,7 +29783,7 @@ const SPACE_SECTIONS = [
         ],
         "sources": "澎湃新闻（thepaper.cn）、腾讯新闻（qq.com）、即刻（okjike.com）",
         "verifiedDate": "2026-12-30（公开报道检索核实）",
-        "rawText": "浮于野书店 成都 青羊区玉沙路111号（另有城西店：青羊区清江中路1号2-1-23） 主理人刘大风创立的独立书店（纠错：原误标小通巷），以诗歌、小说与人文书籍为主 举办诗会、文学与文化交流活动，提供复合阅读社交空间 不定期 公众开放 自由进入（城西店参考 09:00–23:00，具体以现场为准） 免费进入；饮品/购书按需付费 刘大风团队 营业中 书店 诗歌 人文 诗会 独立书店 澎湃新闻（thepaper.cn）、腾讯新闻（qq.com）、即刻（okjike.com）",
+        "rawText": "浮于野书店 成都 青羊区玉沙路111号（另有城西店：青羊区清江中路1号2-1-23） 主理人刘大风创立的独立书店，以诗歌、小说与人文书籍为主 举办诗会、文学与文化交流活动，提供复合阅读社交空间 不定期 公众开放 自由进入（城西店参考 09:00–23:00，具体以现场为准） 免费进入；饮品/购书按需付费 刘大风团队 营业中 书店 诗歌 人文 诗会 独立书店 澎湃新闻（thepaper.cn）、腾讯新闻（qq.com）、即刻（okjike.com）",
         "children": []
       }
     ],
@@ -30462,10 +30448,10 @@ const SPACE_SECTIONS = [
         "city": "上海",
         "address": "金山区漕泾镇水库村",
         "intro": "2024年8月开村，改造乡村别墅、「在水一方」综合体与永强客栈形成的居住与公共办公空间",
-        "activities": "沿水系布置林下、滨水、船上、荷塘等户外工位与公共活动空间（具体常态文化活动排期待补）",
+        "activities": "沿水系布置林下、滨水、船上、荷塘等户外工位与公共活动空间",
         "frequency": "日常开放",
         "audience": "数字游民及访客",
-        "openMethod": "待核实（长短住申请制，临时访客参观/参与方式待补）",
+        "openMethod": "长短住申请制，临时访客参观与参与方式待核实",
         "freeEntry": false,
         "fee": "待核实",
         "operator": "漕泾镇与青年社会组织原乡映客（DNC）共建",
@@ -30479,7 +30465,7 @@ const SPACE_SECTIONS = [
         ],
         "sources": "数字游民社区目录 https://youmin.co/communities",
         "verifiedDate": "2026-12-30（沿用既有来源记录，待二次复核）",
-        "rawText": "漕泾数字游民国际村 上海 金山区漕泾镇水库村 2024年8月开村，改造乡村别墅、「在水一方」综合体与永强客栈形成的居住与公共办公空间 沿水系布置林下、滨水、船上、荷塘等户外工位与公共活动空间（具体常态文化活动排期待补） 日常开放 数字游民及访客 待核实（长短住申请制，临时访客参观/参与方式待补） 待核实 漕泾镇与青年社会组织原乡映客（DNC）共建 营业中 数字游民 共居 共享办公 乡野 共创空间 数字游民社区目录 https://youmin.co/communities",
+        "rawText": "漕泾数字游民国际村 上海 金山区漕泾镇水库村 2024年8月开村，改造乡村别墅、「在水一方」综合体与永强客栈形成的居住与公共办公空间 沿水系布置林下、滨水、船上、荷塘等户外工位与公共活动空间 日常开放 数字游民及访客 长短住申请制，临时访客参观与参与方式待核实 待核实 漕泾镇与青年社会组织原乡映客（DNC）共建 营业中 数字游民 共居 共享办公 乡野 共创空间 数字游民社区目录 https://youmin.co/communities",
         "children": []
       },
       {
@@ -30979,7 +30965,7 @@ const SPACE_SECTIONS = [
         "library": "spaces",
         "status": "listed",
         "city": "杭州",
-        "address": "上城区丁兰街道（具体门牌待补）",
+        "address": "上城区丁兰街道",
         "intro": "2026年9月启用的策展式青年社创中心，分层设社区客厅、孵化社交区与夜校创新实验室",
         "activities": "青年夜校、五大体验工坊、「参与式策展·1平方米迷你展位」素人策展，汇聚20余位青年主理人",
         "frequency": "常态持续",
@@ -30998,7 +30984,7 @@ const SPACE_SECTIONS = [
         ],
         "sources": "上城区委宣传部 https://www.hzxcw.gov.cn/content_49060.html",
         "verifiedDate": "2026-12-30（沿用既有来源记录，待二次复核）",
-        "rawText": "LAN'D（来的）社创中心 杭州 上城区丁兰街道（具体门牌待补） 2026年9月启用的策展式青年社创中心，分层设社区客厅、孵化社交区与夜校创新实验室 青年夜校、五大体验工坊、「参与式策展·1平方米迷你展位」素人策展，汇聚20余位青年主理人 常态持续 青年及公众开放 自由进入（夜校/工坊需报名） 待核实 上城区委宣传部/街道合作运营 营业中 共创空间 城市客厅 青年夜校 参与式策展 手作 上城区委宣传部 https://www.hzxcw.gov.cn/content_49060.html",
+        "rawText": "LAN'D（来的）社创中心 杭州 上城区丁兰街道 2026年9月启用的策展式青年社创中心，分层设社区客厅、孵化社交区与夜校创新实验室 青年夜校、五大体验工坊、「参与式策展·1平方米迷你展位」素人策展，汇聚20余位青年主理人 常态持续 青年及公众开放 自由进入（夜校/工坊需报名） 待核实 上城区委宣传部/街道合作运营 营业中 共创空间 城市客厅 青年夜校 参与式策展 手作 上城区委宣传部 https://www.hzxcw.gov.cn/content_49060.html",
         "children": []
       },
       {
@@ -31079,7 +31065,7 @@ const SPACE_SECTIONS = [
         "library": "spaces",
         "status": "listed",
         "city": "北京",
-        "address": "朝阳区福熙大道周边社区（具体门牌待补）",
+        "address": "朝阳区福熙大道周边社区",
         "intro": "2024年创办的社区复合文化空间，集书店、咖啡、酒吧、餐饮与朝阳图书馆分馆于一体",
         "activities": "社区公共借阅（儿童区90%图书可借）、女性独处阅读室，开放居民借用场地举办邻里小聚",
         "frequency": "日常开放；活动不定期",
@@ -31098,7 +31084,7 @@ const SPACE_SECTIONS = [
         ],
         "sources": "北京青年报 https://epaper.ynet.com/html/2025-12/30/content_444562.htm",
         "verifiedDate": "2026-12-30（沿用既有来源记录，待二次复核）",
-        "rawText": "象外空间 北京 朝阳区福熙大道周边社区（具体门牌待补） 2024年创办的社区复合文化空间，集书店、咖啡、酒吧、餐饮与朝阳图书馆分馆于一体 社区公共借阅（儿童区90%图书可借）、女性独处阅读室，开放居民借用场地举办邻里小聚 日常开放；活动不定期 社区居民、创业者、数字游民及公众 自由进入（借用场地需预约） 借阅/进入免费（餐饮消费按需付费） 郭宗伟团队 营业中 复合空间 社区图书馆 社区营造 女性空间 借阅 北京青年报 https://epaper.ynet.com/html/2025-12/30/content_444562.htm",
+        "rawText": "象外空间 北京 朝阳区福熙大道周边社区 2024年创办的社区复合文化空间，集书店、咖啡、酒吧、餐饮与朝阳图书馆分馆于一体 社区公共借阅（儿童区90%图书可借）、女性独处阅读室，开放居民借用场地举办邻里小聚 日常开放；活动不定期 社区居民、创业者、数字游民及公众 自由进入（借用场地需预约） 借阅/进入免费（餐饮消费按需付费） 郭宗伟团队 营业中 复合空间 社区图书馆 社区营造 女性空间 借阅 北京青年报 https://epaper.ynet.com/html/2025-12/30/content_444562.htm",
         "children": []
       },
       {
@@ -31187,7 +31173,7 @@ const SPACE_SECTIONS = [
         "library": "spaces",
         "status": "listed",
         "city": "北京",
-        "address": "丰台区马家堡街道（具体门牌待补）",
+        "address": "丰台区马家堡街道",
         "intro": "北京市演艺新空间，可变式主剧场+艺术工坊与社交主题餐厅",
         "activities": "青年导演原创话剧、Livehouse 演出、亲子剧，举办公益演出、公益读书会与街区主题市集",
         "frequency": "常态/演出排期",
@@ -31206,7 +31192,7 @@ const SPACE_SECTIONS = [
         ],
         "sources": "人民网北京 https://bj.people.com.cn/n2/2026/0210/c82838-41499090.html",
         "verifiedDate": "2026-12-30（沿用既有来源记录，待二次复核）",
-        "rawText": "space17剧场 北京 丰台区马家堡街道（具体门牌待补） 北京市演艺新空间，可变式主剧场+艺术工坊与社交主题餐厅 青年导演原创话剧、Livehouse 演出、亲子剧，举办公益演出、公益读书会与街区主题市集 常态/演出排期 公众开放 购票进入或活动报名 演出需购票；部分公益活动免费（具体待核实） space17剧场运营方 营业中 剧场 演艺新空间 音乐空间 读书会 市集 人民网北京 https://bj.people.com.cn/n2/2026/0210/c82838-41499090.html",
+        "rawText": "space17剧场 北京 丰台区马家堡街道 北京市演艺新空间，可变式主剧场+艺术工坊与社交主题餐厅 青年导演原创话剧、Livehouse 演出、亲子剧，举办公益演出、公益读书会与街区主题市集 常态/演出排期 公众开放 购票进入或活动报名 演出需购票；部分公益活动免费（具体待核实） space17剧场运营方 营业中 剧场 演艺新空间 音乐空间 读书会 市集 人民网北京 https://bj.people.com.cn/n2/2026/0210/c82838-41499090.html",
         "children": []
       },
       {
@@ -31292,7 +31278,7 @@ const SPACE_SECTIONS = [
         "activities": "AI 共建项目与本地商户联名协作，提供远程协作与共居生态",
         "frequency": "日常开放",
         "audience": "OPC 创业者、数字游民及合作访客",
-        "openMethod": "待核实（入驻/参观规则待补充）",
+        "openMethod": "入驻与参观规则待核实",
         "freeEntry": false,
         "fee": "待核实",
         "operator": "原乡映客创始人李延宁代表运营",
@@ -31306,7 +31292,7 @@ const SPACE_SECTIONS = [
         ],
         "sources": "数字游民社区目录 https://youmin.co/communities",
         "verifiedDate": "2026-12-30（沿用既有来源记录，待二次复核）",
-        "rawText": "苏州黎里数字游民OPC国际驿站 苏州 吴江区黎里古镇（两座百年老宅改造） 2026年9月启动的古镇 OPC（一人公司）社区，设办公区、会议室、茶室与二楼客房 AI 共建项目与本地商户联名协作，提供远程协作与共居生态 日常开放 OPC 创业者、数字游民及合作访客 待核实（入驻/参观规则待补充） 待核实 原乡映客创始人李延宁代表运营 营业中 数字游民 OPC 共居 共享办公 共创空间 数字游民社区目录 https://youmin.co/communities",
+        "rawText": "苏州黎里数字游民OPC国际驿站 苏州 吴江区黎里古镇（两座百年老宅改造） 2026年9月启动的古镇 OPC（一人公司）社区，设办公区、会议室、茶室与二楼客房 AI 共建项目与本地商户联名协作，提供远程协作与共居生态 日常开放 OPC 创业者、数字游民及合作访客 入驻与参观规则待核实 待核实 原乡映客创始人李延宁代表运营 营业中 数字游民 OPC 共居 共享办公 共创空间 数字游民社区目录 https://youmin.co/communities",
         "children": []
       },
       {
@@ -31367,7 +31353,7 @@ const SPACE_SECTIONS = [
         "library": "spaces",
         "status": "listed",
         "city": "苏州",
-        "address": "高新区邓尉路（具体门牌待补）",
+        "address": "高新区邓尉路",
         "intro": "涵盖零门槛到高门槛工艺的手作集合空间",
         "activities": "拼豆、串珠、陶艺、烧玻璃等手作体验，与高新区团委「小青新」青年夜校合作主理人共创",
         "frequency": "日常开放及夜校排期",
@@ -31385,7 +31371,7 @@ const SPACE_SECTIONS = [
         ],
         "sources": "苏州高新区管委会 http://www.snd.gov.cn/hqqrmzf/zwxw/202611/d46e5cd7987241fc8fab17e8fe7955b8.shtml",
         "verifiedDate": "2026-12-30（沿用既有来源记录，待二次复核）",
-        "rawText": "TIHU手作商店 苏州 高新区邓尉路（具体门牌待补） 涵盖零门槛到高门槛工艺的手作集合空间 拼豆、串珠、陶艺、烧玻璃等手作体验，与高新区团委「小青新」青年夜校合作主理人共创 日常开放及夜校排期 青年及公众 自由进入/课程报名 手作/课程收费（具体金额待核实） 陈玉洁 营业中 手作 青年夜校 陶艺 共创 苏州高新区管委会 http://www.snd.gov.cn/hqqrmzf/zwxw/202611/d46e5cd7987241fc8fab17e8fe7955b8.shtml",
+        "rawText": "TIHU手作商店 苏州 高新区邓尉路 涵盖零门槛到高门槛工艺的手作集合空间 拼豆、串珠、陶艺、烧玻璃等手作体验，与高新区团委「小青新」青年夜校合作主理人共创 日常开放及夜校排期 青年及公众 自由进入/课程报名 手作/课程收费（具体金额待核实） 陈玉洁 营业中 手作 青年夜校 陶艺 共创 苏州高新区管委会 http://www.snd.gov.cn/hqqrmzf/zwxw/202611/d46e5cd7987241fc8fab17e8fe7955b8.shtml",
         "children": []
       },
       {
@@ -31537,7 +31523,7 @@ const SPACE_SECTIONS = [
         "activities": "密集开展社区自组织活动与远程协作交流",
         "frequency": "高频/常态",
         "audience": "数字游民及参与活动访客",
-        "openMethod": "待核实（共居申请及外部活动参与方式待补充）",
+        "openMethod": "共居申请及活动参与方式待核实",
         "freeEntry": false,
         "fee": "待核实",
         "operator": "莲都农文旅集团支持运营",
@@ -31551,7 +31537,7 @@ const SPACE_SECTIONS = [
         ],
         "sources": "数字游民社区目录 https://youmin.co/communities",
         "verifiedDate": "2026-12-30（沿用既有来源记录，待二次复核）",
-        "rawText": "52赫兹不坐班社区 丽水 莲都区古堰画乡景区旁 以95后远程工作者和艺术创意青年为主的数字游民共居社区 密集开展社区自组织活动与远程协作交流 高频/常态 数字游民及参与活动访客 待核实（共居申请及外部活动参与方式待补充） 待核实 莲都农文旅集团支持运营 营业中 数字游民 共居 共享办公 自组织 社群 数字游民社区目录 https://youmin.co/communities",
+        "rawText": "52赫兹不坐班社区 丽水 莲都区古堰画乡景区旁 以95后远程工作者和艺术创意青年为主的数字游民共居社区 密集开展社区自组织活动与远程协作交流 高频/常态 数字游民及参与活动访客 共居申请及活动参与方式待核实 待核实 莲都农文旅集团支持运营 营业中 数字游民 共居 共享办公 自组织 社群 数字游民社区目录 https://youmin.co/communities",
         "children": []
       },
       {
@@ -31665,7 +31651,7 @@ const SPACE_SECTIONS = [
         "activities": "数字游民与村民共创在地文创及农产品线上销路",
         "frequency": "日常持续",
         "audience": "数字游民、村民与访客",
-        "openMethod": "待核实（共居申请与日常到访规则待补充）",
+        "openMethod": "共居申请与日常到访规则待核实",
         "freeEntry": false,
         "fee": "待核实",
         "operator": "寇建雯（创始人）",
@@ -31680,7 +31666,7 @@ const SPACE_SECTIONS = [
         ],
         "sources": "云南日报 https://ynlvju.cn/views/news/detailView.thtml?id=9193",
         "verifiedDate": "2026-12-30（沿用既有来源记录，待二次复核）",
-        "rawText": "土星计划数字游民社区 普洱 思茅区老爪箐居民小组 盘活闲置院落打造的「远程办公+在地生活+乡村共创」社区，含共享办公、住宿与咖啡空间 数字游民与村民共创在地文创及农产品线上销路 日常持续 数字游民、村民与访客 待核实（共居申请与日常到访规则待补充） 待核实 寇建雯（创始人） 营业中 数字游民 共居 共享办公 乡野 共创空间 咖啡 云南日报 https://ynlvju.cn/views/news/detailView.thtml?id=9193",
+        "rawText": "土星计划数字游民社区 普洱 思茅区老爪箐居民小组 盘活闲置院落打造的「远程办公+在地生活+乡村共创」社区，含共享办公、住宿与咖啡空间 数字游民与村民共创在地文创及农产品线上销路 日常持续 数字游民、村民与访客 共居申请与日常到访规则待核实 待核实 寇建雯（创始人） 营业中 数字游民 共居 共享办公 乡野 共创空间 咖啡 云南日报 https://ynlvju.cn/views/news/detailView.thtml?id=9193",
         "children": []
       },
       {
@@ -32049,7 +32035,7 @@ const SPACE_SECTIONS = [
         "activities": "聚集财税、设计、金融、教育等自由职业者共居与跨界交流",
         "frequency": "日常开放",
         "audience": "数字游民及自由职业者",
-        "openMethod": "待核实（入驻及外部到访规则待补充）",
+        "openMethod": "入驻及外部到访规则待核实",
         "freeEntry": false,
         "fee": "待核实",
         "operator": "李耀霖",
@@ -32063,7 +32049,7 @@ const SPACE_SECTIONS = [
         ],
         "sources": "数字游民社区目录 https://youmin.co/communities/xingguang-gongshe",
         "verifiedDate": "2026-12-30（沿用既有来源记录，待二次复核）",
-        "rawText": "数字游民星光公社 惠州 惠城区汝湖镇新光村 借旧村盘活项目改造两栋旧民房而成的酒吧/咖啡馆、共享厨房、办公与住宿复合空间，2026年春节前试运营 聚集财税、设计、金融、教育等自由职业者共居与跨界交流 日常开放 数字游民及自由职业者 待核实（入驻及外部到访规则待补充） 待核实 李耀霖 营业中 数字游民 共居 共享办公 咖啡 乡野 数字游民社区目录 https://youmin.co/communities/xingguang-gongshe",
+        "rawText": "数字游民星光公社 惠州 惠城区汝湖镇新光村 借旧村盘活项目改造两栋旧民房而成的酒吧/咖啡馆、共享厨房、办公与住宿复合空间，2026年春节前试运营 聚集财税、设计、金融、教育等自由职业者共居与跨界交流 日常开放 数字游民及自由职业者 入驻及外部到访规则待核实 待核实 李耀霖 营业中 数字游民 共居 共享办公 咖啡 乡野 数字游民社区目录 https://youmin.co/communities/xingguang-gongshe",
         "children": []
       }
     ],
@@ -32085,7 +32071,7 @@ const SPACE_SECTIONS = [
         "activities": "将酿酒、咖啡、体育等消费品牌生产与数字办公共居结合，支持两周至三个月旅居共创",
         "frequency": "日常持续",
         "audience": "数字游民、创客及访客",
-        "openMethod": "待核实（入驻申请与外部参观途径待补充）",
+        "openMethod": "入驻申请与参观途径待核实",
         "freeEntry": false,
         "fee": "待核实",
         "operator": "BTU Cofive 团队",
@@ -32099,7 +32085,7 @@ const SPACE_SECTIONS = [
         ],
         "sources": "数字游民社区目录 https://youmin.co/communities",
         "verifiedDate": "2026-12-30（沿用既有来源记录，待二次复核）",
-        "rawText": "BTU 宜兴 Cofive 青年社区 宜兴 湖㳇镇张阳村 2025年11月开放的闲置厂房改造青年社区，采用「前店中厂后家」嵌入式产业模式 将酿酒、咖啡、体育等消费品牌生产与数字办公共居结合，支持两周至三个月旅居共创 日常持续 数字游民、创客及访客 待核实（入驻申请与外部参观途径待补充） 待核实 BTU Cofive 团队 营业中 数字游民 共居 共享办公 共创空间 乡野 数字游民社区目录 https://youmin.co/communities",
+        "rawText": "BTU 宜兴 Cofive 青年社区 宜兴 湖㳇镇张阳村 2025年11月开放的闲置厂房改造青年社区，采用「前店中厂后家」嵌入式产业模式 将酿酒、咖啡、体育等消费品牌生产与数字办公共居结合，支持两周至三个月旅居共创 日常持续 数字游民、创客及访客 入驻申请与参观途径待核实 待核实 BTU Cofive 团队 营业中 数字游民 共居 共享办公 共创空间 乡野 数字游民社区目录 https://youmin.co/communities",
         "children": []
       }
     ],
@@ -32193,7 +32179,7 @@ const SPACE_SECTIONS = [
         "activities": "汇聚「燥厂牌」原创音乐基地、元气YE校等主理人，覆盖音乐制作、舞蹈、非遗手作、潮玩设计",
         "frequency": "常态持续",
         "audience": "青年及公众",
-        "openMethod": "待核实（具体预约/开放规则待补）",
+        "openMethod": "预约与开放规则待核实",
         "freeEntry": false,
         "fee": "待核实",
         "operator": "李美姿（负责人）",
@@ -32207,7 +32193,7 @@ const SPACE_SECTIONS = [
         ],
         "sources": "凤凰网/株洲日报 https://news.ifeng.com/c/8xwRjbYtMBg",
         "verifiedDate": "2026-12-30（沿用既有来源记录，待二次复核）",
-        "rawText": "WEFUN青年空间 株洲 天元区泰山东路 COYI创享社区A2栋三楼（老厂房改造） 老厂房改造的青年聚落，设录音棚、排练厅与自然手作小店 汇聚「燥厂牌」原创音乐基地、元气YE校等主理人，覆盖音乐制作、舞蹈、非遗手作、潮玩设计 常态持续 青年及公众 待核实（具体预约/开放规则待补） 待核实 李美姿（负责人） 营业中 共创空间 音乐空间 手作 夜校 非遗 凤凰网/株洲日报 https://news.ifeng.com/c/8xwRjbYtMBg",
+        "rawText": "WEFUN青年空间 株洲 天元区泰山东路 COYI创享社区A2栋三楼（老厂房改造） 老厂房改造的青年聚落，设录音棚、排练厅与自然手作小店 汇聚「燥厂牌」原创音乐基地、元气YE校等主理人，覆盖音乐制作、舞蹈、非遗手作、潮玩设计 常态持续 青年及公众 预约与开放规则待核实 待核实 李美姿（负责人） 营业中 共创空间 音乐空间 手作 夜校 非遗 凤凰网/株洲日报 https://news.ifeng.com/c/8xwRjbYtMBg",
         "children": []
       }
     ],

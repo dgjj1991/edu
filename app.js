@@ -5,7 +5,7 @@ const LIB_TO_PATH = {
   youth: '/youth',
   schools: '/schools',
   schools_cases: '/schools/education-cases',
-  schools_workshop: '/schools/workshop',
+  topic_migrant: '/migrant-children',
   spaces: '/spaces',
   ALL: '/all',
   ABOUT: '/about'
@@ -20,7 +20,7 @@ const PATH_TO_LIB = {
   '/youth': 'youth',
   '/schools': 'schools',
   '/schools/education-cases': 'schools_cases',
-  '/schools/workshop': 'schools_workshop',
+  '/migrant-children': 'topic_migrant',
   '/spaces': 'spaces',
   '/all': 'ALL',
   '/about': 'ABOUT'
@@ -32,8 +32,8 @@ const LIB_TITLES = {
   ngo: '教育 NGO 机构目录｜一伙人',
   youth: '青年发展与学生组织目录｜一伙人',
   schools: '寻找教育的更多可能｜一伙人',
-  schools_cases: 'Education Cases（新阅读实验室 1:1 复原）｜寻找教育的更多可能｜一伙人',
-  schools_workshop: '未来教育家工作坊（新阅读实验室 1:1 复原）｜寻找教育的更多可能｜一伙人',
+  schools_cases: '教育案例集锦（Education Cases）｜寻找教育的更多可能｜一伙人',
+  topic_migrant: '流动儿童教育计划（Migrant Children Education Plan）｜一伙人',
   spaces: '城市公共文化空间名录｜一伙人',
   ALL: '全部资源合集｜一伙人',
   ABOUT: '关于本站｜一伙人'
@@ -501,7 +501,7 @@ function renderSchoolBucket(items) {
           ${minimal.map(it => `
             <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-[var(--card)] border border-[var(--border)] text-xs text-[var(--foreground)]">
               <span class="${it.status === 'archived' ? 'line-through opacity-70' : ''}">${escapeHtml(it.name)}</span>
-              ${it.region && it.region !== '地区待补充' ? `<span class="text-[10px] text-[var(--muted-foreground)]">(${escapeHtml(it.region)})</span>` : ''}
+              ${it.region && it.region !== '地区待核实' && it.region !== '地区待补充' ? `<span class="text-[10px] text-[var(--muted-foreground)]">(${escapeHtml(it.region)})</span>` : ''}
             </span>
           `).join('')}
         </div>
@@ -681,12 +681,9 @@ function renderToc(filtered) {
     if (state.library === 'schools') {
       html += `
         <div class="mt-3 pt-2.5 border-t border-dashed border-[var(--border)] space-y-1">
-          <div class="px-1.5 text-[10px] font-bold text-amber-800 uppercase tracking-wide">📜 历史页面 1:1 复原</div>
+          <div class="px-1.5 text-[10px] font-bold text-amber-800 uppercase tracking-wide">📜 专题页面</div>
           <a href="/schools/education-cases" ${isMobile ? 'onclick="event.preventDefault();toggleMobileToc();setLibrary(\'schools_cases\')"' : 'onclick="event.preventDefault();setLibrary(\'schools_cases\')"'} class="block py-1 px-1.5 rounded hover:bg-[var(--background)] text-[11px] font-medium text-[#1d6fa5] hover:text-[#49a5de] no-underline">
-            📜 Education Cases（69 条案例）→
-          </a>
-          <a href="/schools/workshop" ${isMobile ? 'onclick="event.preventDefault();toggleMobileToc();setLibrary(\'schools_workshop\')"' : 'onclick="event.preventDefault();setLibrary(\'schools_workshop\')"'} class="block py-1 px-1.5 rounded hover:bg-[var(--background)] text-[11px] font-medium text-[#1d6fa5] hover:text-[#49a5de] no-underline">
-            🏛️ 未来教育家工作坊首页 →
+            📜 教育案例集锦 · Education Cases →
           </a>
         </div>
       `;
@@ -887,7 +884,7 @@ function renderHomeView() {
       </div>
     </section>
 
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 items-stretch">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 items-stretch">
       ${HOME_DATA.cards.map(card => `
         <section class="panel flex flex-col justify-between transition hover:shadow-md">
           <div>
@@ -994,20 +991,23 @@ function renderAll() {
 
   const isHome = state.library === 'HOME';
   const isAbout = state.library === 'ABOUT';
-  const isArchive = state.library === 'schools_cases' || state.library === 'schools_workshop';
-  const isSchoolsFamily = state.library === 'schools' || isArchive;
+  const isArchive = state.library === 'schools_cases' || state.library === 'topic_migrant';
+  const isEditorial = isHome || isAbout || isArchive;
+  const isSchoolsFamily = state.library === 'schools' || state.library === 'schools_cases';
   const subNavEl = document.getElementById('schoolsSubNav');
+  const editorialEl = document.getElementById('editorialLayout');
   const homeEl = document.getElementById('homeView');
   const aboutEl = document.getElementById('aboutView');
   const archiveEl = document.getElementById('archiveView');
   const dirEl = document.getElementById('directoryView');
   const mobTocBtn = document.getElementById('mobileTocBtn');
   if (subNavEl) subNavEl.classList.toggle('hidden', !isSchoolsFamily);
+  if (editorialEl) editorialEl.classList.toggle('hidden', !isEditorial);
   if (homeEl) homeEl.classList.toggle('hidden', !isHome);
   if (aboutEl) aboutEl.classList.toggle('hidden', !isAbout);
   if (archiveEl) archiveEl.classList.toggle('hidden', !isArchive);
-  if (dirEl) dirEl.classList.toggle('hidden', isHome || isAbout || isArchive);
-  if (mobTocBtn) mobTocBtn.classList.toggle('hidden', isHome || isAbout || isArchive);
+  if (dirEl) dirEl.classList.toggle('hidden', isEditorial);
+  if (mobTocBtn) mobTocBtn.classList.toggle('hidden', isEditorial);
 
   if (isHome) {
     const mobDrawer = document.getElementById('mobileTocDrawer');
@@ -1129,7 +1129,7 @@ function renderArchiveView() {
 }
 
 function syncTabButtons() {
-  const activePrimary = (state.library === 'schools_cases' || state.library === 'schools_workshop')
+  const activePrimary = state.library === 'schools_cases'
     ? 'schools'
     : state.library;
   document.querySelectorAll('.lib-tab').forEach(btn => {
@@ -1142,6 +1142,12 @@ function syncTabButtons() {
     btn.classList.toggle('chip-active', isSubActive);
     btn.classList.toggle('bg-[var(--background)]', !isSubActive);
     btn.classList.toggle('text-[var(--foreground)]', !isSubActive);
+  });
+  document.querySelectorAll('.topic-nav-link').forEach(btn => {
+    const isTopicActive = btn.dataset.topicnav === state.library;
+    btn.classList.toggle('bg-[#eef7fc]', isTopicActive);
+    btn.classList.toggle('text-[#49a5de]', isTopicActive);
+    btn.classList.toggle('font-bold', isTopicActive);
   });
 }
 
@@ -1268,7 +1274,7 @@ function setMediaFilter(media) {
 function onSearchInput(val, options = {}) {
   const { syncUrl = true, replaceUrl = true } = options;
   state.query = val.trim().toLowerCase();
-  if (state.query && ['HOME', 'ABOUT', 'schools_cases', 'schools_workshop'].includes(state.library)) {
+  if (state.query && ['HOME', 'ABOUT', 'schools_cases', 'topic_migrant'].includes(state.library)) {
     state.library = 'ALL';
     syncTabButtons();
   }
@@ -1384,7 +1390,7 @@ function renderIndexTable(q) {
             <th class="py-1.5 pr-3 font-semibold">学校名称（点击检索）</th>
             <th class="py-1.5 px-2 font-semibold">地区</th>
             <th class="py-1.5 px-2 font-semibold w-20">9 类归属</th>
-            <th class="py-1.5 pl-2 font-semibold">源表性质 / 来源</th>
+            <th class="py-1.5 pl-2 font-semibold">类型 / 状态</th>
           </tr>
         </thead>
         <tbody>
@@ -1424,7 +1430,7 @@ function renderIndexTable(q) {
         <tr class="border-b border-[var(--border)] text-[var(--muted-foreground)]">
           <th class="py-1.5 pr-3 font-semibold">机构（点击检索）</th>
           <th class="py-1.5 px-3 font-semibold w-28">15 类归属</th>
-          <th class="py-1.5 pl-3 font-semibold w-32">来源 / 备注</th>
+          <th class="py-1.5 pl-3 font-semibold w-32">收录状态</th>
         </tr>
       </thead>
       <tbody>
@@ -1501,7 +1507,7 @@ function initMeta() {
 function resolveLibraryFromLocation() {
   const params = new URLSearchParams(window.location.search);
   const libParam = params.get('lib');
-  if (libParam && ['HOME', 'material', 'ngo', 'youth', 'schools', 'schools_cases', 'schools_workshop', 'spaces', 'ALL', 'ABOUT'].includes(libParam)) {
+  if (libParam && ['HOME', 'material', 'ngo', 'youth', 'schools', 'schools_cases', 'topic_migrant', 'spaces', 'ALL', 'ABOUT'].includes(libParam)) {
     return { lib: libParam, q: params.get('q') || '' };
   }
   const normPath = window.location.pathname.replace(/\/index\.html$/, '').replace(/\/+$/, '') || '/';
