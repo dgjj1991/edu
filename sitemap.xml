@@ -31,6 +31,18 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://edu.junjie.live/schools/education-cases</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://edu.junjie.live/schools/workshop</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://edu.junjie.live/spaces</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>

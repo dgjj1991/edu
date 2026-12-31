@@ -123,11 +123,33 @@
   <!-- 主体容器 -->
   <div class="max-w-7xl mx-auto px-4 py-5">
 
+    <!-- 寻找教育的更多可能 · 子页面目录导航 -->
+    <div id="schoolsSubNav" class="hidden panel mb-4">
+      <div class="panel-body py-2.5 flex flex-wrap items-center gap-2 text-xs">
+        <span class="font-semibold text-[var(--foreground)] mr-1">🧭 寻找教育的更多可能 · 目录导航：</span>
+        <a href="/schools" onclick="event.preventDefault();setLibrary('schools')" data-subnav="schools"
+          class="subnav-tab px-2.5 py-1 rounded border border-[var(--border)] no-underline cursor-pointer bg-[var(--background)] text-[var(--foreground)]">
+          🏫 9 类学校图谱（183 所）
+        </a>
+        <a href="/schools/education-cases" onclick="event.preventDefault();setLibrary('schools_cases')" data-subnav="schools_cases"
+          class="subnav-tab px-2.5 py-1 rounded border border-[var(--border)] hover:border-[#49a5de] hover:text-[#49a5de] no-underline cursor-pointer bg-[var(--background)] text-[var(--foreground)]">
+          📜 Education Cases · 教育案例集锦（1:1 复原 · 69 条）
+        </a>
+        <a href="/schools/workshop" onclick="event.preventDefault();setLibrary('schools_workshop')" data-subnav="schools_workshop"
+          class="subnav-tab px-2.5 py-1 rounded border border-[var(--border)] hover:border-[#49a5de] hover:text-[#49a5de] no-underline cursor-pointer bg-[var(--background)] text-[var(--foreground)]">
+          🏛️ 未来教育家工作坊 · 工作室首页（1:1 复原）
+        </a>
+      </div>
+    </div>
+
     <!-- 首页概览 -->
     <div id="homeView" class="hidden space-y-5"><!-- STATIC_HOME_START --><!-- STATIC_HOME_END --></div>
 
     <!-- 关于本站 -->
     <div id="aboutView" class="hidden max-w-4xl mx-auto"><!-- STATIC_ABOUT_START --><!-- STATIC_ABOUT_END --></div>
+
+    <!-- 历史档案 1:1 复原视图 -->
+    <div id="archiveView" class="hidden max-w-5xl mx-auto"><!-- STATIC_ARCHIVE_START --><!-- STATIC_ARCHIVE_END --></div>
 
     <!-- 分板块与全库目录视图 -->
     <div id="directoryView" class="">
@@ -292,7 +314,7 @@
             <a href="https://yihuoren.junjie.live" class="text-[#49a5de] hover:underline font-medium">← 回到一伙人社区</a>
             <a href="/about" onclick="event.preventDefault();setLibrary('ABOUT');window.scrollTo({top:0,behavior:'smooth'})" class="text-[#49a5de] hover:underline font-medium">📖 关于本站</a>
             <span>反馈联系：<a href="mailto:junjie@junjie.live" class="text-[#49a5de] hover:underline">junjie@junjie.live</a></span>
-            <span>灵感和部分数据来源｜未来教育家工作坊</span>
+            <span>灵感和部分数据来源｜<a href="/schools/workshop" onclick="event.preventDefault();setLibrary('schools_workshop');window.scrollTo({top:0,behavior:'smooth'})" class="text-[#49a5de] hover:underline">未来教育家工作坊</a></span>
           </div>
           <button onclick="window.scrollTo({top:0,behavior:'smooth'})"
             class="text-[#49a5de] hover:underline cursor-pointer">↑ 回到顶部</button>

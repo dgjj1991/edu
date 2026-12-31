@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Education Cases（新阅读实验室 1:1 复原）｜寻找教育的更多可能｜一伙人</title>
+  <meta name="description" content="1:1 复原新阅读实验室《Education Cases》（2016年11月修订），汇总美国、其他国家、中国与待进一步观察的 69 条教育创新案例，保留有效原始网页直链。" />
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="apple-touch-icon" href="/favicon.png" />
+  <!-- SEO_META_START -->
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://edu.junjie.live/schools/education-cases" />
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:site_name" content="一伙人" />
+  <meta property="og:title" content="Education Cases（新阅读实验室 1:1 复原）｜寻找教育的更多可能｜一伙人" />
+  <meta property="og:description" content="1:1 复原新阅读实验室《Education Cases》（2016年11月修订），汇总美国、其他国家、中国与待进一步观察的 69 条教育创新案例，保留有效原始网页直链。" />
+  <meta property="og:url" content="https://edu.junjie.live/schools/education-cases" />
+  <meta property="og:image" content="https://edu.junjie.live/logo.png" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Education Cases（新阅读实验室 1:1 复原）｜寻找教育的更多可能｜一伙人" />
+  <meta name="twitter:description" content="1:1 复原新阅读实验室《Education Cases》（2016年11月修订），汇总美国、其他国家、中国与待进一步观察的 69 条教育创新案例，保留有效原始网页直链。" />
+  <meta name="twitter:image" content="https://edu.junjie.live/logo.png" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Education Cases（新阅读实验室 1:1 复原）｜寻找教育的更多可能｜一伙人", "url": "https://edu.junjie.live/schools/education-cases", "description": "1:1 复原新阅读实验室《Education Cases》（2016年11月修订），汇总 69 条教育创新案例。", "inLanguage": "zh-CN", "numberOfItems": 69}</script>
+  <!-- SEO_META_END -->
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased min-h-screen">
+
+  <!-- 顶部主导航 -->
+  <header class="weilan-navbar sticky top-0 z-40 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 h-14 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-3 min-w-0">
+        <a href="/" onclick="event.preventDefault();setLibrary('HOME');window.scrollTo({top:0,behavior:'smooth'})"
+          class="flex items-center shrink-0 rounded bg-white px-2 py-0.5 shadow-sm hover:opacity-95 transition"
+          title="一伙人">
+          <img src="/logo.png" alt="一伙人" class="h-8 md:h-9 w-auto block" />
+          <span class="sr-only">一伙人</span>
+        </a>
+        <span class="hidden lg:inline-block text-xs text-white/85 border-l border-white/30 pl-3 truncate">
+          教育素材 · NGO · 青年 · 寻找教育的更多可能 · 公共空间
+        </span>
+      </div>
+
+      <div class="flex items-center gap-2.5 shrink-0">
+        <div class="relative hidden sm:block w-56 md:w-64">
+          <input id="searchInput" type="text" placeholder="搜绘本、课程、NGO、关键词..." oninput="onSearchInput(this.value)"
+            class="w-full pl-3 pr-7 py-1.5 text-xs rounded bg-white/95 text-slate-800 placeholder-slate-400 focus:outline-none" />
+          <button id="clearSearchBtn" onclick="clearSearch()"
+            class="hidden absolute right-2 top-1.5 text-xs text-slate-400 hover:text-slate-600" title="清除搜索">✕</button>
+        </div>
+
+        <a id="backHomeLink" href="https://yihuoren.junjie.live"
+          class="text-xs px-3 py-1.5 rounded bg-white text-[#49a5de] font-semibold hover:bg-white/90 no-underline shrink-0">←
+          返回一伙人社区</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- 二级库切换导航 -->
+  <nav class="weilan-appnav sticky top-14 z-30">
+    <div class="max-w-7xl mx-auto px-4 flex items-center gap-5 overflow-x-auto text-sm">
+      <a href="/" onclick="event.preventDefault();setLibrary('HOME')" data-lib="HOME"
+        class="lib-tab py-2.5 whitespace-nowrap no-underline cursor-pointer text-[var(--muted-foreground)] hover:text-[#49a5de]">
+        🏠 首页
+      </a>
+      <a href="/courses" onclick="event.preventDefault();setLibrary('material')" data-lib="material"
+        class="lib-tab py-2.5 whitespace-nowrap no-underline cursor-pointer text-[var(--muted-foreground)] hover:text-[#49a5de]">
+        📚 教育素材与课程库 <span id="tabCountMat" class="text-[11px] font-normal opacity-80"></span>
+      </a>
+      <a href="/ngo" onclick="event.preventDefault();setLibrary('ngo')" data-lib="ngo"
+        class="lib-tab py-2.5 whitespace-nowrap no-underline cursor-pointer text-[var(--muted-foreground)] hover:text-[#49a5de]">
+        🏛️ 教育 NGO 机构目录 <span id="tabCountNgo" class="text-[11px] font-normal opacity-80"></span>
+      </a>
+      <a href="/youth" onclick="event.preventDefault();setLibrary('youth')" data-lib="youth"
+        class="lib-tab py-2.5 whitespace-nowrap no-underline cursor-pointer text-[var(--muted-foreground)] hover:text-[#49a5de]">
+        🧑‍🎓 青年组织目录 <span id="tabCountYouth" class="text-[11px] font-normal opacity-80"></span>
+      </a>
+      <a href="/schools" onclick="event.preventDefault();setLibrary('schools')" data-lib="schools"
+        class="lib-tab active py-2.5 whitespace-nowrap no-underline cursor-pointer">
+        🏫 寻找教育的更多可能 <span id="tabCountSchools" class="text-[11px] font-normal opacity-80"></span>
+      </a>
+      <a href="/spaces" onclick="event.preventDefault();setLibrary('spaces')" data-lib="spaces"
+        class="lib-tab py-2.5 whitespace-nowrap no-underline cursor-pointer text-[var(--muted-foreground)] hover:text-[#49a5de]">
+        🏙️ 城市公共文化空间 <span id="tabCountSpaces" class="text-[11px] font-normal opacity-80"></span>
+      </a>
+      <a href="/all" onclick="event.preventDefault();setLibrary('ALL')" data-lib="ALL"
+        class="lib-tab py-2.5 whitespace-nowrap no-underline cursor-pointer text-[var(--muted-foreground)] hover:text-[#49a5de]">
+        🌐 全部资源合集 <span id="tabCountAll" class="text-[11px] font-normal opacity-80"></span>
+      </a>
+      <a href="/about" onclick="event.preventDefault();setLibrary('ABOUT')" data-lib="ABOUT"
+        class="lib-tab py-2.5 whitespace-nowrap no-underline cursor-pointer text-[var(--muted-foreground)] hover:text-[#49a5de]">
+        📖 关于本站
+      </a>
+    </div>
+  </nav>
+
+  <!-- 移动端搜索与目录快捷条 -->
+  <div class="bg-[var(--card)] border-b border-[var(--border)] px-4 py-2.5 flex items-center gap-2 lg:hidden">
+    <div class="relative flex-1">
+      <input id="mobileSearchInput" type="text" placeholder="搜绘本、课程、NGO、关键词..." oninput="onSearchInput(this.value)"
+        class="w-full pl-3 pr-7 py-1.5 text-xs rounded border border-[var(--border)] bg-[var(--background)] focus:outline-none focus:border-[#49a5de]" />
+      <button id="mobileClearSearchBtn" onclick="clearSearch()"
+        class="hidden absolute right-2 top-1.5 text-xs text-slate-400">✕</button>
+    </div>
+    <button id="mobileTocBtn" onclick="toggleMobileToc()"
+      class="hidden px-2.5 py-1.5 text-xs rounded border border-[#49a5de] text-[#49a5de] bg-[#49a5de]/5 font-medium shrink-0">📑
+      目录导航</button>
+  </div>
+
+  <!-- 移动端折叠目录抽屉 -->
+  <div id="mobileTocDrawer"
+    class="hidden lg:hidden bg-[var(--card)] border-b border-[var(--border)] px-4 py-3 max-h-80 overflow-y-auto">
+    <div class="flex items-center justify-between mb-2 text-xs font-bold">
+      <span>目录索引</span>
+      <button onclick="toggleMobileToc()" class="text-[var(--muted-foreground)]">收起 ✕</button>
+    </div>
+    <div id="mobileTocList" class="space-y-1 text-xs"></div>
+  </div>
+
+  <!-- 主体容器 -->
+  <div class="max-w-7xl mx-auto px-4 py-5">
+
+    <!-- 寻找教育的更多可能 · 子页面目录导航 -->
+    <div id="schoolsSubNav" class="panel mb-4">
+      <div class="panel-body py-2.5 flex flex-wrap items-center gap-2 text-xs">
+        <span class="font-semibold text-[var(--foreground)] mr-1">🧭 寻找教育的更多可能 · 目录导航：</span>
+        <a href="/schools" onclick="event.preventDefault();setLibrary('schools')" data-subnav="schools"
+          class="subnav-tab px-2.5 py-1 rounded border border-[var(--border)] no-underline cursor-pointer bg-[var(--background)] text-[var(--foreground)]">
+          🏫 9 类学校图谱（183 所）
+        </a>
+        <a href="/schools/education-cases" onclick="event.preventDefault();setLibrary('schools_cases')" data-subnav="schools_cases"
+          class="subnav-tab chip-active px-2.5 py-1 rounded border border-[var(--border)] hover:border-[#49a5de] hover:text-[#49a5de] no-underline cursor-pointer">
+          📜 Education Cases · 教育案例集锦（1:1 复原 · 69 条）
+        </a>
+        <a href="/schools/workshop" onclick="event.preventDefault();setLibrary('schools_workshop')" data-subnav="schools_workshop"
+          class="subnav-tab px-2.5 py-1 rounded border border-[var(--border)] hover:border-[#49a5de] hover:text-[#49a5de] no-underline cursor-pointer bg-[var(--background)] text-[var(--foreground)]">
+          🏛️ 未来教育家工作坊 · 工作室首页（1:1 复原）
+        </a>
+      </div>
+    </div>
+
+    <!-- 首页概览 -->
+    <div id="homeView" class="hidden space-y-5"><!-- STATIC_HOME_START --><!-- STATIC_HOME_END --></div>
+
+    <!-- 关于本站 -->
+    <div id="aboutView" class="hidden max-w-4xl mx-auto"><!-- STATIC_ABOUT_START --><!-- STATIC_ABOUT_END --></div>
+
+    <!-- 历史档案 1:1 复原视图 -->
+    <div id="archiveView" class="max-w-5xl mx-auto"><!-- STATIC_ARCHIVE_START --><article class="panel overflow-hidden">
+  <div class="panel-heading bg-[#f2f8ff]">
+    <div>
+      <h1 class="text-base md:text-lg font-bold m-0 text-[var(--foreground)]">Education Cases</h1>
+      <div class="text-[11px] font-normal text-[var(--muted-foreground)] mt-0.5">出自新阅读实验室（1:1 复原 · 2016-11-18 修订）</div>
+    </div>
+    <a href="/schools" onclick="event.preventDefault();setLibrary('schools')" class="text-xs font-normal text-[#49a5de] hover:underline no-underline shrink-0">← 返回 9 类学校图谱</a>
+  </div>
+  <div class="panel-body space-y-4 text-xs md:text-[13px] leading-relaxed text-[var(--foreground)]">
+    <div class="flex flex-wrap items-center justify-between gap-2 pb-2 border-b border-[var(--border)]">
+      <div><strong>教育案例集锦</strong> ｜ 返回：<a href="/schools/workshop" onclick="event.preventDefault();setLibrary('schools_workshop')" class="wiki-link">工作室首页</a></div>
+      <span class="text-[11px] text-[var(--muted-foreground)]">有效原网页直接跳转，已失效链接仅保留原文案与提示</span>
+    </div>
+
+    <!-- MediaWiki 风格目录框 -->
+    <div class="inline-block min-w-[260px] max-w-full rounded border border-[var(--border)] bg-[var(--background)] p-3 text-xs">
+      <div class="flex items-center justify-between gap-3 font-bold mb-1.5">
+        <span>目录</span>
+        <span class="font-normal text-[11px]">[<a href="javascript:void(0)" id="wikiTocToggle" onclick="toggleWikiToc()" class="wiki-link">隐藏</a>]</span>
+      </div>
+      <ul id="wikiTocList" class="space-y-1 pl-1">
+        <li><a href="#ec-sec-1" class="wiki-link">1 美国的案例</a></li>
+        <li><a href="#ec-sec-2" class="wiki-link">2 其他国家的案例</a></li>
+        <li><a href="#ec-sec-3" class="wiki-link">3 中国的案例</a></li>
+        <li>
+          <a href="#ec-sec-4" class="wiki-link">4 待进一步观察和分析案例</a>
+          <ul class="pl-4 mt-1 space-y-0.5">
+            <li><a href="#ec-sec-4-1" class="wiki-link">4.1 早期一些案例</a></li>
+            <li><a href="#ec-sec-4-2" class="wiki-link">4.2 近期案例</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+
+    <section id="ec-sec-1" class="scroll-mt-28 space-y-2">
+      <h2 class="text-base font-bold pb-1 border-b border-[var(--border)]">美国的案例</h2>
+      <ol class="list-decimal pl-5 space-y-1.5">
+        <li>Max Ventilla：AltSchool ｜ 一财网报道；</li>
+        <li><a href="http://4-h.org/" target="_blank" rel="noopener noreferrer" class="wiki-link">4-H俱乐部</a>（台湾译作“四健会”，乡村青少年俱乐部）；</li>
+        <li>可汗学院（中小学课外和课堂辅导）；</li>
+        <li><a href="http://www.project2061.org/" target="_blank" rel="noopener noreferrer" class="wiki-link">2061计划</a>（科学教育）；</li>
+        <li><a href="http://kaboom.org/" target="_blank" rel="noopener noreferrer" class="wiki-link">KaBOOM!</a>（儿童游乐场建设计划）；</li>
+        <li><a href="http://www.donorschoose.org/" target="_blank" rel="noopener noreferrer" class="wiki-link">选择捐赠</a>（P2P捐赠）；</li>
+        <li><a href="http://ted.com/" target="_blank" rel="noopener noreferrer" class="wiki-link">TED</a>（精英演讲大会）；</li>
+        <li><a href="http://edutopia.org/" target="_blank" rel="noopener noreferrer" class="wiki-link">教育乌托邦</a>；</li>
+        <li><a href="http://ja.org/" target="_blank" rel="noopener noreferrer" class="wiki-link">JA青年成就</a>（青少年商业与经济教育）；</li>
+        <li>TopCoder（顶级程序员大奖赛）；</li>
+        <li><a href="http://wikipedia.org/" target="_blank" rel="noopener noreferrer" class="wiki-link">维基百科</a>；</li>
+        <li>delicious（社会化书签，<span class="text-rose-600 font-medium">已挂</span>，但精神永存）；</li>
+      </ol>
+      <div class="text-[var(--muted-foreground)] text-xs">&gt;&gt;</div>
+    </section>
+
+    <section id="ec-sec-2" class="scroll-mt-28 space-y-2 pt-2">
+      <h2 class="text-base font-bold pb-1 border-b border-[var(--border)]">其他国家的案例</h2>
+      <ol class="list-decimal pl-5 space-y-1.5">
+        <li>印度喀拉拉邦的 民众科学运动（人人都是科学家）；</li>
+        <li>印度的 Vigyan Ashram（学生之家，科学教育）；</li>
+        <li>瑞典的百年 学习圈（成人教育）；</li>
+        <li>法国的 Wiser-U（科学2.0）；</li>
+        <li>英国的<a href="http://www.janegoodall.org/" target="_blank" rel="noopener noreferrer" class="wiki-link">珍妮·古道尔</a>和根与芽（青少年环境教育）；</li>
+        <li>孟加拉的[格莱珉银行]；</li>
+        <li>卡塔尔的[WISE]（世界教育创新大奖）；</li>
+      </ol>
+      <div class="text-[var(--muted-foreground)] text-xs">&gt;&gt;</div>
+    </section>
+
+    <section id="ec-sec-3" class="scroll-mt-28 space-y-2 pt-2">
+      <h2 class="text-base font-bold pb-1 border-b border-[var(--border)]">中国的案例</h2>
+      <ul class="list-disc pl-5 space-y-1 font-medium">
+        <li>具有专业作为的社会问题研究与实践：</li>
+      </ul>
+      <ol class="list-decimal pl-5 space-y-1.5">
+        <li>晏阳初（四大教育）、梁漱溟（乡村建设理论）、卢作孚（农村现代化）等的 乡村建设运动（以平民教育，促乡村建设） ｜ 另附：彭南生的“半工业化”、黄宗智的“新农业”（中国农业的隐性革命）；</li>
+        <li>谢英俊（台）：<a href="http://blog.sina.com.cn/rastudio" target="_blank" rel="noopener noreferrer" class="wiki-link">乡村建筑工作室</a>（对现代建筑教育的反思与实践）；</li>
+        <li>王松良：福建农林大学海峡学院（从生态学来反观和再造现代农业科学）；</li>
+        <li>张燕：四环游戏小组（幼儿教育理论和实践的反思与探索）；</li>
+        <li>程雪琴：安吉游戏模式（幼儿教育理论和探索）；</li>
+        <li>贺雪峰、吴毅等：<a href="http://snzg.cn/" target="_blank" rel="noopener noreferrer" class="wiki-link">三农中国</a>（基于三农问题相关阅读和研究的专业学习和发展社区）；</li>
+        <li>蚂蚁：好看簿（<span class="text-rose-600 font-medium">已挂</span>，基于图片故事博客的社会化学习探索，信息技术和社会化学习的基本认知与探索）；</li>
+        <li>杨勃（阿北）：<a href="http://douban.com/" target="_blank" rel="noopener noreferrer" class="wiki-link">豆瓣</a>（传统书院文化的现代传承）；</li>
+      </ol>
+    </section>
+
+    <section id="ec-sec-4" class="scroll-mt-28 space-y-4 pt-2">
+      <h2 class="text-base font-bold pb-1 border-b border-[var(--border)]">待进一步观察和分析案例</h2>
+
+      <div id="ec-sec-4-1" class="scroll-mt-28 space-y-2">
+        <h3 class="text-sm font-bold text-[#1d6fa5]">早期一些案例</h3>
+        <ol class="list-decimal pl-5 space-y-1.5">
+          <li>温世仁（台）：千乡万才工程 ｜ 西出阳关——《西部开发，十年可成》序言；（“网络开发西部”和“以校领乡”）</li>
+          <li>温泰铭（台）：<a href="http://www.westchinastory.com/" target="_blank" rel="noopener noreferrer" class="wiki-link">西部故事</a>；</li>
+          <li>高希均（台）：<a href="http://www.gkids.com.tw/" target="_blank" rel="noopener noreferrer" class="wiki-link">小天下</a> ｜ “小天下”诞生——以少儿优良读物为“大格局”催生（线上童书馆）；</li>
+          <li>朱学恒（台）：开放课程计划；</li>
+          <li>陈光兴等（台湾）：《台湾社会科学季刊》 ｜ 南风窗：<a href="http://news.sina.com.cn/c/cul/2008-10-17/111116473501.shtml" target="_blank" rel="noopener noreferrer" class="wiki-link">台社，异议思想二十年</a>；</li>
+          <li>张丽娟等：青番茄（网上实体图书馆，<span class="text-rose-600 font-medium">已挂</span>）；</li>
+          <li>袁天鹏的 罗伯特议事规则；</li>
+          <li>小陶子：儿童阅读导航；</li>
+          <li>陈接峰：芜湖电视台生活频道（农村教育栏目和农村信息化的传统资源再利用）；</li>
+          <li>戴志康/陈亮：Discuz（广大中小型社区和网站的社区软件提供商）；</li>
+          <li>曹国伟：<a href="http://weibo.com/" target="_blank" rel="noopener noreferrer" class="wiki-link">微博</a> + <a href="http://blog.sina.com.cn/" target="_blank" rel="noopener noreferrer" class="wiki-link">新浪博客</a>（广大中国人的微博和博客平台）；</li>
+          <li>周鸿伟：<a href="http://360.cn/" target="_blank" rel="noopener noreferrer" class="wiki-link">360安全卫士</a>（信息安全教育）；</li>
+          <li>鲨鱼公园（儿童大学-3~12岁儿童科学学习专业教育机构，家庭在线课程，全国学习中心，社会实践营）；</li>
+          <li>21世纪教育研究院：地方教育制度创新奖（如顺德教育的综合改革经验）；</li>
+          <li>安猪：[一公斤盒子]（基于开放平台理念的儿童课程设计）；</li>
+          <li>徐广佳：[微学英语]（微信公众号：westudyenglish，基于小组学习的自学英语探索）；</li>
+          <li>张良：[泉源学校]（高中的数字化学习）；</li>
+          <li>赵周：拆书帮（参熊孩子关于 拆书帮便签读书法 的介绍，赵周关于 拆书帮学习社群 的介绍，另附赵周的“<a href="http://finance.sina.com.cn/roll/20130906/231916691703.shtml" target="_blank" rel="noopener noreferrer" class="wiki-link">让致用的归给致用，兴趣的归给兴趣</a>”）；</li>
+        </ol>
+      </div>
+
+      <div id="ec-sec-4-2" class="scroll-mt-28 space-y-3">
+        <h3 class="text-sm font-bold text-[#1d6fa5]">近期案例</h3>
+
+        <ul class="list-disc pl-5 font-medium"><li>近期热点：</li></ul>
+        <ol class="list-decimal pl-5 space-y-1">
+          <li>李白：百看早教；</li>
+          <li>一诺的：一土学校；</li>
+          <li>盒子鱼（英语教育）；</li>
+          <li>好未来（学而思）；</li>
+          <li>沪江网；</li>
+          <li>北京十一学校（校长李希贵）；</li>
+          <li>杜郎口中学（校长崔其升）；</li>
+        </ol>
+
+        <ul class="list-disc pl-5 font-medium pt-1"><li>歌路营活动上碰到的乡村教育改革案例：</li></ul>
+        <ol class="list-decimal pl-5 space-y-1">
+          <li>浙江缙云长坑小学（有ppt）；</li>
+          <li>内蒙古赤峰市统部小学（有ppt）；</li>
+        </ol>
+
+        <ul class="list-disc pl-5 font-medium pt-1"><li>21世纪教育研究院介绍的学校：</li></ul>
+        <ol class="list-decimal pl-5 space-y-1">
+          <li>安徽省休宁县德胜-鲁班木工学校；</li>
+          <li>山西省芮城县风陵渡中学；</li>
+          <li>山西省祁县峪口乡段家窑小学；</li>
+          <li>贵州省长顺县长寨镇冗雷中心学校；</li>
+          <li>湖北省襄阳市襄城区卧龙镇新集中学；</li>
+        </ol>
+
+        <ul class="list-disc pl-5 font-medium pt-1"><li>第四届中国乡村文明发展论坛上的乡村教育改革案例：</li></ul>
+        <ol class="list-decimal pl-5 space-y-1.5">
+          <li>伏羲学校：传统文化血脉的活化传承；
+            <ul class="list-disc pl-5 mt-1 space-y-1 text-[var(--foreground)]/90">
+              <li>官网 ｜ 全国伏羲班信息一览表 ｜ 吴鸿清新浪博客；</li>
+              <li>吴鸿清：伏羲教育的昨天今天与明天；</li>
+              <li>全国伏羲学校和伏羲班教学指南（试行）（几个关键词：家校一体；教人伦，顺人性，华育英才；德智体美劳；大学习；经典为本；经师与人师；老师心中要有国家和民族；痛快地玩，专心地学，玩中学；价值管理引导体系，班币；做减法，大道至简）；</li>
+            </ul>
+          </li>
+          <li><a href="http://baike.baidu.com/item/%E9%A3%8E%E9%99%B5%E6%B8%A1%E4%B8%AD%E5%AD%A6" target="_blank" rel="noopener noreferrer" class="wiki-link">山西风陵渡中学</a>（校长安宏斌）：为农民服务的乡村中学（办学理念：关爱生命、注重实践、自主成长、多元发展；校训：求真知、做真人；校风：团结、奉献、实干、争先；教风：求严、求实、求新）；
+            <ul class="list-disc pl-5 mt-1 space-y-1 text-[var(--foreground)]/90">
+              <li>美丽乡村教育公益评选介绍（2013年9月）；</li>
+            </ul>
+          </li>
+          <li>甘肃宕昌县：“外引内活”的乡村教育改革之路（跨越式教学，西部阳光农村教育基金会，何克抗）；
+            <ul class="list-disc pl-5 mt-1 space-y-1 text-[var(--foreground)]/90">
+              <li>教学结构转变带来的教育品质跃升——甘肃省宕昌县探索实施“跨越式”教学纪实（中国教育报，2016年4月）；</li>
+              <li>用教育筑牢基石 让知识改变命运——宕昌县大力实施教育精准扶贫的实践和探索（甘肃日报，2016年7月）；</li>
+            </ul>
+          </li>
+          <li>四川阿坝州：让羌族文化扎根的乡土教育（乡土教育，天下溪教育资讯中心，王小平）；</li>
+          <li>内蒙古吉祥三宝：乌日娜的鄂温克族民族文化传承梦；</li>
+          <li>青海吉美坚赞民族职业学校：面向未来的根性教育；</li>
+          <li>四川阆中县：立足乡土的乡村幸福教育；
+            <ul class="list-disc pl-5 mt-1 space-y-1 text-[var(--foreground)]/90">
+              <li>四川省阆中市探索“朴素而幸福”的乡村教育实践——教育的“乡愁”在这里安放（中国教育报，2016年1月）；</li>
+              <li>四川阆中教育部门对学校热衷于“搞创建”说不（中国教育报，2013年5月）；</li>
+            </ul>
+          </li>
+          <li>河北南陈村小学：让学生爱故乡的乡村教育；</li>
+          <li>浙江义乌何斯路村：创新教育载体，重振乡村教育；</li>
+          <li>华夏启蒙教育项目：回归乡村的“三亲”教育实验；</li>
+        </ol>
+      </div>
+      <div class="text-[var(--muted-foreground)] text-xs">&gt;&gt;</div>
+    </section>
+
+    <div class="pt-3 border-t border-[var(--border)] text-[11px] text-[var(--muted-foreground)] flex flex-wrap items-center justify-between gap-2">
+      <span>1个分类：开放教育 ｜ 此页面最后修订于 2016年11月18日 (星期五) 05:08（浏览过 11,983 次）</span>
+      <span>原址：simple-education.org/w/Education_Cases</span>
+    </div>
+  </div>
+</article><!-- STATIC_ARCHIVE_END --></div>
+
+    <!-- 分板块与全库目录视图 -->
+    <div id="directoryView" class="hidden">
+
+      <!-- 分板块导语 -->
+      <section id="sec-intro" class="panel mb-4">
+        <div id="introHeadingBar" class="panel-heading bg-[#f2f8ff]">
+          <h1 id="introHeadingTitle" class="text-sm font-bold m-0">📖 导语</h1>
+          <button onclick="toggleIntro()" id="introToggleBtn"
+            class="text-xs font-normal text-[var(--muted-foreground)] hover:text-[#49a5de] cursor-pointer">收起</button>
+        </div>
+        <div id="introBody"
+          class="panel-body space-y-2 text-xs md:text-[13px] leading-relaxed text-[var(--foreground)]"><!-- STATIC_INTRO_START --><!-- STATIC_INTRO_END --></div>
+      </section>
+
+      <!-- 顶部筛选与统计栏 -->
+      <section class="panel mb-4">
+        <div class="panel-body space-y-2.5 text-xs">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="flex flex-wrap items-center gap-1.5" id="statusFilterBar">
+              <button onclick="setStatusFilter('ALL')" data-status="ALL"
+                class="status-btn chip-active px-2.5 py-1 rounded border border-[var(--border)]">全部条目</button>
+              <button onclick="setStatusFilter('listed')" data-status="listed"
+                class="status-btn px-2.5 py-1 rounded border border-[var(--border)]">正常收录</button>
+              <button onclick="setStatusFilter('pending')" data-status="pending"
+                class="status-btn hidden px-2.5 py-1 rounded border border-[var(--border)]">待核实</button>
+              <button onclick="setStatusFilter('archived')" data-status="archived"
+                class="status-btn px-2.5 py-1 rounded border border-[var(--border)]">原标注已停办 / 失效</button>
+            </div>
+            <div class="flex flex-wrap items-center gap-2 text-[11px] text-[var(--muted-foreground)]">
+              <button onclick="openIndexModal('ngo')" id="openIndexBtn"
+                class="hidden px-2.5 py-1 rounded border border-[#49a5de]/40 text-[#49a5de] bg-[#49a5de]/5 hover:bg-[#49a5de]/10 font-medium cursor-pointer">📋
+                机构总索引</button>
+              <button onclick="openIndexModal('schools')" id="openSchoolIndexBtn"
+                class="hidden px-2.5 py-1 rounded border border-amber-400/60 text-amber-800 bg-amber-50 hover:bg-amber-100 font-medium cursor-pointer">📋
+                学校总索引</button>
+              <span id="totalStatsBadge" class="text-[#49a5de] bg-[#49a5de]/10 px-2 py-0.5 rounded"></span>
+              <span id="filterSummary"></span>
+            </div>
+          </div>
+          <div id="mediaFilterWrapper"
+            class="pt-2 border-t border-dashed border-[var(--border)] flex flex-wrap items-center gap-1.5">
+            <span class="text-[11px] text-[var(--muted-foreground)] mr-1">媒介筛选：</span>
+            <button onclick="setMediaFilter('ALL')" data-media="ALL"
+              class="media-btn chip-active px-2 py-0.5 rounded border border-[var(--border)]">全部媒介</button>
+            <button onclick="setMediaFilter('课程')" data-media="课程"
+              class="media-btn px-2 py-0.5 rounded border border-[var(--border)]">课程</button>
+            <button onclick="setMediaFilter('绘本')" data-media="绘本"
+              class="media-btn px-2 py-0.5 rounded border border-[var(--border)]">绘本</button>
+            <button onclick="setMediaFilter('视频')" data-media="视频"
+              class="media-btn px-2 py-0.5 rounded border border-[var(--border)]">视频</button>
+            <button onclick="setMediaFilter('文章')" data-media="文章"
+              class="media-btn px-2 py-0.5 rounded border border-[var(--border)]">文章</button>
+            <button onclick="setMediaFilter('工作坊')" data-media="工作坊"
+              class="media-btn px-2 py-0.5 rounded border border-[var(--border)]">工作坊</button>
+            <button onclick="setMediaFilter('游戏')" data-media="游戏"
+              class="media-btn px-2 py-0.5 rounded border border-[var(--border)]">游戏</button>
+            <button onclick="setMediaFilter('工具')" data-media="工具"
+              class="media-btn px-2 py-0.5 rounded border border-[var(--border)]">工具</button>
+          </div>
+          <div id="schoolFilterWrapper"
+            class="hidden pt-2 border-t border-dashed border-[var(--border)] flex flex-wrap items-center gap-1.5">
+            <span class="text-[11px] text-[var(--muted-foreground)] mr-1">寄宿与渠道：</span>
+            <button onclick="setSchoolBoardingFilter('ALL')" data-school-boarding="ALL"
+              class="school-boarding-btn chip-active px-2 py-0.5 rounded border border-[var(--border)]">全部寄宿</button>
+            <button onclick="setSchoolBoardingFilter('是')" data-school-boarding="是"
+              class="school-boarding-btn px-2 py-0.5 rounded border border-[var(--border)]">可寄宿</button>
+            <button onclick="setSchoolBoardingFilter('否')" data-school-boarding="否"
+              class="school-boarding-btn px-2 py-0.5 rounded border border-[var(--border)]">不可寄宿</button>
+            <span class="mx-1 text-[var(--border)]">|</span>
+            <button onclick="toggleSchoolWebsiteOnly()" id="schoolWebsiteOnlyBtn"
+              class="px-2 py-0.5 rounded border border-[var(--border)]">仅看有官网</button>
+            <button onclick="toggleSchoolWechatOnly()" id="schoolWechatOnlyBtn"
+              class="px-2 py-0.5 rounded border border-[var(--border)]">仅看有公众号</button>
+            <button onclick="toggleSchoolFullOnly()" id="schoolFullOnlyBtn"
+              class="px-2 py-0.5 rounded border border-[var(--border)]">仅看含详情档案</button>
+          </div>
+          <div id="spaceFilterWrapper" class="hidden pt-2 border-t border-dashed border-[var(--border)] space-y-2">
+            <div class="flex flex-wrap items-center gap-1.5">
+              <span class="text-[11px] text-[var(--muted-foreground)] mr-1">空间标签：</span>
+              <button onclick="setSpaceTagFilter('ALL')" data-space-tag="ALL"
+                class="space-tag-btn chip-active px-2 py-0.5 rounded border border-[var(--border)]">全部空间</button>
+              <button onclick="setSpaceTagFilter('书店')" data-space-tag="书店"
+                class="space-tag-btn px-2 py-0.5 rounded border border-[var(--border)]">书店</button>
+              <button onclick="setSpaceTagFilter('沙龙')" data-space-tag="沙龙"
+                class="space-tag-btn px-2 py-0.5 rounded border border-[var(--border)]">沙龙</button>
+              <button onclick="setSpaceTagFilter('艺术空间')" data-space-tag="艺术空间"
+                class="space-tag-btn px-2 py-0.5 rounded border border-[var(--border)]">艺术空间</button>
+              <button onclick="setSpaceTagFilter('共创空间')" data-space-tag="共创空间"
+                class="space-tag-btn px-2 py-0.5 rounded border border-[var(--border)]">共创空间</button>
+              <button onclick="setSpaceTagFilter('数字游民')" data-space-tag="数字游民"
+                class="space-tag-btn px-2 py-0.5 rounded border border-[var(--border)]">数字游民</button>
+              <button onclick="setSpaceTagFilter('复合空间')" data-space-tag="复合空间"
+                class="space-tag-btn px-2 py-0.5 rounded border border-[var(--border)]">复合空间</button>
+              <button onclick="setSpaceTagFilter('城市客厅')" data-space-tag="城市客厅"
+                class="space-tag-btn px-2 py-0.5 rounded border border-[var(--border)]">城市客厅</button>
+              <button onclick="setSpaceTagFilter('社区营造')" data-space-tag="社区营造"
+                class="space-tag-btn px-2 py-0.5 rounded border border-[var(--border)]">社区营造</button>
+              <button onclick="setSpaceTagFilter('乡野')" data-space-tag="乡野"
+                class="space-tag-btn px-2 py-0.5 rounded border border-[var(--border)]">乡野</button>
+              <button onclick="setSpaceTagFilter('剧场')" data-space-tag="剧场"
+                class="space-tag-btn px-2 py-0.5 rounded border border-[var(--border)]">剧场</button>
+              <button onclick="setSpaceTagFilter('音乐空间')" data-space-tag="音乐空间"
+                class="space-tag-btn px-2 py-0.5 rounded border border-[var(--border)]">音乐空间</button>
+              <button onclick="setSpaceTagFilter('女性空间')" data-space-tag="女性空间"
+                class="space-tag-btn px-2 py-0.5 rounded border border-[var(--border)]">女性空间</button>
+            </div>
+            <div class="flex flex-wrap items-center gap-1.5">
+              <span class="text-[11px] text-[var(--muted-foreground)] mr-1">开放方式：</span>
+              <button onclick="toggleSpaceFreeEntryOnly()" id="spaceFreeEntryBtn"
+                class="px-2 py-0.5 rounded border border-[var(--border)]">仅看可自由进入</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 双栏主体：左目录树 + 右高密度条目列表 -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+
+        <!-- 左侧吸顶目录树 -->
+        <aside class="hidden lg:block lg:col-span-3 sticky top-28">
+          <div class="panel mb-0">
+            <div class="panel-heading">
+              <span>📑 分类目录（TOC）</span>
+              <span class="text-[11px] font-normal text-[var(--muted-foreground)]">点击跳转</span>
+            </div>
+            <nav id="desktopTocList" class="p-3 max-h-[calc(100vh-160px)] overflow-y-auto space-y-1 text-xs"></nav>
+          </div>
+        </aside>
+
+        <!-- 右侧正文目录 -->
+        <main id="directoryContent" class="lg:col-span-9 space-y-5 min-w-0"><!-- STATIC_DIR_START --><!-- STATIC_DIR_END --></main>
+
+      </div>
+
+    </div><!-- /#directoryView -->
+
+    <!-- 页脚 -->
+    <footer class="panel mt-6 mb-2">
+      <div class="panel-body space-y-2.5 text-xs text-[var(--muted-foreground)]">
+        <div id="friendLinksBar"
+          class="flex flex-wrap items-center gap-2 pb-2 border-b border-dashed border-[var(--border)]">
+          <span class="font-semibold text-[var(--foreground)]">🔗 友情链接：</span>
+          <a href="https://resource-mapping.ginkgofoundation.org/" target="_blank" rel="noopener noreferrer"
+            class="px-2 py-0.5 rounded border border-[var(--border)] bg-[var(--background)] text-[#1d6fa5] hover:border-[#49a5de] hover:text-[#49a5de] no-underline">银杏基金会
+            · 公益人才行业支持体系图谱 ↗</a>
+          <a href="https://www.sanzhi.org.cn/?p=1696" target="_blank" rel="noopener noreferrer"
+            class="px-2 py-0.5 rounded border border-[var(--border)] bg-[var(--background)] text-[#1d6fa5] hover:border-[#49a5de] hover:text-[#49a5de] no-underline">北京三知
+            · 中国100家流动儿童教育NGO ↗</a>
+          <a href="https://www.edutopia.org/" target="_blank" rel="noopener noreferrer"
+            class="px-2 py-0.5 rounded border border-[var(--border)] bg-[var(--background)] text-[#1d6fa5] hover:border-[#49a5de] hover:text-[#49a5de] no-underline">Edutopia
+            · 教育乌托邦 ↗</a>
+          <a href="https://cmi.community/?lang=zh" target="_blank" rel="noopener noreferrer"
+            class="px-2 py-0.5 rounded border border-[var(--border)] bg-[var(--background)] text-[#1d6fa5] hover:border-[#49a5de] hover:text-[#49a5de] no-underline">CMI
+            Community · 清迈华人数字游民社区 ↗</a>
+          <a href="https://706er.com/" target="_blank" rel="noopener noreferrer"
+            class="px-2 py-0.5 rounded border border-[var(--border)] bg-[var(--background)] text-[#1d6fa5] hover:border-[#49a5de] hover:text-[#49a5de] no-underline">706
+            青年空间 ↗</a>
+        </div>
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div class="flex flex-wrap items-center gap-4">
+            <a href="https://yihuoren.junjie.live" class="text-[#49a5de] hover:underline font-medium">← 回到一伙人社区</a>
+            <a href="/about" onclick="event.preventDefault();setLibrary('ABOUT');window.scrollTo({top:0,behavior:'smooth'})" class="text-[#49a5de] hover:underline font-medium">📖 关于本站</a>
+            <span>反馈联系：<a href="mailto:junjie@junjie.live" class="text-[#49a5de] hover:underline">junjie@junjie.live</a></span>
+            <span>灵感和部分数据来源｜<a href="/schools/workshop" onclick="event.preventDefault();setLibrary('schools_workshop');window.scrollTo({top:0,behavior:'smooth'})" class="text-[#49a5de] hover:underline">未来教育家工作坊</a></span>
+          </div>
+          <button onclick="window.scrollTo({top:0,behavior:'smooth'})"
+            class="text-[#49a5de] hover:underline cursor-pointer">↑ 回到顶部</button>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- 总索引弹窗（教育 NGO / 创新学校共用） -->
+  <div id="indexModal" class="hidden fixed inset-0 z-50 bg-black/50 flex items-center justify-center p-4">
+    <div
+      class="w-full max-w-3xl max-h-[85vh] flex flex-col rounded bg-[var(--card)] border border-[var(--border)] shadow-2xl overflow-hidden">
+      <div class="panel-heading shrink-0">
+        <span id="indexModalTitle">📋 教育 NGO 机构总索引（支持反查多类归属）</span>
+        <button onclick="closeIndexModal()"
+          class="px-2 py-0.5 text-xs rounded border border-[var(--border)] bg-[var(--card)] hover:bg-[#eef7fc]">关闭
+          ✕</button>
+      </div>
+      <div class="p-3 border-b border-[var(--border)] bg-[var(--background)] shrink-0">
+        <input id="indexSearchInput" type="text" placeholder="输入机构名或类别号（如：满天星、14、新）..."
+          oninput="renderIndexTable(this.value)"
+          class="w-full px-3 py-1.5 text-xs rounded border border-[var(--border)] bg-[var(--card)] focus:outline-none focus:border-[#49a5de]" />
+      </div>
+      <div id="indexTableBody" class="p-4 overflow-y-auto flex-1 text-xs"></div>
+    </div>
+  </div>
+
+  <script src="/data.js"></script>
+  <script src="/app.js"></script>
+</body>
+
+</html>
